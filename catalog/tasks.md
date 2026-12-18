@@ -1,0 +1,355 @@
+# 24 video tasks · 24 个视频任务
+
+[首页](../README.zh-CN.md) · [项目索引](README.md) · [选题研究](../research/README.md)
+
+先选你要交的东西，再对照手里有什么。每个例子给出相邻项目，点击可查看作者的说明。相邻项目可能只承担其中一步。六个任务另有详细指南，其他条目是工作方法建议。
+
+These are production briefs. Each project illustrates part of a task. A link does not imply end-to-end support.
+
+## Drama, adaptation and references · 短剧、改编与拉片
+
+### Replace one shot in a short drama
+
+A three-shot preview, both joins checked, with the previous take retained.
+
+**短剧补拍一镜，检查前后两处衔接**
+
+**准备**　定稿角色和道具、两端片段、目标对白与坏镜。
+
+**交付**　先列重拍范围和预估费用，用户确认后交候选片和三镜预览。
+
+**验收**　核对送去的参考图、前后两处衔接、原声和字幕，保留旧版。
+
+[Guide · 详细指南](../guides/retake.md) · [drama-skills](https://github.com/zenstory-ai/drama-skills/blob/fae8c424cfce276224f8368ae8c311e2225d3546/README.md#L34-L43) · [aid-studio](https://github.com/shijue-aid/aid-studio/blob/8268a62ac58656cf4ccfbd5eaaafde1053901b77/README.md#L84-L89)
+
+### Break down a reference video
+
+An editable shot list with source timecodes, observations and open questions.
+
+**把授权参考片拉成能改的镜表**
+
+**准备**　获授权短片、想保留的节奏或构图。
+
+**交付**　一张带源时码、画面证据、推断、可修切点和素材缺口的表。
+
+**验收**　纠正闪光误切，逐镜能回到原片，没看见的写未知。
+
+[Guide · 详细指南](../guides/breakdown.md) · [rea-video](https://github.com/JuneYaooo/rea-video/blob/db44e3a1490b46250e48dd54df1d7ddc0d386e8b/README.md#L10-L12) · [reelbench-skills](https://github.com/eternityspring/reelbench-skills/blob/8d8444894524c9beedbf8815dab517afb3ce3cbe/README.md#L23)
+
+### Adapt a chapter into one vertical scene
+
+One scene with beats, dialogue and boards traceable to an authorized source.
+
+**把一段自有小说改成一场可拍的竖屏戏**
+
+**准备**　已授权章节、时长、必留情节。
+
+**交付**　一场戏的节拍、对白、角色清单和分镜。
+
+**验收**　能追到原著，新增内容另标，逐句试读不超时。
+
+[manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/d8a14da81277e163c2879b9f8d68d1680f01f4c8/README.md#L5) · [shuohao-skills](https://github.com/eternityspring/shuohao-skills/blob/216dec2afbcbd02e50f0a1ecaaf8fdec06814a68/README.md#L48-L56)
+
+### Turn storyboard panels into shootable shots
+
+A shot plan with cast, dialogue timings and missing references for each panel.
+
+**把多人对白和四格分镜整理成可拍的单镜**
+
+**准备**　角色定稿、四格图、对白与目标长度。
+
+**交付**　分格候选、每格人物与台词时长、缺图清单。
+
+**验收**　确认这次送哪一格、声画顺序和总时长。
+
+[Seedance2-Storyboard-Generator](https://github.com/liangdabiao/Seedance2-Storyboard-Generator/blob/ab54d2ef4294bdb75cb353abbb56f7b22e31a376/README.md#L3-L15) · [drama-skills](https://github.com/zenstory-ai/drama-skills/blob/fae8c424cfce276224f8368ae8c311e2225d3546/README.md#L34-L43)
+
+### Restage one action with my own cast
+
+A test take that keeps one beat and changes the cast and setting.
+
+**保留一个动作节拍，换成自有角色和场景**
+
+**准备**　授权动作参考、自有角色图、目标场景和允许保留项。
+
+**交付**　一镜重拍方案和候选，列出原动作与新叙事的差别。
+
+**验收**　角色、构图和动作分别核对，检查真实动机和交接。
+
+[capsule-cinema](https://github.com/JuneYaooo/capsule-cinema/blob/e7b86c4512ff4d9b70979baea4483fc30bc8aecd/README.md#L44-L53) · [hypit](https://github.com/hypit-ai/hypit/blob/11ddf34c5a5f20cc17e82e9277fc879d2c371fd3/README.md#L8-L11)
+
+## Commerce and advertising · 电商与广告
+
+### Make a product page clip from one photo
+
+A short product view with source comparisons for color, label and outline.
+
+**把一张商品图做成商品页展示镜头**
+
+**准备**　已核实商品照、款式、清晰标签与可见角度。
+
+**交付**　同一视角的短展示和原图对照，保留静图运动备选。
+
+**验收**　逐项查颜色、轮廓、标签、数量，角度外信息标未知。
+
+[Guide · 详细指南](../guides/product-shot.md) · [ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills/blob/1425a534f0fba7a880de9fc2e27ea9a233f16467/README.md#L15-L17) · [clipforge](https://github.com/xixihhhh/clipforge/blob/dd3b0193060a6c5e7db3d9daaff20a0ca7c5c602/README.md#L9-L13)
+
+### Adapt a product demo to a new model
+
+A new shot list and a trial of the hardest interaction in the product demo.
+
+**沿用一条带货片的演示节奏，换成自家型号**
+
+**准备**　可改编原片、自有商品图、功能依据与目标链接。
+
+**交付**　逐镜新镜表和一个高风险动作试镜，附原图对照。
+
+**验收**　型号、接触前后、实际支撑和时码都过关，再评是否采用。
+
+[daihuo-fanpai](https://github.com/wangcanyu/daihuo-fanpai/blob/3de5fbcbab6092e2f23b24056767235b95d0a55b/README.md#L4-L10) · [ecom-video-seedance-prompt](https://github.com/liangdabiao/ecom-video-seedance-prompt/blob/620a0658a745ba6e43a605ec6e87a4695c9e2015/README.md#L3-L6)
+
+### Cut an unboxing into reusable clips
+
+Three clips with product model, source audio and timecodes.
+
+**把实拍开箱拆成三个可复用的卖点段**
+
+**准备**　实拍原片、三个可证实的卖点和相应商品款式。
+
+**交付**　三个带时间码、原声和型号标记的片段。
+
+**验收**　证据镜头不变形，字幕不引入新承诺，核清是否另交主剪。
+
+[vigenair](https://github.com/google-marketing-solutions/vigenair/blob/23544257ba99ccf9df0df2a3aa782d02fa7ca4f6/README.md#L18) · [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/README.md#L29)
+
+### Write a short scene around a real product demo
+
+A short narrative and an explicitly marked real demonstration of the claim.
+
+**让真实商品在一场短剧情里解决问题**
+
+**准备**　产品用法实拍、可用场景、角色和经核实主张。
+
+**交付**　一场短冲突、产品介入和结果的镜表，标出实拍证明段。
+
+**验收**　剧情与事实能分开，验人物、产品和动作因果。
+
+[tj-short](https://github.com/tttg2010/tj-short/blob/1cfa9a346161510326abfb5da6c89e315e4d3761/README.md#L3) · [daihuo-fanpai](https://github.com/wangcanyu/daihuo-fanpai/blob/3de5fbcbab6092e2f23b24056767235b95d0a55b/README.md#L4-L10)
+
+### Try a new opening on the same cut
+
+An alternate opening with the existing body, audio and CTA intact.
+
+**保留实拍正文，只加一个新开头**
+
+**准备**　实拍正文、已用开头、指定切点与真实卖点。
+
+**交付**　一个新开头原件或一条替换版，先写清交付哪种。
+
+**验收**　正文、声音、行动提示不变，开头接得上，版本差异可回看。
+
+[Guide · 详细指南](../guides/hook.md) · [vigenair](https://github.com/google-marketing-solutions/vigenair/blob/23544257ba99ccf9df0df2a3aa782d02fa7ca4f6/README.md#L18) · [UGCVidGen](https://github.com/vishnuhimself/UGCVidGen/blob/fae95bf7f884e087a9f28bb72cccfab1f2ad091c/README.md#L5-L11)
+
+## App promotion and tutorials · 应用推广与教程
+
+### Open an app ad with a silent reaction
+
+A wordless reaction opening that leads into a real feature recording.
+
+**为真实 App 操作接一个无对白反应开场**
+
+**准备**　实录、一条功能事实和获准的自有表演素材。
+
+**交付**　一个可替换的反应开头与接实录的预览。
+
+**验收**　画面与实录承接，指向位置、功能承诺和小屏可读性准确。
+
+[silent-ugc](https://github.com/jasonlee-breadcrumb/silent-ugc/blob/b9278da905dad5eea3930e99e6f710fe884779bd/README.md#L11-L16) · [agent-skills](https://github.com/novoads/agent-skills/blob/e320a2412a8679c5b1aeb5fdf4bfae55ea970966/README.md#L408)
+
+### Update one outdated step in an app tutorial
+
+An updated tutorial with the changed step isolated on an editable timeline.
+
+**为一次版本更新只换已过时的操作演示**
+
+**准备**　新旧录屏、原旁白、步骤说明和用户语言。
+
+**交付**　替换步骤后的演示与可再编辑时间表。
+
+**验收**　真实操作走通，旧版界面不混入，语音与鼠标指向相符。
+
+[openscreen](https://github.com/getopenscreen/openscreen/blob/211cfab73c777d37fb39f1400e1170b10bd1cb71/README.md#L7-L13) · [Recordly](https://github.com/webadderallorg/Recordly/blob/ace548b842a5c3c84530fab708ed1a3e4c1a4889/README.md#L15)
+
+### Loop a new feature demo
+
+A loopable demo that shows one new feature clearly at phone size.
+
+**用刚发布的功能做一段可循环的产品演示**
+
+**准备**　可运行页面、真实截图或录屏、发布说明。
+
+**交付**　短循环演示、封面和演示动作说明。
+
+**验收**　第一眼知道功能，回环不跳变，小字清晰。
+
+[Guide · 详细指南](../guides/launch.md) · [brag](https://github.com/latent-spaces/brag/blob/06379432a9243c951dfcc051153be18d2d261044/README.md#L1-L11) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft/blob/16e66b021d9d33096c06a45afcfe5615e581dc72/README.md#L32-L44)
+
+### Prepare an app store preview
+
+Store-specific previews with the device, language and screen capture identified.
+
+**把实机素材做成应用商店预览**
+
+**准备**　本版本的实录、设备和语言、目标商店。
+
+**交付**　分商店预览、静音检查和来源区间。
+
+**验收**　Apple 时长与录屏主体合规，Google Play 单独核实真实使用比例与广告设置。
+
+[app-preview-craft-skill](https://github.com/imshaikot/app-preview-craft-skill/blob/f793a8427c69d81803cdcbf79dea14db8b208ebe/README.md#L9-L10) · [appshot](https://github.com/trunghaiy/appshot/blob/4c3853ff81383604485d7d6e5702d7da586e4d4f/README.md#L3-L5)
+
+## Games · 游戏
+
+### Cut a first store trailer from gameplay
+
+A trailer and a source log that distinguishes gameplay from staged footage.
+
+**把实机玩法剪成商店首条预告**
+
+**准备**　可玩版本、实机录屏、声音与允许展示的内容。
+
+**交付**　预告片和玩法来源时间表，标明演出与实操。
+
+**验收**　中后段也能看见玩法，抽取预览不能只剩字卡与黑帧。
+
+[Guide · 详细指南](../guides/game.md) · [trailer-kit](https://github.com/IFAKA/trailer-kit/blob/ca529e136f82a477a08ef623afa7243d38060d62/README.md#L1-L4) · [game-trailer-studio](https://github.com/BigOtis/game-trailer-studio/blob/b4d69ec2c37a08e7ee25022ea431d069f4c2fb8a/README.md#L3-L7)
+
+### Pitch two openings for a mobile game ad
+
+Two openings that lead into a specific moment in the same playable level.
+
+**给同一段手游实机设计两种获客开头**
+
+**准备**　真实关卡、核心动作和允许的文案。
+
+**交付**　两份开头方案、各自的实机连接点与画幅标注。
+
+**验收**　静音可看懂，画面承诺与可玩的机制相符。
+
+[ua-script-mcp](https://github.com/tanglifu30-blip/ua-script-mcp/blob/85c67d44debcb1f5dad62ea2f74f9daa3079c107/README.md#L5-L10) · [AdGenesis-AI](https://github.com/themaden/AdGenesis-AI/blob/58fdea8b8fab9440564b0011d81e277d0efe9fd5/README.md#L13-L14)
+
+### Clip one match highlight
+
+A clip with adjustable handles that keeps the score and controls in frame.
+
+**把一场对局裁成玩家可分享的高光**
+
+**准备**　自有比赛录像、事件时间和所在画面。
+
+**交付**　带可调入出点的高光与社交预览。
+
+**验收**　关键事件前后完整，裁切不遮挡比分和操作区。
+
+[Segra](https://github.com/Segergren/Segra/blob/4f2de4962bf7ba540fda1a7d07f6c3c948c9a5e8/README.md#L3) · [dota2-clip-assistant](https://github.com/irritablecherry/dota2-clip-assistant/blob/2f4b6740c873ce543e58012ba2091e044ac0b27c/README.md#L1-L5)
+
+## Editing, explainers and more · 剪辑、讲解与其他用途
+
+### Add B-roll to one line of narration
+
+An insert for one sentence with in and out points on the original narration.
+
+**给一段口播补一处没有画面的空档**
+
+**准备**　定稿音轨、句子时码、附近画面与可用图库。
+
+**交付**　一个可插入片段及时间点，保留旁白。
+
+**验收**　示意画面不冒充事实记录，长度与语义匹配，检查接点。
+
+[minimax-h3-broll-generator](https://github.com/guangjun5952/minimax-h3-broll-generator/blob/0fec74d2a31e381e8cf24c250adfbe47f631f0b1/README.md#L6) · [vox-director](https://github.com/Alisa0808/vox-director/blob/6a85a7c341610442a6a5b1885e6e0217ab82a11f/README.md#L44-L54)
+
+### Cut two shorts from an interview
+
+Two standalone excerpts with context, source times and editable subtitles.
+
+**双人访谈按指定话题交两条独立短片**
+
+**准备**　已授权访谈、目标主题、说话人和字幕。
+
+**交付**　两段含原时码、上下文和可编辑字幕的短片。
+
+**验收**　每条单独可懂，问答不倒置，竖屏保留发言人，字幕跟裁。
+
+[autoclip](https://github.com/zhouxiaoka/autoclip/blob/c370c3c0051fff546cffe7343278747ac233a415/README.md#L9) · [PeakCut](https://github.com/haziqahmedqasmi/PeakCut/blob/79221a9b7fdb6d2a9c7d4f1072d4bb29af4d91cd/README.md#L3)
+
+### Rebuild a motion design as an editable project
+
+An editable motion project with replaceable assets and a reference preview.
+
+**把授权动效示例重建成能换字换图的工程**
+
+**准备**　可改编示例、自有字体图片和文字。
+
+**交付**　带图层与时间表的可编辑工程和参考预览。
+
+**验收**　替换文字后布局、动画与时间仍对，能二次导出。
+
+[openmotion](https://github.com/nexu-io/openmotion/blob/e71c2b6c21e99085bcd6e338b6f3af7a5b37a18c/README.md#L38-L44) · [reelmimic](https://github.com/edenfunf/reelmimic/blob/0c3bfa108fbd1eb096756d7e863c85240aec08fa/README.md#L35-L51)
+
+### Explain one concept with editable graphics
+
+An explanation of one concept with editable graphics and narration.
+
+**把一页知识材料做成一段动画解释**
+
+**准备**　核实过的文稿、图表和受众。
+
+**交付**　一个概念的逐步图解、旁白和可改标注。
+
+**验收**　每个数字可回溯，手机上能看懂变化，多语言可换字。
+
+[anything2explainer](https://github.com/Vincentwei1021/anything2explainer/blob/3bb0679f550e5ae1f3802112223c83268ef04e5e/README.md#L12-L14) · [vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film/blob/f3e65d397fb7b2d43af7cf809f9befb1b4148f10/README.md#L6)
+
+### Turn a script into a narrated rough cut
+
+A narrated rough cut with subtitles and source notes.
+
+**把一条选题稿做成不出镜的配音短片**
+
+**准备**　审核文稿、可用图片片段、声音与参考来源。
+
+**交付**　旁白、字幕和来源可查的初剪。
+
+**验收**　画面与文字相符，时长与音轨紧密，未核实事实标出。
+
+[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo/blob/7d1759dade5bf68473be3c5f03d3980e24cbd26b/README.md#L7) · [MoneyPrinterPlus](https://github.com/ddean2009/MoneyPrinterPlus/blob/d2c6f397731586de6cdcfed2e325fa68e74e3959/README.md#L32-L36)
+
+### Correct one line in a dubbed video
+
+A single corrected line, matching subtitles and a sync preview.
+
+**保留现有画面，只改已校对的一句配音**
+
+**准备**　原片、校对字幕、允许的声音和目标语种。
+
+**交付**　单句音轨、更新字幕与同步预览。
+
+**验收**　只改目标句，人物与音色对应，字幕、口型和前后衔接可复核。
+
+[VideoLingo](https://github.com/Huanshere/VideoLingo/blob/d2d5a046d97526ae4950294cc5663ad520b22f52/README.md#L15-L18) · [pyvideotrans](https://github.com/jianchang512/pyvideotrans/blob/4b5870827304976c2a75af10a95173c9f088f5ab/README.md#L12)
+
+### Show a room from verified listing photos
+
+A short tour that can be checked against verified photos of one room.
+
+**把挂牌实拍图做成一间房的短带看**
+
+**准备**　有使用权的同一房间多角度实拍、出入口位置。
+
+**交付**　一段可核对原图的室内移动展示。
+
+**验收**　墙体、地板、开口和实际布局没有被改动。
+
+[re-walkthrough-pro](https://github.com/charlesdove977/re-walkthrough-pro/blob/537dbf1ffd9fa3fce4c3a55bb66a714ce9096d1b/README.md#L7) · [mad-prompters-real-estate-studio](https://github.com/themadprompterdev/mad-prompters-real-estate-studio/blob/18c58f62156885e5dd2795685c6f19c0c7f946c3/README.md#L12)
+
+[回到项目索引](README.md) · [补充或更正](../CONTRIBUTING.md)

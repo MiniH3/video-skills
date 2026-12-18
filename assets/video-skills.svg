@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title desc">
+<title id="title">Video Skills by MiniH3</title>
+<desc id="desc">Three frames push in from a coastal landscape to a lighthouse at dusk.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ee784b"/><stop offset="1" stop-color="#ffdba1"/></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#61ad9f"/><stop offset="1" stop-color="#146b6a"/></linearGradient>
+  <clipPath id="frame"><rect width="204" height="180" rx="5"/></clipPath>
+  <g id="scene">
+    <path fill="url(#sky)" d="M-150-120H370V119H-150Z"/>
+    <circle fill="#ffedba" cx="69" cy="72" r="27"/>
+    <path fill="#fbc68e" d="M-30 71l46-2 18 2 20 1H-30zM63 48l26-3 12 2 27 1zm-12 34 46-1 10 2h-50zM122 61l60-3 7 2 38 2z"/>
+    <path fill="#dc8657" d="M-55 120V76L-1 83 27 93 43 90 76 106 98 105 160 116v8Z"/>
+    <path fill="#4f8381" d="M-80 124V87L2 94 31 104 54 106 72 115 129 123Z"/>
+    <path fill="url(#sea)" d="M-150 117H370V270H-150Z"/>
+    <path d="M39 120h63m-49 4h26m-19 3h20m-13 4h26m-50 4h44M31 141h24m4 0h27m-21 5h23m-26 5h11m-18 7h13m-53 2h14m-31-27h29m-6-6h10" stroke="#ffde9e" stroke-width="1.2"/>
+    <path fill="#22605d" d="M-100 88L4 103 20 109 35 119 17 124-57 125z"/>
+    <path fill="#133739" d="M-7 138l16-3 8 4H-7zm20 12 9-4 10 4zM76 138l9-5 8 5z"/>
+    <path fill="#224846" d="M177 89l23-9 31-1 33-37 76-3v110H158Z"/>
+    <path fill="#176660" d="M80 163l26-34 14-7 7-15 33-2 59-12 50 40-12 36Z"/>
+    <path fill="#0e3032" d="M11 188l44-17 9-14 30-1 15-20 8 2 6-20 18-5 12-5 60-8 57 86 50 39H0Z"/>
+    <path fill="#f7be82" d="M109 136l8-7 6-11 18-6 16-5 20 2-34 6-15 6-10 11zM56 170l8-13 22-1-18 4z"/>
+    <path fill="#fff0cd" d="M143 73h12l4 34-20 2Z"/>
+    <path fill="#d09b72" d="M151 73h4l4 34-7 1z"/>
+    <path fill="#b83929" d="M142 81h14l1 9h-16zM138 70h22v4h-22zM138 59l11-7 11 7z"/>
+    <path fill="#17383b" d="M141 60h16v10h-16zm-2 12h20v2h-20zm6 24h3v5h-3zm3-48h1.5v6H148z"/>
+    <path fill="#ffe89f" d="M143 61.5h4V68h-4zm5 0h4V68h-4z"/>
+    <path stroke="#17383b" fill="none" stroke-width=".85" d="M138 71v-4h22v4m-19-4v4m16-4v4"/>
+    <path fill="#e8bb86" d="M160 97h16v10h-16z"/><path fill="#a3452c" d="M157 98l6-6h11l5 6z"/>
+    <path fill="#17383b" d="M164 101h3v6h-3zm7 0h2v3h-2z"/>
+    <path fill="none" stroke="#343a36" stroke-width="1.2" stroke-linecap="round" d="M88 59q4 0 6 3 2-4 6-4m4-7q3 0 5 2 1-3 5-3m-9 23q4 0 6 2 1-3 5-3"/>
+  </g>
+  <g id="marks" fill="none" stroke="#d5ece4" stroke-width="1.8" opacity=".92"><path d="M11 23V11h12m158 0h12v12M11 157v12h12m158 0h12v-12"/></g>
+</defs>
+<rect width="1200" height="244" rx="12" fill="#0c2d30"/>
+<g fill="#85d5bb" transform="translate(50 47)"><path d="M0 0h7v24H0zm12 0h7v24h-7zm12 0 19 12-19 12Z"/></g>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><text x="107" y="69" font-weight="600" font-size="27" letter-spacing="1" fill="#c7e8dd">MiniH3</text>
+<text x="44" y="157" font-weight="700" font-size="83" letter-spacing="-4" fill="#f5f5ec">Video Skills</text></g>
+<g stroke="#50706d" fill="none"><path d="M50 194H464" stroke-width="2"/><path d="M50 194H162" stroke-width="3" stroke="#8bd3b0"/><circle cx="162" cy="194" r="5" stroke="#ffac6f" fill="#ffac6f"/></g>
+<g transform="translate(510 32)"><g clip-path="url(#frame)"><use href="#scene"/><use href="#marks"/></g></g>
+<g transform="translate(726 32)"><g clip-path="url(#frame)"><use href="#scene" transform="translate(-88 -48) scale(1.62)"/><use href="#marks"/></g></g>
+<g transform="translate(942 32)"><g clip-path="url(#frame)"><use href="#scene" transform="translate(-347 -118) scale(3.12)"/><use href="#marks"/></g></g>
+</svg>

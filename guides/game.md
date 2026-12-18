@@ -1,0 +1,15 @@
+# A trailer from gameplay · 实机预告片
+
+[Home](../README.md) · [中文首页](../README.zh-CN.md) · [Game trailers](../catalog/trailers.md)
+
+**With a playable browser game**, [trailer-kit](https://github.com/IFAKA/trailer-kit/blob/ca529e136f82a477a08ef623afa7243d38060d62/README.md#L1-L3) documents a scripted driver for capturing gameplay. You need a working build and configuration. Check capture and rendering dependencies first.
+
+**With only a recording**, select a section showing an action, feedback and its consequence. Retain source timecodes. Label staged scenes separately from playable footage.
+
+Show the cut to someone who has never played. Ask what they think the player did and what happened as a result. If their answer describes a feature that does not exist, revisit the cut.
+
+## 让没玩过的人复述一遍
+
+有可运行的网页游戏就能考虑脚本录制。只有录屏时，直接挑出一次完整操作及反馈。把演出和实机分开，避免预告暗示游戏里没有的机制。
+
+[Looking for a player highlight?](../catalog/gameplay.md)
