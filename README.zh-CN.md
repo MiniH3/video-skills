@@ -10,9 +10,13 @@
 
 [让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
 
-**[MiniH3 更新](guides/updates.md#中文)**　视频包 29 · 电商包 10 · [剪拼与配乐](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方最新说明](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+**[MiniH3 更新](guides/updates.md#中文)**　[视频包 30 · 电商包 11](guides/versions.zh-CN.md) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
 [电商带货](catalog/scenes.md#commerce-zh) · [短剧与漫剧](catalog/scenes.md#drama-zh) · [广告](catalog/scenes.md#ads-zh) · [自媒体](catalog/scenes.md#creators-zh)
+
+<p align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="23%" alt="电商带货 · 购物袋和一只绿色随行杯"></a> <a href="catalog/scenes.md#drama-zh"><img src="assets/scenes/drama.webp" width="23%" alt="短剧与漫剧 · 红伞下回头的女子"></a> <a href="catalog/scenes.md#ads-zh"><img src="assets/scenes/ads.webp" width="23%" alt="广告 · 运动鞋与两张细节图"></a> <a href="catalog/scenes.md#creators-zh"><img src="assets/scenes/creators.webp" width="23%" alt="自媒体 · 戴耳机在麦克风前录音的创作者"></a></p>
+
+AI 场景示意，点图选任务。[仅作展示](RIGHTS.md#中文)
 
 [MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
 

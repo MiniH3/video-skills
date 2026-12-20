@@ -28,10 +28,11 @@ Choose the official [English video pack](https://minih3.dev/skill/minih3-video-e
 
 ### Keep the pack current
 
-**Ask your agent to read `VERSION` from the directory it actually loaded.** Compare video and commerce separately against [the live version list](https://minih3.dev/skill/latest.json), which needs no key. [What changed](guides/updates.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
+**Ask your agent to read `VERSION` from the directory it actually loaded.** Compare video and commerce separately against [the live version list](https://minih3.dev/skill/latest.json), which needs no key. [Recent changes](guides/updates.md) · [Browse by version](guides/versions.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
 
 - **Video 27 or earlier, Commerce 8 or earlier.** Upgrade manually once. Try “Download my MiniH3 pack again from minih3.dev. Back up the old pack, update it, reload it and report the active directory and version.” If the old version persists, check for a second installation.
 - **From Video 28 and Commerce 9.** The pack tells the agent to check before its first use in a session, tell you the available version, link to the changes and ask before installing. At the start of each new project, ask for the active version. Keep the version stable during a project.
+- **Video 30 and Commerce 11.** [Review a hosted offer or transfer one finished video](guides/updates.md#hosted). The video pack adds `references/hosted.md` and `references/export.md`. Ask for a quote before handing over a plan.
 - **Video 29 and Commerce 10.** For a project with several shots, ask the agent to open `references/finish.md`. The video pack also covers [local files](guides/workflow.md#local) in `references/sources.md`.
 - **Prefer a terminal?** In the pack directory, run `python3 scripts/update.py` for a read-only check. Add `--install` only when you decide to update. It updates eligible MiniH3 packs in the same parent directory and keeps backups in `~/.minih3/old-packs`. Reload `SKILL.md` and verify `VERSION` afterwards.
 

@@ -2,6 +2,8 @@ path,scope,applies_to
 .github/ISSUE_TEMPLATE/project.md,CC-BY-4.0,original instructional text only
 .github/ISSUE_TEMPLATE/shot.md,CC-BY-4.0,original instructional text only
 .gitignore,MIT,original source or configuration
+CHANGELOG.md,CC-BY-4.0,original instructional text only
+CHANGELOG.zh-CN.md,CC-BY-4.0,original instructional text only
 CONTRIBUTING.md,CC-BY-4.0,original instructional text only
 LICENSE,Reference,licensing records
 README.md,CC-BY-4.0,original instructional text only
@@ -9,6 +11,13 @@ README.zh-CN.md,CC-BY-4.0,original instructional text only
 RIGHTS.md,Reference,licensing records
 START.md,CC-BY-4.0,original instructional text only
 START.zh-CN.md,CC-BY-4.0,original instructional text only
+assets/scenes/ads.webp,Exhibit,display only
+assets/scenes/commerce.webp,Exhibit,display only
+assets/scenes/creators.webp,Exhibit,display only
+assets/scenes/dr-script.webp,Exhibit,display only
+assets/scenes/drama.webp,Exhibit,display only
+assets/scenes/ec-photo.webp,Exhibit,display only
+assets/scenes/ec-reference.webp,Exhibit,display only
 assets/video-skills.svg,Exhibit,display only
 catalog/README.md,CC-BY-4.0,original instructional text only
 catalog/adaptation.md,CC-BY-4.0,original instructional text only
@@ -86,6 +95,8 @@ guides/remake.md,CC-BY-4.0,original instructional text only
 guides/retake.md,CC-BY-4.0,original instructional text only
 guides/storyboard.md,CC-BY-4.0,original instructional text only
 guides/updates.md,CC-BY-4.0,original instructional text only
+guides/versions.md,CC-BY-4.0,original instructional text only
+guides/versions.zh-CN.md,CC-BY-4.0,original instructional text only
 guides/workflow.md,CC-BY-4.0,original instructional text only
 research/README.md,CC-BY-4.0,original instructional text only
 research/choose.py,MIT,original source or configuration

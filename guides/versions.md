@@ -1,0 +1,250 @@
+# MiniH3 pack versions
+
+[中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
+
+**Checked 20 Dec 2026 against Video 30 and Commerce 11.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+
+## What should I do now?
+
+- **Video 27 or earlier, or Commerce 8 or earlier** · [Back up and upgrade manually once](../START.md#refresh). Reload and check the active version. From Video 28 and Commerce 9, the agent checks on first use in a session and asks before installing.
+- **Reusing a voice sample** · Re-upload the original MP3 or M4A if you sent it before 20 Dec 2026. WAV files and photos are unaffected. [See version 27](#v27)
+- **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
+- **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
+
+[30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+
+These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We include Commerce versions only where the original names them. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v30"></a>
+
+## Video 30 · Hand off a plan or transfer a film
+
+Commerce 11 arrived with hosted remakes and delivery to your own storage. [Get the offer first](updates.md#hosted). The hosted workflow and its technical checks carry no separate fee. Video segments and retries are billed. Choose `approve_each` when product details matter.
+
+For a transfer, start with one file and confirm it opens at the destination. Keep storage credentials and upload links private. Read-only keys can see which videos were sent.
+
+[Official version 30 notes](https://minih3.dev/api-docs/en/guides/agents#v30)
+
+<a name="v29"></a>
+
+## Video 29 · Finish a set of good takes
+
+Commerce 10 adds a finishing guide. [Trim a clip, join 2–30 shots, place a voice or mix music you have rights to](finish.md). Pass a compatible result ID along after collecting the previous output. You can [upload an MP4 or MOV for breakdown](workflow.md#local). Its upload ID won't work as an editing source. Kuaishou supports [single-clip retrieval](workflow.md#kuaishou).
+
+Each optional [product or text check](finish.md#checks) has its own charge. Review the footage yourself. In the [task list](api.md#lookup), use `billed_resolution` and `billed_seconds` when present. A read-only key can see media and usage across the account. Keep it private.
+
+[Official version 29 notes](https://minih3.dev/api-docs/en/guides/agents#v29)
+
+<a name="v28"></a>
+
+## Video 28 · Check before installing
+
+Commerce 9 added the same check. On first use in a session the agent checks for updates, asks before installing and keeps a local backup. On Video 27 or older, or Commerce 8 or older, [update manually once](../START.md#refresh).
+
+[Official version 28 notes](https://minih3.dev/api-docs/en/guides/agents#v28)
+
+<a name="v27"></a>
+
+## Video 27 · Replace affected voice samples
+
+**Upload the original again for any MP3 or M4A voice sample sent before 20 Dec 2026.** WAV files and photos are unaffected. Commerce 8 explains [how to check for music](product-shot.md#sound). `no_music` allows speech and room tone. `silent` asks for silence.
+
+You can [submit a photo as a form file](api.md) and [recover an adaptation by ID](workflow.md#recover). For a remake, [submit the first segment alone](first-segment.md) and accept it before ordering the rest in sequence. A continuation that needs the last frame waits for the previous segment to be accepted. Check the quote for extra billed seconds on splits.
+
+[Official version 27 notes](https://minih3.dev/api-docs/en/guides/agents#v27)
+
+<a name="v26"></a>
+
+## Video 26 · Correct a cut without analyzing again
+
+Correcting a cut by hand creates a new breakdown ID. Keep both IDs. [Start an adaptation from your own text](workflow.md#text) or break down a video using its job ID. Commerce 7 explains clip checks such as black or frozen frames. For separate product and text checks see [version 29](#v29).
+
+[Official version 26 notes](https://minih3.dev/api-docs/en/guides/agents#v26)
+
+<a name="v25"></a>
+
+## Video 25 · Keep a copy before storage expires
+
+Paid storage offered 7, 30 or 90 days, priced by duration. Check the stored asset and expiry first. If you see `already_stored` or `already_extended`, verify the record. Using `again` can incur another charge.
+
+[Official version 25 notes](https://minih3.dev/api-docs/en/guides/agents#v25)
+
+<a name="v24"></a>
+
+## Video 24 · Keep editable captions
+
+[Captioning](finish.md#captions) gives you a subtitled video plus SRT and VTT files. Supply the approved script for timing. Check names and the start of the first line.
+
+[Official version 24 notes](https://minih3.dev/api-docs/en/guides/agents#v24)
+
+<a name="v23"></a>
+
+## Video 23 · Choose a source clip first
+
+Weixin Channels added single-video retrieval and a list of the latest 30 posts on a channel. Pick the right clip and confirm you have permission to use it before adapting it.
+
+[Official version 23 notes](https://minih3.dev/api-docs/en/guides/agents#v23)
+
+<a name="v22"></a>
+
+## Video 22 · Find a batch after a disconnect
+
+Submit up to 100 shots in a batch, redo one item or receive signed completion notices. After a disconnect, [look up the original submission](api.md#lookup) by its `Idempotency-Key` before trying again.
+
+[Official version 22 notes](https://minih3.dev/api-docs/en/guides/agents#v22)
+
+<a name="v21"></a>
+
+## Video 21 · Check the queue before ordering again
+
+Plus introduced queuing and cancellation before generation starts. Check `metadata.queue_position` on the original job. Verify the model and job state before trying to cancel.
+
+[Official version 21 notes](https://minih3.dev/api-docs/en/guides/agents#v21)
+
+<a name="v20"></a>
+
+## Video 20 · Check who's speaking
+
+Remake flags uncertain speakers, lines that drift from the script and crowded segments. For `line_speaker_unsure`, compare the script with the cast in the shot. Check segments flagged `crowded_segment` for missing words.
+
+[Official version 20 notes](https://minih3.dev/api-docs/en/guides/agents#v20)
+
+<a name="v19"></a>
+
+## Video 19 · Look for leftovers after an edit
+
+One `edits` request can change several existing items. Read `notices` for shots still carrying an old character, location or sign. Compare the expected length in `film_seconds` with the durations kept in `final.cuts`.
+
+[Official version 19 notes](https://minih3.dev/api-docs/en/guides/agents#v19)
+
+<a name="v18"></a>
+
+## Video 18 · Start with a local photo
+
+The official script added local file uploads and longer waits. Check the image and permission to upload before using the [terminal example](../START.md#terminal). Save the job ID and keep polling that job while the file is prepared.
+
+[Official version 18 notes](https://minih3.dev/api-docs/en/guides/agents#v18)
+
+<a name="v17"></a>
+
+## Video 17 · Check which script the plan used
+
+Remake keeps the speaker assigned in the adaptation. For `adapt_newer_version`, [recover the latest edit](workflow.md#recover) and compare it with the approved ID and version. `edits_not_in_prompt` means a change won't reach the prompt.
+
+[Official version 17 notes](https://minih3.dev/api-docs/en/guides/agents#v17)
+
+<a name="v16"></a>
+
+## Video 16 · Make time for dialogue
+
+Timing warnings for Chinese and English dialogue arrive before budget approval. Use `speech_over_length` to find the shortfall. Cut words or lengthen the shot, then quote again. A documentation correction also points to `id` for an accepted video job.
+
+[Official version 16 notes](https://minih3.dev/api-docs/en/guides/agents#v16)
+
+<a name="v15"></a>
+
+## Video 15 · Check reference fields and expiry
+
+Video submission rejects several common misspellings for reference fields. Check the [current request example](api.md). When fetching, check expiry before retrying `artifact_not_ready`. Stop on `artifact_expired`. Remake reserves last-frame guidance for continuations of the same long shot.
+
+[Official version 15 notes](https://minih3.dev/api-docs/en/guides/agents#v15)
+
+<a name="v14"></a>
+
+## Video 14 · Read the docs without a key
+
+The knowledge base moved into the public API docs. MCP `search` and `read_article` can read documentation without a key. Check permissions and pricing before using generation or other authenticated tools.
+
+[Official version 14 notes](https://minih3.dev/api-docs/en/guides/agents#v14)
+
+<a name="v13"></a>
+
+## Video 13 · Choose the frame before segment one
+
+Remake follows the source orientation by default. Set `orientation` in `start` or `plan` for a different layout. Use `quality` for the tier. Orientation locks once the first segment goes out.
+
+[Official version 13 notes](https://minih3.dev/api-docs/en/guides/agents#v13)
+
+<a name="v12"></a>
+
+## Video 12 · Verify a name against the source
+
+Breakdown can leave the original spelling blank when the source is ambiguous. Check whether a mount needs its own asset or belongs in the background. Review the context of a one-name line.
+
+[Official version 12 notes](https://minih3.dev/api-docs/en/guides/agents#v12)
+
+<a name="v11"></a>
+
+## Video 11 · Keep uncertain words out of the script
+
+Breakdown separates a tentative reading into `candidate_text`. Review flags for uneven frame rates and uncertain off-screen speech. Listen before approving dialogue. Check charges before reanalyzing an old source. Existing adaptations do not automatically follow.
+
+[Official version 11 notes](https://minih3.dev/api-docs/en/guides/agents#v11)
+
+<a name="v10"></a>
+
+## Video 10 · Review the story and cast
+
+Breakdown added acts, motifs and the basis for dialogue attribution. Use `delivery_basis` to distinguish visible speech from inference. If an adaptation folds two people into one, `split_cast` separates them.
+
+[Official version 10 notes](https://minih3.dev/api-docs/en/guides/agents#v10)
+
+<a name="v9"></a>
+
+## Video 9 · Review a recipe before applying it
+
+After breakdown, review recommended recipes and their intended effect. Confirm a choice in the adaptation brief only if you want to use it.
+
+[Official version 9 notes](https://minih3.dev/api-docs/en/guides/agents#v9)
+
+<a name="v8"></a>
+
+## Video 8 · Trace references before removing a role
+
+Adaptation added cast changes, setting changes and ways to add or split dialogue. If you get `cast_in_use`, follow the returned references to the affected shots before reassigning or merging a role.
+
+[Official version 8 notes](https://minih3.dev/api-docs/en/guides/agents#v8)
+
+<a name="v7"></a>
+
+## Video 7 · Keep a series consistent
+
+Series adaptations can share [a cast and setting across episodes](remake.md#series). Breakdown added itemized charges. Check a partial delivery before using `fill_missing` to request missing work.
+
+[Official version 7 notes](https://minih3.dev/api-docs/en/guides/agents#v7)
+
+<a name="v6"></a>
+
+## Video 6 · Track the state of a prop
+
+Breakdown can record gaze, posture, causes of actions and prop state. If a character takes a bite from an apple, the next reference should show the bite. Remake may ask for a `prop_state` image.
+
+[Official version 6 notes](https://minih3.dev/api-docs/en/guides/agents#v6)
+
+<a name="v5"></a>
+
+## Video 5 · Give Plus a reference image
+
+The pack added `minimax-h3-ref2va-plus`. Prepare at least one reference image for a direct request and one for each remake segment. [Inspect a real example](../examples/field-test/README.md) and [estimate your shot](cost.md).
+
+[Official version 5 notes](https://minih3.dev/api-docs/en/guides/agents#v5)
+
+<a name="v4"></a>
+
+## Video 4 · Agree on the adaptation brief
+
+The intake step asks about cast, place, language, duration and style. [Agree on what can change](workflow.md#adapt) before production. Breakdown also added a model choice. Check the cost before choosing.
+
+[Official version 4 notes](https://minih3.dev/api-docs/en/guides/agents#v4)
+
+<a name="v3"></a>
+
+## Video 3 · Include animals in the cast
+
+Breakdown and adaptation distinguish people, animals and anthropomorphic animals. Check additional seconds when a long shot is split. Mark the same animal's action and position on both sides of the cut.
+
+[Official version 3 notes](https://minih3.dev/api-docs/en/guides/agents#v3)
+
+---
+
+[Check and upgrade](../START.md#refresh) · [Make a shot](product-shot.md) · [Fix a bad take](problems.md) · [Repository history](../CHANGELOG.md)

@@ -12,6 +12,10 @@ Choose a result. With the [official pack](../START.md#agent) loaded, give the ag
 
 [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
 
+<a href="../guides/product-swap.md"><img src="../assets/scenes/ec-reference.webp" width="48%" alt="Keep the timing and replace the bottle with a cup"></a> <a href="../guides/product-shot.md"><img src="../assets/scenes/ec-photo.webp" width="48%" alt="Move in from a cup photo to the lid"></a>
+
+[Swap a product](../guides/product-swap.md) · [Start with a photo](../guides/product-shot.md) · AI illustrations for display only. Choose a picture for instructions.
+
 1. **[Rebuild a reference ad around my product](../guides/product-swap.md).** I have a video and photos of my own item. Preserve the reveal time. Check every action and line against my product. Show me the first segment plan before making a clip.
 2. **[Make a product shot from one photo](../guides/product-shot.md).** I need a five-second shot of the front label. Quote one 480p Plus take and stop after that take. [Use the terminal](../START.md#terminal) or [try the API at 768p](../guides/api.md).
 3. **[Show how it works](../guides/product-shot.md#demo).** Mark the starting state, the hand movement and the result. Flag anything that needs real footage. A generated demonstration cannot establish performance.
@@ -30,6 +34,10 @@ Choose a result. With the [official pack](../START.md#agent) loaded, give the ag
 <a name="drama"></a>
 
 ## Drama and comics
+
+<a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="49%" alt="A passage becomes a wide shot and a close-up in the rain"></a>
+
+[From a script to a scene](../guides/workflow.md#text) · AI illustration for display only.
 
 1. **[Turn a story or script into a first scene](../guides/workflow.md#text).** Start from my authorized passage. Quote an outline only. After approval, check inferred speakers and [plan the shots](../guides/workflow.md#shots).
 2. **[Track characters across episodes](../guides/remake.md#series).** Break down the episodes in order. Show uncertain identity matches before merging the cast list.
@@ -80,6 +88,10 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 
 [MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
 
+<a href="../guides/product-swap.md#中文"><img src="../assets/scenes/ec-reference.webp" width="48%" alt="把瓶子换成随行杯，保留原片机位"></a> <a href="../guides/product-shot.md#中文"><img src="../assets/scenes/ec-photo.webp" width="48%" alt="从随行杯全貌推到杯盖细节"></a>
+
+[参考片换品](../guides/product-swap.md#中文) · [从一张图开始](../guides/product-shot.md#中文) · AI 步骤示意，点图看做法。仅作展示。
+
 1. **[参考一条视频，换成我的商品](../guides/product-swap.md#中文)**　我有参考片和自己的商品图。保留揭晓卖点的时机，逐镜核对自家商品的动作和台词。出片前先给我看第一段计划。
 2. **[一张商品图做展示短片](../guides/product-shot.md#中文)**　用五秒展示正面标签。先报一次 Plus 480p 的费用，只做一条给我看。[用终端做](../START.zh-CN.md#terminal)或[用 768p 接口](../guides/api.md#中文)。
 3. **[演示商品怎么用](../guides/product-shot.md#demo-zh)**　列出操作前、关键动作和完成后三个镜头，标出哪里需要实拍。生成的动作不能证明真实效果。
@@ -98,6 +110,10 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 <a name="drama-zh"></a>
 
 ### 短剧与漫剧
+
+<a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="49%" alt="一段文字拆成雨中远景和回头近景"></a>
+
+[从剧本到第一场戏](../guides/workflow.md#text) · AI 步骤示意，仅作展示。
 
 1. **[从小说或剧本做第一场戏](../guides/workflow.md#text)**　用我有权改编的片段，先报大纲费用。确认后核对推断的说话人和新增情节，再[分步做剧本和分镜](../guides/workflow.md#shots)。
 2. **[拆解整部剧，理清人物和剧情](../guides/remake.md#series-zh)**　按集序拆解。合并人物名单前，先给我看可能是同一人的角色和依据。

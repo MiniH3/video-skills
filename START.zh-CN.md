@@ -28,10 +28,11 @@
 
 ### 保持技能包最新
 
-**先让助手读出实际加载目录里的 `VERSION`。** [官网当前版本](https://minih3.dev/skill/latest.json)无需密钥。视频包和电商包分开核对。[这次改了什么](guides/updates.md#中文) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+**先让助手读出实际加载目录里的 `VERSION`。** [官网当前版本](https://minih3.dev/skill/latest.json)无需密钥。视频包和电商包分开核对。[这次改了什么](guides/updates.md#中文) · [按版本查变化](guides/versions.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)
 
 - **视频包 27 及以下，或电商包 8 及以下**　先手动升级一次。可以告诉助手「请从 minih3.dev 重新下载我用的 MiniH3 技能包，保留旧包，更新并重新加载，告诉我实际使用的目录和版本号。」如果仍是旧版，检查是否装了两份。
 - **从视频包 28、电商包 9 开始**　技能要求助手每次会话首次使用前检查。发现新版会给出版本号和更新说明入口，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
+- **视频包 30 和电商包 11**　[先看托管报价，或先转存一条](guides/updates.md#hosted-zh)。视频包新增 `references/hosted.md` 和 `references/export.md`。交出计划前先确认费用。
 - **视频包 29 和电商包 10**　手上有多个镜头，可以请助手读 `references/finish.md`。视频包另外在 `references/sources.md` 讲[本地文件怎么用](guides/workflow.md#local)。
 - **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让助手重读 `SKILL.md` 并核对 `VERSION`。
 

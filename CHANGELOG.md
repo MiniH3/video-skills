@@ -1,0 +1,43 @@
+# From one product photo to a shot we could keep
+
+[中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
+
+Our first guide said to check the color and the label against the photo. Then we tried it with an orange camping lantern. We could read the label both times. The first take turned the housing dark red. **The price of one attempt left out what it cost to get a usable picture.**
+
+[Compare both takes](examples/field-test/README.md) · [Check each charge](examples/field-test/takes.csv) · [Browse releases](https://github.com/MiniH3/video-skills/releases)
+
+## Dec 20 · Should I update the pack I have?
+
+This edition pairs the history of this repository with [changes by MiniH3 pack version](guides/versions.md). The Git tag `notes-2026-12-20.2` marks this collection. To check the pack your agent uses, [read the loaded copy of `VERSION`](START.md#refresh). If you already have a job ID, [recover that job first](START.md#recover).
+
+The public commits below are in reverse order, dated 2026 in UTC+8. The older pages show what changed. To run a command today, start with the [current guides](guides/README.md).
+
+## Dec 20, 20:41 · Which take could we keep?
+
+**Two US$0.06 attempts on one lantern photo cost US$0.12 in generation fees. We kept the picture from take two.** We specified the background and soft front light on the retry. The orange came closer to the photo. We didn't lock the seed, so we can't isolate the effect of the lighting change. Both originals had unwanted music. We removed audio for publication.
+
+The [original field notes](https://github.com/MiniH3/video-skills/blob/e2bf4b0ec53326367b01e80f10e832759a80f768/examples/field-test/README.md) include six clips. Try [exercise 08](workflows/08-product-photo.md) with the second lantern clip. The edit calls for five seconds at 24 fps, or 120 frames. The file has 124. **Drop the whole file into the timeline and the next shot starts four frames late.** Read the report before picking a cut.
+
+We connected [seven production skills](skills/README.md), [nine tools](tools/README.md) and [24 worked edits](workflows/README.md) to specific shots. For existing projects, see [what we'd try and why](research/selection.md). [View commit](https://github.com/MiniH3/video-skills/commit/e2bf4b0ec53326367b01e80f10e832759a80f768)
+
+## Dec 20, 09:42 · Where's the command?
+
+Someone arriving at the product guide from search has already picked a task. We put the [submission command](https://github.com/MiniH3/video-skills/blob/91dedec02cc361a69a7e81a3d89454cee4821584/guides/product-shot.md) right there, alongside setup, spending limits, an estimate, download instructions and a way to find a job after a disconnect. Today you can [ask an agent](START.md#agent), [use a terminal](START.md#terminal) or [call the API directly](guides/api.md).
+
+[View commit](https://github.com/MiniH3/video-skills/commit/91dedec02cc361a69a7e81a3d89454cee4821584) · [Read the release notes from that morning](https://github.com/MiniH3/video-skills/releases/tag/notes-2026-12-20)
+
+## Dec 20, 08:49 · What would a second attempt cost?
+
+[This version of the guide](https://github.com/MiniH3/video-skills/blob/5b0541e8d3eb64ee2fbc48b654580ba9fd3ecda5/guides/product-shot.md) priced one attempt and a retry separately. We added a [read-only estimate](guides/cost.md) so you could budget before submitting. For a story, we worked through [four storyboard shots](examples/mitten/README.md) to decide exactly when to reveal a prop.
+
+[View commit](https://github.com/MiniH3/video-skills/commit/5b0541e8d3eb64ee2fbc48b654580ba9fd3ecda5)
+
+## Dec 18, 21:44 · I have a photo. Where do I start?
+
+The [first product guide](https://github.com/MiniH3/video-skills/blob/f00c69518475121221c52f594c51e7167067ca5e/guides/product-shot.md) covered the handle, color and label. It left out how to make the shot with MiniH3. We started with [287 projects](https://github.com/MiniH3/video-skills/blob/f00c69518475121221c52f594c51e7167067ca5e/catalog/README.md) and six guides. Our [first editing exercise](examples/one-shot/README.md) asked a different question. If both cuts have the same duration, can you spot the one that changed a frame of the next shot?
+
+[View first commit](https://github.com/MiniH3/video-skills/commit/f00c69518475121221c52f594c51e7167067ca5e) · [All commits](https://github.com/MiniH3/video-skills/commits/main/)
+
+## Share a change that helped
+
+[A few lines are enough](CONTRIBUTING.md). What did you want to shoot? What went wrong, what did you change and what still needs work? Count rejected takes when you share a cost. Leave out keys, job IDs, private links and material you don't have permission to share.

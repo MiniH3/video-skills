@@ -1,0 +1,43 @@
+# 从一张商品图到一条能用的镜头
+
+[English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
+
+最初的指南提醒大家对照原图检查颜色和标签。后来拿一盏橙色露营灯试了两次。型号两次都能读清，第一条却把外壳拍成了深红。**如果只报一次生成的价钱，你就不知道留下这条画面花了多少。**
+
+[看两次试拍](examples/field-test/README.zh-CN.md) · [核对逐条费用](examples/field-test/takes.csv) · [看每次发布](https://github.com/MiniH3/video-skills/releases)
+
+## 12 月 20 日 · 我装的版本要不要换？
+
+这次汇总把仓库历史和 [MiniH3 各版变化](guides/versions.zh-CN.md)放在一起。仓库标签 `notes-2026-12-20.2` 标记这份资料的版本。要查助手实际用的技能包，请[读它加载的 `VERSION`](START.zh-CN.md#refresh)。如果手里已经有任务号，先[找到原任务](START.zh-CN.md#recover)。
+
+下面按公开提交倒序回看。时间为 2026 年，UTC+8。旧版链接留作对照，今天动手请用[当前指南](guides/README.md)。
+
+## 12 月 20 日 20:41 · 哪条能留？
+
+**同一张灯图，两次各 0.06 美元，留下第二条的画面，生成费合计 0.12 美元。** 第二次写清了背景和正面柔光，颜色更接近原图。两次没有固定随机种子，无法把变化全归给光线。两条原片都有没要的配乐，公开版均已去声。
+
+[当时的实测记录](https://github.com/MiniH3/video-skills/blob/e2bf4b0ec53326367b01e80f10e832759a80f768/examples/field-test/README.zh-CN.md)里有六条试片。下载后用[练习 08](workflows/08-product-photo.md#中文)核对第二次试拍的文件。计划 5 秒、每秒 24 帧，应有 120 帧，文件却有 124 帧。**整条放进时间线，下一镜就会晚 4 帧开始。** 先看报告，再决定剪在哪里。
+
+这一版还把[七个制作技能](skills/README.md#中文)、[九个工具](tools/README.md#中文)和 [24 个练习](workflows/README.md)接到具体镜头上。想借用现有项目，先看[选型依据和限制](research/selection.md)。[查看这次提交](https://github.com/MiniH3/video-skills/commit/e2bf4b0ec53326367b01e80f10e832759a80f768)
+
+## 12 月 20 日 09:42 · 命令在哪儿？
+
+从搜索直接进到商品图指南的人，已经选好了任务。我们把[实际提交命令](https://github.com/MiniH3/video-skills/blob/91dedec02cc361a69a7e81a3d89454cee4821584/guides/product-shot.md)写在这一步，旁边给出开通、限额、估价、下载和断线后查原单的入口。今天可以选[让助手做](START.zh-CN.md#agent)、[终端调用](START.zh-CN.md#terminal)或[直接调 API](guides/api.md#中文)。
+
+[查看这次提交](https://github.com/MiniH3/video-skills/commit/91dedec02cc361a69a7e81a3d89454cee4821584) · [当时的发布说明](https://github.com/MiniH3/video-skills/releases/tag/notes-2026-12-20)
+
+## 12 月 20 日 08:49 · 再试一次要多少钱？
+
+[这一版商品图指南](https://github.com/MiniH3/video-skills/blob/5b0541e8d3eb64ee2fbc48b654580ba9fd3ecda5/guides/product-shot.md)开始把一次和两次尝试分开算。我们加了[只读估价](guides/cost.md#中文)，方便在提交前做预算。另一条路线从原创短场景出发，用[四个镜头](examples/mitten/README.md)检查一个动作该在哪一镜揭晓。
+
+[查看这次提交](https://github.com/MiniH3/video-skills/commit/5b0541e8d3eb64ee2fbc48b654580ba9fd3ecda5)
+
+## 12 月 18 日 21:44 · 手里有张图，先用什么？
+
+最早的[商品图指南](https://github.com/MiniH3/video-skills/blob/f00c69518475121221c52f594c51e7167067ca5e/guides/product-shot.md)讲了怎么守住把手、颜色和标签，还没告诉你怎样用 MiniH3 拍这一镜。当时我们整理了 [287 个项目](https://github.com/MiniH3/video-skills/blob/f00c69518475121221c52f594c51e7167067ca5e/catalog/README.md)和六篇指南。第一个[换镜练习](examples/one-shot/README.md)问的是，两个版本等长，你能看出有一个多动了下一镜的一帧吗？
+
+[查看首次提交](https://github.com/MiniH3/video-skills/commit/f00c69518475121221c52f594c51e7167067ca5e) · [查看完整提交记录](https://github.com/MiniH3/video-skills/commits/main/)
+
+## 留下一次有用的改动
+
+[写几行就行](CONTRIBUTING.md#中文)。你想拍什么，第一条错在哪里，下一次改了什么，最后还差什么？如果试了几次才留下一条，请把退回的尝试也算进去。别贴密钥、任务号、私有链接或未经许可的素材。

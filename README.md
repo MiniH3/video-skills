@@ -10,9 +10,13 @@
 
 [Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar)
 
-**[Updates](guides/updates.md)** · Video 29 · Commerce 10 · [Edit video](guides/finish.md) · [Upgrade](START.md#refresh) · [Changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
+**[Updates](guides/updates.md)** · [Video 30 · Commerce 11](guides/versions.md) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 [Commerce](catalog/scenes.md#commerce) · [Drama](catalog/scenes.md#drama) · [Ads](catalog/scenes.md#ads) · [Creators](catalog/scenes.md#creators)
+
+<p align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="23%" alt="Commerce · Shopping bag and a green cup"></a> <a href="catalog/scenes.md#drama"><img src="assets/scenes/drama.webp" width="23%" alt="Drama · A woman looks back under a red umbrella"></a> <a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="23%" alt="Ads · A sneaker and two detail shots"></a> <a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="23%" alt="Creators · A creator recording at a microphone"></a></p>
+
+Choose a scene. AI illustrations [for display only](RIGHTS.md).
 
 [Catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Product swap](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
 

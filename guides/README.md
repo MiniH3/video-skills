@@ -2,6 +2,8 @@
 
 **MiniH3**　[Sign up](https://minih3.dev/sign-up) → [Create a limited key](../START.md#account) → [Make one shot](../START.md#run) · [开通](../START.zh-CN.md#account) → [试拍](../START.zh-CN.md#run) · [Updates / 更新](updates.md)
 
+[MiniH3 pack versions](versions.md) · [技能包版本说明](versions.zh-CN.md) · [Repository history](../CHANGELOG.md) · [仓库历史](../CHANGELOG.zh-CN.md)
+
 **[The shot went wrong](problems.md)** · [拍错了怎么改](problems.md#中文) · [Interrupted order / 提交中断](problems.md#order)
 
 Start with your material. You can [study real results](../examples/README.md) and [run local skills](../skills/README.md) before opening an account. The official video pack, our local scripts and other projects have different scopes.

@@ -1,10 +1,26 @@
 # What changed for MiniH3 users · MiniH3 使用变化
 
-[中文](#中文) · [Start here](../START.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
+[中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 20 Dec 2026 · Video pack 29 · Commerce pack 10.** These are the versions reviewed for this page. [Refresh your installation](../START.md#refresh) before starting a project. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 20 Dec 2026 · Video pack 30 · Commerce pack 11.** These are the versions reviewed for this page. [Refresh your installation](../START.md#refresh) before starting a project. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+<a name="hosted"></a>
+
+### Video 30 and Commerce 11 · Hand off a remake or send a finished file
+
+**Have a plan already?** Ask your agent for an offer first. “Use my approved plan. Show the remaining segments, their total cost and where I'll review each one. Stop at the offer.” If you have only a photo, [start with a single shot](product-shot.md).
+
+1. Use the `run` from `remake-v1` at `plan`. For [a free offer](https://minih3.dev/api-docs/en/guides/hosted-remake#offer), provide the spending cap `limit_usd` and omit `confirm`. Compare `quote.usd` for the remaining segments with that cap. Keep earlier costs separate. If you have approval for one segment only, stay at the offer.
+2. **Choose where to review.** Use `approve_each` to check a product, face or line yourself after every segment. The default `approve_first` can continue without a second review once the first segment is accepted. Explicit `auto` skips even the first stop and can trigger a paid retry on a technical failure. [Compare review modes](https://minih3.dev/api-docs/en/guides/hosted-remake#modes).
+3. **Start only with approval.** A confirmed `start` can submit paid videos. Each segment and redo counts toward the cap. The included technical checks do not verify product identity or likeness. Save `hosted_id` privately, use `get` to inspect progress and accept only the take you watched. If the start reply is lost, follow the [same-run recovery instructions](https://minih3.dev/api-docs/en/tool_remake_hosted_v1). Don't create a second run.
+
+**Just need the file in your own storage?** You can use [transfer](https://minih3.dev/api-docs/en/exports_create) independently. Make one private, time-limited upload link locally for one file. Keep storage credentials on your machine. [Send one video first](https://minih3.dev/api-docs/en/guides/own-storage#first) and [check delivery](https://minih3.dev/api-docs/en/export_get). Open it in your storage before sending a batch. A length check confirms byte count only. MiniH3 lists transfer as free. Your storage provider may charge for requests and space.
+
+[Official version 30 notes](https://minih3.dev/api-docs/en/guides/agents#v30) · [Who can see transfers](https://minih3.dev/api-docs/en/guides/start-and-billing#read-only-key) · [Check your active version](../START.md#refresh)
+
+We verified the pack files and public API instructions. We haven't started a paid hosted run or sent files to a storage provider for this guide.
 
 ### Video 29 and Commerce 10 · Finish the shots you already have
 
@@ -35,11 +51,27 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 ## 中文
 
-[快速开通和使用](../START.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
+[快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 20 日核对 · 视频包第 29 版 · 电商包第 10 版。** 这里标的是本页核对过的版本。开新项目前请[更新并核对实际加载的版本](../START.zh-CN.md#refresh)。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 20 日核对 · 视频包第 30 版 · 电商包第 11 版。** 这里标的是本页核对过的版本。开新项目前请[更新并核对实际加载的版本](../START.zh-CN.md#refresh)。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+<a name="hosted-zh"></a>
+
+### 视频包 30 和电商包 11 · 让 MiniH3 接着复刻，或把成片送到自己的存储
+
+**已有复刻计划**　先让助手报价。可以直接说「用我确认过的计划，列出剩下几段、总价以及每段在哪儿等我验片。给我方案后停下。」只有商品图就[先试一镜](product-shot.md#中文)。
+
+1. 用 `remake-v1` 做到 `plan` 返回的 `run`，给定费用上限 `limit_usd`，省略 `confirm`，[只取方案不收费](https://minih3.dev/api-docs/zh/guides/hosted-remake#offer)。`quote.usd` 是剩余段落的预计费用，已经花过的钱另计。只获准试一段时就停在报价处。
+2. **挑选验片时机。** 商品、人物或台词不能错就用 `approve_each`，每段都先看。默认 `approve_first` 在首段通过后可以连续做完其余各段。明确选 `auto` 连首段也不会等你看，遇到技术问题还可能自动付费重做一次。[比较三种方式](https://minih3.dev/api-docs/zh/guides/hosted-remake#modes)
+3. **同意后才启动。** 确认 `start` 后就可能开始付费生成，每段和重做都计入上限。附带的技术检查不核商品和人脸。私下保存 `hosted_id`，用 `get` 查进度，验过哪条就确认哪条。如果启动后断线，按[托管接口说明](https://minih3.dev/api-docs/zh/tool_remake_hosted_v1)用原请求找回同一次托管，别另开一单。
+
+**只想转存成片**　可以单独[发起转存](https://minih3.dev/api-docs/zh/exports_create)。在本机为每个文件生成专用、限时的上传链接，存储密钥留在本机，链接也要保密。[先送一条](https://minih3.dev/api-docs/zh/guides/own-storage#first)，[查交付状态](https://minih3.dev/api-docs/zh/export_get)，去自己的存储里打开确认后再送整批。回执只写长度一致时，仅代表字节数相同。MiniH3 转存免费，存储服务商可能收请求费和空间费。
+
+[官方第 30 版说明](https://minih3.dev/api-docs/zh/guides/agents#v30) · [谁能看转存记录](https://minih3.dev/api-docs/zh/guides/start-and-billing#read-only-key) · [查实际加载的版本](../START.zh-CN.md#refresh)
+
+本页核对了技能包文件和公开接口说明。未为此页实际启动付费托管或向外部存储传送文件。
 
 ### 视频包 29 和电商包 10 · 手上的镜头可以接着做什么
 
