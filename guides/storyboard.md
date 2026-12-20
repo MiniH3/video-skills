@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
 
+**Worked edit / 跟做**　[Storyboard / 分镜](../workflows/06-storyboard.md) · [Check episode failures / 看整集穿帮](../research/drama.md)
+
 **Already approved a script?** [Run the shots stage](workflow.md#shots) with your confirmed version or [fill in the editable template](../examples/mitten/shots.csv) locally. [Open a MiniH3 account](../START.md#account).
 
 **Take away** a shot list that says who is visible, who is speaking, which picture belongs to the shot and how much time the edit needs. Start with a script, a board you can use, or the shots stage of an [adaptation](adapt.md).

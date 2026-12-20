@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Drama projects](../catalog/drama.md)
 
+**Worked edit / 跟做**　[Retake / 补一镜](../workflows/01-retake.md) · [Voice gap / 补口播画面](../workflows/04-voice-gap.md) · [Check both joins / 核接点](../tools/README.md#edit)
+
 **Start with the missing second.** [Test a replacement locally](../examples/one-shot/README.md). For a planned MiniH3 remake, [recover the approved version](workflow.md#recover) and check the saved run before paying for a redo. [Give your agent](../START.md#agent) the following request.
 
 > Check existing takes first. Show the old shot, the replacement boundaries and the cost of changing only this segment. Wait for my approval. Preserve the original audio, subtitles and both neighbors.

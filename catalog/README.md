@@ -1,6 +1,6 @@
 # Video project index · 视频项目索引
 
-[English home](../README.md) · [中文首页](../README.zh-CN.md) · [24 tasks](tasks.md) · [Data](projects.csv) · [Method](../research/survey.md)
+[English home](../README.md) · [中文首页](../README.zh-CN.md) · [Choose a scene / 按场景找](scenes.md) · [24 tasks](tasks.md) · [Data](projects.csv) · [Method](../research/survey.md)
 
 **MiniH3**　[Quick start](../START.md) · [快速开通](../START.zh-CN.md#account) · [Make one clip](../START.md#run) · [试一条](../START.zh-CN.md#run) · [Updates / 更新](../guides/updates.md)
 
@@ -8,9 +8,15 @@ Choose the result you want. Each of the 287 public repositories appears once und
 
 这里有 22 类项目和 66 种交付结果。每个项目只列一次，按代表用途归类。点项目名找原作者，点「依据」查当时的文档。
 
+**Which project is useful for your next step?** [Compare 130 by task](../research/selection.md) · [Seven local skills](../skills/README.md) · [Try a timing sheet](../workflows/README.md)
+
+**想先挑一个试试？** [按任务看 130 个项目](../research/selection.md) · [7 个本地技能](../skills/README.md#中文) · [24 个任务实操](../workflows/README.md)。选型笔记与本索引重叠 121 个项目，另补充 9 个。
+
 **Start with a format** · [135 skill repositories](skills.md) · [Offline search](explore.html)
 
-To search offline, download the raw HTML file and open it in a browser. The catalog is embedded. Filtering runs locally. Only links you choose to open lead to GitHub or MiniH3.
+To search offline, download the raw HTML file and open it in a browser. Type `09` or `product swap`. Open the task comparison to read the first three project notes, then expand the rest. All 24 comparisons run locally, even if your search has no exact hits. Only links you choose to open lead to GitHub or MiniH3.
+
+在 GitHub 打开[离线目录](explore.html)，用 **Download raw file** 下载后在浏览器打开。试着搜 `09` 或「换品」。即使关键词未命中索引，也能看 3 个起步项目和其余 11 个相关项目的用法与检查点。输入 `01` 到 `24` 可切换任务。打开原文链接才需要联网。
 
 **2026-12-15** · Descriptions reflect public documentation. Check the original project for current installation instructions, licenses, dependencies and fees. Inclusion implies neither endorsement nor tested integration.
 

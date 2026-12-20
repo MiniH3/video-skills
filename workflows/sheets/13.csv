@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,old,0,Open a saved project,打开已存项目,Keep the selected project and narration in sync.,保持选中项目与原旁白同步。
+B,24,48,144,new,24,Choose the new Export menu item,点击新版导出菜单,Verify the recorder shows the new control before the spoken cue.,说到导出前，控件已经露出。
+C,24,144,216,old,144,Read the unchanged confirmation,回到未改的确认页,"If the dialog changed too, extend the replacement to the next stable state.",弹窗也改了就扩大替换区间，接到下一个稳定状态。

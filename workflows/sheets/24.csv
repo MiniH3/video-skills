@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,window-view,,Show the window wall from the entrance,从入口看窗边墙面,Mark the left window edge and the table position.,标出窗户左缘和桌子位置。
+B,24,72,144,door-view,,Cut to the reverse view from the window,切到从窗边回看入口,Verify the shared table and number of doors against the source.,对原照核同一张桌子和门的数量。
+C,24,144,192,detail-view,,Hold a verified close detail,停在可核实的细节,Use a crop of the first photo and preserve wall geometry.,取第一张实拍局部，保留墙体几何。

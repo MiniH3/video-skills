@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Remake"
+  short_description: "Map a reference rhythm to existing or missing shots"
+  default_prompt: "Use $video-remake to map my authorized reference to new footage and show which shots need work."

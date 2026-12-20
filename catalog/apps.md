@@ -1,6 +1,10 @@
 # App demos · App 与软件演示
 
-[Project index](README.md) · [Update one screen / 替换过时录屏](tasks.md#task-13) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 新功能做演示](../guides/launch.md)
+[Project index](README.md) · [Update one screen / 替换过时录屏](tasks.md#task-13) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Use a real recording / 使用实拍录屏](../guides/launch.md) · [Find the cuts / 找切点](../guides/workflow.md#local) · [Updates / 更新](../guides/updates.md) · [Guide · 新功能做演示](../guides/launch.md)
+
+**Try it / 跟做**　[Reaction / 反应镜头](../workflows/12-silent-reaction.md) · [Update UI / 更新录屏](../workflows/13-update-screen.md) · [Feature loop / 循环演示](../workflows/14-feature-loop.md) · [Store preview / 商店预览](../workflows/15-store-preview.md) · [Compare projects / 怎么选](../research/selection.md#task-12)
 
 28 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Restaging projects](../catalog/remake.md) · [Estimate](cost.md)
 
+**Worked edit / 跟做**　[Restage / 复刻节奏](../workflows/07-restage.md) · [Cut points / 核剪点](../workflows/02-breakdown.md) · [Submit and retrieve one segment / 首段下单到取片](first-segment.md)
+
 [One episode](#episode) · [Multiple episodes](#series) · [One replacement shot](retake.md) · [中文](#中文)
 
 **Start with a clip** · [Set up MiniH3](../START.md#account) → [Analyze an authorized reference](workflow.md#breakdown) → [Prepare the first segment](workflow.md#remake).

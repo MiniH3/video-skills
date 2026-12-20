@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,36,presenter,0,The host says to align the notches,主持人说要把缺口对齐,Keep the beginning of the line on camera.,让句子的开头留在出镜画面。
+B,24,36,84,insert,96,Show two notches lining up,特写两个缺口对齐,"Use source frames 96–143, mute insert sound and preserve the host track.",取原素材 96 至 143 帧，补画面静音，主持人声保留。
+C,24,84,144,presenter,84,Return for the next instruction,切回下一句操作说明,Resume on frame 84 without jumping a word or changing room tone.,第 84 帧接回，不吞字、不换底噪。

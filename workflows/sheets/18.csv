@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,match,648,Show the tied score and incoming threat,展示平分和来袭的威胁,Hide player IDs and chat without covering the score.,遮住昵称和聊天，不挡比分。
+B,24,72,120,match,720,Keep the decisive dodge,保留决定性闪避,Match the action to the clock. Do not use a replay as live play.,对准比赛时钟，回放不当现场。
+C,24,120,216,match,768,Show the resulting score change,展示随后变化的比分,Preserve the update and remove private voice chat.,保留分数更新，去掉私人语音。

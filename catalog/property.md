@@ -2,6 +2,10 @@
 
 [Project index](README.md) · [Show a room / 做单间带看](tasks.md#task-24) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
+**MiniH3** · [Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Updates / 更新](../guides/updates.md)
+
+**Try it / 跟做**　[Room / 单间带看](../workflows/24-one-room.md) · [Compare projects / 怎么选](../research/selection.md#task-24)
+
 6 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

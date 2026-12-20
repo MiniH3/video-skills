@@ -1,16 +1,48 @@
-# MiniH3 视频工作流
+<a name="minih3-视频工作流"></a>
 
-[English](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up)** → **[建密钥](https://minih3.dev/keys)** → **[做第一条视频](START.zh-CN.md)**
+# MiniMax H3 视频工作流
 
-**一张图做 5 秒镜头，约 0.06 美元。** Plus 480p 单次生成，按 [2026 年 12 月 20 日公开价](guides/cost.md#中文)估算，账号费率可能不同。
+**用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
-[让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [单图直传 API](guides/api.md#中文) · [免登录估价](guides/cost.md#中文)
+[EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
 
-**[MiniH3 更新](guides/updates.md#中文)**　视频包 28、电商包 9 开始支持先查版本、同意后更新。[旧包升级](START.zh-CN.md#refresh) · [官方最新说明](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+用 MiniH3 API [从一张图试拍 5 秒](guides/product-shot.md#中文)，**约 0.06 美元**。Plus 480p 单次生成，按 [2026-12-20 公开价](guides/cost.md#中文)估算。
 
-[24 个任务](catalog/tasks.md) · [287 个项目](catalog/README.md) · [技能目录](catalog/skills.md) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
+[让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
+
+**[MiniH3 更新](guides/updates.md#中文)**　视频包 29 · 电商包 10 · [剪拼与配乐](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方最新说明](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+
+[电商带货](catalog/scenes.md#commerce-zh) · [短剧与漫剧](catalog/scenes.md#drama-zh) · [广告](catalog/scenes.md#ads-zh) · [自媒体](catalog/scenes.md#creators-zh)
+
+[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
+
+**[7 个技能](skills/README.md#中文) · [9 个工具](tools/README.md#中文) · [24 个练习](workflows/README.md) · [287 个项目](catalog/README.md)**
+
+## 六条 H3 试片，哪一条你会留？
+
+[![同一张原图，左边第一次橙色变成深红，右边第二次接近原色](examples/field-test/compare.webp)](examples/field-test/README.zh-CN.md)
+
+同一盏灯，每试一次 0.06 美元。两次都保住了型号，第一次却把橙色外壳拍成了深红。第二次改了光线描述，颜色接近原图。两次都带了没要的配乐。
+
+[看六条去声试片](examples/field-test/README.zh-CN.md) · [逐条费用](examples/field-test/takes.csv) · [为什么要退回分镜](examples/field-test/review.md#中文) · [自己核对 744 帧](examples/field-test/README.zh-CN.md#verify)
+
+[把试片拉成可编辑镜表](examples/field-test/README.zh-CN.md#trace) · [下载离线审片页](workflows/review.html) · [下载到本机试](examples/README.md#local-zh) · [更多例子](examples/README.md) · **[拍错了怎么改](guides/problems.md#中文)**
+
+## 两次试拍之间，你改了什么？
+
+我想知道，给 H3 一张分镜图，它能不能看懂一场戏里谁该站在哪儿。试过以后，人物站位确实更接近我们的预想。
+
+后来做整集时，**分镜图自己也出镜了。**
+
+我在这类问题上花了很多时间。再试一次很便宜，难的是知道下一次该改什么。
+
+团队归档了 189 条 H3 试片。我们还从五部短剧各选一集，每集做两版，查画面描述会不会被念成台词。[为什么只有一集能看出差别？](research/drama.md#中文) · [拿一场原创戏试试](examples/mitten/README.md)
+
+你可以[分享一次有用的改动](CONTRIBUTING.md#中文)，也可以[说说卡在哪一镜](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)。写几行就够了。想拍什么？哪里不对？改了什么？还有什么没解决？请勿公开私有素材和密钥。
 
 ## 从手里的素材开始
+
+[按素材找任务](catalog/tasks.md) · [MiniH3 使用手册](guides/README.md) · [打开本机 API 会话](examples/minih3/README.md#open) · [只交首段复刻](guides/first-segment.md#中文)
 
 [![Video Skills · MiniH3，海岸灯塔从远景到近景的三镜分镜](assets/video-skills.svg)](catalog/README.md)
 
@@ -18,8 +50,9 @@
 | --- | --- |
 | 有权改编的短剧 | [改编一集](guides/remake.md#episode-zh)或[多集共用角色和设定](guides/remake.md#series-zh) |
 | 一张商品图 | [做一镜商品展示，核对标签](guides/product-shot.md#中文) |
-| 一条授权带货片 | [沿用演示节奏，换成自己的商品](guides/product-swap.md#中文) |
+| 一条授权带货片 | [换成自己的商品](guides/product-swap.md#中文) · [算到首段 10 秒的费用](guides/product-swap.md#budget-zh) · [逐款做片](catalog/scenes.md#products-zh) |
 | 一条实拍广告 | [只换开头三秒](guides/hook.md#同一段实拍正文两种进入方式) |
+| 几段已做好的镜头 | [剪拼、加人声配乐、上字幕、查成片](guides/finish.md#中文) |
 | 剪好的短剧 | [只补中间一镜，保留前后镜和原声](guides/retake.md#先看有没有可用备选) |
 | 一段参考片 | [拉成可改的镜表](guides/breakdown.md#中文)或[复刻一个动作](guides/remake.md#中文) |
 | 原文或剧本 | [改编成一场戏](guides/adapt.md#中文)或[逐镜做分镜](guides/storyboard.md#中文) |
@@ -28,7 +61,7 @@
 
 **按工序找**　[拉片](guides/breakdown.md#中文) → [改编](guides/adapt.md#中文) → [分镜](guides/storyboard.md#中文) → [复刻](guides/remake.md#中文)。拿到要交的东西就可以停。
 
-**按用途找项目**　[22 类用途](catalog/README.md) · [离线筛选器](catalog/explore.html) · [下载 CSV](catalog/projects.csv) · [调研](research/README.md) · [投稿](CONTRIBUTING.md)
+**按用途找项目**　[135 个社区技能项目](catalog/skills.md) · [22 类用途](catalog/README.md) · [离线筛选器](catalog/explore.html) · [下载 CSV](catalog/projects.csv) · [调研](research/README.md) · [投稿](CONTRIBUTING.md)
 
 **想先看个例子**　[纸星星的四镜练习](examples/mitten/README.md)附[可编辑镜表](examples/mitten/shots.csv)。
 
@@ -42,6 +75,8 @@
 
 ## 从索引里发现了什么？
 
+- **[同一个需求，先试哪一个项目？](research/selection.md)**　整理了 [130 个项目](research/selection.csv)适合做的事和容易出问题的地方，附 [322 处原文](research/sources.csv)。可以从[拉片](research/selection.md#task-02)、[复刻](research/selection.md#task-07)或[换品](research/selection.md#task-09)开始。
+
 - [同样搜 product video，商家和软件团队该怎么选？](research/product-video.md) 另核对的 129 个宣传类条目中，62 个主要演示软件界面，7 个主要展示实体商品。
 - [哪些项目需要新镜头？](research/survey.md) 分开看剪辑、分析和生成，附可复算的数据。
 
@@ -50,3 +85,5 @@
 这是 **2026 年 12 月 15 日** 的公开文档快照。135 个项目以技能为主，其余为应用、插件、工作流、组件和教程。想按条件筛选，可以点开 [explore.html](catalog/explore.html)，选择 **Download raw file** 后在本地打开。
 
 MiniH3 维护指南和测试样例。社区项目由原作者维护，收录不代表完成实测、接入或获得推荐。使用前请核对各项目的许可、素材去向和服务费用。[补充项目与更正](CONTRIBUTING.md)
+
+[代码用 MIT](LICENSE) · [原创教程和模板用 CC BY 4.0](RIGHTS.md#中文) · [逐文件清单](rights.csv)。案例媒体、第三方内容另列。

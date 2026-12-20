@@ -6,7 +6,9 @@
 
 Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git. Put your own authorized JPEG there as `product.jpg`. [Set the key privately](../START.md#key). Keep the terminal output private as well. This example sends one file, up to 10 MB. For PNG or WebP update both filename occurrences and the MIME type. A reference can guide the shot without matching its first frame exactly.
 
-[Submit once](#send) · [Check status and cost](#lookup) · [Download](#download)
+[Submit once](#send) · [Check status and cost](#lookup) · [Download](#download) · [Check a terminal job](#bill)
+
+**Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Use the CLI / 本仓库命令行](../tools/README.md#photo)
 
 ## 中文
 
@@ -15,6 +17,8 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 **一条 5 秒竖片，约 0.075 美元。** 这里的 `720x1280` 按 **768p** 生成和计费。需要严格 9∶16 的交付，下载后先核文件尺寸。[2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)每请求秒 0.015 美元，账号费率可能不同。同一镜头与 480p 终端示例二选一即可。
 
 在 Git 之外的私人空目录里用 Bash 或 Zsh、Python 3 和 curl 7.55+。放入一张有权上传的 JPEG，命名为 `product.jpg`，先[私下设置密钥](../START.zh-CN.md#key)。不要分享终端原始输出。最多一张图，最大 10 MB。PNG 或 WebP 要同时改代码里的两处文件名和类型。参考图不保证成为首帧。
+
+只有终端任务号就[直接核对单条实扣](#bill)。
 
 <a name="send"></a>
 
@@ -50,9 +54,9 @@ except FileExistsError:
 
 ## 2. Check status and actual charge · 查进度和实扣
 
-Run from the same folder. This calls [the read-only list endpoint](https://minih3.dev/api-docs/en/list_videos). It prints lookup status, job ID, job state, billed resolution if present, USD charged and expiry. A dash means the response omitted the tier. If you closed the terminal, set the key again first.
+Run from the same folder. This calls [the read-only list endpoint](https://minih3.dev/api-docs/en/list_videos). It prints lookup status, job ID, job state, billed resolution, billed seconds, USD charged and expiry. A dash marks a missing billing detail. Use the recorded charge even when a tier or duration is missing. If you closed the terminal, set the key again first.
 
-在原目录执行。[只读查询](https://minih3.dev/api-docs/zh/list_videos)依次显示查找结果、任务号、任务状态、计费档位（如有）、实扣美元和过期时间。横线表示列表未返回档位。换终端要先重新设置密钥。
+在原目录执行。[只读查询](https://minih3.dev/api-docs/zh/list_videos)依次显示查找结果、任务号、任务状态、计费档位、计费秒数、实扣美元和过期时间。横线表示计费明细缺失，不能据此推算零扣费，按实扣核对。换终端要先重新设置密钥。
 
 ```sh
 printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
@@ -63,7 +67,8 @@ r=json.load(sys.stdin)
 print(r.get("idempotency_status"))
 for job in r.get("data", []):
     meta=job.get("metadata") or {}
-    print(job["id"], job["status"], meta.get("billed_resolution") or "—", meta.get("charged_usd"), job.get("expires_at"))'
+    print(job["id"], job["status"], meta.get("billed_resolution") or "—",
+          meta.get("billed_seconds", "—"), meta.get("charged_usd"), job.get("expires_at"))'
 ```
 
 | Result · 结果 | Next step · 下一步 |
@@ -93,6 +98,45 @@ printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
 Open `product.mp4` and [check the result](product-shot.md#sound). If the file is still being prepared (HTTP 409), wait and retry **only the download**. Media is available for 24 hours. Keep the original. Check dimensions, duration and sound. A 768p portrait render can differ from the requested pixel size.
 
 打开 `product.mp4` 并[检查成片](product-shot.md#sound-zh)。刚完成时文件可能还在准备，遇到 HTTP 409 稍后**只重试下载**。成片保留 24 小时，及时保存，核对尺寸、实际时长和声音。768p 竖片的实际像素数可能与请求不同。
+
+<a name="bill"></a>
+
+## Have the job ID but no request file? · 只有任务号怎么核账？
+
+**Read only.** With [the key set privately](../START.md#key), run this block in Bash or Zsh. At the prompt enter your video ID. It makes one [list request](https://minih3.dev/api-docs/en/list_videos), looks at up to 20 recent videos in memory and prints only the matching status, billed tier, billed seconds and charged USD. Use a terminal you control. A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-only-key) can see other videos on the same account.
+
+**只读。** 在 Bash 或 Zsh 里[私下设好密钥](../START.zh-CN.md#key)再运行，看到提示后输入视频任务号。只请求一次[视频列表](https://minih3.dev/api-docs/zh/list_videos)，在内存中核对最近 20 条，只显示命中那一条的状态、计费档位、计费秒数与实扣美元。请用自己的终端。[只读密钥](https://minih3.dev/api-docs/zh/guides/start-and-billing#read-only-key)也能看到这个账号里的其他视频。
+
+```sh
+python3 -ISB -c 'import http.client, json, os, re
+from decimal import Decimal
+task = input("Video ID / 视频任务号 ").strip()
+if not re.fullmatch(r"task_[A-Za-z0-9_-]+", task):
+    raise SystemExit("Check the video ID / 请检查视频任务号")
+conn = http.client.HTTPSConnection("api.minih3.dev", timeout=30)
+try:
+    auth = "Bearer " + os.environ["MINIH3_API_KEY"]
+    conn.request("GET", "/v1/videos?limit=20", headers={"Authorization": auth})
+    res = conn.getresponse()
+    if res.status != 200:
+        raise SystemExit("HTTP " + str(res.status))
+    page = json.load(res, parse_float=Decimal)
+finally:
+    conn.close()
+matches = [row for row in page["data"] if row.get("id") == task]
+if len(matches) != 1:
+    raise SystemExit("No unique match in this page. Check usage. / 本页无唯一匹配，请核对用量。")
+row = matches[0]
+meta = row.get("metadata") or {}
+for name in ("billed_resolution", "billed_seconds", "charged_usd"):
+    value = meta.get(name)
+    print(name, value if value is not None else "unknown / 待核")
+print("status", row.get("status"))'
+```
+
+Missing tier or seconds can occur on older or uncharged jobs. Use `charged_usd` for the amount, including a zero after a refund. A missing field or no match on this page is inconclusive. Check the original account, time range and [usage](https://minih3.dev/usage-logs). Do not resubmit to look for a charge.
+
+较早的任务或没扣费的任务可能没有档位和秒数。金额以 `charged_usd` 为准，退款后可为零。字段缺失或本页没匹配到都不能判断为免费，先核原账号、时间和[用量](https://minih3.dev/usage-logs)，不用重新提交。
 
 ### Using another client · 已有第三方客户端
 

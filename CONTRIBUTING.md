@@ -2,6 +2,10 @@
 
 [Home](README.md) · [中文首页](README.zh-CN.md) · [Index](catalog/README.md)
 
+**[Tell us about a shot](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)** · [Suggest a project or a correction](https://github.com/MiniH3/video-skills/issues/new?template=project.md)
+
+We can learn from a failed take without seeing private footage. The [lamp example](examples/field-test/README.md) describes the goal, the failed check and what remained uncertain. One observation with a frame number is useful. You do not need a second paid attempt.
+
 A correction to a single step is welcome. Open an issue or propose a small change to a guide. For a new entry, include the following.
 
 1. **Task.** What does the creator have, and what should they be able to take away?
@@ -21,6 +25,10 @@ Use the [live pack list](https://minih3.dev/skill/latest.json), [official change
 
 ## 中文
 
+**[说说你的一镜](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)** · [推荐项目或更正](https://github.com/MiniH3/video-skills/issues/new?template=project.md)
+
+可以只用文字说一处没拍好的地方，写下发生在哪一帧，不必为了投稿付费重试。参考[灯具试片](examples/field-test/README.zh-CN.md)里的目标、退回原因和未解问题。
+
 欢迎指出一个步骤、一处分类或一条链接的问题。提议新项目时，请说明使用者、输入和具体交付，附原仓库和可核对的说明位置，标明你和项目的关系。说明必要的上传、账号、硬件及费用，举一个适用和不适用的情况。实测请附版本和可公开的复现步骤。
 
 按交付结果分组，组内按仓库全名排序。历史版本与新版分开记录。收录无需回链、付费或接入服务。请勿提交凭据、个人信息或私人素材。
@@ -32,3 +40,22 @@ Use the [live pack list](https://minih3.dev/skill/latest.json), [official change
 1. 说清谁需要改、旧版怎么升级、从哪一步继续。同步中英文首页、[首次使用](START.zh-CN.md)、[更新说明](guides/updates.md#中文)和受影响的指南、示例与估价。核对日期和项目调研日期分开。
 2. 从首页和单篇直达分别验证手机版操作，检查开通、估价、付费边界、结果和断线恢复。标清哪些步骤亲自跑过。第三方应用需要单独验证。
 3. 在干净目录运行上方两项离线检查，核对双语链接和锚点。文档贡献无需为此付费或上传私人素材。
+
+## Check a change · 复查提交
+
+[Shot template / 一镜模板](.github/ISSUE_TEMPLATE/shot.md) · [Project template / 推荐模板](.github/ISSUE_TEMPLATE/project.md) · [Test coverage and optional readers / 测试范围和可选读回](tests/README.md)
+
+Use a clean checkout with Python 3.10+, FFmpeg and ffprobe. Choose a fresh output directory. These checks require no MiniH3 credentials.
+
+在干净副本里备好 Python 3.10 以上版本、FFmpeg 和 ffprobe。使用新目录。以下检查无需 MiniH3 凭据。
+
+```sh
+python3 -ISB research/choose.py --check
+python3 -ISB examples/field-test/verify.py
+python3 -ISB workflows/timeline.py --library --out work/rebuilt
+python3 -ISB tests/run.py work/test-run
+```
+
+If you edit a timing sheet, rebuild [the reviewer](workflows/review.html) and compare the relevant cue in both languages. Add a [rights entry](rights.csv) for each new original file you are entitled to license. [See the license scope](RIGHTS.md). Keep the media rights separate.
+
+改过时间表请重建[审片页](workflows/review.html)，核对两种语言的对应标记。给有权授权的新增原创文件补[逐文件记录](rights.csv)，按[使用范围](RIGHTS.md#中文)标明许可。媒体权利单列。

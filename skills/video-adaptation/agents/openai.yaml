@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Adaptation"
+  short_description: "Adapt owned text or shot notes into a timed scene"
+  default_prompt: "Use $video-adaptation to turn my original scene into a short video script with traceable changes."

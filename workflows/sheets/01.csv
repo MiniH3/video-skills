@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,24,before,192,She sets the sealed letter down,她把封好的信放下,The red seal is up. Her left hand leaves the frame.,红色封蜡朝上，左手退出画面。
+B,24,24,48,pickup,12,A right hand turns the letter,右手把信转过来,Cut in on contact. Do not move the cup behind it.,接触时切入，信后面的杯子不动。
+C,24,48,72,after,240,She reads the address,她看向收件人,Return to the original at frame 48 with the same eyeline.,第 48 帧接回原镜，视线一致。

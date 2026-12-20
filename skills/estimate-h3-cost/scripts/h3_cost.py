@@ -20,6 +20,20 @@ PRESETS = {
 PARTS = ("shot", "story", "asset", "script")
 STAGES = ("outline", "script", "shots")
 DEPENDENCIES = {"asset": ("shot", "story"), "script": ("story",)}
+FINISH = {
+    "trim": "clip-v1", "join": "clip-v1", "voice": "clip-v1",
+    "music": "bgm-v1", "subtitles": "subtitle-v1",
+    "qc-basic": "qc-v1", "qc-full": "qc-v1-full",
+    "product-check": "qc-v1-product", "text-check": "qc-v1-text",
+    "store-7d": "store-v1-7d", "store-30d": "store-v1-30d", "store-90d": "store-v1-90d",
+}
+COUNTED = {"frame": "clip-v1-frame", "kuaishou": "fetch-kuaishou-v1"}
+FINISH_ZH = {
+    "trim": "截段", "join": "拼接", "voice": "加入已有录音", "music": "配乐", "subtitles": "字幕",
+    "qc-basic": "基础检查", "qc-full": "完整检查", "product-check": "商品附加检查", "text-check": "文字附加检查",
+    "store-7d": "存 7 天", "store-30d": "存 30 天", "store-90d": "存 90 天",
+    "frame": "截帧", "kuaishou": "快手单条取片",
+}
 MAX_REPLY = 2_000_000
 
 
@@ -121,9 +135,46 @@ def elements(text, allowed):
     return given
 
 
+def finish_plan(args):
+    """Price independent operations at one shared duration. Never infer which jobs ran."""
+    steps = elements(args.steps, FINISH) if args.steps is not None else []
+    if bool(steps) != (args.seconds is not None):
+        raise PriceError("Pair --steps with --seconds. / 按秒计价时同时给出 --steps 和 --seconds。")
+    qc = set(steps).intersection(("qc-basic", "qc-full"))
+    addons = set(steps).intersection(("product-check", "text-check"))
+    if len(qc) > 1 or (addons and not qc):
+        raise PriceError("Choose one QC tier for the checks. / 有检查时选且只选一个基础或完整档。")
+    storage = [s for s in steps if s.startswith("store-")]
+    if len(storage) > 1:
+        raise PriceError("Choose one storage term. / 同一次存储只选一个期限。")
+    meta, lines = {"steps": steps}, []
+    if steps:
+        if not re.fullmatch(r"(?:0|[1-9][0-9]{0,3})(?:\.[0-9]{1,9})?", args.seconds):
+            raise PriceError("Enter actual seconds, such as 10.1. / 请填视频的真实秒数，例如 10.1。")
+        duration = Decimal(args.seconds)
+        maximum = 120 if addons else (1200 if steps == storage else 600)
+        if duration <= 0 or duration > maximum:
+            raise PriceError(f"Duration must be positive and at most {maximum} s. / 时长须大于零，最多 {maximum} 秒。")
+        if "music" in steps and duration < 1:
+            raise PriceError("Music requires at least one second of video. / 配乐要求视频至少一秒。")
+        units = int(duration.to_integral_value(rounding=ROUND_CEILING))
+        meta.update(seconds=args.seconds, billed_seconds_per_step=units)
+        lines.extend((s, units, "started_s") for s in steps)
+    for name, quantity, unit in (("frame", args.frames, "image"), ("kuaishou", args.kuaishou, "video")):
+        if quantity is not None:
+            count = positive(quantity, 99999)
+            meta[name] = count
+            lines.append((name, count, unit))
+    if not lines:
+        raise PriceError("Choose steps, frames or Kuaishou retrievals. / 请选择后期步骤、截帧或快手取片。")
+    return meta, lines
+
+
 def plan(args, book):
     """Resolve the request before reading the network. Quantities are billable units."""
     kind = args.kind
+    if kind == "finish":
+        return finish_plan(args)
     if kind == "breakdown":
         if not re.fullmatch(r"[0-9]{1,5}(?:\.[0-9]{1,9})?", args.seconds):
             raise PriceError("Enter source seconds. / 请填片段实际秒数。")
@@ -192,16 +243,20 @@ def estimate(args):
         rate = amount(table[tier]) if rows is None else rate_table(rows[model], table)[tier]
     items, total = [], Decimal(0)
     for name, units, unit in lines:
-        if args.kind in ("breakdown", "adapt"):
+        if args.kind in ("breakdown", "adapt", "finish"):
             if args.kind == "breakdown":
                 key = "minih3-tool-breakdown-" + name + "-v1"
                 price = book["breakdown_usd_per_started_minute"][name]
+            elif args.kind == "finish":
+                key = "minih3-tool-" + (COUNTED[name] if name in COUNTED else FINISH[name])
+                price = book["finish_usd_per_unit"][key]
             else:
                 key = "minih3-tool-adapt-v1"
                 price = book["adapt_usd_per_completed_model_stage"]
             if rows is not None:
                 row = rows[key]
-                if type(row["quota_type"]) is not int or row["quota_type"] != 1 or row.get("billing_expr"):
+                if (type(row["quota_type"]) is not int or row["quota_type"] != 1
+                        or row.get("billing_expr") or row.get("billing_mode")):
                     raise PriceError("Tool pricing changed. Check the catalog. / 工具计费有变化，请先核价。")
                 price = row["model_price"]
             rate = amount(price)
@@ -237,7 +292,19 @@ def render(result, zh):
         print("分段秒数" if zh else "Billed segment seconds", meta["segment_seconds"])
         if meta["redo"]:
             print("重做段号" if zh else "Segments to repeat", meta["redo"])
+    if result["kind"] == "finish":
+        if "seconds" in meta:
+            print(("各步骤按相同时长分别计算，时长不同请分开估算。" if zh else
+                   "Each step uses this duration. Estimate different lengths separately."))
+        print(("不含生成费。加人声指加入已有录音。只计算已选项目成功交付的费用。" if zh else
+               "No generation cost. Voice adds existing audio. Assumes successful delivery of selected items."))
     for line in result["lines"]:
+        if result["kind"] == "finish" and zh:
+            line = dict(line, item=FINISH_ZH[line["item"]],
+                        unit={"started_s": "计费秒", "image": "张", "video": "条"}[line["unit"]])
+        elif result["kind"] == "finish":
+            line = dict(line, item=line["item"].replace("-", " "),
+                        unit={"started_s": "billed s", "image": "image(s)", "video": "video(s)"}[line["unit"]])
         print("{item}   {quantity} {unit} × US{d}{unit_usd} = US{d}{usd}".format(d="$", **line))
     if "budget" in result:
         b = result["budget"]
@@ -263,7 +330,7 @@ def render(result, zh):
 def cli():
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     sub = parser.add_subparsers(dest="kind", required=True)
-    for key in (*PRESETS, "video", "breakdown", "adapt", "remake"):
+    for key in (*PRESETS, "video", "breakdown", "adapt", "remake", "finish"):
         p = sub.add_parser(key, allow_abbrev=False)
         p.add_argument("--snapshot", action="store_true", help="Use dated public prices without a network request.")
         p.add_argument("--json", action="store_true")
@@ -283,6 +350,11 @@ def cli():
             p.add_argument("--contents", required=True, help="Comma-separated shot,story,asset,script")
         if key == "adapt":
             p.add_argument("--stages", required=True, help="Comma-separated outline,script,shots")
+        if key == "finish":
+            p.add_argument("--steps", help="Comma-separated items at the same duration: " + ", ".join(FINISH))
+            p.add_argument("--seconds", help="Video duration for each step, output length for trim/join.")
+            p.add_argument("--frames", help="Number of stills extracted, billed per image.")
+            p.add_argument("--kuaishou", help="Number of successful single-video retrievals.")
     return parser
 
 

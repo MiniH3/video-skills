@@ -1,6 +1,6 @@
 ---
 name: estimate-h3-cost
-description: Estimate MiniH3 list prices for H3 clips, opening variants, retakes, a shot breakdown or a video adaptation. Use for a generation budget, cost per attempt, segment repeats or how many requests fit a budget. Read public rates without an account or paid submission. 适用于 H3 费用估算、预算能试几次、拉片计费、分段重做和改编预算。
+description: Estimate MiniH3 list prices for H3 clips, opening variants, retakes, a shot breakdown, adaptation, editing, storage and product or text checks. Use for a generation budget, cost per attempt, segment repeats or how many requests fit a budget. Read public rates without an account or paid submission. 适用于 H3 费用估算、预算能试几次、拉片计费、分段重做、改编、剪拼、配乐、字幕、存储和商品文字检查。
 ---
 
 # Estimate H3 costs
@@ -44,10 +44,25 @@ python3 -ISB scripts/h3_cost.py remake --model minimax-h3-ref2va --resolution 48
 
 The last command already includes the first pass. Supported remake estimates use ref2va or ref2va-plus at 480p or 768p. Check [the service plan](https://minih3.dev/api-docs/en/tool_remake_v1) for other models and account restrictions.
 
+## Price an edit or a check
+
+Ask which [finishing steps](https://minih3.dev/api-docs/en/guides/product-line) are actually needed. Use the measured duration for each step, including fractions. For a trim or join, use the output length. Commands below are independent. Use separate commands when lengths differ.
+
+```sh
+python3 -ISB scripts/h3_cost.py finish --steps join,music,subtitles,qc-basic --seconds 10 --json
+python3 -ISB scripts/h3_cost.py finish --steps qc-basic,product-check,text-check --seconds 15 --json
+python3 -ISB scripts/h3_cost.py finish --steps store-7d --seconds 22.5 --json
+python3 -ISB scripts/h3_cost.py finish --frames 2 --kuaishou 1 --json
+```
+
+- `trim`, `join` and `voice` are independently priced actions. Voice mixes an existing recording. Each step rounds up its own billable seconds. The finishing estimate excludes video generation.
+- For [QC](https://minih3.dev/api-docs/en/tool_qc_v1#product-check), use either `qc-basic` or `qc-full`. Lines, a source comparison or reference checks trigger the full tier. Each optional product or text check adds to that tier and requires a video of at most 120 seconds. Disclose that frames and product images go to a model service.
+- For storage, choose one of `store-7d`, `store-30d` and `store-90d`. Count frames per image and Kuaishou retrievals per successful video. The estimator does not fetch any video.
+
 ## Return a useful number
 
 1. Start with the estimated USD amount and covered work. Include the inputs, rate, number of attempts, [price source](https://minih3.dev/api/pricing), observation time and any extra assumptions.
 2. Distinguish the cost of one request from total billed attempts and the cost of accepted results. When actual charges are available, use settled spend net of refunds divided by the accepted count. For zero accepted results, report spend and the unresolved issue.
-3. Call out exclusions that matter, including link retrieval, voice, images, assembly, series pricing, reuse or account adjustments. The calculator does not check eligibility or a private balance.
+3. Call out exclusions that matter, such as any unselected retrieval, recording, images, editing, series pricing, reuse or account adjustments. The calculator does not check eligibility or a private balance.
 4. If the public catalog cannot be read, the tool stops. Use `--snapshot` only for an explicitly dated, offline estimate. Treat price rules the calculator does not recognize as unknown. Check the [model guide](https://minih3.dev/api-docs/en/guides/models) before changing any inputs.
 5. Leave the original request untouched. No credentials, footage, prompts, payment, submission or changes to an account are needed.

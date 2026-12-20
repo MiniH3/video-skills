@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Game trailers](../catalog/trailers.md)
 
+**Worked edit / 跟做**　[Trailer / 实机预告](../workflows/16-game-trailer.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Highlight / 对局高光](../workflows/18-highlight.md) · [Compare projects / 预告项目怎么选](../research/selection.md#task-16)
+
+[MiniH3 setup](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Analyze a local file / 用本地文件拉片](workflow.md#local) · [Updates / 更新](updates.md)
+
 **First cut** · Pair an action in your own gameplay capture with its consequence. Keep the original timestamps. For a long recording, [find scene boundaries with MiniH3](workflow.md#breakdown).
 
 **With a playable browser game**, [trailer-kit](https://github.com/IFAKA/trailer-kit/blob/ca529e136f82a477a08ef623afa7243d38060d62/README.md#L1-L3) documents a scripted driver for capturing gameplay. You need a working build and configuration. Check capture and rendering dependencies first.

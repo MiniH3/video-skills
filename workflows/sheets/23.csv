@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,original,0,Keep the lead-in untouched,保留上句结尾,Check the breath and the room tone up to frame 48.,核对第 48 帧前的呼吸和底噪。
+B,24,48,120,new-line,0,Read the corrected sentence,重新读出改正后的一句,Allow 3 seconds. Keep music on a separate track.,留出三秒，音乐另轨保留。
+C,24,120,192,original,120,Resume the next speaker,接回下一位说话人,Check frame 120 and the next visible mouth movement.,核第 120 帧和下一次可见的口型。

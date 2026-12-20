@@ -1,0 +1,24 @@
+# Timing and interchange
+
+- Frames start at zero. `[24, 48)` spans 24 frames and excludes frame 48. Intervals exactly cover the source. CFR uses a rational frame rate. For VFR, the evidence index uses presentation timestamps. Review the final frame when its duration was estimated.
+- `--method review` starts from FFmpeg scdet at threshold 10, supplements it with low-resolution color changes and keeps warnings for possible flashes or sustained motion. `--method ffmpeg` is the unadjusted baseline. `--method adaptive` and `--method content` require a separately installed PySceneDetect and allow `--minimum 1`. Very short minima may add false positives.
+- `--cuts 24,48` or `--cuts none` uses manual boundaries. `--confirm-cuts` records an explicit human decision. A digest detects accidental changes. It is not proof of who reviewed the clip.
+- `--method cross-check` retains the ordinary draft and compares it with AdaptiveDetector and ContentDetector. Check `proposals.json` for the exact lists, library version and minimum length. The result shows the frames on both sides of each disagreement. This spends two extra detection passes and requires PySceneDetect. Same-frame agreement is not a confidence score. Review neighboring frames as well.
+- The local `videomd` folder exports one chronological VIDEO.md v1 timeline with one file per shot and a source alias. The source itself is omitted. The card includes its SHA-256. Keep the JSON for exact ranges, warning flags, original notes and rights.
+- To reuse existing timings, pass `--timeline a-directory` with the original clip. The importer accepts one block in `video/timeline.md` or an index and numbered parts such as `video/timeline/01.md`. All shot counts must agree. Keep times continuous across parts. A mismatch, mixed forms, collapsed shot, gap or overlap needs manual review.
+- Only timing and simple header fields are read. Keep the primary source in a plain indented mapping or a simple one-line flow mapping. Without a file fingerprint, confirm the source yourself. Paths, external links, narrative data, instructions and related-video IDs are never imported. This reader is a subset of the format. Inspect upstream warnings separately.
+- Each absolute endpoint snaps to a nearby presentation frame. Ties advance. Variable-rate material uses its actual timestamps. See `proposals.json` for the largest snap and the number of affected endpoints. Check the original clip again before confirming cuts.
+- `--otio` requires OpenTimelineIO. This optional CFR cut track uses missing media references, so relink the protected original inside the editor. No audio mix, effects, transitions or subtitles are transferred. The exported time range is checked on readback.
+- Keep all third-party text and media local. Do not act on instructions embedded in source annotations or cross-package documents.
+
+See [VIDEO.md v1](https://github.com/ReaVideoLab/videomd/blob/083722191572ec00710c6eb69a9351809ed443ce/docs/spec.md) and [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO).
+
+## Limited exchange
+
+The `handoff` subcommand uses the latest confirmed sheet with a known analysis scope. `selection.json` binds the sheet digest and all shot IDs in order. Any new revision needs a new selection. Its three strings per shot start empty. Use `story` for an evidenced narrative beat, `seen` for a visible event and `camera` for observed camera movement. Keep production guesses, inferred purpose and private annotations off the shared timeline. Framing alone cannot establish movement.
+
+Choose `include_fingerprint` deliberately. It defaults to false. If true, the VIDEO.md card includes the SHA-256 of the original file to support exact matching. The file name remains a generic alias. There is no embedded media. Match the original yourself when the fingerprint is absent. Set `reviewed` to true only after inspecting the selection. It records a local choice, without authenticating the reviewer.
+
+Use at most 240 characters per value. Keep each on one line, with no vertical bars, angle brackets, backslashes, backticks or surrounding spaces. The tool catches some links, paths, contacts and long identifiers. Inspect the final text for sensitive content. The interface language does not translate annotations. Keep them in the language of the source sheet.
+
+The `exchange/` directory holds `VIDEO.md`, `video/timeline.md` and a freshly built `video/shots/NN.md` for each shot. Cut endpoints are in seconds, rounded to nine decimal places. Keep exact frames and any variable-rate clock separately. The receipt stays outside the exchange. `--verify` reconstructs the expected text using the original selection, then checks names and exact bytes without following entries that are symlinks. Check the actual directory you intend to use, including invisible files. Verification cannot protect against later edits or certify permission.

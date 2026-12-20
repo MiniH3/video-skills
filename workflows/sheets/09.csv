@@ -1,0 +1,5 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,item-still,,Show the new lid closed,展示新杯闭合的旋盖,Verify the cap type and where the hand grips it.,核盖型与手的握持位置。
+B,24,48,144,demo,,Turn the lid before lifting it,先旋转再提起杯盖,"Stop if a push button, a click or the old line survives.",残留按键、咔嗒声或旧口播就退回。
+C,24,144,192,detail,,Show the exposed threads,看见杯口螺纹,Use the actual product for the mechanical proof.,机械结构需要实物佐证。
+D,24,192,240,close,,Put the cap beside the cup,把盖子放在杯子旁边,Show only this model. No unverified leakproof claim.,只展示这款杯子，不增加未经验证的防漏结论。

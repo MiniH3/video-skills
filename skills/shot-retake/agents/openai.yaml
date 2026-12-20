@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shot Retake"
+  short_description: "Replace one shot and verify both surrounding cuts"
+  default_prompt: "Use $shot-retake to replace the middle shot while keeping adjacent frames and the original sound."

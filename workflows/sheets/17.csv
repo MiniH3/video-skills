@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,opening-A,0,Open on the player's choice of lane,从玩家选路起笔,For B show the close finish as a replay of this match.,B 版用同场冲线回放并标明回放。
+B,24,48,240,match,360,Show the run from the lane change,从变道开始展示这次操作,Use the exact same 192 frames of gameplay for both variants.,两版正文用同一段 192 帧实机画面。
+C,24,240,288,card,0,Show the same invitation,同一张邀请卡,"Keep audio, disclosure text and CTA identical.",声轨、披露和行动提示一致。

@@ -1,0 +1,87 @@
+# Seven production skills for video · 七个视频技能
+
+[中文](#中文) · [Get a limited MiniH3 key](../START.md#account) · [Make a real H3 clip](../guides/product-shot.md) · [Check official versions](../guides/updates.md) · [Community projects](../catalog/skills.md)
+
+**Already have a video?** Run the local reviewer first. **Need a new shot?** Choose a MiniH3 route in the last column. A skill can plan an action, hand a request to an agent and check a download. Its local script never spends money.
+
+| You have | Run this skill | Bring back | To use MiniH3 |
+| --- | --- | --- | --- |
+| A clip and an uncertain cut | [video-breakdown](video-breakdown/SKILL.md) | Correctable shot list, neighbors, CSV | [Upload or reuse a task](../guides/workflow.md#breakdown) |
+| An action to restage | [video-remake](video-remake/SKILL.md) | Per-shot timing, replacement list, optional cut | [Review the first segment](../guides/workflow.md#remake) |
+| A story to shorten | [video-adaptation](video-adaptation/SKILL.md) | Timed beats, sources, omissions, words and voices | [Adapt text](../guides/workflow.md#text) or [a video](../guides/workflow.md#adapt) |
+| A script | [video-storyboard](video-storyboard/SKILL.md) | Timed panels, cast, props, sightlines and joins | [Make a board](../guides/workflow.md#shots) |
+| A photo and a product brief | [product-shot](product-shot/SKILL.md) | Framing check or review against a real take | [One-photo shot](../guides/product-shot.md) or [swap](../guides/product-swap.md) |
+| One bad shot between two good ones | [shot-retake](shot-retake/SKILL.md) | Both joins and a check of unchanged frames | [Generate the gap](../guides/retake.md) |
+| An ad with a working body | [ad-hook-swap](ad-hook-swap/SKILL.md) | Opening variations with a protected body | [Price and make one opening](../guides/hook.md) |
+
+[estimate-h3-cost](estimate-h3-cost/SKILL.md) is a separate price helper. It can use public rates without an account. [Nine command-line tools](../tools/README.md) include a separate paid submission path. The [official video and commerce packs](../START.md#agent) are distributed by MiniH3 and follow their own version schedule.
+
+## See what you get
+
+[Get a copy](../examples/README.md#local). Use Python 3.10+ and FFmpeg / ffprobe. From the root of a full checkout, choose one exercise with a new output directory. No registration. No upload.
+
+```sh
+python3 -ISB examples/field-test/trace.py --out work/lamp
+python3 -ISB examples/mitten/build.py --out work/drama
+```
+
+Open `work/lamp/02-checked/index.html` and `work/lamp/04-action/index.html`. The first contains human observations tied to the exact case clip. The second changes the prop and keeps the rhythm. Open `work/drama/03-board/index.html` for a timed, silent rehearsal. [Inspect the six actual takes](../examples/field-test/README.md) or [try a change of speaker](../examples/mitten/README.md).
+
+<a name="install"></a>
+
+## Use a skill independently
+
+Read the chosen `SKILL.md` before enabling it. From a checkout you can run its script directly. If your agent needs a standalone directory, export it with the local runtime. The exporter writes new folders only. It does not modify your agent settings, install software or copy your work files.
+
+```sh
+python3 -ISB skills/video-breakdown/scripts/run.py --help
+python3 -ISB tools/export_skills.py --skill video-breakdown --out work/chosen
+python3 -ISB work/chosen/video-breakdown/scripts/run.py --check
+```
+
+Repeat `--skill` for more, or run `python3 -ISB tools/export_skills.py --all --out work/all-seven`. Put the **whole exported skill folder** under the skills directory your agent supports, then reload and ask it to report the active path. Copying only a checkout's `SKILL.md` leaves out the runtime. To update, export the reviewed revision into a new folder and keep the previous one until a test passes. [License and attribution](../RIGHTS.md).
+
+> Use $video-breakdown on my local clip. Give me an editable timeline. Show both sides of the first uncertain cut, separate observations from guesses and stop before any upload.
+
+## 中文
+
+[快速开通](../START.zh-CN.md#account) · [用 H3 真拍一条](../guides/product-shot.md#中文) · [版本更新](../guides/updates.md#中文) · [社区技能项目](../catalog/skills.md)
+
+**已有片子**，先用本地技能审。**要生成新镜头**，走最右边对应的 MiniH3 步骤。这七个技能的本地脚本都不会扣费。
+
+| 手里有 | 用哪个 | 得到什么 | MiniH3 能接哪一步 |
+| --- | --- | --- | --- |
+| 视频，剪点拿不准 | [拉片](video-breakdown/references/guide.zh.md) | 可改镜表、邻帧、CSV | [上传或复用原任务](../guides/workflow.md#breakdown) |
+| 一段要重新拍的动作 | [复刻](video-remake/references/guide.zh.md) | 时序、替换清单，可选重剪 | [先审首段](../guides/workflow.md#remake) |
+| 原文或已授权的戏 | [改编](video-adaptation/references/guide.zh.md) | 节拍、来源、删改、台词和说话人 | [文字](../guides/workflow.md#text)或[视频](../guides/workflow.md#adapt)改编 |
+| 剧本 | [分镜](video-storyboard/references/guide.zh.md) | 逐镜时长、人物、道具和接点 | [出分镜](../guides/workflow.md#shots) |
+| 商品图 | [商品一镜](product-shot/references/guide.zh.md) | 框选保护区或对比已下载的试片 | [单图](../guides/product-shot.md#中文)或[换品](../guides/product-swap.md#中文) |
+| 短剧里只有一镜不对 | [补拍一镜](shot-retake/references/guide.zh.md) | 核对两个接点和未改范围 | [补中间一段](../guides/retake.md#先看有没有可用备选) |
+| 正文想保留的广告 | [换开头](ad-hook-swap/references/guide.zh.md) | 多版开头，核对正文和原声 | [估算并生成一个开头](../guides/hook.md#同一段实拍正文两种进入方式) |
+
+另有[估价助手](estimate-h3-cost/references/zh.md)和[九个基础工具](../tools/README.md#中文)。真正的付费提交有独立步骤。[官方视频包和电商包](../START.zh-CN.md#agent)各自维护、单独核版本。
+
+### 本地试一遍
+
+[下载并打开完整仓库](../examples/README.md#local-zh)，准备 Python 3.10+、FFmpeg 和 ffprobe。从仓库根目录选一项，输出目录用新名字。无需账号，无上传。
+
+```sh
+python3 -ISB examples/field-test/trace.py --language zh --out work/灯
+python3 -ISB examples/mitten/build.py --language zh --out work/手套
+```
+
+打开 `work/灯/02-checked/index.html` 看经人核过的记录，再看 `work/灯/04-action/index.html` 怎样保留节奏、换掉道具。打开 `work/手套/03-board/index.html` 看四张定时分镜。[看真实试片](../examples/field-test/README.zh-CN.md) · [练习改说话人](../examples/mitten/README.md#中文)
+
+### 单独使用
+
+先读所选技能的说明。在完整仓库可以直接运行。助手需要单独目录时，在根目录导出技能及配套程序。导出只写新目录，不装软件、不动助手设置，也不复制用户项目。
+
+```sh
+python3 -ISB skills/video-breakdown/scripts/run.py --help
+python3 -ISB tools/export_skills.py --skill video-breakdown --out work/选中
+python3 -ISB work/选中/video-breakdown/scripts/run.py --check --language zh
+```
+
+多选时重复 `--skill`。要全部导出就执行 `python3 -ISB tools/export_skills.py --all --out work/七个技能`。把**导出的完整技能目录**放到助手支持的位置，重载后核当前路径。仅复制仓库里的 `SKILL.md` 会缺运行程序。升级时另导出一个目录，确认能用再换。[使用许可](../RIGHTS.md#中文)
+
+> 用 $video-breakdown 看本地视频，给我可改镜表。先展示第一处不确定剪点的两侧，分清所见和推测。任何上传前停下来。

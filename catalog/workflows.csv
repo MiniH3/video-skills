@@ -1,25 +1,25 @@
-id,material,industry,result_en,result_zh,steps,brief,guide,first_step
-task-01,scene,drama,replace the middle shot,补中间一镜,storyboard check-images retake review,tasks.md#task-01,../guides/retake.md,../examples/one-shot/README.md
-task-02,reference,any,correct cut points,拉片、校正剪点,breakdown storyboard,tasks.md#task-02,../guides/breakdown.md,../guides/workflow.md#breakdown
-task-03,ad,ads,change only the opening,只换开头,breakdown adapt variants edit,tasks.md#task-03,../guides/hook.md,../guides/hook.md
-task-04,narration,explainers,cover a gap,口播空档补画面,select storyboard retake edit,tasks.md#task-04,,../guides/storyboard.md
-task-05,prose,drama,adapt a passage,原文改成一场戏,adapt storyboard,tasks.md#task-05,../guides/adapt.md,../guides/workflow.md#text
-task-06,script,any,plan each shot,剧本或多格图拆单镜,storyboard check-images,tasks.md#task-06,../guides/storyboard.md,../guides/workflow.md#shots
-task-07,reference,any,restage an action,复刻动作节奏,breakdown adapt storyboard remake review,tasks.md#task-07,../guides/remake.md,../guides/workflow.md#remake
-task-08,photo,commerce,make a product shot,单图做商品展示,check-images storyboard review,tasks.md#task-08,../guides/product-shot.md,../guides/product-shot.md
-task-09,reference,commerce,replace a product,参考片换品,breakdown adapt storyboard remake review,tasks.md#task-09,../guides/product-swap.md,../guides/workflow.md#adapt
-task-10,unboxing,commerce,extract selling points,开箱拆成卖点段,breakdown select edit,tasks.md#task-10,,../guides/breakdown.md
-task-11,product,commerce,show the product in a scene,商品融进剧情,adapt storyboard retake review,tasks.md#task-11,,../guides/storyboard.md
-task-12,screen,apps,open with a reaction,加无对白反应镜头,adapt retake edit,tasks.md#task-12,,../guides/launch.md
-task-13,screen,apps,update a tutorial,换过时录屏,select edit review,tasks.md#task-13,,../examples/one-shot/README.md
-task-14,screen,apps,loop a feature demo,新功能循环演示,storyboard edit review,tasks.md#task-14,../guides/launch.md,../guides/launch.md
-task-15,screen,apps,edit a store preview,剪应用商店预览,select edit review,tasks.md#task-15,,../guides/launch.md
-task-16,gameplay,games,cut a trailer,剪商店预告,select edit review,tasks.md#task-16,../guides/game.md,../guides/game.md
-task-17,gameplay,games,try two ad openings,两版手游广告开头,breakdown adapt storyboard,tasks.md#task-17,,../guides/hook.md
-task-18,gameplay,games,share a match highlight,对局高光,select edit,tasks.md#task-18,,../guides/game.md
-task-19,interview,clips,cut two topic clips,双人访谈按话题剪两段,select edit review,tasks.md#task-19,,clips.md
-task-20,reference,motion,make an editable animation,授权动效转可编辑工程,breakdown remake edit,tasks.md#task-20,,animation.md
-task-21,notes,explainers,animate an explanation,知识点做动画解释,adapt storyboard edit,tasks.md#task-21,,../guides/storyboard.md
-task-22,script,explainers,prepare a narrated short,配音讲解短片,adapt select edit,tasks.md#task-22,,faceless.md
-task-23,audio,dubbing,replace one spoken line,改一句配音,dub edit review,tasks.md#task-23,,dubbing.md
-task-24,photo,property,show one room,用实拍图做单间带看,check-images storyboard review,tasks.md#task-24,,property.md
+id,material,industry,result_en,result_zh,steps,brief,guide,first_step,sheet,compare
+task-01,scene,drama,replace the middle shot,补中间一镜,storyboard check-images retake review,tasks.md#task-01,../guides/retake.md,../workflows/01-retake.md,../workflows/sheets/01.csv,../research/selection.md#task-01
+task-02,reference,any,correct cut points,拉片、校正剪点,breakdown storyboard,tasks.md#task-02,../guides/breakdown.md,../workflows/02-breakdown.md,../workflows/sheets/02.csv,../research/selection.md#task-02
+task-03,ad,ads,change only the opening,只换开头,breakdown adapt variants edit,tasks.md#task-03,../guides/hook.md,../workflows/03-ad-opening.md,../workflows/sheets/03.csv,../research/selection.md#task-03
+task-04,narration,explainers,cover a gap,口播空档补画面,select storyboard retake edit,tasks.md#task-04,../workflows/04-voice-gap.md,../workflows/04-voice-gap.md,../workflows/sheets/04.csv,../research/selection.md#task-04
+task-05,prose,drama,adapt a passage,原文改成一场戏,adapt storyboard,tasks.md#task-05,../guides/adapt.md,../workflows/05-adapt.md,../workflows/sheets/05.csv,../research/selection.md#task-05
+task-06,script,any,plan each shot,剧本或多格图拆单镜,storyboard check-images,tasks.md#task-06,../guides/storyboard.md,../workflows/06-storyboard.md,../workflows/sheets/06.csv,../research/selection.md#task-06
+task-07,reference,any,restage an action,复刻动作节奏,breakdown adapt storyboard remake review,tasks.md#task-07,../guides/remake.md,../workflows/07-restage.md,../workflows/sheets/07.csv,../research/selection.md#task-07
+task-08,photo,commerce,make a product shot,单图做商品展示,check-images storyboard review,tasks.md#task-08,../guides/product-shot.md,../workflows/08-product-photo.md,../workflows/sheets/08.csv,../research/selection.md#task-08
+task-09,reference,commerce,replace a product,参考片换品,breakdown adapt storyboard remake review,tasks.md#task-09,../guides/product-swap.md,../workflows/09-swap.md,../workflows/sheets/09.csv,../research/selection.md#task-09
+task-10,unboxing,commerce,extract selling points,开箱拆成卖点段,breakdown select edit,tasks.md#task-10,../workflows/10-unboxing.md,../workflows/10-unboxing.md,../workflows/sheets/10.csv,../research/selection.md#task-10
+task-11,product,commerce,show the product in a scene,商品融进剧情,adapt storyboard retake review,tasks.md#task-11,../workflows/11-product-scene.md,../workflows/11-product-scene.md,../workflows/sheets/11.csv,../research/selection.md#task-11
+task-12,screen,apps,open with a reaction,加无对白反应镜头,adapt retake edit,tasks.md#task-12,../workflows/12-silent-reaction.md,../workflows/12-silent-reaction.md,../workflows/sheets/12.csv,../research/selection.md#task-12
+task-13,screen,apps,update a tutorial,换过时录屏,select edit review,tasks.md#task-13,../workflows/13-update-screen.md,../workflows/13-update-screen.md,../workflows/sheets/13.csv,../research/selection.md#task-13
+task-14,screen,apps,loop a feature demo,新功能循环演示,storyboard edit review,tasks.md#task-14,../guides/launch.md,../workflows/14-feature-loop.md,../workflows/sheets/14.csv,../research/selection.md#task-14
+task-15,screen,apps,edit a store preview,剪应用商店预览,select edit review,tasks.md#task-15,../workflows/15-store-preview.md,../workflows/15-store-preview.md,../workflows/sheets/15.csv,../research/selection.md#task-15
+task-16,gameplay,games,cut a trailer,剪商店预告,select edit review,tasks.md#task-16,../guides/game.md,../workflows/16-game-trailer.md,../workflows/sheets/16.csv,../research/selection.md#task-16
+task-17,gameplay,games,try two ad openings,两版手游广告开头,breakdown adapt storyboard,tasks.md#task-17,../workflows/17-game-openings.md,../workflows/17-game-openings.md,../workflows/sheets/17.csv,../research/selection.md#task-17
+task-18,gameplay,games,share a match highlight,对局高光,select edit,tasks.md#task-18,../workflows/18-highlight.md,../workflows/18-highlight.md,../workflows/sheets/18.csv,../research/selection.md#task-18
+task-19,interview,clips,cut two topic clips,双人访谈按话题剪两段,select edit review,tasks.md#task-19,../workflows/19-interview.md,../workflows/19-interview.md,../workflows/sheets/19.csv,../research/selection.md#task-19
+task-20,reference,motion,make an editable animation,授权动效转可编辑工程,breakdown remake edit,tasks.md#task-20,../workflows/20-editable-motion.md,../workflows/20-editable-motion.md,../workflows/sheets/20.csv,../research/selection.md#task-20
+task-21,notes,explainers,animate an explanation,知识点做动画解释,adapt storyboard edit,tasks.md#task-21,../workflows/21-explain.md,../workflows/21-explain.md,../workflows/sheets/21.csv,../research/selection.md#task-21
+task-22,script,explainers,prepare a narrated short,配音讲解短片,adapt select edit,tasks.md#task-22,../workflows/22-narration.md,../workflows/22-narration.md,../workflows/sheets/22.csv,../research/selection.md#task-22
+task-23,audio,dubbing,replace one spoken line,改一句配音,dub edit review,tasks.md#task-23,../workflows/23-voice-repair.md,../workflows/23-voice-repair.md,../workflows/sheets/23.csv,../research/selection.md#task-23
+task-24,photo,property,show one room,用实拍图做单间带看,check-images storyboard review,tasks.md#task-24,../workflows/24-one-room.md,../workflows/24-one-room.md,../workflows/sheets/24.csv,../research/selection.md#task-24

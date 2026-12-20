@@ -1,0 +1,7 @@
+file,input,date,model,request_seconds,request_shape,billed_tier,charged_usd,width,height,fps,frames,duration_seconds,audio_removed
+hook-480.mp4,hook.jpg,2026-12-19,minimax-h3-ref2va-plus,5,1:1,480p,0.060,480,480,24,124,5.166667,yes
+hook-768.mp4,hook.jpg,2026-12-19,minimax-h3-ref2va-plus,5,1:1,768p,0.075,768,768,24,124,5.166667,yes
+lantern-first.mp4,lantern.png,2026-12-19,minimax-h3-ref2va-plus,5,portrait,480p,0.060,480,864,24,124,5.166667,yes
+lantern-retry.mp4,lantern.png,2026-12-19,minimax-h3-ref2va-plus,5,portrait,480p,0.060,480,864,24,124,5.166667,yes
+hook-square.mp4,hook.jpg,2026-12-20,minimax-h3-ref2va-plus,5,1:1,480p,0.060,480,480,24,124,5.166667,yes
+hook-portrait.mp4,hook.jpg,2026-12-20,minimax-h3-ref2va-plus,5,720x1280,768p,0.075,768,1344,24,124,5.166667,yes

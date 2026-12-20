@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,problem,,A folded note slips out of a pocket,折好的便签从口袋滑落,Create a reason to reach for the clip.,先给出使用夹子的理由。
+B,24,48,120,proof,,A hand attaches the clip to the notebook,把夹子扣在笔记本上,Show both jaws closing on the same sheet.,看见夹口合在同一张便签上。
+C,24,120,192,payoff,,The note travels with the notebook,夹着便签的本子被拿走,Keep the note in view. Do not generalize to holding strength.,便签一直在画面里，不外推承重或夹力。

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T09:18:14+08:00",
+  "as_of": "2026-12-20T16:15:11+08:00",
   "source": "https://minih3.dev/api/pricing",
   "guide": "https://minih3.dev/api-docs/en/guides/models",
   "models": {
@@ -82,5 +82,19 @@
     "asset": "0.08",
     "script": "0.05"
   },
-  "adapt_usd_per_completed_model_stage": "0.02"
+  "adapt_usd_per_completed_model_stage": "0.02",
+  "finish_usd_per_unit": {
+    "minih3-tool-bgm-v1": "0.0005",
+    "minih3-tool-clip-v1": "0.0002",
+    "minih3-tool-clip-v1-frame": "0.0002",
+    "minih3-tool-fetch-kuaishou-v1": "0.002",
+    "minih3-tool-qc-v1": "0.0002",
+    "minih3-tool-qc-v1-full": "0.001",
+    "minih3-tool-qc-v1-product": "0.002",
+    "minih3-tool-qc-v1-text": "0.001",
+    "minih3-tool-store-v1-30d": "0.0001",
+    "minih3-tool-store-v1-7d": "0.00004",
+    "minih3-tool-store-v1-90d": "0.00025",
+    "minih3-tool-subtitle-v1": "0.0015"
+  }
 }

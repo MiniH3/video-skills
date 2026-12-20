@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,36,reaction,24,A glance toward the screen,看向画外屏幕,Use a cleared performance. Avoid a testimonial implication.,核表演授权，不暗示真实用户背书。
+B,24,36,60,screen,120,A cursor stops on the sort button,光标停在排序按钮上,Show the control before it is pressed.,点击之前按钮已经清楚可见。
+C,24,60,144,screen,144,One click sorts the dated list,点一次后列表按日期排序,Preserve the click and at least two readable dates.,保留真实点击，至少两个日期清晰可读。

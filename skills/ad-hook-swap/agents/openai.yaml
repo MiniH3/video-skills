@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ad Hook Swap"
+  short_description: "Compare two openings with one protected ad body"
+  default_prompt: "Use $ad-hook-swap to try an alternate opening on my ad and verify the original body and audio."

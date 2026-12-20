@@ -4,6 +4,10 @@
 
 **Start with a product photo you have permission to upload.** Make one square, five-second clip with Plus at 480p. One attempt is about **US$0.06** at [20 Dec 2026 list prices](https://minih3.dev/api/pricing). A second take costs extra. Just curious about the price? [Check it without a key](#terminal).
 
+Want a different task? [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
+
+[See the six test clips first](examples/field-test/README.md) · [Use this repository’s command line](tools/README.md#photo)
+
 <a name="account"></a>
 
 ## Open an account
@@ -11,6 +15,8 @@
 1. [Sign up](https://minih3.dev/sign-up) and verify your email, or sign in with Google. The [20 Dec setup guide](https://minih3.dev/api-docs/en/guides/start-and-billing#get-started) lists US$0.50 in starter credit. Skip the top-up if your available balance covers the shot.
 2. [Create an API key](https://minih3.dev/keys). Set a spending limit, allow `minimax-h3-ref2va-plus` and check your remaining allowance. Use your runtime’s secret manager to provide `MINIH3_API_KEY`. Keep the key out of chats, screenshots, code and issues.
 3. Pick **one** path below. MiniH3 charges on acceptance. Rejected requests cost nothing and jobs that fail during processing are automatically refunded. If a response goes missing, [find the original job](#recover) first.
+
+A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-only-key) can see videos and uploads across the account. Keep it private. To make a clip you need a spending limit and permission to generate. [Choose a different starting point](catalog/scenes.md) · [Updates](guides/updates.md)
 
 <a name="agent"></a>
 
@@ -25,7 +31,8 @@ Choose the official [English video pack](https://minih3.dev/skill/minih3-video-e
 **Ask your agent to read `VERSION` from the directory it actually loaded.** Compare video and commerce separately against [the live version list](https://minih3.dev/skill/latest.json), which needs no key. [What changed](guides/updates.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
 
 - **Video 27 or earlier, Commerce 8 or earlier.** Upgrade manually once. Try “Download my MiniH3 pack again from minih3.dev. Back up the old pack, update it, reload it and report the active directory and version.” If the old version persists, check for a second installation.
-- **From Video 28 and Commerce 9.** The pack tells the agent to check before its first use in a session, explain available changes and ask before installing. At the start of each new project, ask for the active version. Keep the version stable during a project.
+- **From Video 28 and Commerce 9.** The pack tells the agent to check before its first use in a session, tell you the available version, link to the changes and ask before installing. At the start of each new project, ask for the active version. Keep the version stable during a project.
+- **Video 29 and Commerce 10.** For a project with several shots, ask the agent to open `references/finish.md`. The video pack also covers [local files](guides/workflow.md#local) in `references/sources.md`.
 - **Prefer a terminal?** In the pack directory, run `python3 scripts/update.py` for a read-only check. Add `--install` only when you decide to update. It updates eligible MiniH3 packs in the same parent directory and keeps backups in `~/.minih3/old-packs`. Reload `SKILL.md` and verify `VERSION` afterwards.
 
 ### Your first request
@@ -92,7 +99,7 @@ H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
 python3 "$H3" list --limit 5
 ```
 
-Read the original job ID into a local variable. Keep it private.
+To see billed seconds, resolution and the exact charge for a recent ID, [read the API record](guides/api.md#bill). For status and download, read the job ID into a local variable. Keep it private.
 
 ```sh
 read -r TASK
@@ -110,4 +117,4 @@ If the job is `completed`, still available and missing from your computer, downl
 python3 "$H3" fetch "$TASK" --out ./output
 ```
 
-After a temporary key entry, run `unset MINIH3_API_KEY` when finished. Next you can [break down a clip](guides/breakdown.md), [change the opening](guides/hook.md) or [pick another task](catalog/tasks.md).
+After a temporary key entry, run `unset MINIH3_API_KEY` when finished. Next you can [join approved shots](guides/finish.md), [break down a clip](guides/breakdown.md), [change the opening](guides/hook.md) or [pick another task](catalog/tasks.md).

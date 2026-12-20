@@ -2,6 +2,10 @@
 
 [Project index](README.md) · [Locate scene changes / 定位场景切换](tasks.md#task-02) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
+**MiniH3** · [Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Break a clip into shots / 从原片拉镜表](../guides/workflow.md#breakdown) · [Updates / 更新](../guides/updates.md)
+
+**Try it / 跟做**　[Cut points / 核剪点](../workflows/02-breakdown.md) · [Interview / 拆访谈](../workflows/19-interview.md) · [Compare projects / 怎么选](../research/selection.md#task-02)
+
 2 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

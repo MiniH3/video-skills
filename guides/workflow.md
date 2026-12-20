@@ -4,12 +4,17 @@
 
 | I have · 手里有 | Start here · 从哪一步开始 |
 | --- | --- |
+| A local file · 本地视频 | [Upload an MP4 or MOV · 私下上传](#local) |
+| A public Kuaishou link · 快手单条 | [Fetch an authorized clip · 授权抓取](#kuaishou) |
 | A finished video · 一条有权处理的片子 | [Get a shot list · 拉片](#breakdown) |
 | My own story · 自己的文字 | [Make an outline · 原文改编](#text) |
+| A shot record · 已拿到拉片记录 | [Get Markdown and CSV · 取可读报告与表格](../examples/minih3/README.md#save) |
 | A full breakdown · 含镜头、剧情、资产的拉片 | [Choose changes · 改编清单](#adapt) |
+| Two or more approved clips · 多个已验收镜头 | [Finish the video · 剪拼、配乐和字幕](finish.md) |
 | An approved script · 已确认的改编剧本 | [Plan shots · 出分镜](#shots) |
 | A lost response · 改稿后掉线 | [Recover the latest version · 找回最新版](#recover) |
-| A scene to restage · 要复刻的授权片段 | [Review a segment plan · 复刻分段](#remake) |
+| A reference to restage · 要复刻的授权视频 | [Analyze it first · 从参考片开始](#breakdown) → [Choose changes / 定改编](#adapt) → [Review the board / 核分镜](#shots) → [Plan / 分段](#remake) |
+| Approved shots · 已确认的分镜 | [Prepare and submit one segment · 先做一段](first-segment.md) |
 
 **Using an agent?** [Load the current video pack](../START.md#agent) and give it the request in the row you need below. Work with your own or licensed material. Explain where the material will go and quote each billable step before proceeding. Save job IDs and approved versions privately.
 
@@ -19,33 +24,139 @@
 
 ## Direct API setup · 自己调接口的准备
 
-Use a key that permits the relevant tools. [Set the key](../START.md#key) privately, run `python3 -q` and paste the block below once. Run the examples you choose in that same Python session. Press Return on an empty line after a function definition. Until you call a tool this only defines two functions.
+**Ready-to-run file / 已有脚本**　[Open the project session](../examples/minih3/README.md#open) to use the functions below, plus report export and first-segment review. [直接用现成文件](../examples/minih3/README.md#open)可接导出报告和首段验收。也可以只用以下基础代码。
 
-确认密钥允许所需工具，先[设置环境变量](../START.zh-CN.md#key)。运行 `python3 -q`，在同一 Python 会话先粘贴下方代码，函数结束后空行回车，再按需选择步骤。准备代码本身不上传、不开任务。
+Use [a limited key](../START.md#key) that permits the selected tools. In a private folder outside Git save the block below as `session.py`. Start it with `python3 -ISB -i session.py`. It makes no request at startup. At the Python prompt run one example at a time. End function definitions with a blank line. Answer prompts one at a time. On exit use `raise SystemExit` and unset a temporary key in your shell.
+
+先[私下设置限额密钥](../START.zh-CN.md#key)，确认允许所选工具。在 Git 之外的私人目录把下方代码存成 `session.py`，执行 `python3 -ISB -i session.py`。启动时不发请求。在 Python 提示符下一次执行一段，函数定义后空行回车，遇到输入提示再逐项填写。结束时执行 `raise SystemExit`，回到终端后清除临时密钥。
 
 ```python
-import json, os, re, urllib.request
+import http.client, json, os, re, uuid
+from pathlib import Path
 
-def tool(route, body=None):
-    if not re.fullmatch(r"(?:breakdown-v1|adapt-v1|remake-v1|records|jobs/[A-Za-z0-9_-]+)", route):
-        raise ValueError("Check the tool name or job ID")
-    payload = None if body is None else json.dumps(body).encode()
-    req = urllib.request.Request("https://api.minih3.dev/v1/tools/" + route, data=payload)
-    req.add_unredirected_header("Authorization", "Bearer " + os.environ["MINIH3_API_KEY"])
-    req.add_header("Content-Type", "application/json")
-    with urllib.request.urlopen(req, timeout=90) as response:
-        return response.status, json.load(response)
+def _request(path, data=None, kind="application/json", request_id=None):
+    if path in ("/uploads", "/uploads?for=music"):
+        host = "minih3.dev"
+    elif re.fullmatch(r"/v1/tools/[a-z0-9_-]+(?:/[A-Za-z0-9_-]+)?", path):
+        host = "api.minih3.dev"
+    else:
+        raise ValueError("Unknown path")
+    key = os.environ.get("MINIH3_API_KEY")
+    if not key or not re.fullmatch(r"[!-~]+", key):
+        raise ValueError("Set MINIH3_API_KEY privately first")
+    headers = {"Authorization": "Bearer " + key, "Content-Type": kind}
+    if request_id is not None:
+        if path != "/v1/tools/clip-v1" or not re.fullmatch(r"[a-f0-9]{32}", request_id):
+            raise ValueError("Use a fresh clip request ID for a new edit")
+        headers["Idempotency-Key"] = request_id
+    conn = http.client.HTTPSConnection(host, timeout=90)
+    try:
+        conn.request("GET" if data is None else "POST", path, data, headers)
+        r = conn.getresponse()
+        if r.getheader("Retry-After"):
+            print("Retry-After", r.getheader("Retry-After"))
+        if r.status not in (200, 201, 202):
+            raise RuntimeError("HTTP %d. Stop and check the original request." % r.status)
+        raw = r.read(32_000_001)
+        if len(raw) > 32_000_000 or r.headers.get_content_type() != "application/json":
+            raise RuntimeError("Check the original request before continuing")
+        answer = json.loads(raw)
+        if not isinstance(answer, dict) or answer.get("error"):
+            raise RuntimeError("Check the original job and usage")
+        return r.status, answer
+    finally:
+        conn.close()
+
+def tool(route, body=None, request_id=None):
+    allowed = {"breakdown-v1", "adapt-v1", "remake-v1", "records",
+               "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
+    if body is None:
+        if not re.fullmatch(r"jobs/[A-Za-z0-9_-]+", route):
+            raise ValueError("Check the job ID")
+        data = None
+    else:
+        if route not in allowed:
+            raise ValueError("Check the tool name")
+        data = json.dumps(body, allow_nan=False).encode()
+    return _request("/v1/tools/" + route, data, request_id=request_id)
+
+def upload(file, music=False):
+    p = Path(file)
+    types = {".mp4": "video/mp4", ".mov": "video/quicktime", ".mp3": "audio/mpeg",
+             ".wav": "audio/wav", ".m4a": "audio/mp4", ".jpg": "image/jpeg",
+             ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+    kind = types.get(p.suffix.lower())
+    if not kind or (music and not kind.startswith("audio/")):
+        raise ValueError("Check the file type")
+    limit = 64 if kind.startswith("video/") else 10 if kind.startswith("image/") else 20
+    if p.is_symlink() or not p.is_file() or not 0 < p.stat().st_size <= limit * 1_000_000:
+        raise ValueError("Check the file and its size")
+    raw = p.read_bytes()
+    if not 0 < len(raw) <= limit * 1_000_000:
+        raise ValueError("Check size again")
+    print(p.name, kind, len(raw))
+    if input("Allowed to send this file? / 确认授权并上传？ [yes] ") != "yes":
+        raise ValueError("Upload cancelled")
+    path = "/uploads?for=music" if music else "/uploads"
+    return _request(path, raw, kind)[1]["id"]
 
 def check(job):
     code, result = tool("jobs/" + job)
     print(code, result.get("status"), result.get("breakdown_id"), result.get("version"))
-    return result
-
+    if code == 200:
+        if result.get("status") in ("failed", "canceled", "cancelled"):
+            raise RuntimeError("Review the original job. Do not resubmit")
+        return result
 ```
 
-**For every asynchronous step** save the returned `job_id`. While the reply is HTTP 202, wait at least ten seconds between calls to `check(job)`. Respect `Retry-After`. On HTTP 200 inspect coverage, notices and output. For an error or a dropped connection, check the original job. Without a job ID, check usage before considering another request.
+**Save each `job_id` privately.** For HTTP 202 repeat only `check(job)`. Wait at least ten seconds and respect any longer `Retry-After`. The first successful collection of a paid tool result can charge you. HTTP 200 means it is time to inspect coverage, notices and the actual output. If the connection drops or a request fails, check the same job. Without an ID, verify usage before considering another request. A read-only key cannot call these tools or collect results.
 
-**所有异步步骤**　记下 `job_id`。HTTP 202 时至少隔 10 秒再运行一次 `check(job)`。如果服务给出 `Retry-After`，按它等待。HTTP 200 后核对覆盖范围、提醒与结果。报错或断线先查原任务，没有拿到任务号就先核对用量。
+**私下记好每个 `job_id`。** HTTP 202 时只重复 `check(job)`，至少隔十秒。`Retry-After` 更长就按它等。首次领取付费工具结果可能扣费。HTTP 200 后核对覆盖范围、提醒与实际结果。报错或断线先查原任务，没拿到编号就先核对用量。只读密钥不能调用这些工具或领取结果。
+
+| HTTP | What to check first · 先核什么 |
+| --- | --- |
+| 400 | File type, duration, source and required fields. / 文件格式、时长、片源和必填字段。 |
+| 401 or 403 | Key validity, tool access and read-only restrictions. / 密钥有效期、工具范围、是否只读。 |
+| 409 | Conflicting edit key, stale version or existing soundtrack. / 剪辑键是否冲突、版本是否过期、原片是否已有音乐。 |
+| 429 | Check limits and wait for the stated interval. / 检查额度和限流，按返回时间等待。 |
+
+Keep the session private. Inspect signed links only on your own device. / 请在私人环境操作，带签名的链接只在自己设备查看。
+
+<a name="local"></a>
+
+### Local MP4 or MOV · 从本地文件开始
+
+**[Set up once](#setup).** Use a video you can share for analysis, with one video track, 1 second to 30 minutes, each side 64–4096 px and at most 64 MB. This example uses conservative decimal file limits. [Upload](https://minih3.dev/api-docs/en/upload#own-video) is free. It sends the actual file, which the account can access for 24 hours. The following breakdown costs extra.
+
+**[先做一次准备](#setup)**　选择有权交给分析服务的视频，单画面轨道，1 秒至 30 分钟，画面每边 64 至 4096 像素，最多 64 MB。例子按十进制 MB 保守检查。[上传](https://minih3.dev/api-docs/zh/upload#own-video)会发送原文件，免费，账号内保留 24 小时。下一步拉片收费。
+
+```python
+video_upload = upload("reference.mp4")
+```
+
+Keep the ID. Use `video_upload` as `upload_id` below. The short-lived upload URL does not work for this step. For a timecoded interview, use the report to cut the local file in [your editor](../catalog/clips.md). The editor API cannot use this upload.
+
+保留编号。下一步在 `upload_id` 填 `video_upload`，上传返回的短时链接不能代替它。剪访谈可按拉片给出的时间码在[本地剪辑](../catalog/clips.md)，剪拼接口不收这类上传编号。
+
+<a name="kuaishou"></a>
+
+### One Kuaishou share · 快手单条
+
+**[Setup](#setup) · Paid / [准备](#setup) · 收费**　[One authorized public video](https://minih3.dev/api-docs/en/tool_fetch_kuaishou_v1), up to 80 MB. Profiles, live links and international Kwai links are unsupported. A successful retrieval is US$0.002 at the [20 Dec 2026 rate](cost.md#finish). Skip this step if you already have the source.
+
+[只取有授权的快手单条公开视频](https://minih3.dev/api-docs/zh/tool_fetch_kuaishou_v1)，最多 80 MB。主页、直播和国际版 Kwai 链接不可用。按 [2026 年 12 月 20 日公开价](cost.md#finish-zh)，取到一条约 0.002 美元。已有片源可以跳过。
+
+```python
+def fetch_one():
+    link = input("Authorized share URL / 有权使用的分享链接 ").strip()
+    if link and input("Approve retrieval cost? / 同意抓取费？ [yes] ") == "yes":
+        return tool("fetch-kuaishou-v1", {"url": link})[1]
+    raise ValueError("Cancelled")
+
+item = fetch_one()
+```
+
+Use `item["media_url"]` within 24 hours and verify the length against `item["meta"]["duration_seconds"]`. Keep the returned link private. / 私下保存 `item["media_url"]`，在 24 小时内使用。用 `item["meta"]["duration_seconds"]` 核对时长。
 
 <a name="breakdown"></a>
 
@@ -55,21 +166,56 @@ def check(job):
 >
 > 把有权处理的片子拉成一张镜表。先量实际时长、报费用。我只需要逐镜切点和运镜，拿到表就停。
 
-**[API setup](#setup) · Paid on delivery / [准备](#setup) · 按交付计费。** At [20 Dec 2026 list prices](https://minih3.dev/api/pricing), `shot` costs US$0.020 for the first minute or part thereof. If adapting the video, choose `["shot", "story", "asset"]` **before** submission, about US$0.250 per started minute at the default analysis rate.
+**[API setup](#setup) · Paid on delivery / [准备](#setup) · 按交付计费。** At [20 Dec 2026 list prices](https://minih3.dev/api/pricing), `shot` costs US$0.020 for the first minute or part thereof. For adaptation choose `adapt` to include `shot`, `story` and `asset` **before** submission, about US$0.250 per started minute at the default analysis rate.
 
-[拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)只要镜头表，首个计费分钟约 0.020 美元。后续要改编，提交前将 `parts` 换成 `["shot", "story", "asset"]`，默认分析费每开始一分钟约 0.250 美元。按实际文件时长填写，保留小数。只选一个片源，已完成的 MiniH3 任务号或授权的 HTTPS 视频直链。
+[拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)只要镜头表，首个计费分钟约 0.020 美元。需要改编时，在提交前选择镜头、剧情和资产三项，默认分析费每开始一分钟约 0.250 美元。
 
-Use the measured duration, including fractions. Enter a completed MiniH3 job ID or a permitted HTTPS media URL. Running this block sends the source to [Breakdown](https://minih3.dev/api-docs/en/tool_breakdown_v1).
+Choose the source when prompted. Use `local` for the upload above, `kuaishou` for the share you retrieved, `link` for authorized direct HTTPS media, or `task` for your own recent video. Enter the actual file length including fractions. Choose `shot` for just the table or `adapt` for all three layers. For a spoken transcript choose `all`, which adds `script` at US$0.050 per started minute. [Check the price](cost.md) for that selection before authorizing [analysis](https://minih3.dev/api-docs/en/tool_breakdown_v1).
+
+按提示选片源。`local` 用刚上传的编号，`kuaishou` 用刚取回的单条，`link` 用授权的 HTTPS 视频直链，`task` 用本人近期已完成的视频。实际秒数保留小数。只要镜表选 `shot`，要接改编选 `adapt`。还需带说话人的台词就选 `all`，增加 `script`，默认每开始一分钟另加 0.050 美元。确认[相应费用](cost.md#中文)后再发。
 
 ```python
-parts = ["shot"]
-source = input("Video task ID or HTTPS URL / 任务号或视频直链 ").strip()
-source_key = "video_url" if source.startswith("https://") else "task_id"
-seconds = float(input("Actual seconds / 实际秒数 "))
-code, reply = tool("breakdown-v1", {source_key: source, "seconds": seconds, "contents": parts, "model": "minimax", "async": True})
-job = reply["job_id"]
-print(job)
+def analyze():
+    origin = input("Source / 片源 [local, kuaishou, link, task] ").strip()
+    if origin == "local":
+        src = {"upload_id": video_upload}
+    elif origin == "kuaishou":
+        src = {"video_url": item["media_url"]}
+    elif origin == "link":
+        from urllib.parse import urlsplit
+        url = input("Authorized video URL / 授权视频直链 ").strip()
+        address = urlsplit(url)
+        if address.scheme != "https" or not address.hostname or address.username is not None:
+            raise ValueError("Check the HTTPS media link")
+        src = {"video_url": url}
+    elif origin == "task":
+        task = input("Completed video ID / 已完成的视频编号 ").strip()
+        if not re.fullmatch(r"(?:task|cl|bg|st)_[A-Za-z0-9_-]+", task):
+            raise ValueError("Check the video ID")
+        src = {"task_id": task}
+    else:
+        raise ValueError("Choose one source")
+    mode = input("Contents / 内容 [shot, adapt, all] ").strip()
+    if mode not in ("shot", "adapt", "all"):
+        raise ValueError("Choose shot, adapt or all")
+    parts = ["shot"] if mode == "shot" else ["shot", "story", "asset"]
+    if mode == "all":
+        parts.append("script")
+    seconds = float(input("Actual seconds / 实际秒数 "))
+    if not 0 < seconds <= 1800:
+        raise ValueError("Check duration")
+    import math
+    cents = math.ceil(seconds / 60) * {"shot": 2, "adapt": 25, "all": 30}[mode]
+    print(origin, seconds, parts, "List USD 2026-12-20", f"{cents / 100:.3f}")
+    if input("Send for analysis and pay? / 同意交给模型分析并付费？ [yes] ") != "yes":
+        raise ValueError("Cancelled")
+    body = {**src, "seconds": seconds, "contents": parts, "model": "minimax", "async": True}
+    return tool("breakdown-v1", body)[1]["job_id"]
+
+job = analyze()
 ```
+
+Use `print(job)` in private and save the ID. If the session closed, reuse the original ID with `job = input("Job ID ").strip()` after the [setup](#setup). Do not order another analysis. / 在本机用 `print(job)` 查看并记下编号。会话关闭后，重新[准备](#setup)，用 `job = input("作业编号 ").strip()` 恢复原编号，不要重交。
 
 Check later. Only repeat this read while waiting. / 稍后查询，等待期间只重复这一行。
 
@@ -84,7 +230,10 @@ print(report["breakdown_id"], report["contents"]["shot"]["coverage"])
 record = report["contents"]["shot"]["record_id"]
 code, table = tool("records", {"action": "get", "record_id": record})
 print(table["data"].keys())
+# In the project session, continue with the export below.
 ```
+
+**[Save a readable report and spreadsheet](../examples/minih3/README.md#save)** with the project session. [Correct a cut](../examples/minih3/README.md#cuts) before adapting. [把结果导成报告和表格](../examples/minih3/README.md#save)，需要时先[纠正剪点](../examples/minih3/README.md#cuts)。
 
 Inspect `table["data"]` privately. [Check the cuts](breakdown.md) and save the data before expiry. A shot-only breakdown is enough for editing. For adaptation the source also needs story and asset coverage.
 
@@ -102,18 +251,26 @@ Inspect `table["data"]` privately. [Check the cuts](breakdown.md) and save the d
 
 将 20 至 20,000 字放入 UTF-8 的 `scene.txt`。目标片长 10 至 300 秒。确认原创或有权改编才可执行。无需视频拉片。单集单阶段调用模型并完整交付，按[公开价](cost.md#中文)约 0.020 美元。
 
-```python
-from pathlib import Path
-text = Path("scene.txt").read_text(encoding="utf-8")
-rights = input("Rights confirmed and cost approved? / 有权改编且同意付费？ [yes] ")
-if rights == "yes":
-    spec = {"content": text, "seconds": 15, "orientation": "portrait", "rights_confirmed": True}
-    code, reply = tool("adapt-v1", {"stage": "outline", "text": spec, "async": True})
-    print(reply["job_id"])
+Text in a language other than Chinese, Japanese, Korean or Thai needs `text.language`. This example prompts for the source language. Set `dialogue_language` only when translating speech. / 中、日、韩、泰以外的原文要写明 `text.language`。例子会问原文语言。只有需要翻译台词才设 `dialogue_language`。
 
+```python
+def outline():
+    text = Path("scene.txt").read_text(encoding="utf-8")
+    language = input("Text language, e.g. en or zh / 原文语言 ").strip()
+    if not language or not 20 <= len(text) <= 20000:
+        raise ValueError("Check language and source length")
+    if input("Rights and price approved? / 有权改编且同意付费？ [yes] ") != "yes":
+        raise ValueError("Cancelled")
+    spec = {"content": text, "seconds": 15, "orientation": "portrait",
+            "language": language, "rights_confirmed": True}
+    return tool("adapt-v1", {"stage": "outline", "text": spec, "async": True})[1]
+
+reply = outline()
 ```
 
-Use `check(reply["job_id"])` after submission. Review the outline before moving to [script and shots](#shots). / 提交后用 `check(reply["job_id"])` 查原任务。读完大纲再决定是否[继续剧本和分镜](#shots)。
+Use `print(reply["job_id"])` to save the ID privately and use `draft = check(reply["job_id"])`. On HTTP 200 review `draft["result"]`, the adaptation ID, version and warnings. Then decide whether to request the [script and shots](#shots).
+
+提交后用 `print(reply["job_id"])` 查看并记下编号，用 `draft = check(reply["job_id"])` 查原任务。HTTP 200 后看 `draft["result"]`、改编编号、版本和提醒，再决定是否[继续剧本和分镜](#shots)。
 
 <a name="adapt"></a>
 
@@ -132,6 +289,10 @@ print(intake["adaptation_id"], intake["version"], intake["missing"])
 print(intake["checklist"])
 ```
 
+[See the prop replacement and story examples](../examples/minih3/README.md#answers) · [照着填答案，再查旧商品残留](../examples/minih3/README.md#answers)
+
+<a name="submit-answers"></a>
+
 Use only choices the user made, with the fields returned for the item. Save those answers as a JSON object in `answers.json`. See the [answer schema](https://minih3.dev/api-docs/en/tool_adapt_v1). Repeat with the remaining answers using the new version each time. There is no need to invent a cast for a product shot.
 
 根据[答案字段说明](https://minih3.dev/api-docs/zh/tool_adapt_v1)，把用户本次已明确的选项和所需字段写成 JSON 对象，放入 `answers.json`。每轮用刚返回的新版本继续。商品片没有人物就不要凭空设置演员。
@@ -139,6 +300,9 @@ Use only choices the user made, with the fields returned for the item. Save thos
 ```python
 from pathlib import Path
 answers = json.loads(Path("answers.json").read_text(encoding="utf-8"))
+if not isinstance(answers, dict) or not answers or "REPLACE_WITH_THE_RETURNED_PROP_ID" in json.dumps(answers):
+    raise ValueError("Check the answers and use the actual prop ID")
+
 code, intake = tool("adapt-v1", {"adaptation_id": intake["adaptation_id"], "version": intake["version"], "stage": "intake", "answers": answers})
 print(intake["version"], intake["missing"], intake.get("will_change_text"), intake.get("billable_stages"))
 ```
@@ -161,6 +325,7 @@ Finish the checklist before authorizing the outline. / `missing` 为空后，核
 adaptation = input("Adaptation ID / 改编编号 ").strip()
 version = int(input("Approved version / 已确认版本 "))
 stage = input("outline / script / shots ").strip()
+reply = None
 if stage in ("outline", "script", "shots") and input("Approve this step and its cost? [yes] ") == "yes":
     code, reply = tool("adapt-v1", {"adaptation_id": adaptation, "version": version, "stage": stage, "async": True})
     print(reply["job_id"])
@@ -199,6 +364,8 @@ Inspect the edited fields, then compare the outline, props and camera direction.
 >
 > 从我有权使用的拉片开始。选 Plus 480p，每段准备至少一张已批准的参考图。先给分段表、计费秒数、拆段和报价，等我确认后只做第一段，给我看片。
 
+**[Only have a video? Start with analysis.](#breakdown)** · [只有参考片先拉片](#breakdown) · [Already have a board? Start with the first-segment example.](first-segment.md) · [已确认分镜，接首段示例](first-segment.md#中文)
+
 **[API setup](#setup) · Initialize / [准备](#setup) · 建立流程。** Use a three-part video breakdown. This opens the run for a vertical edit. It submits no video. For a project based on text, use the returned `next.remake` instructions instead.
 
 填入包含镜头、剧情和资产的拉片编号。此处建立竖屏流程，不提交视频。原文改编完成分镜后，应按返回的 `next.remake` 进入。
@@ -213,5 +380,7 @@ print(session.get("next"))
 Keep each new signed `run` private. Follow [the returned steps](https://minih3.dev/api-docs/en/tool_remake_v1). Record your approved adaptation, review the plan and quote, then obtain budget approval. The `submit_body` step prepares a request. The paid video starts when `POST /v1/videos` accepts it. Record the returned task using the latest run. [Review segment 1 and the joins](remake.md#episode).
 
 私下保存每次最新的签名 `run`，按[返回步骤](https://minih3.dev/api-docs/zh/tool_remake_v1)登记已经批准的改编，核对计划和报价，取得预算确认。`submit_body` 只准备请求。`POST /v1/videos` 受理后才开始计视频费。用最新的 run 登记任务，再[验收第一段和接缝](remake.md#episode-zh)。
+
+**[Continue with this run, prepare one body, submit and retrieve the original](first-segment.md#plan)** · [沿用这次流程，排分段、提交一次、取原片](first-segment.md#plan)。
 
 [All tasks · 全部任务](../catalog/tasks.md) · [One photo · 一张商品图](product-shot.md) · [Series · 多集](remake.md#series)

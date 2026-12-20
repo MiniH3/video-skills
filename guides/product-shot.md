@@ -4,6 +4,10 @@
 
 **New to MiniH3?** [Sign up](https://minih3.dev/sign-up) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
 
+[One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Compare two tries](../examples/field-test/README.md) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en)
+
+**Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Fix a take / 拍错了怎么改](problems.md)
+
 ### Try one square shot
 
 Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [20 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
@@ -34,6 +38,14 @@ Check the actual length and listen with the screen off. Save a muted copy for a 
 
 Optional [paid QC](https://minih3.dev/api-docs/en/tool_qc_v1) supports `expect.sound`. Choose `no_music` to keep other sounds, `ambient_only` for ambience alone or `silent` for silence. It flags problems for review. It does not edit audio. Listen again at the marked times. [Count all charges](cost.md#check-charge), including discarded shots and any QC.
 
+When the label matters, [compare the product and flag forbidden words](finish.md#checks) for a separate fee. This sends imagery to an analysis service. Inspect the actual label yourself even if the tool finds nothing.
+
+<a name="demo"></a>
+
+### Show how the product works
+
+For a twist lid, plan three views. First show the closed lid with the guide marks aligned. Film the hand turning it. End with the lid free of the threads. Check the real motion against the actual model. [Join eligible MiniH3 clips](finish.md#join) or use a local editor to include your filmed proof. A still photo alone cannot tell you which way the lid turns.
+
 ### What if I have more than a photo?
 
 | What you have | What to try |
@@ -46,6 +58,8 @@ Optional [paid QC](https://minih3.dev/api-docs/en/tool_qc_v1) supports `expect.s
 These are separate projects and resources. For clients that send a local image, [check the supported request format](api.md#send) before submitting.
 
 ## 中文
+
+[MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [看同图两次实测](../examples/field-test/README.zh-CN.md) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh)
 
 **第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
@@ -78,6 +92,14 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 先看文件实际时长，再关掉画面听一遍。完全静音可以另存副本去声。需要保留杯子落桌声时，整轨静音会连落桌声一起删掉。
 
 可选的[付费质检](https://minih3.dev/api-docs/zh/tool_qc_v1)支持 `expect.sound`。不要配乐用 `no_music`，只留环境音用 `ambient_only`，完全无声用 `silent`。它会提示可能有问题的时段，不能替你改音轨。听过对应片段，再[核对实扣](cost.md#check-charge-zh)。弃用的付费镜头和质检费都要算。
+
+如果包装不能错，可付费[比对商品和检查禁用词](finish.md#checks)。画面会交给分析服务。即使没有提示，仍要对着实物看标签。
+
+<a name="demo-zh"></a>
+
+### 演示商品怎么用
+
+以旋盖杯为例。第一镜拍杯盖合上、标记对齐。第二镜实拍手怎么拧。第三镜拍杯盖完全脱离螺纹。按实物型号核方向。符合要求的 MiniH3 片段可[直接拼接](finish.md#join)。有本地实拍时，在剪辑软件里接进去。只有正面照无法确定旋开的方向。
 
 ### 有更多素材时怎么选
 

@@ -4,6 +4,8 @@
 
 **MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
+**Try it / 跟做**　[Adapt / 改编](../workflows/05-adapt.md) · [Storyboard / 分镜](../workflows/06-storyboard.md) · [Compare projects / 怎么选](../research/selection.md#task-05)
+
 9 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

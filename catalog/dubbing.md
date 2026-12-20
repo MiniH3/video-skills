@@ -2,6 +2,10 @@
 
 [Project index](README.md) · [Replace a line / 改一句配音](tasks.md#task-23) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
+**MiniH3** · [Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Mix recorded speech / 加录音](../guides/finish.md#voice) · [Add captions / 加字幕](../guides/finish.md#captions) · [Updates / 更新](../guides/updates.md)
+
+**Try it / 跟做**　[Replace a line / 补一句](../workflows/23-voice-repair.md) · [Narration / 讲解](../workflows/22-narration.md) · [Compare projects / 怎么选](../research/selection.md#task-23)
+
 10 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,36,session,0,Show an unfiltered list,显示未筛选的列表,Keep the starting scroll and cursor positions.,记住起始滚动位置和光标位置。
+B,24,36,96,session,36,Filter to open items,点选仅看待办,The count and list change in the same recording.,数量和内容在同一条录屏里变化。
+C,24,96,144,session,96,Clear the filter and return,清空筛选并回到原处,Compare the last visible state with frame 0. Remove duplicate holds.,末帧状态对照首帧，避免重复停顿。

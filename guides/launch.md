@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [App projects](../catalog/apps.md)
 
+**Worked edit / 跟做**　[Reaction / 反应镜头](../workflows/12-silent-reaction.md) · [Update UI / 更新录屏](../workflows/13-update-screen.md) · [Feature loop / 循环演示](../workflows/14-feature-loop.md) · [Store preview / 商店预览](../workflows/15-store-preview.md) · [Compare recording tools / 录屏工具怎么选](../research/selection.md#task-13)
+
+[MiniH3 setup](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Analyze a local file / 用本地文件拉片](workflow.md#local) · [Updates / 更新](updates.md)
+
 **First cut** · Record one click and the real result. No generation account is needed. For a longer demo, [find cut points with MiniH3](workflow.md#breakdown) after removing private data.
 
 For a feature that turns meeting notes into a task list, the key moment is the change right after the click.

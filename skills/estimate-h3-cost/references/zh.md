@@ -36,4 +36,21 @@ python3 -ISB scripts/h3_cost.py remake --model minimax-h3-ref2va --resolution 48
 
 [复刻](https://minih3.dev/api-docs/zh/tool_remake_v1)按实际计划填写每段的计费整秒，不能靠片长猜段数。上例包括第一遍两段和第 2 段重做一次。这里只算 ref2va 与 ref2va-plus 的 480p 和 768p 视频生成。确认额外出图、声音、抓取、账号差异和已用额度。
 
+## 后期和检查
+
+先问清要做哪些[后期步骤](https://minih3.dev/api-docs/zh/guides/product-line)和每一步的实测时长，保留小数。以下四行各自独立，时长不一样就分开算。
+
+```sh
+python3 -ISB scripts/h3_cost.py finish --steps join,music,subtitles,qc-basic --seconds 10 --lang zh
+python3 -ISB scripts/h3_cost.py finish --steps qc-basic,product-check,text-check --seconds 15 --lang zh
+python3 -ISB scripts/h3_cost.py finish --steps store-7d --seconds 22.5 --lang zh
+python3 -ISB scripts/h3_cost.py finish --frames 2 --kuaishou 1 --lang zh
+```
+
+- `trim` 截段、`join` 拼接、`voice` 放入已有录音各自按成片秒数向上取整。这里只算后期，视频生成另计。
+- [质检](https://minih3.dev/api-docs/zh/tool_qc_v1#product-check)选 `qc-basic` 或 `qc-full`。核台词、对原片或比参考图按完整档。商品和文字检查各自另加，片长最多 120 秒。提醒用户片子里的画面和商品图会发给分析模型服务。
+- 存储在 `store-7d`、`store-30d`、`store-90d` 中选一个期限。截帧按张，快手取片按成功的单条数。计算器只估价，不取片。
+
+## 报数时
+
 给出来源、日期、规格、范围和假设。取价失败时停止，若使用 `--snapshot` 必须报出历史日期。已交片后，以实际扣款扣除已收退款，再除以采用数。未采用任何一条时只报支出和原因。

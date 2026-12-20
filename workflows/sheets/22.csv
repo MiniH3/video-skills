@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,desk,72,Place the paper square point up,把方纸一角朝上放好,Keep all four corners visible and time the read.,四个角同时可见，按实读定时。
+B,24,72,168,fold,216,Fold the left corner to the center,把左角折到中心,Show the fingers releasing the fold.,手指移开，让人看见折痕。
+C,24,168,240,fold,312,Repeat on the right,右边重复一次,Align the subtitle with the right-hand action.,字幕落在右侧实际操作上。

@@ -4,9 +4,11 @@
 
 **MiniH3**　[Quick start](../START.md) · [快速开通](../START.zh-CN.md#account) · [Make one clip](../START.md#run) · [试一条](../START.zh-CN.md#run) · [Updates / 更新](../guides/updates.md)
 
-Start with the material. Choose the result you want. All 24 tasks have a starting point. Ten have a dedicated guide. Project links identify relevant examples by their original authors. Check the scope and requirements at each source.
+[Choose a scene · 先选场景](scenes.md)　[电商带货](scenes.md#commerce-zh) · [短剧与漫剧](scenes.md#drama-zh) · [广告](scenes.md#ads-zh) · [自媒体](scenes.md#creators-zh) · [Finish an edit / 剪拼与字幕](../guides/finish.md)
 
-先看手里有什么，再选交付结果。24 个任务都有第一步，10 个另有专门指南。相邻项目可能只承担其中一步，具体能力、权限和费用请查看原项目。
+Start with the material. Choose the result you want. Each task has a [worked example and timing sheet](../workflows/README.md). Try the [offline reviewer](../workflows/review.html) or [compare projects](../research/selection.md). Project links identify relevant examples by their original authors. Check the scope and requirements at each source.
+
+先看手里有什么，再选交付结果。每一项都有[做法和填好的时间表](../workflows/README.md)。可以[下载离线审片页](../workflows/review.html)或[按任务选项目](../research/selection.md)。相邻项目可能只承担其中一步，具体能力、权限和费用请查看原项目。
 
 | You have / 手里有 | Goal / 要做什么 |
 | --- | --- |
@@ -32,6 +34,8 @@ Start with the material. Choose the result you want. All 24 tasks have a startin
 
 ### Replace one shot in a short drama
 
+**[Worked example](../workflows/01-retake.md) · [照着做](../workflows/01-retake.md#中文)** · [CSV](../workflows/sheets/01.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-01)
+
 A three-shot preview, both joins checked, with the previous take retained.
 
 **First step** · Mark the first and last frame you can change. Test both joins before ordering a retake. [Test the edit](../examples/one-shot/README.md)
@@ -52,13 +56,15 @@ A three-shot preview, both joins checked, with the previous take retained.
 
 ### Break down a reference video
 
+**[Worked example](../workflows/02-breakdown.md) · [照着做](../workflows/02-breakdown.md#中文)** · [CSV](../workflows/sheets/02.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-02)
+
 An editable shot list with source timecodes, observations and open questions.
 
-**First step** · Measure the file, then request only the shot table unless you also need story and asset cards. [Fetch a shot table](../guides/workflow.md#breakdown)
+**First step** · Measure the file, then request only the shot table unless you also need story and asset cards. [Start with a local file](../guides/workflow.md#local) · [Fetch a shot table](../guides/workflow.md#breakdown)
 
 **02 · 把授权参考片拉成能改的镜表**
 
-**先做**　先量实际时长，只剪辑选镜头表，要改编再加剧情和资产。[调用拉片](../guides/workflow.md#breakdown)
+**先做**　先量实际时长，只剪辑选镜头表，要改编再加剧情和资产。[有本地视频](../guides/workflow.md#local) · [调用拉片](../guides/workflow.md#breakdown)
 
 **准备**　获授权短片、想保留的节奏或构图。
 
@@ -71,6 +77,8 @@ An editable shot list with source timecodes, observations and open questions.
 <a name="task-05"></a>
 
 ### Adapt a chapter into one vertical scene
+
+**[Worked example](../workflows/05-adapt.md) · [照着做](../workflows/05-adapt.md#中文)** · [CSV](../workflows/sheets/05.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-05)
 
 One scene with beats, dialogue and boards traceable to an authorized source.
 
@@ -92,13 +100,15 @@ One scene with beats, dialogue and boards traceable to an authorized source.
 
 ### Turn storyboard panels into shootable shots
 
+**[Worked example](../workflows/06-storyboard.md) · [照着做](../workflows/06-storyboard.md#中文)** · [CSV](../workflows/sheets/06.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-06)
+
 A shot plan with cast, dialogue timings and missing references for each panel.
 
-**First step** · For a confirmed script, separate visible characters from off-screen speakers. For a grid, label each panel. [Request shots](../guides/workflow.md#shots)
+**First step** · For a confirmed script, separate visible characters from off-screen speakers. For a grid, label each panel. [Plan a board](../guides/storyboard.md) · [Request shots](../guides/workflow.md#shots)
 
 **06 · 把多人对白和四格分镜整理成可拍的单镜**
 
-**先做**　已确认剧本先分清出镜人和画外说话人，四格图先逐格标号。[调用分镜](../guides/workflow.md#shots)
+**先做**　已确认剧本先分清出镜人和画外说话人，四格图先逐格标号。[先拆镜](../guides/storyboard.md#中文) · [调用分镜](../guides/workflow.md#shots)
 
 **准备**　角色定稿、四格图、对白与目标长度。
 
@@ -112,13 +122,15 @@ A shot plan with cast, dialogue timings and missing references for each panel.
 
 ### Restage one action with my own cast
 
+**[Worked example](../workflows/07-restage.md) · [照着做](../workflows/07-restage.md#中文)** · [CSV](../workflows/sheets/07.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-07)
+
 A test take that keeps one beat and changes the cast and setting.
 
-**First step** · Pick one repeatable beat and change the cast or setting. Review the first segment before ordering the rest. [Prepare segment one](../guides/workflow.md#remake)
+**First step** · Pick one repeatable beat and change the cast or setting. Review the first segment before ordering the rest. [Start from a clip](../guides/remake.md) · [Ready for segment one](../guides/workflow.md#remake)
 
 **07 · 保留一个动作节拍，换成自有角色和场景**
 
-**先做**　先挑一个动作节拍，用自己的角色和场景，审完首段再做其余部分。[准备首段](../guides/workflow.md#remake)
+**先做**　先挑一个动作节拍，用自己的角色和场景，审完首段再做其余部分。[从参考片开始](../guides/remake.md#中文) · [已备好分镜，试首段](../guides/workflow.md#remake)
 
 **准备**　授权动作参考、自有角色图、目标场景和允许保留项。
 
@@ -133,6 +145,8 @@ A test take that keeps one beat and changes the cast and setting.
 <a name="task-08"></a>
 
 ### Make a product page clip from one photo
+
+**[Worked example](../workflows/08-product-photo.md) · [照着做](../workflows/08-product-photo.md#中文)** · [CSV](../workflows/sheets/08.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-08)
 
 A short product view with source comparisons for color, label and outline.
 
@@ -154,13 +168,15 @@ A short product view with source comparisons for color, label and outline.
 
 ### Adapt a product demo to a new model
 
+**[Worked example](../workflows/09-swap.md) · [照着做](../workflows/09-swap.md#中文)** · [CSV](../workflows/sheets/09.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-09)
+
 A new shot list and a trial of the hardest interaction in the product demo.
 
-**First step** · Compare how both products actually work before changing props and actions in the board. [Review the change list](../guides/workflow.md#adapt)
+**First step** · Compare how both products actually work before changing props and actions in the board. [Start with the reference and a photo](../guides/product-swap.md)
 
 **09 · 沿用一条带货片的演示节奏，换成自家型号**
 
-**先做**　先对照两款商品真实使用方式，再一起改道具和动作。[打开改编清单](../guides/workflow.md#adapt)
+**先做**　先对照两款商品真实使用方式，再一起改道具和动作。[从参考片和商品图开始](../guides/product-swap.md#中文)
 
 **准备**　可改编原片、自有商品图、功能依据与目标链接。
 
@@ -173,6 +189,8 @@ A new shot list and a trial of the hardest interaction in the product demo.
 <a name="task-10"></a>
 
 ### Cut an unboxing into reusable clips
+
+**[Worked example](../workflows/10-unboxing.md) · [照着做](../workflows/10-unboxing.md#中文)** · [CSV](../workflows/sheets/10.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-10)
 
 Three clips with product model, source audio and timecodes.
 
@@ -194,6 +212,8 @@ Three clips with product model, source audio and timecodes.
 
 ### Write a short scene around a real product demo
 
+**[Worked example](../workflows/11-product-scene.md) · [照着做](../workflows/11-product-scene.md#中文)** · [CSV](../workflows/sheets/11.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-11)
+
 A short narrative and an explicitly marked real demonstration of the claim.
 
 **First step** · Write the problem, the product action and the visible outcome. Keep real evidence for the claim. [Plan three beats](../guides/storyboard.md)
@@ -213,6 +233,8 @@ A short narrative and an explicitly marked real demonstration of the claim.
 <a name="task-03"></a>
 
 ### Try a new opening on the same cut
+
+**[Worked example](../workflows/03-ad-opening.md) · [照着做](../workflows/03-ad-opening.md#中文)** · [CSV](../workflows/sheets/03.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-03)
 
 An alternate opening with the existing body, audio and CTA intact.
 
@@ -236,6 +258,8 @@ An alternate opening with the existing body, audio and CTA intact.
 
 ### Open an app ad with a silent reaction
 
+**[Worked example](../workflows/12-silent-reaction.md) · [照着做](../workflows/12-silent-reaction.md#中文)** · [CSV](../workflows/sheets/12.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-12)
+
 A wordless reaction opening that leads into a real feature recording.
 
 **First step** · Choose the real UI action first. Put the reaction before it and replay the cut muted. [Verify the demo](../guides/launch.md)
@@ -255,6 +279,8 @@ A wordless reaction opening that leads into a real feature recording.
 <a name="task-13"></a>
 
 ### Update one outdated step in an app tutorial
+
+**[Worked example](../workflows/13-update-screen.md) · [照着做](../workflows/13-update-screen.md#中文)** · [CSV](../workflows/sheets/13.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-13)
 
 An updated tutorial with the changed step isolated on an editable timeline.
 
@@ -276,6 +302,8 @@ An updated tutorial with the changed step isolated on an editable timeline.
 
 ### Loop a new feature demo
 
+**[Worked example](../workflows/14-feature-loop.md) · [照着做](../workflows/14-feature-loop.md#中文)** · [CSV](../workflows/sheets/14.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-14)
+
 A loopable demo that shows one new feature clearly at phone size.
 
 **First step** · Record one action and the resulting state. Play the loop twice to find the jump. [Build the loop](../guides/launch.md)
@@ -295,6 +323,8 @@ A loopable demo that shows one new feature clearly at phone size.
 <a name="task-15"></a>
 
 ### Prepare an app store preview
+
+**[Worked example](../workflows/15-store-preview.md) · [照着做](../workflows/15-store-preview.md#中文)** · [CSV](../workflows/sheets/15.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-15)
 
 Store-specific previews with the device, language and screen capture identified.
 
@@ -318,6 +348,8 @@ Store-specific previews with the device, language and screen capture identified.
 
 ### Cut a first store trailer from gameplay
 
+**[Worked example](../workflows/16-game-trailer.md) · [照着做](../workflows/16-game-trailer.md#中文)** · [CSV](../workflows/sheets/16.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-16)
+
 A trailer and a source log that distinguishes gameplay from staged footage.
 
 **First step** · Select an action, the game’s response and its consequence from the build being promoted. [Cut the trailer](../guides/game.md)
@@ -338,6 +370,8 @@ A trailer and a source log that distinguishes gameplay from staged footage.
 
 ### Pitch two openings for a mobile game ad
 
+**[Worked example](../workflows/17-game-openings.md) · [照着做](../workflows/17-game-openings.md#中文)** · [CSV](../workflows/sheets/17.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-17)
+
 Two openings that lead into a specific moment in the same playable level.
 
 **First step** · Try a win first in one cut and the decision first in the other. Reuse the same gameplay after the join. [Compare openings](../guides/hook.md)
@@ -357,6 +391,8 @@ Two openings that lead into a specific moment in the same playable level.
 <a name="task-18"></a>
 
 ### Clip one match highlight
+
+**[Worked example](../workflows/18-highlight.md) · [照着做](../workflows/18-highlight.md#中文)** · [CSV](../workflows/sheets/18.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-18)
 
 A clip with adjustable handles that keeps the score and controls in frame.
 
@@ -380,6 +416,8 @@ A clip with adjustable handles that keeps the score and controls in frame.
 
 ### Add B-roll to one line of narration
 
+**[Worked example](../workflows/04-voice-gap.md) · [照着做](../workflows/04-voice-gap.md#中文)** · [CSV](../workflows/sheets/04.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-04)
+
 An insert for one sentence with in and out points on the original narration.
 
 **First step** · Mark the uncovered line of narration. Try an existing detail shot that fits the gap. [Plan the insert](../guides/storyboard.md)
@@ -399,6 +437,8 @@ An insert for one sentence with in and out points on the original narration.
 <a name="task-19"></a>
 
 ### Cut two shorts from an interview
+
+**[Worked example](../workflows/19-interview.md) · [照着做](../workflows/19-interview.md#中文)** · [CSV](../workflows/sheets/19.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-19)
 
 Two standalone excerpts with context, source times and editable subtitles.
 
@@ -420,6 +460,8 @@ Two standalone excerpts with context, source times and editable subtitles.
 
 ### Rebuild a motion design as an editable project
 
+**[Worked example](../workflows/20-editable-motion.md) · [照着做](../workflows/20-editable-motion.md#中文)** · [CSV](../workflows/sheets/20.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-20)
+
 An editable motion project with replaceable assets and a reference preview.
 
 **First step** · List the editable text, images and timing. Test a replacement in the source project before rendering. [Find editable formats](animation.md)
@@ -439,6 +481,8 @@ An editable motion project with replaceable assets and a reference preview.
 <a name="task-21"></a>
 
 ### Explain one concept with editable graphics
+
+**[Worked example](../workflows/21-explain.md) · [照着做](../workflows/21-explain.md#中文)** · [CSV](../workflows/sheets/21.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-21)
 
 An explanation of one concept with editable graphics and narration.
 
@@ -460,6 +504,8 @@ An explanation of one concept with editable graphics and narration.
 
 ### Turn a script into a narrated rough cut
 
+**[Worked example](../workflows/22-narration.md) · [照着做](../workflows/22-narration.md#中文)** · [CSV](../workflows/sheets/22.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-22)
+
 A narrated rough cut with subtitles and source notes.
 
 **First step** · Read the narration aloud and time it. Pair every sentence with footage you have rights to use. [Find narration workflows](faceless.md)
@@ -480,6 +526,8 @@ A narrated rough cut with subtitles and source notes.
 
 ### Correct one line in a dubbed video
 
+**[Worked example](../workflows/23-voice-repair.md) · [照着做](../workflows/23-voice-repair.md#中文)** · [CSV](../workflows/sheets/23.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-23)
+
 A single corrected line, matching subtitles and a sync preview.
 
 **First step** · Get permission for the voice and record the corrected line. Compare the new timing, room tone and mouth movement. [Review dubbing options](dubbing.md)
@@ -499,6 +547,8 @@ A single corrected line, matching subtitles and a sync preview.
 <a name="task-24"></a>
 
 ### Show a room from verified listing photos
+
+**[Worked example](../workflows/24-one-room.md) · [照着做](../workflows/24-one-room.md#中文)** · [CSV](../workflows/sheets/24.csv) · [Compare projects / 项目怎么选](../research/selection.md#task-24)
 
 A short tour that can be checked against verified photos of one room.
 

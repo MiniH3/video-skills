@@ -4,6 +4,8 @@
 
 **MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
+**Try it / 跟做**　[Retake / 补一镜](../workflows/01-retake.md) · [Adapt / 改编](../workflows/05-adapt.md) · [Storyboard / 分镜](../workflows/06-storyboard.md) · [Compare projects / 怎么选](../research/selection.md#task-01) · [Episode tests / 整集试验](../research/drama.md)
+
 [One episode](../guides/remake.md#episode) · [Series](../guides/remake.md#series) · [One shot](../guides/retake.md)
 
 [改一集](../guides/remake.md#episode-zh) · [整剧共用设定](../guides/remake.md#series-zh) · [补一镜](../guides/retake.md#先看有没有可用备选)

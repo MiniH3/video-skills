@@ -1,6 +1,8 @@
 # What does one usable shot cost? · 一条能用的镜头花多少钱
 
-[Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py)
+[Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py) · [Editing and checks](#finish) · [后期与检查](#finish-zh) · [Updates / 更新](updates.md)
+
+[MiniH3 prices](https://minih3.dev/prices?lang=en) · [What we actually paid for six attempts](../examples/field-test/README.md) · [Price the swap in stages](product-swap.md#budget)
 
 **One five-second Plus shot at 480p costs about US$0.060.** [Open an account](../START.md#account) · [Make one with a photo](product-shot.md) · [Check the actual charge](../START.md#recover).
 
@@ -14,6 +16,8 @@ If you make two billed attempts at that rate and keep one, the generation cost o
 | Silent photo shot at 1080p | **US$0.150** · 1080p · 5 s · r2v-1080p |
 
 Rates apply to the specified generation step. Check your account and the [model limits](https://minih3.dev/api-docs/en/guides/models) before committing. A direct three-second request and a segment from a remake plan have different duration rules. A silent bridge needs two images. Product review, editing and final assembly are separate.
+
+**Worked edit / 跟做**　[Diagram / 知识动画](../workflows/21-explain.md) · [Real charges / 实际扣费](../examples/field-test/takes.csv)
 
 ## Get the current price
 
@@ -44,7 +48,7 @@ For an agent, keep the complete [estimate-h3-cost](../skills/estimate-h3-cost/SK
 
 ### Check the charge after a run
 
-1. Keep the task ID private. Match it in [List your videos](https://minih3.dev/api-docs/en/list_videos). Each entry has `metadata.charged_usd`, which reads zero after a refund. A missing amount needs a check.
+1. Keep the task ID private. Match it in [List your videos](https://minih3.dev/api-docs/en/list_videos). Each entry has `metadata.charged_usd`, which reads zero after a refund. Check `metadata.billed_seconds` and `metadata.billed_resolution` when available. Missing details are unknown. [Look up a direct submission](api.md#lookup) or [use a recent video ID](api.md#bill).
 2. If a submission times out, check the original request using its idempotency key. When its status is `unresolved`, wait and check again. A new request could create a second billable job.
 3. Sum the final charges for **all** attempts, including discarded takes. Divide by the number of shots you kept. If none passed, report what you spent and zero usable shots. Keep analysis, additional assets and editing separate.
 
@@ -73,7 +77,34 @@ The fourth command replaces the third estimate. Use the **billable integer secon
 
 If all you need is the shot list, a single started minute of `shot` is US$0.020. Requesting `asset` also selects `shot` and `story`. A `script` breakdown also needs `story`. The adaptation estimate counts only the stages you specify. Existing results, partial delivery, series, alternative models, link retrieval, new images, voice, editing, account rates and refunds may change your budget. Check the actual bill. A completed task may still be rejected at review.
 
+<a name="finish"></a>
+
+## I already have the shots. What will the edit cost?
+
+Assume every output is exactly **10 seconds**. At [20 Dec 2026 list prices](https://minih3.dev/api/pricing), one [join](finish.md#join) is US$0.002. Adding [your music](finish.md#music) costs US$0.005, [captions](finish.md#captions) US$0.015 and [basic QC](finish.md#checks) US$0.002. **All four together cost about US$0.024.** That total includes the join. At 10.1 seconds for every step, each is billed as 11 seconds and the estimate becomes US$0.0264.
+
+If you also need two new five-second Plus shots at 480p, allow US$0.120 for the two generation requests. If both pass and the combined video is exactly ten seconds, the four editing steps bring the estimate to **US$0.144**. Check the actual duration before finishing. Any extra takes, images, voice recording or storage are additional. This is an estimate, with no assumed pass rate.
+
+```sh
+python3 tools/h3_cost.py finish --seconds 10 --steps join,music,subtitles,qc-basic
+python3 tools/h3_cost.py finish --seconds 15 --steps qc-basic,product-check,text-check
+python3 tools/h3_cost.py finish --frames 1 --kuaishou 1
+```
+
+Treat the lines as separate examples. One command applies the same duration to every listed step. For a trim use the **output** length. For different lengths, estimate separately. See [which sources work](finish.md) before ordering.
+
+| Select what you need | What counts |
+| --- | --- |
+| `trim`, `join`, `voice` | Each edit costs US$0.0002 per started output second. Voice mixes an existing recording. |
+| `music`, `subtitles` | Each uses the length of the video. Supply your own licensed music. |
+| `qc-basic` or `qc-full` | Choose one tier. Use full for dialogue lines, a source comparison or reference checks. |
+| `product-check`, `text-check` | Optional extras on a QC tier, up to 120 seconds. A 15-second basic check with both is US$0.048. [Check data sharing](finish.md#checks) before sending. |
+| `store-7d`, `store-30d`, `store-90d` | Pick one term. [Storage](https://minih3.dev/api-docs/en/tool_store_v1) charges for the term up front. |
+| `--frames`, `--kuaishou` | Count still images and successful [single video retrievals](workflow.md#kuaishou). A still and one retrieval together cost US$0.0022. |
+
 ## 中文
+
+[MiniH3 价格](https://minih3.dev/prices?lang=zh) · [六次试拍实扣](../examples/field-test/README.zh-CN.md) · [换品各阶段累计](product-swap.md#budget-zh)
 
 **一张商品图，先试 5 秒。** [快速开通](../START.zh-CN.md#account) · [提交一条](product-shot.md#中文) · [查实扣](../START.zh-CN.md#recover)。
 
@@ -113,9 +144,34 @@ python3 tools/h3_cost.py photo --budget-usd 1 --lang zh
 
 ### 生成后核对实扣
 
-1. 保管好自己的任务编号，在[本人视频列表](https://minih3.dev/api-docs/zh/list_videos)中找到同一条记录。每条的 `metadata.charged_usd` 是实际扣费，退款后为零。字段缺失时标为待核。
+1. 保管好自己的任务编号，在[本人视频列表](https://minih3.dev/api-docs/zh/list_videos)中找到同一条记录。每条的 `metadata.charged_usd` 是实际扣费，退款后为零。可对照 `metadata.billed_seconds` 和 `metadata.billed_resolution`，字段缺失时标为待核。[按直传请求查原单](api.md#lookup)，也可用[最近的视频任务号](api.md#bill)。
 2. 提交超时，先用原幂等键查询。返回 `unresolved` 时继续查原单。直接换键重发可能多扣一次。
 3. 计入所有尝试的最终扣费，包括成功但没采用的镜头。总额除以实际采用数，得到一镜的生成成本。如一条也没采用，列出实际总开销，采用数填 0，单镜成本留空。拉片、素材和剪辑费用分开列。
+
+<a name="finish-zh"></a>
+
+### 已有镜头，后期还要花多少钱？
+
+各步骤的片长恰好都是 **10 秒**，按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)，一次[拼接](finish.md#join)约 0.002 美元，[配乐](finish.md#music)约 0.005 美元，[字幕](finish.md#captions)约 0.015 美元，[基础检查](finish.md#checks)约 0.002 美元。**四步合计约 0.024 美元**，已经包含拼接。各步如果都是 10.1 秒，每步要按 11 秒计费，合计约 0.0264 美元。
+
+若还要生成两段 5 秒 Plus 480p 镜头，生成费约 0.120 美元。两段都能用且拼后恰好十秒，连同四项后期约 **0.144 美元**。这是有前提的估算。先看实际片长，重做、出图、录音、存储另计。
+
+```sh
+python3 tools/h3_cost.py finish --seconds 10 --steps join,music,subtitles,qc-basic --lang zh
+python3 tools/h3_cost.py finish --seconds 15 --steps qc-basic,product-check,text-check --lang zh
+python3 tools/h3_cost.py finish --frames 1 --kuaishou 1 --lang zh
+```
+
+三行各自独立。一次命令里所有按秒收费的步骤使用同一时长，截取按**截出部分**的长度算。各步片长不同就分开估。实际提交前先看[片源要求](finish.md#中文)。
+
+| 选哪些步骤 | 怎么计 |
+| --- | --- |
+| `trim`、`join`、`voice` | 截段、拼接、加入已有录音，每个动作每开始一秒输出约 0.0002 美元。 |
+| `music`、`subtitles` | 配乐和字幕分别按视频时长计算。配乐需自备且获授权。 |
+| `qc-basic` 或 `qc-full` | 基础或完整选一个。带台词核查、原片对比或参考图比对时用完整档。 |
+| `product-check`、`text-check` | 商品、文字各自加在主档上，视频最长 120 秒。15 秒基础检查加这两项合计约 0.048 美元。提交前先看[哪些素材会交给模型](finish.md#checks)。 |
+| `store-7d`、`store-30d`、`store-90d` | [付费存储](https://minih3.dev/api-docs/zh/tool_store_v1)一次选一个期限，整段期限一次计费。 |
+| `--frames`、`--kuaishou` | 按截帧张数和[快手单条成功取片数](workflow.md#kuaishou)计算。截一张、取一条合计 0.0022 美元。 |
 
 ### 只交分镜
 

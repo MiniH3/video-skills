@@ -101,6 +101,65 @@ class Estimates(unittest.TestCase):
         for seg in ["4", "15.3", "16", "5,,6"]:
             self.invoke(cmd.replace("5,7", seg), 2)
 
+    def test_finish_lists_every_output_charge(self):
+        cmd = "finish --steps join,music,subtitles,qc-basic --seconds "
+        result = self.invoke(cmd + "10")
+        self.assertEqual(Decimal(result["estimate_usd"]), Decimal("0.024"))
+        self.assertEqual([x["item"] for x in result["lines"]], ["join", "music", "subtitles", "qc-basic"])
+        for duration in ("10.1", "10.000000001"):
+            result = self.invoke(cmd + duration)
+            self.assertEqual(Decimal(result["estimate_usd"]), Decimal("0.0264"))
+            self.assertEqual(result["request"]["billed_seconds_per_step"], 11)
+            self.assertEqual({x["quantity"] for x in result["lines"]}, {11})
+        # Equal prices for these three actions still represent three separate charges.
+        batch = self.invoke("finish --seconds 20 --steps trim,join,voice")
+        self.assertEqual(Decimal(batch["estimate_usd"]), Decimal("0.012"))
+        self.assertEqual(len(batch["lines"]), 3)
+
+    def test_qc_and_addons(self):
+        for tier, total in [("qc-basic", "0.048"), ("qc-full", "0.060")]:
+            r = self.invoke("finish --seconds 15 --steps " + tier + ",product-check,text-check")
+            self.assertEqual(Decimal(r["estimate_usd"]), Decimal(total))
+            self.assertEqual(len(r["lines"]), 3)
+        r = self.invoke("finish --seconds 120 --steps qc-basic,product-check")
+        self.assertEqual(Decimal(r["estimate_usd"]), Decimal("0.264"))
+
+    def test_storage_and_counts(self):
+        for term, rate in [("7d", "0.00004"), ("30d", "0.0001"), ("90d", "0.00025")]:
+            r = self.invoke("finish --seconds 1200 --steps store-" + term)
+            self.assertEqual(Decimal(r["estimate_usd"]), Decimal(rate) * 1200)
+        r = self.invoke("finish --frames 3 --kuaishou 2")
+        self.assertEqual(Decimal(r["estimate_usd"]), Decimal("0.0046"))
+        self.assertEqual([x["unit"] for x in r["lines"]], ["image", "video"])
+        r = self.invoke("finish --seconds 1 --steps music --frames 2 --kuaishou 1")
+        self.assertEqual(Decimal(r["estimate_usd"]), Decimal("0.0029"))
+        self.assertEqual(set(book["finish_usd_per_unit"]),
+                         {"minih3-tool-" + v for v in [*module["FINISH"].values(), *module["COUNTED"].values()]})
+
+    def test_finish_stops_before_fetch(self):
+        for args in ("", "--steps join", "--seconds 10", "--frames 0", "--frames 3.1",
+                     "--kuaishou 0", "--seconds 4 --frames 2", "--seconds 01 --steps join",
+                     "--seconds 0 --steps trim", "--seconds 0.9 --steps music",
+                     "--seconds 1e1 --steps voice", "--seconds 10 --steps join,join",
+                     "--seconds 600.01 --steps music,store-7d", "--seconds 1200.1 --steps store-90d",
+                     "--seconds 6 --steps store-7d,store-90d", "--seconds 5 --steps music,unknown",
+                     "--seconds 5 --steps product-check", "--seconds 4 --steps voice,text-check",
+                     "--seconds 120.01 --steps qc-full,product-check", "--seconds 6 --steps qc-full,qc-basic"):
+            with self.subTest(args=args):
+                self.invoke("finish " + args, 2, snapshot=False)
+
+    def test_finish_missing_or_changed_live_price(self):
+        cmd = "finish --seconds 10 --steps join"
+        key = "minih3-tool-clip-v1"
+        with patch.dict(main.__globals__, public_rows=lambda: {}):
+            self.invoke(cmd, 1, snapshot=False)
+        for changed in (dict(quota_type=True), dict(billing_expr="changed"), dict(billing_mode="tiered_expr"),
+                        dict(model_price="0")):
+            row = dict(quota_type=1, model_price="0.0002")
+            row.update(changed)
+            with patch.dict(main.__globals__, public_rows=lambda: {key: row}):
+                self.invoke(cmd, 2, snapshot=False)
+
     def test_bad_arguments_stop_before_request(self):
         for args in ["opening --takes 0", "opening --takes -2", "bridge --takes 1.1",
                      "breakdown --seconds 0.9 --contents story", "breakdown --seconds NaN --contents shot",

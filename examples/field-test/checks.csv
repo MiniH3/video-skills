@@ -1,0 +1,6 @@
+fact,source_evidence,object_card,allowed_states,story_beat,shot_action,decision,check_zh
+control,Five grooves at right,Slider,Stay right,Round knob,No touch,hold,剧情仍提到圆钮
+movement,Fixed body in design,Fixed white panel,Extended and folded,Camera moves,Panel grows with a fixed camera,hold,道具状态和分镜动作都要改
+finish,Approved reference is orange,Orange,Orange,Orange,Red,hold,改掉旧颜色
+speech,No visible speaker,No speaker,No dialogue,None,None,retain,保留无人无对白
+new_fact,Specify evidence,Record the fact,Name valid states,Read the beat,Read the action,review,改写本行开始下一项

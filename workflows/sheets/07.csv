@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,24,new-wide,,A closed notebook rests on the desk,桌上放着合上的笔记本,Match only the one-second setup. Use new materials.,只借一秒铺垫，用新道具。
+B,24,24,72,new-hands,,Release the elastic strap,松开笔记本束带,The strap clears the corner at frame 60.,第 60 帧束带离开书角。
+C,24,72,120,new-detail,,A pressed leaf becomes visible,一片压干的树叶露出来,"First reveal at frame 72. No copied label, picture or sound.",第 72 帧才揭晓，不带参考片标签、画面和声音。

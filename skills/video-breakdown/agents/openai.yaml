@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Breakdown"
+  short_description: "Turn authorized footage into an editable shot sheet"
+  default_prompt: "Use $video-breakdown to break down my clip and flag uncertain edits before I approve the cuts."

@@ -1,0 +1,5 @@
+scene,take,changed_variable,actor_id,visible_actor,speaker_id,speaker_position,intended_words,first_reveal,actual_words,at_second,correct_actor_position,board_visible,voice_correct,other_changes,decision
+mitten-B,A,baseline,nell-01,Nell,ivo-01,offscreen,Found it?,D,,,,,,,unreviewed
+mitten-B,B,direction language only,nell-01,Nell,ivo-01,offscreen,Found it?,D,,,,,,,unreviewed
+手套-B,甲,原始版本,nell-01,小宁,ivo-01,画外,找到了吗？,D,,,,,,,待检查
+手套-B,乙,仅改画面描述语言,nell-01,小宁,ivo-01,画外,找到了吗？,D,,,,,,,待检查

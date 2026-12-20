@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Storyboard"
+  short_description: "Plan shots and play a timed composition sketch"
+  default_prompt: "Use $video-storyboard to turn my brief into separately timed panels and flag continuity issues."

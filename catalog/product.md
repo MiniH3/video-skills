@@ -4,6 +4,8 @@
 
 **MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
+**Try it / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Swap / 换品](../workflows/09-swap.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Compare projects / 怎么选](../research/selection.md#task-08) · [Watch the takes / 看试片](../examples/field-test/README.md)
+
 **Have a photo?** [Show one product detail](../guides/product-shot.md). **Have a demo you can adapt?** [Replace the product](../guides/product-swap.md).
 
 **只有商品图**　[拍清一个卖点](../guides/product-shot.md#中文)　·　**有授权带货片**　[换成自家商品](../guides/product-swap.md#中文)

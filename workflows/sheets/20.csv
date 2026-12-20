@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,24,title-layer,,A title slides into a safe area,标题滑入安全区,Replace a short title with a longer one and inspect overflow.,短标题换成长标题，查溢出。
+B,24,24,72,product-layer,,A product card rises behind the title,商品卡从标题后升起,Swap only the artwork and preserve layer order.,只替换图层里的素材，保留前后关系。
+C,24,72,120,lockup,,Title and item hold together,标题和商品一起停稳,Reopen the project on another machine and inspect missing fonts.,换机器重开工程，核字体缺失。

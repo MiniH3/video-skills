@@ -1,0 +1,263 @@
+path,scope,applies_to
+.github/ISSUE_TEMPLATE/project.md,CC-BY-4.0,original instructional text only
+.github/ISSUE_TEMPLATE/shot.md,CC-BY-4.0,original instructional text only
+.gitignore,MIT,original source or configuration
+CONTRIBUTING.md,CC-BY-4.0,original instructional text only
+LICENSE,Reference,licensing records
+README.md,CC-BY-4.0,original instructional text only
+README.zh-CN.md,CC-BY-4.0,original instructional text only
+RIGHTS.md,Reference,licensing records
+START.md,CC-BY-4.0,original instructional text only
+START.zh-CN.md,CC-BY-4.0,original instructional text only
+assets/video-skills.svg,Exhibit,display only
+catalog/README.md,CC-BY-4.0,original instructional text only
+catalog/adaptation.md,CC-BY-4.0,original instructional text only
+catalog/ads.md,CC-BY-4.0,original instructional text only
+catalog/animation.md,CC-BY-4.0,original instructional text only
+catalog/apps.md,CC-BY-4.0,original instructional text only
+catalog/breakdown.md,CC-BY-4.0,original instructional text only
+catalog/clips.md,CC-BY-4.0,original instructional text only
+catalog/drama.md,CC-BY-4.0,original instructional text only
+catalog/dubbing.md,CC-BY-4.0,original instructional text only
+catalog/explainer.md,CC-BY-4.0,original instructional text only
+catalog/explore.html,Mixed,MIT for original software and Reference for index records
+catalog/faceless.md,CC-BY-4.0,original instructional text only
+catalog/gameplay.md,CC-BY-4.0,original instructional text only
+catalog/music.md,CC-BY-4.0,original instructional text only
+catalog/presenter.md,CC-BY-4.0,original instructional text only
+catalog/product.md,CC-BY-4.0,original instructional text only
+catalog/projects.csv,Reference,source or measurement records
+catalog/property.md,CC-BY-4.0,original instructional text only
+catalog/recap.md,CC-BY-4.0,original instructional text only
+catalog/remake.md,CC-BY-4.0,original instructional text only
+catalog/scenes.md,CC-BY-4.0,original instructional text only
+catalog/skills.md,CC-BY-4.0,original instructional text only
+catalog/specialty.md,CC-BY-4.0,original instructional text only
+catalog/storyboard.md,CC-BY-4.0,original instructional text only
+catalog/studios.md,CC-BY-4.0,original instructional text only
+catalog/tasks.md,CC-BY-4.0,original instructional text only
+catalog/tooling.md,CC-BY-4.0,original instructional text only
+catalog/trailers.md,CC-BY-4.0,original instructional text only
+catalog/workflows.csv,CC-BY-4.0,original worksheet or example text
+examples/README.md,CC-BY-4.0,original instructional text only
+examples/field-test/README.md,CC-BY-4.0,original instructional text only
+examples/field-test/README.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/field-test/checks.csv,CC-BY-4.0,original worksheet or example text
+examples/field-test/compare.webp,Exhibit,display only
+examples/field-test/framing.jpg,Exhibit,display only
+examples/field-test/hook-480.mp4,Exhibit,display only
+examples/field-test/hook-768.mp4,Exhibit,display only
+examples/field-test/hook-portrait.mp4,Exhibit,display only
+examples/field-test/hook-square.mp4,Exhibit,display only
+examples/field-test/hook.jpg,Exhibit,display only
+examples/field-test/hooks.jpg,Exhibit,display only
+examples/field-test/lantern-first.mp4,Exhibit,display only
+examples/field-test/lantern-retry.mp4,Exhibit,display only
+examples/field-test/lantern.png,Exhibit,display only
+examples/field-test/measure.py,MIT,original source or configuration
+examples/field-test/review.md,CC-BY-4.0,original instructional text only
+examples/field-test/sha256.json,Reference,source or measurement records
+examples/field-test/takes.csv,Reference,source or measurement records
+examples/field-test/trace.py,MIT,original source or configuration
+examples/field-test/verify.py,MIT,original source or configuration
+examples/minih3/README.md,CC-BY-4.0,original instructional text only
+examples/minih3/session.py,MIT,original source or configuration
+examples/mitten/README.md,CC-BY-4.0,original instructional text only
+examples/mitten/build.py,MIT,original source or configuration
+examples/mitten/shots.csv,CC-BY-4.0,original worksheet or example text
+examples/one-shot/README.md,CC-BY-4.0,original instructional text only
+examples/one-shot/cuts-en.svg,Exhibit,display only
+examples/one-shot/cuts-zh.svg,Exhibit,display only
+examples/one-shot/verify.py,MIT,original source or configuration
+guides/README.md,CC-BY-4.0,original instructional text only
+guides/adapt.md,CC-BY-4.0,original instructional text only
+guides/api.md,CC-BY-4.0,original instructional text only
+guides/breakdown.md,CC-BY-4.0,original instructional text only
+guides/cost.md,CC-BY-4.0,original instructional text only
+guides/finish.md,CC-BY-4.0,original instructional text only
+guides/first-segment.md,CC-BY-4.0,original instructional text only
+guides/game.md,CC-BY-4.0,original instructional text only
+guides/hook.md,CC-BY-4.0,original instructional text only
+guides/launch.md,CC-BY-4.0,original instructional text only
+guides/problems.md,CC-BY-4.0,original instructional text only
+guides/product-shot.md,CC-BY-4.0,original instructional text only
+guides/product-swap.md,CC-BY-4.0,original instructional text only
+guides/remake.md,CC-BY-4.0,original instructional text only
+guides/retake.md,CC-BY-4.0,original instructional text only
+guides/storyboard.md,CC-BY-4.0,original instructional text only
+guides/updates.md,CC-BY-4.0,original instructional text only
+guides/workflow.md,CC-BY-4.0,original instructional text only
+research/README.md,CC-BY-4.0,original instructional text only
+research/choose.py,MIT,original source or configuration
+research/data/product-video.csv,Reference,source or measurement records
+research/drama-check.csv,CC-BY-4.0,original worksheet or example text
+research/drama.md,CC-BY-4.0,original instructional text only
+research/product-video.md,CC-BY-4.0,original instructional text only
+research/recount.py,MIT,original source or configuration
+research/selection.csv,Reference,source or measurement records
+research/selection.md,CC-BY-4.0,original instructional text only
+research/sources.csv,Reference,source or measurement records
+research/survey.md,CC-BY-4.0,original instructional text only
+rights.csv,Reference,licensing records
+skills/README.md,CC-BY-4.0,original instructional text only
+skills/ad-hook-swap/SKILL.md,CC-BY-4.0,original instructional text only
+skills/ad-hook-swap/agents/openai.yaml,MIT,original source or configuration
+skills/ad-hook-swap/references/format.md,CC-BY-4.0,original instructional text only
+skills/ad-hook-swap/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/ad-hook-swap/scripts/run.py,MIT,original source or configuration
+skills/estimate-h3-cost/SKILL.md,CC-BY-4.0,original instructional text only
+skills/estimate-h3-cost/agents/openai.yaml,MIT,original source or configuration
+skills/estimate-h3-cost/references/zh.md,CC-BY-4.0,original instructional text only
+skills/estimate-h3-cost/scripts/h3-rates.json,Reference,source or measurement records
+skills/estimate-h3-cost/scripts/h3_cost.py,MIT,original source or configuration
+skills/product-shot/SKILL.md,CC-BY-4.0,original instructional text only
+skills/product-shot/agents/openai.yaml,MIT,original source or configuration
+skills/product-shot/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/product-shot/scripts/run.py,MIT,original source or configuration
+skills/shot-retake/SKILL.md,CC-BY-4.0,original instructional text only
+skills/shot-retake/agents/openai.yaml,MIT,original source or configuration
+skills/shot-retake/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/shot-retake/scripts/run.py,MIT,original source or configuration
+skills/video-adaptation/SKILL.md,CC-BY-4.0,original instructional text only
+skills/video-adaptation/agents/openai.yaml,MIT,original source or configuration
+skills/video-adaptation/references/format.md,CC-BY-4.0,original instructional text only
+skills/video-adaptation/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/video-adaptation/scripts/run.py,MIT,original source or configuration
+skills/video-breakdown/SKILL.md,CC-BY-4.0,original instructional text only
+skills/video-breakdown/agents/openai.yaml,MIT,original source or configuration
+skills/video-breakdown/references/format.md,CC-BY-4.0,original instructional text only
+skills/video-breakdown/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/video-breakdown/scripts/run.py,MIT,original source or configuration
+skills/video-remake/SKILL.md,CC-BY-4.0,original instructional text only
+skills/video-remake/agents/openai.yaml,MIT,original source or configuration
+skills/video-remake/references/format.md,CC-BY-4.0,original instructional text only
+skills/video-remake/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/video-remake/scripts/run.py,MIT,original source or configuration
+skills/video-storyboard/SKILL.md,CC-BY-4.0,original instructional text only
+skills/video-storyboard/agents/openai.yaml,MIT,original source or configuration
+skills/video-storyboard/references/format.md,CC-BY-4.0,original instructional text only
+skills/video-storyboard/references/guide.zh.md,CC-BY-4.0,original instructional text only
+skills/video-storyboard/scripts/run.py,MIT,original source or configuration
+tests/README.md,CC-BY-4.0,original instructional text only
+tests/boundaries.py,MIT,original source or configuration
+tests/fixtures.py,MIT,original source or configuration
+tests/run.py,MIT,original source or configuration
+tests/support.py,MIT,original source or configuration
+tests/test_adapt.py,MIT,original source or configuration
+tests/test_board.py,MIT,original source or configuration
+tests/test_board_import.py,MIT,original source or configuration
+tests/test_breakdown.py,MIT,original source or configuration
+tests/test_cli.py,MIT,original source or configuration
+tests/test_clock.py,MIT,original source or configuration
+tests/test_core.py,MIT,original source or configuration
+tests/test_edit.py,MIT,original source or configuration
+tests/test_exchange.py,MIT,original source or configuration
+tests/test_exports.py,MIT,original source or configuration
+tests/test_h3_jobs.py,MIT,original source or configuration
+tests/test_handoff.py,MIT,original source or configuration
+tests/test_hooks.py,MIT,original source or configuration
+tests/test_media.py,MIT,original source or configuration
+tests/test_neighbors.py,MIT,original source or configuration
+tests/test_new_cut.py,MIT,original source or configuration
+tests/test_panel_choice.py,MIT,original source or configuration
+tests/test_plans.py,MIT,original source or configuration
+tests/test_product.py,MIT,original source or configuration
+tests/test_read_through.py,MIT,original source or configuration
+tests/test_reelbench.py,MIT,original source or configuration
+tests/test_remake.py,MIT,original source or configuration
+tests/test_review.py,MIT,original source or configuration
+tests/test_roles.py,MIT,original source or configuration
+tests/test_roundtrip.py,MIT,original source or configuration
+tests/test_session.py,MIT,original source or configuration
+tests/test_sound.py,MIT,original source or configuration
+tests/test_timeline.py,MIT,original source or configuration
+tools/README.md,CC-BY-4.0,original instructional text only
+tools/export_skills.py,MIT,original source or configuration
+tools/h3_cost.py,MIT,original source or configuration
+tools/h3_job.py,MIT,original source or configuration
+tools/test_h3_cost.py,MIT,original source or configuration
+tools/video.py,MIT,original source or configuration
+tools/vkit/__init__.py,MIT,original source or configuration
+tools/vkit/adapt.py,MIT,original source or configuration
+tools/vkit/board.py,MIT,original source or configuration
+tools/vkit/board_import.py,MIT,original source or configuration
+tools/vkit/cli.py,MIT,original source or configuration
+tools/vkit/compare_page.py,MIT,original source or configuration
+tools/vkit/core.py,MIT,original source or configuration
+tools/vkit/cuts.py,MIT,original source or configuration
+tools/vkit/doctor.py,MIT,original source or configuration
+tools/vkit/edit.py,MIT,original source or configuration
+tools/vkit/exchange.py,MIT,original source or configuration
+tools/vkit/framing.py,MIT,original source or configuration
+tools/vkit/handoff.py,MIT,original source or configuration
+tools/vkit/hook_page.py,MIT,original source or configuration
+tools/vkit/hooks.py,MIT,original source or configuration
+tools/vkit/landmarks.py,MIT,original source or configuration
+tools/vkit/mark_ui.py,MIT,original source or configuration
+tools/vkit/media.py,MIT,original source or configuration
+tools/vkit/neighbors.py,MIT,original source or configuration
+tools/vkit/new_cut.py,MIT,original source or configuration
+tools/vkit/one_panel.py,MIT,original source or configuration
+tools/vkit/pickup.py,MIT,original source or configuration
+tools/vkit/plan.py,MIT,original source or configuration
+tools/vkit/product.py,MIT,original source or configuration
+tools/vkit/read_ui.py,MIT,original source or configuration
+tools/vkit/rehearsal.py,MIT,original source or configuration
+tools/vkit/remake.py,MIT,original source or configuration
+tools/vkit/review.py,MIT,original source or configuration
+tools/vkit/rhythm_io.py,MIT,original source or configuration
+tools/vkit/roles.py,MIT,original source or configuration
+tools/vkit/scenes.py,MIT,original source or configuration
+tools/vkit/shots.py,MIT,original source or configuration
+workflows/01-retake.md,CC-BY-4.0,original instructional text only
+workflows/02-breakdown.md,CC-BY-4.0,original instructional text only
+workflows/03-ad-opening.md,CC-BY-4.0,original instructional text only
+workflows/04-voice-gap.md,CC-BY-4.0,original instructional text only
+workflows/05-adapt.md,CC-BY-4.0,original instructional text only
+workflows/06-storyboard.md,CC-BY-4.0,original instructional text only
+workflows/07-restage.md,CC-BY-4.0,original instructional text only
+workflows/08-product-photo.md,CC-BY-4.0,original instructional text only
+workflows/09-swap.md,CC-BY-4.0,original instructional text only
+workflows/10-unboxing.md,CC-BY-4.0,original instructional text only
+workflows/11-product-scene.md,CC-BY-4.0,original instructional text only
+workflows/12-silent-reaction.md,CC-BY-4.0,original instructional text only
+workflows/13-update-screen.md,CC-BY-4.0,original instructional text only
+workflows/14-feature-loop.md,CC-BY-4.0,original instructional text only
+workflows/15-store-preview.md,CC-BY-4.0,original instructional text only
+workflows/16-game-trailer.md,CC-BY-4.0,original instructional text only
+workflows/17-game-openings.md,CC-BY-4.0,original instructional text only
+workflows/18-highlight.md,CC-BY-4.0,original instructional text only
+workflows/19-interview.md,CC-BY-4.0,original instructional text only
+workflows/20-editable-motion.md,CC-BY-4.0,original instructional text only
+workflows/21-explain.md,CC-BY-4.0,original instructional text only
+workflows/22-narration.md,CC-BY-4.0,original instructional text only
+workflows/23-voice-repair.md,CC-BY-4.0,original instructional text only
+workflows/24-one-room.md,CC-BY-4.0,original instructional text only
+workflows/README.md,CC-BY-4.0,original instructional text only
+workflows/player.py,MIT,original source or configuration
+workflows/review.html,Mixed,MIT for original software and CC-BY-4.0 for original worksheets
+workflows/sheets/01.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/02.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/03.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/04.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/05.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/06.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/07.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/08.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/09.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/10.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/11.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/12.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/13.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/14.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/15.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/16.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/17.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/18.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/19.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/20.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/21.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/22.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/23.csv,CC-BY-4.0,original worksheet or example text
+workflows/sheets/24.csv,CC-BY-4.0,original worksheet or example text
+workflows/timeline.py,MIT,original source or configuration

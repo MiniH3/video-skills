@@ -1,0 +1,5 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,S1,,The dryer falls silent,烘干机停下,Use a concrete sound cue instead of explaining the room.,用具体的声音交代环境。
+B,24,48,120,S1-S2,,Nell lifts one mitten. Ivo asks from offscreen.,小宁拎起一只手套，阿禾画外问话。,Only Ivo says “Found it?” Keep the object unnamed.,只有阿禾说“找到了吗”，别说出要找的东西。
+C,24,120,192,S3,,Turn the mitten inside out,把手套翻过来,Do not reveal the star prematurely.,不提前露出纸星星。
+D,24,192,288,S3,,A paper star lands,纸星星落下,Hold the payoff. Read the draft line aloud separately.,留出看清谜底的时间，另做台词试读。

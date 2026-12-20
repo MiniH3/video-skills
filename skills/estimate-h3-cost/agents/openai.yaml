@@ -1,4 +1,4 @@
 interface:
   display_name: "Estimate H3 Costs"
-  short_description: "Check live H3 rates for shots, analysis and retakes"
+  short_description: "Price H3 shots, analysis, edits and product checks"
   default_prompt: "Use $estimate-h3-cost to price a five-second H3 product shot at 480p and one repeat without ordering a video."

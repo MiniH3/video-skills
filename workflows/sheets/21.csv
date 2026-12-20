@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,48,diagram,,One attempt costs six cents in this example,本例一次试拍六美分,"Write the price source, date and tier beside the value.",标明价格来源、日期和档位。
+B,24,48,120,diagram,,Show both the rejected and retained attempt,列出退回与留下的两次,Add both charges. Count only one retained picture.,两次扣费都加上，只数一次留下的画面。
+C,24,120,192,diagram,,Divide twelve cents by one retained picture,十二美分除以一条留用画面,"If none are usable, show spend only and omit the ratio.",若一条也没留，只显示开支，不做除法。

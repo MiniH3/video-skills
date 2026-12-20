@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Adaptation projects](../catalog/adaptation.md) · [Estimate](cost.md)
 
+**Worked edit / 跟做**　[Adapt / 改编](../workflows/05-adapt.md) · [Four-shot example / 试改四镜](../examples/mitten/README.md)
+
 **Choose a route** · [Set up MiniH3](../START.md#account) · [Use your text](workflow.md#text) · [Start with a video breakdown](workflow.md#adapt) · [Recover an edit](workflow.md#recover).
 
 **Pick the input you actually have.** A chapter you can adapt and a MiniH3 breakdown are different starting points.
@@ -12,7 +14,7 @@
 | An idea, novel excerpt or script for MiniH3 | Confirm permission and use the `text` input below. | Start with an outline. Review the script before moving to shots. |
 | An authorized video | Make a [breakdown](breakdown.md) with shot, story and asset data. Use its ID for [adaptation](https://minih3.dev/api-docs/en/tool_adapt_v1). | Review the intent, outline, script and shots. |
 
-**From text.** Use 20–20,000 characters, a target of 10–300 seconds and `portrait` or `landscape` for the orientation. Only confirm rights after checking them. Send `text` with `stage: "outline"` and `async: true`, omitting `source`. Review invented details, inferred speakers and omitted lines. You will need your own references if you want to make a video.
+**From text.** Use 20–20,000 characters, a target of 10–300 seconds and `portrait` or `landscape` for the orientation. Set `text.language` for English and other languages outside Chinese, Japanese, Korean and Thai. Reserve `dialogue_language` for translating speech. Only confirm rights after checking them. Send `text` with `stage: "outline"` and `async: true`, omitting `source`. Review invented details, inferred speakers and omitted lines. You will need your own references if you want to make a video.
 
 ## Does the line give away the ending?
 
@@ -30,7 +32,7 @@ Keep a short record of what you kept, removed and added. If you change a beat, m
 
 **只有原文**，先用[原创短场景](../examples/mitten/README.md)练一次。给原文标段号，写下必须保留的事件、能拍到的动作和新增信息。S2 的阿禾在帘子后面问「找到了吗」。改成「找到纸星星了吗」就提前揭了谜底。把两版读出来，分清说话者、画外对白和旁白，再定每句时长。交一场戏时同时交删改理由。
 
-**想用 [MiniH3 改编](https://minih3.dev/api-docs/zh/tool_adapt_v1)自己的文字**，想法、小说片段和剧本都可以。确认原创或已获授权后，填 `text`，包含 20 至 20,000 字、目标时长 10 至 300 秒、横竖屏方向和权利确认。第一次用 `stage: "outline"` 和 `async: true`，省略 `source`。逐步检查新增细节、推断的说话人和遗漏的台词。后续出片另备参考图。
+**想用 [MiniH3 改编](https://minih3.dev/api-docs/zh/tool_adapt_v1)自己的文字**，想法、小说片段和剧本都可以。确认原创或已获授权后，填 `text`，包含 20 至 20,000 字、目标时长 10 至 300 秒、横竖屏方向和权利确认。原文是英语等中、日、韩、泰以外的语言时填写 `text.language`。只有要翻译台词时才写 `dialogue_language`。第一次用 `stage: "outline"` 和 `async: true`，省略 `source`。逐步检查新增细节、推断的说话人和遗漏的台词。后续出片另备参考图。
 
 **已有授权视频**，先[拉片](breakdown.md#中文)，取含镜头、剧情和资产的结果。通过意图清单逐项确认，再依次看大纲、剧本和分镜。改过故事节拍后，复查已过期的阶段。
 

@@ -1,6 +1,6 @@
 # The missing star · 星星到哪儿去了
 
-[Home](../../README.md) · [中文首页](../../README.zh-CN.md) · [Shot table / 镜表](shots.csv)
+[中文操作](#中文) · [Home](../../README.md) · [中文首页](../../README.zh-CN.md) · [Shot table / 镜表](shots.csv)
 
 A short original scene for planning. There is no source movie, generation result or customer case behind it. All timings below are editorial choices.
 
@@ -34,3 +34,31 @@ Frame numbers start at zero. The end of each range is the first excluded frame. 
 改切点时把 B 和 C 的交界后移两帧。A、D 的边界不变，复核 B、C 的动作和依赖它们的时序。把台词换成「找到我的纸星星了吗」再读一遍，听听谜底是否说早了。若只借动作节奏，另写一场花店戏，翻开卷叶，一滴雨水落在收据上。新动作和素材另列。
 
 [Breakdown / 拉片](../../guides/breakdown.md) · [Adaptation / 改编](../../guides/adapt.md) · [Storyboard / 分镜](../../guides/storyboard.md) · [Restaging / 复刻](../../guides/remake.md)
+
+## Build the working files
+
+From the repository root use Python 3.10+ and a new output folder. No model or account is needed.
+
+```sh
+python3 -ISB examples/mitten/build.py --out work/star
+```
+
+- Compare the three source paragraphs in `scene.txt` with `02-script/mapping.csv`. Check that the question is still there and the star has not been named early.
+- Open `03-board/index.html`. The shot list, asset requirements and joins are in the same folder. Read `line-spans.csv`. Ivo’s offscreen line is planned for frames [60,96). Nell is visible and silent. This 36-frame reading is a draft.
+- For a second pass, copy [shots.csv](shots.csv) to `work/moved.csv`. Move B’s `end_exclusive` and C’s `start_frame` from 120 to 122 together. Keep D at 192. Run `python3 -ISB examples/mitten/build.py --sheet work/moved.csv --out work/star-v2`. Check both joins and the shortened C shot.
+
+[Edit this action plan](../../workflows/05-adapt.md) · [Check every panel](../../workflows/06-storyboard.md) · [What we learned in longer projects](../../research/drama.md) · [Start a MiniH3 outline](../../guides/workflow.md#text)
+
+## 中文
+
+仓库根目录，Python 3.10 以上版本，用新的输出目录。无需模型与账号。
+
+```sh
+python3 -ISB examples/mitten/build.py --language zh --out work/star-zh
+```
+
+- 对照 `scene.txt` 三段原文和 `02-script/mapping.csv`。问句要留下，纸星星不能提前说破。
+- 打开 `03-board/index.html`，同目录有镜表、素材清单和接点。查 `line-spans.csv`，阿禾画外台词是 [60,96)，小宁出镜但不开口。这 36 帧是编排意图，实读还要另测。
+- 复制 [shots.csv](shots.csv) 为 `work/moved.csv`。把 B 的 `end_exclusive` 和 C 的 `start_frame` 从 120 一起改到 122，D 仍从 192 开始。运行 `python3 -ISB examples/mitten/build.py --language zh --sheet work/moved.csv --out work/star-v2-zh`。看两个接点，核缩短的 C 镜。
+
+[调整动作](../../workflows/05-adapt.md#中文) · [逐格核验](../../workflows/06-storyboard.md#中文) · [整集遇到的问题](../../research/drama.md#中文) · [用 MiniH3 试大纲](../../guides/workflow.md#text)

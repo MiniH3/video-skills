@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,opening-A,0,A packed bag fails to close,装满的包拉不上拉链,For B use the same length and start on the folded pouch.,B 版同样时长，从折好的小袋开始。
+B,24,72,216,demo,360,A hand folds the pouch and closes the bag,手把小袋折好，再拉好包,Both cuts return to the same source frame 360.,两版都从源片第 360 帧接入正文。
+C,24,216,264,end-card,0,Read the item name,看清商品名称,"Keep the same offer, disclosures, voice and final frame.",保留同一优惠说明、披露、口播和尾帧。

@@ -1,0 +1,5 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,play,240,Notice a gate closing ahead,前方闸门正在关闭,Keep the player view and the route visible.,保留玩家视角和路线。
+B,24,72,168,play,312,Choose a lane and dash,选择路线并冲刺,Preserve the input cue and normal game speed.,保留操作反馈和游戏正常速度。
+C,24,168,288,play,408,Clear the gate and collect the token,穿过闸门拿到代币,Show the actual outcome and the HUD change.,展示真实结果和界面数值变化。
+D,24,288,360,build-title,,Hold on the game title,停在游戏标题,Only list platforms actually available.,只列实际可用的平台。

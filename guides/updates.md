@@ -2,9 +2,20 @@
 
 [中文](#中文) · [Start here](../START.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 20 Dec 2026 · Video pack 28 · Commerce pack 9.** These are the versions reviewed for this page. [Refresh your installation](../START.md#refresh) before starting a project. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 20 Dec 2026 · Video pack 29 · Commerce pack 10.** These are the versions reviewed for this page. [Refresh your installation](../START.md#refresh) before starting a project. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+### Video 29 and Commerce 10 · Finish the shots you already have
+
+- **A video on your computer.** [Upload a permitted MP4 or MOV privately](workflow.md#local) and pass its `upload_id` to breakdown. For a permitted public Kuaishou video, [retrieve a single clip](workflow.md#kuaishou) first. Retrieval and analysis have separate prices.
+- **A few good shots.** [Join the shots and mix your own audio](finish.md). Each tool needs a compatible input. Claim the video result before reusing its ID. A local upload for analysis cannot go straight into the editor.
+- **A label that has to match.** [Estimate the optional product and text checks](finish.md#checks) separately. Review the footage yourself even if the tool flags nothing.
+- **Checking a bill.** [Look up billed seconds and resolution](api.md#lookup) when available. A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-only-key) can see account-wide media and usage. It cannot upload, run tools or collect their results.
+
+**What we checked.** Both video pack installers, the read-only client estimate and billing fields on past video requests were checked separately. The editing, retrieval and optional checks here follow the official API documentation. They have not been tested as a paid end-to-end edit for this guide.
+
+[Official version 29 notes](https://minih3.dev/api-docs/en/guides/agents#v29) · [See a complete workflow](https://minih3.dev/api-docs/en/guides/product-line) · [Choose a scene](../catalog/scenes.md)
 
 ### Get update checks on your next project
 
@@ -26,9 +37,20 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 20 日核对 · 视频包第 28 版 · 电商包第 9 版。** 这里标的是本页核对过的版本。开新项目前请[更新并核对实际加载的版本](../START.zh-CN.md#refresh)。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 20 日核对 · 视频包第 29 版 · 电商包第 10 版。** 这里标的是本页核对过的版本。开新项目前请[更新并核对实际加载的版本](../START.zh-CN.md#refresh)。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+### 视频包 29 和电商包 10 · 手上的镜头可以接着做什么
+
+- **本地有参考片**　有权使用的 MP4、MOV 可[私下上传](workflow.md#local)，用 `upload_id` 拉片。快手可先[取有授权的单条](workflow.md#kuaishou)，抓取和拉片分开计费。
+- **已有几段好镜头**　[拼接镜头、放入自己的人声和配乐](finish.md#中文)。每步确认片源要求，先领到视频结果，再把编号交给下一步。本地视频的拉片上传编号不能直接拿去剪拼。
+- **商品或文字不能错**　两项[可选检查](finish.md#checks)各自计费。即使没有标出问题，也要亲自对片。
+- **想核账**　[查任务](api.md#lookup)时能看到有记录的计费档位和秒数。[只读密钥](https://minih3.dev/api-docs/zh/guides/start-and-billing#read-only-key)能看全账号的素材和用量，不能上传、调用工具或领取工具结果。
+
+**核对范围**　中英文视频包均已安装验证，另核了客户端只读估价和已有视频任务的计费字段。剪辑、抓取和商品文字检查按正式文档整理，本指南尚未付费跑完整后期流程。
+
+[官方第 29 版变动](https://minih3.dev/api-docs/zh/guides/agents#v29) · [从一批镜头到一条成片](https://minih3.dev/api-docs/zh/guides/product-line) · [按场景开始](../catalog/scenes.md#中文)
 
 ### 新项目先查版本
 

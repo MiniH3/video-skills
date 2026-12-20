@@ -1,6 +1,10 @@
 # Game trailers · 游戏预告与买量
 
-[Project index](README.md) · [Cut a gameplay trailer / 剪实机预告](tasks.md#task-16) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 网页游戏预告](../guides/game.md)
+[Project index](README.md) · [Cut a gameplay trailer / 剪实机预告](tasks.md#task-16) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Plan a trailer / 剪实机预告](../guides/game.md) · [Use timecodes / 取时间码](../guides/workflow.md#local) · [Updates / 更新](../guides/updates.md) · [Guide · 网页游戏预告](../guides/game.md)
+
+**Try it / 跟做**　[Trailer / 实机预告](../workflows/16-game-trailer.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Compare projects / 怎么选](../research/selection.md#task-16)
 
 9 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

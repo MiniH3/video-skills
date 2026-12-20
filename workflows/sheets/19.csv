@@ -1,0 +1,5 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,talk,120,Ask when the studio is open,问工作室何时开放,Clip A starts here. Retain the question subject.,A 条从这里开始，保留问题主体。
+B,24,72,192,talk,192,"Only on weekends, by appointment",只在周末，且需要预约,Keep both restrictions with the answer.,回答同时保留两个限制。
+C,24,192,264,talk,648,Ask what visitors should bring,问来访需要带什么,Clip B starts here. Check the active speaker after the cut.,B 条从这里开始，检查切镜后的说话人。
+D,24,264,384,talk,720,"Bring a sketch, on paper or on your phone",带一张草图，纸质和手机都可以,Keep both accepted formats in the caption.,字幕保留两种可接受形式。

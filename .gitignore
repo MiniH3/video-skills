@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+.env.*
+.minih3-request
+.minih3-job/
+quote.json
+request.json
+accepted.json
+output/
+work/
+.venv-*/
+*.part

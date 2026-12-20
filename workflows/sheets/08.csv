@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,take,0,Move closer to the front of the lamp,从灯的正面缓慢推近,"Keep the handle, base and switch in frame throughout.",手柄、底座、开关全程完整。
+B,24,72,96,take,72,Ease into the final view,逐渐停到最终景别,"Track label and switch, not only the center of the picture.",同时跟踪型号和开关，不只看画面中心。
+C,24,96,120,take,96,Hold the product for a second,商品停稳一秒,"Inspect letters, shell color and music. Check any frames after 119.",核字形、外壳颜色和音乐，再查 119 帧之后的尾部。

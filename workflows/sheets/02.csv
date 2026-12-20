@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,lantern,0,The camera pushes in on the label,镜头缓慢推近铭牌,Compare two landmarks. Is the housing actually changing shape?,对照两个部位，检查灯体是否真在变形。
+B,24,72,120,lantern,72,The camera settles,画面趋稳,Check frame 71 against 72. Keep this as one shot.,对照 71 和 72 帧，仍是一镜。
+C,24,120,124,lantern,120,Four extra frames remain,还有四帧尾部,Preserve the full source before deciding whether to trim.,先保留完整源片，再决定交片时是否剪掉。

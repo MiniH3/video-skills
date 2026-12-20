@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Shot"
+  short_description: "Protect product details during a still-image move"
+  default_prompt: "Use $product-shot to make a subtle move from my product photo and show a detail checklist."

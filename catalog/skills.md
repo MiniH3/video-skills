@@ -2,6 +2,8 @@
 
 [All projects](README.md) · [24 tasks](tasks.md) · [Method](../research/survey.md)
 
+**[Our seven production skills / 七个自研制作技能](../skills/README.md)** · [Export one / 导出一个](../skills/README.md#install) · [Compare projects / 按任务挑开源项目](../research/selection.md)
+
 **MiniH3**　[Install and check versions](../START.md#agent) · [开通、安装和核对版本](../START.zh-CN.md#agent) · [Updates / 更新](../guides/updates.md)
 
 [Video · EN](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [Estimate only / 只估价](../skills/estimate-h3-cost/SKILL.md)

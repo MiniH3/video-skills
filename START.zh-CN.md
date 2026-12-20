@@ -4,6 +4,10 @@
 
 **先准备一张你有权上传的商品照片。** 我们用 Plus 做一条 5 秒、480p 的方形视频。按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)估算，一次约 **0.06 美元**，第二次再算一笔。只想看价格，直接跳到[免登录估价](#terminal)。
 
+也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
+
+[先看六条试片](examples/field-test/README.zh-CN.md) · [用仓库里的命令行](tools/README.md#photo-zh)
+
 <a name="account"></a>
 
 ## 开通 MiniH3
@@ -11,6 +15,8 @@
 1. [注册](https://minih3.dev/sign-up)并验证邮箱，或使用 Google 登录。按 [12 月 20 日开通说明](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，新账号的试用额度为 0.50 美元。先查可用余额，够用就跳过充值。
 2. [创建 API 密钥](https://minih3.dev/keys)，设置消费上限，确保允许 `minimax-h3-ref2va-plus` 且剩余额度足够。把密钥放进运行环境的密钥管理器，变量名为 `MINIH3_API_KEY`。不要发到对话、截图、代码或 Issue。
 3. 任选下面一种方式。同一条片只提交一次。生成请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原任务](#recover)。
+
+[只读密钥](https://minih3.dev/api-docs/zh/guides/start-and-billing#read-only-key)可以查看这个账号的所有视频和上传文件，同样需要保密。出片需要开通相应模型并有可用额度。[按其他场景开始](catalog/scenes.md#中文) · [查看更新](guides/updates.md#中文)
 
 <a name="agent"></a>
 
@@ -25,7 +31,8 @@
 **先让助手读出实际加载目录里的 `VERSION`。** [官网当前版本](https://minih3.dev/skill/latest.json)无需密钥。视频包和电商包分开核对。[这次改了什么](guides/updates.md#中文) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)
 
 - **视频包 27 及以下，或电商包 8 及以下**　先手动升级一次。可以告诉助手「请从 minih3.dev 重新下载我用的 MiniH3 技能包，保留旧包，更新并重新加载，告诉我实际使用的目录和版本号。」如果仍是旧版，检查是否装了两份。
-- **从视频包 28、电商包 9 开始**　技能要求助手每次会话首次使用前检查。发现新版先说明变化，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
+- **从视频包 28、电商包 9 开始**　技能要求助手每次会话首次使用前检查。发现新版会给出版本号和更新说明入口，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
+- **视频包 29 和电商包 10**　手上有多个镜头，可以请助手读 `references/finish.md`。视频包另外在 `references/sources.md` 讲[本地文件怎么用](guides/workflow.md#local)。
 - **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让助手重读 `SKILL.md` 并核对 `VERSION`。
 
 ### 交给助手的第一项任务
@@ -92,7 +99,7 @@ H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
 python3 "$H3" list --limit 5
 ```
 
-把原任务号设为变量。只在本机保留，不要公开。
+要看最近一条任务的计费秒数、档位和实扣，可以[直接查原单](guides/api.md#bill)。要查状态、补下载，把原任务号设为变量。只在本机保留，不要公开。
 
 ```sh
 read -r TASK
@@ -110,4 +117,4 @@ python3 "$H3" status "$TASK"
 python3 "$H3" fetch "$TASK" --out ./output
 ```
 
-如果临时输入了密钥，用完执行 `unset MINIH3_API_KEY`。接下来可[拉片](guides/breakdown.md#中文)、[换开头](guides/hook.md#同一段实拍正文两种进入方式)或[查看全部任务](catalog/tasks.md)。
+如果临时输入了密钥，用完执行 `unset MINIH3_API_KEY`。接下来可[拼接验过的镜头](guides/finish.md#中文)、[拉片](guides/breakdown.md#中文)、[换开头](guides/hook.md#同一段实拍正文两种进入方式)或[查看全部任务](catalog/tasks.md)。

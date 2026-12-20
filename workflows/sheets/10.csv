@@ -1,0 +1,4 @@
+id,fps,start,end_exclusive,source,source_in,action_en,action_zh,check_en,check_zh
+A,24,0,72,unbox,48,List what came in the box,拍清盒内清单,Keep all supplied parts visible. Exclude optional accessories.,配件拍全，选配件不算标配。
+B,24,72,168,unbox,312,Fit the stand into its socket,把支架插进底座,Retain the actual contact and the final seated position.,保留插入瞬间和装到底的状态。
+C,24,168,240,unbox,624,Show the assembled item beside a ruler,组装后紧邻直尺拍摄,Keep the ruler plane aligned. State the unit.,直尺与被量部位在同一平面，注明单位。
