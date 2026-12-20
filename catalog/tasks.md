@@ -2,9 +2,11 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Projects / 项目](README.md) · [Cost / 费用](../guides/cost.md) · [CSV](workflows.csv)
 
-Start with the material. Choose the result you want. Ten tasks include a guide. Project links identify relevant examples by their original authors. Check the scope and requirements at each source.
+**MiniH3**　[Quick start](../START.md) · [快速开通](../START.zh-CN.md#account) · [Make one clip](../START.md#run) · [试一条](../START.zh-CN.md#run) · [Updates / 更新](../guides/updates.md)
 
-先看手里有什么，再选交付结果。10 个任务另有详细指南。相邻项目可能只承担其中一步，具体能力、权限和费用请查看原项目。
+Start with the material. Choose the result you want. All 24 tasks have a starting point. Ten have a dedicated guide. Project links identify relevant examples by their original authors. Check the scope and requirements at each source.
+
+先看手里有什么，再选交付结果。24 个任务都有第一步，10 个另有专门指南。相邻项目可能只承担其中一步，具体能力、权限和费用请查看原项目。
 
 | You have / 手里有 | Goal / 要做什么 |
 | --- | --- |
@@ -32,7 +34,11 @@ Start with the material. Choose the result you want. Ten tasks include a guide. 
 
 A three-shot preview, both joins checked, with the previous take retained.
 
+**First step** · Mark the first and last frame you can change. Test both joins before ordering a retake. [Test the edit](../examples/one-shot/README.md)
+
 **01 · 短剧补拍一镜，检查前后两处衔接**
+
+**先做**　先标允许替换的首尾帧，连放前后镜再决定是否重拍。[复现接缝检查](../examples/one-shot/README.md)
 
 **准备**　定稿角色和道具、两端片段、目标对白与坏镜。
 
@@ -48,7 +54,11 @@ A three-shot preview, both joins checked, with the previous take retained.
 
 An editable shot list with source timecodes, observations and open questions.
 
+**First step** · Measure the file, then request only the shot table unless you also need story and asset cards. [Fetch a shot table](../guides/workflow.md#breakdown)
+
 **02 · 把授权参考片拉成能改的镜表**
+
+**先做**　先量实际时长，只剪辑选镜头表，要改编再加剧情和资产。[调用拉片](../guides/workflow.md#breakdown)
 
 **准备**　获授权短片、想保留的节奏或构图。
 
@@ -64,7 +74,11 @@ An editable shot list with source timecodes, observations and open questions.
 
 One scene with beats, dialogue and boards traceable to an authorized source.
 
+**First step** · Mark the event that must stay and the moment when viewers can learn the ending. [Draft the outline](../guides/workflow.md#text)
+
 **05 · 把一段自有小说改成一场可拍的竖屏戏**
+
+**先做**　标记不能删的事件和允许揭晓结局的时间。[原文出大纲](../guides/workflow.md#text)
 
 **准备**　已授权章节、时长、必留情节。
 
@@ -80,7 +94,11 @@ One scene with beats, dialogue and boards traceable to an authorized source.
 
 A shot plan with cast, dialogue timings and missing references for each panel.
 
+**First step** · For a confirmed script, separate visible characters from off-screen speakers. For a grid, label each panel. [Request shots](../guides/workflow.md#shots)
+
 **06 · 把多人对白和四格分镜整理成可拍的单镜**
+
+**先做**　已确认剧本先分清出镜人和画外说话人，四格图先逐格标号。[调用分镜](../guides/workflow.md#shots)
 
 **准备**　角色定稿、四格图、对白与目标长度。
 
@@ -96,7 +114,11 @@ A shot plan with cast, dialogue timings and missing references for each panel.
 
 A test take that keeps one beat and changes the cast and setting.
 
+**First step** · Pick one repeatable beat and change the cast or setting. Review the first segment before ordering the rest. [Prepare segment one](../guides/workflow.md#remake)
+
 **07 · 保留一个动作节拍，换成自有角色和场景**
+
+**先做**　先挑一个动作节拍，用自己的角色和场景，审完首段再做其余部分。[准备首段](../guides/workflow.md#remake)
 
 **准备**　授权动作参考、自有角色图、目标场景和允许保留项。
 
@@ -114,7 +136,11 @@ A test take that keeps one beat and changes the cast and setting.
 
 A short product view with source comparisons for color, label and outline.
 
+**First step** · Choose one detail visible in your photo. Check the price before uploading. [Generate one shot](../guides/product-shot.md)
+
 **08 · 把一张商品图做成商品页展示镜头**
+
+**先做**　选一个照片能证明的卖点，上传前看一次的价格。[直接调用一镜](../guides/product-shot.md#中文)
 
 **准备**　已核实商品照、款式、清晰标签与可见角度。
 
@@ -130,7 +156,11 @@ A short product view with source comparisons for color, label and outline.
 
 A new shot list and a trial of the hardest interaction in the product demo.
 
+**First step** · Compare how both products actually work before changing props and actions in the board. [Review the change list](../guides/workflow.md#adapt)
+
 **09 · 沿用一条带货片的演示节奏，换成自家型号**
+
+**先做**　先对照两款商品真实使用方式，再一起改道具和动作。[打开改编清单](../guides/workflow.md#adapt)
 
 **准备**　可改编原片、自有商品图、功能依据与目标链接。
 
@@ -146,7 +176,11 @@ A new shot list and a trial of the hardest interaction in the product demo.
 
 Three clips with product model, source audio and timecodes.
 
+**First step** · Mark three points where the camera proves a selling point. Keep each claim tied to its model and timestamp. [Locate the moments](../guides/breakdown.md)
+
 **10 · 把实拍开箱拆成三个可复用的卖点段**
+
+**先做**　标出三处能证明卖点的实拍时刻，逐一绑定型号和时间码。[定位卖点镜头](../guides/breakdown.md#中文)
 
 **准备**　实拍原片、三个可证实的卖点和相应商品款式。
 
@@ -162,7 +196,11 @@ Three clips with product model, source audio and timecodes.
 
 A short narrative and an explicitly marked real demonstration of the claim.
 
+**First step** · Write the problem, the product action and the visible outcome. Keep real evidence for the claim. [Plan three beats](../guides/storyboard.md)
+
 **11 · 让真实商品在一场短剧情里解决问题**
+
+**先做**　写出困难、使用动作和可见结果，功能声明保留实拍依据。[排三个动作节拍](../guides/storyboard.md#中文)
 
 **准备**　产品用法实拍、可用场景、角色和经核实主张。
 
@@ -178,7 +216,11 @@ A short narrative and an explicitly marked real demonstration of the claim.
 
 An alternate opening with the existing body, audio and CTA intact.
 
+**First step** · Choose where the new opening rejoins the original. Price only the new footage. [Prepare one opener](../guides/hook.md)
+
 **03 · 保留实拍正文，只加一个新开头**
+
+**先做**　先选新开头接回实拍正文的第一帧，只估新生成的部分。[准备一条开头](../guides/hook.md#同一段实拍正文两种进入方式)
 
 **准备**　实拍正文、已用开头、指定切点与真实卖点。
 
@@ -196,7 +238,11 @@ An alternate opening with the existing body, audio and CTA intact.
 
 A wordless reaction opening that leads into a real feature recording.
 
+**First step** · Choose the real UI action first. Put the reaction before it and replay the cut muted. [Verify the demo](../guides/launch.md)
+
 **12 · 为真实 App 操作接一个无对白反应开场**
+
+**先做**　先保留真实界面操作，把反应镜头放在前面，再静音复看。[核对实际效果](../guides/launch.md#最重要的是点击前后)
 
 **准备**　实录、一条功能事实和获准的自有表演素材。
 
@@ -212,7 +258,11 @@ A wordless reaction opening that leads into a real feature recording.
 
 An updated tutorial with the changed step isolated on an editable timeline.
 
+**First step** · Re-record just the changed UI with test data. Check both sides of the splice and the narration timing. [Check the boundaries](../examples/one-shot/README.md)
+
 **13 · 为一次版本更新只换已过时的操作演示**
+
+**先做**　用测试数据补录发生变化的界面，只替换这一段，复核两端和旁白时点。[检查替换边界](../examples/one-shot/README.md)
 
 **准备**　新旧录屏、原旁白、步骤说明和用户语言。
 
@@ -228,7 +278,11 @@ An updated tutorial with the changed step isolated on an editable timeline.
 
 A loopable demo that shows one new feature clearly at phone size.
 
+**First step** · Record one action and the resulting state. Play the loop twice to find the jump. [Build the loop](../guides/launch.md)
+
 **14 · 用刚发布的功能做一段可循环的产品演示**
+
+**先做**　录一次操作和结果，连播两遍找循环接点。[做循环演示](../guides/launch.md#最重要的是点击前后)
 
 **准备**　可运行页面、真实截图或录屏、发布说明。
 
@@ -244,7 +298,11 @@ A loopable demo that shows one new feature clearly at phone size.
 
 Store-specific previews with the device, language and screen capture identified.
 
+**First step** · Start with the current build and the destination’s upload requirements. Pick a sequence a viewer can follow muted. [Check the capture](../guides/launch.md)
+
 **15 · 把实机素材做成应用商店预览**
+
+**先做**　先核对当前版本与商店要求，挑一段静音也能看懂的真机录屏。[核对录屏](../guides/launch.md#最重要的是点击前后)
 
 **准备**　本版本的实录、设备和语言、目标商店。
 
@@ -262,7 +320,11 @@ Store-specific previews with the device, language and screen capture identified.
 
 A trailer and a source log that distinguishes gameplay from staged footage.
 
+**First step** · Select an action, the game’s response and its consequence from the build being promoted. [Cut the trailer](../guides/game.md)
+
 **16 · 把实机玩法剪成商店首条预告**
+
+**先做**　从要推广的实机版本中各选一次操作、反馈和结果。[剪实机预告](../guides/game.md#让没玩过的人复述一遍)
 
 **准备**　可玩版本、实机录屏、声音与允许展示的内容。
 
@@ -278,7 +340,11 @@ A trailer and a source log that distinguishes gameplay from staged footage.
 
 Two openings that lead into a specific moment in the same playable level.
 
+**First step** · Try a win first in one cut and the decision first in the other. Reuse the same gameplay after the join. [Compare openings](../guides/hook.md)
+
 **17 · 给同一段手游实机设计两种获客开头**
+
+**先做**　一条先给获胜结果，一条先给关键决策，接点后用同一段实机画面。[比较两个开头](../guides/hook.md#同一段实拍正文两种进入方式)
 
 **准备**　真实关卡、核心动作和允许的文案。
 
@@ -294,7 +360,11 @@ Two openings that lead into a specific moment in the same playable level.
 
 A clip with adjustable handles that keeps the score and controls in frame.
 
+**First step** · Keep the setup, the decisive play and the score. Remove private player information before sharing. [Check the action](../guides/game.md)
+
 **18 · 把一场对局裁成玩家可分享的高光**
+
+**先做**　留住铺垫、关键操作和比分，分享前处理玩家隐私。[复核玩法因果](../guides/game.md#让没玩过的人复述一遍)
 
 **准备**　自有比赛录像、事件时间和所在画面。
 
@@ -312,7 +382,11 @@ A clip with adjustable handles that keeps the score and controls in frame.
 
 An insert for one sentence with in and out points on the original narration.
 
+**First step** · Mark the uncovered line of narration. Try an existing detail shot that fits the gap. [Plan the insert](../guides/storyboard.md)
+
 **04 · 给一段口播补一处没有画面的空档**
+
+**先做**　圈出口播没画面的那句话，先从现有素材里找一条时长合适的细节镜头。[安排补画面](../guides/storyboard.md#中文)
 
 **准备**　定稿音轨、句子时码、附近画面与可用图库。
 
@@ -328,7 +402,11 @@ An insert for one sentence with in and out points on the original narration.
 
 Two standalone excerpts with context, source times and editable subtitles.
 
+**First step** · Pick two complete question-and-answer pairs. Keep enough context to preserve each answer’s meaning. [Find clipping tools](clips.md)
+
 **19 · 双人访谈按指定话题交两条独立短片**
+
+**先做**　先选两组问答，保留限定条件，单独播放时仍能听懂原意。[找选段工具](clips.md)
 
 **准备**　已授权访谈、目标主题、说话人和字幕。
 
@@ -344,7 +422,11 @@ Two standalone excerpts with context, source times and editable subtitles.
 
 An editable motion project with replaceable assets and a reference preview.
 
+**First step** · List the editable text, images and timing. Test a replacement in the source project before rendering. [Find editable formats](animation.md)
+
 **20 · 把授权动效示例重建成能换字换图的工程**
+
+**先做**　列出要换的文字、图层和时间点，先在工程里替换一处再渲染。[选可编辑工程](animation.md)
 
 **准备**　可改编示例、自有字体图片和文字。
 
@@ -360,7 +442,11 @@ An editable motion project with replaceable assets and a reference preview.
 
 An explanation of one concept with editable graphics and narration.
 
+**First step** · Write one claim per shot and check it against the source page. Use editable labels for exact values. [Build a shot table](../guides/storyboard.md)
+
 **21 · 把一页知识材料做成一段动画解释**
+
+**先做**　每镜只讲一件事，对照来源页，把精确数值放到可编辑文字层。[做镜表](../guides/storyboard.md#中文)
 
 **准备**　核实过的文稿、图表和受众。
 
@@ -376,7 +462,11 @@ An explanation of one concept with editable graphics and narration.
 
 A narrated rough cut with subtitles and source notes.
 
+**First step** · Read the narration aloud and time it. Pair every sentence with footage you have rights to use. [Find narration workflows](faceless.md)
+
 **22 · 把一条选题稿做成不出镜的配音短片**
+
+**先做**　先朗读计时，再为每句匹配有权使用的素材。[找配音成片流程](faceless.md)
 
 **准备**　审核文稿、可用图片片段、声音与参考来源。
 
@@ -392,7 +482,11 @@ A narrated rough cut with subtitles and source notes.
 
 A single corrected line, matching subtitles and a sync preview.
 
+**First step** · Get permission for the voice and record the corrected line. Compare the new timing, room tone and mouth movement. [Review dubbing options](dubbing.md)
+
 **23 · 保留现有画面，只改已校对的一句配音**
+
+**先做**　先确认声音授权，单录改过的一句，检查时点、底噪和口型。[选配音工具](dubbing.md)
 
 **准备**　原片、校对字幕、允许的声音和目标语种。
 
@@ -408,7 +502,11 @@ A single corrected line, matching subtitles and a sync preview.
 
 A short tour that can be checked against verified photos of one room.
 
+**First step** · Pick two approved photos of the same room. Try a crop first and preserve the geometry, view and fixtures. [Compare tour tools](property.md)
+
 **24 · 把挂牌实拍图做成一间房的短带看**
+
+**先做**　从同一房间选两张授权实拍图，先试普通推近，保留户型、窗景和固定设施。[找带看工具](property.md)
 
 **准备**　有使用权的同一房间多角度实拍、出入口位置。
 

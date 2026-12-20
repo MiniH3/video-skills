@@ -1,6 +1,6 @@
 # Game highlights · 游戏录制与高光
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Cut a highlight / 剪对局高光](tasks.md#task-18) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 7 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

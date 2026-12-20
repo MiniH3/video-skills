@@ -1,6 +1,6 @@
 # Recaps · 已有视频重剪解说
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Locate scene changes / 定位场景切换](tasks.md#task-02) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 2 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

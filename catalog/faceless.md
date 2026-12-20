@@ -1,6 +1,6 @@
 # Faceless video · 不出镜主题片
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Plan narration / 安排配音画面](tasks.md#task-22) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 11 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

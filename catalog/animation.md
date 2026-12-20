@@ -1,6 +1,6 @@
 # Character animation · 角色动画
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Rebuild in layers / 拆可编辑图层](tasks.md#task-20) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 2 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

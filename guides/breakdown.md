@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Projects](../catalog/breakdown.md) · [Estimate](cost.md)
 
+**Run it** · [MiniH3 account](../START.md#account) → [Send a finished video and fetch the table](workflow.md#breakdown). Want to cut it yourself? Mark the first frame after each cut.
+
 **Start with** a video you can analyze. **Take away** a shot table, the timebase, and the cuts that still need review. You can stop here without making a new video.
 
 | Need | Where to start | One check |
@@ -20,9 +22,11 @@
 2. For the [mitten exercise](../examples/mitten/README.md), check B at frame 119 and C at 120. If a cut moves to 122, B ends at 122 and C starts at 122. Keep their old revisions for comparison. Inspect both shots before reusing a downstream plan.
 3. If the source has variable frame durations, use the presentation timestamps. A nominal frame rate alone can drift. Mark dissolves or uncertain transitions for review.
 
-**Price check.** A first, fully delivered shot list for up to one minute is US$0.020 at the default analysis rate. To continue into adaptation, price `shot,story,asset` together, US$0.250 for that first minute. [List prices, 19 December 2026](cost.md). The manual edits here live in your own shot table. An uploaded table is not a MiniH3 breakdown ID.
+**Price check.** A first, fully delivered shot list for up to one minute is US$0.020 at the default analysis rate. To continue into adaptation, price `shot,story,asset` together, US$0.250 for that first minute. [List prices, 20 December 2026](cost.md). The manual edits here live in your own shot table. An uploaded table is not a MiniH3 breakdown ID.
 
 ## 中文
+
+**直接开始**　[开通 MiniH3](../START.zh-CN.md#account) → [提交成片，取回镜表](workflow.md#breakdown)。想手工剪辑，就先标出每次切换后出现的第一帧。
 
 **有授权参考片，想交一张能改的镜表。** 先记源片时间基准、镜号、入点和下一镜首帧。画面可见的事实、声音、推测和待查项分栏。只交镜表就可以结束。
 

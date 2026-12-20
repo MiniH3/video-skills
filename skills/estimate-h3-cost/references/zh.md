@@ -4,15 +4,21 @@
 
 先说清用户在算哪一步的费用。用这个技能所在的文件夹运行，脚本只需要 Python 3.9 或以上。默认匿名读取[公开价格](https://minih3.dev/api/pricing)，不传视频、不查账户、不提交任务。
 
+## 用户要出片时
+
+估价本身无需开通账号或安装生成包。用户想实际制作时，可[注册](https://minih3.dev/sign-up)、[创建限额密钥](https://minih3.dev/keys)并[完成首次调用](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md)。不能要求用户在对话中发密钥。生成用官网[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)、[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)或[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)。
+
+每次开始生成项目时，用[免密钥版本清单](https://minih3.dev/skill/latest.json)对照实际加载包的 `VERSION`，说明[版本变化](https://minih3.dev/api-docs/zh/guides/agents#changelog)。旧包没有 `scripts/update.py` 时，先从官网下载并手动更新一次。安装、切换版本、上传和付费都先取得用户同意。本技能只估价。
+
 ## 先试一条
 
 ```sh
-python3 -ISB scripts/h3_cost.py product --budget-usd 1 --lang zh
+python3 -ISB scripts/h3_cost.py photo --budget-usd 1 --lang zh
 python3 -ISB scripts/h3_cost.py opening --takes 2 --lang zh
 python3 -ISB scripts/h3_cost.py bridge --lang zh
 ```
 
-- 商品镜头预设为 r2v-1080p 的 480p 档、5 秒、无声。预算是美元，展示同价请求次数。两次请求只采用一条时，先按两次核费用。
+- 首次出片用 `photo`，即 Plus 的 480p 档、5 秒。原有 `product` 预设为 r2v-1080p 的 480p 档、5 秒、无声。预算是美元，展示同价请求次数。两次请求只采用一条时，先按两次核费用。
 - 广告开头预设为 ref2va 的 480p 档、3 秒。两次表示生成两个候选。若保留原开头只加一个新开头，填一次。
 - 补镜预设为 fl2va 的 768p 档、5 秒。实际出片要首尾两张图，成片无声，拼接和原声另处理。
 

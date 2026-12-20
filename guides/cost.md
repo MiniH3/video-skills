@@ -2,14 +2,16 @@
 
 [Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py)
 
-**US$0.060 for one five-second H3 request at 480p.** If you make two billed attempts at that rate and keep one, the generation cost of that keeper is US$0.120. You decide whether a clip is usable. These are calculations using [public list prices](https://minih3.dev/api/pricing) checked on **19 December 2026**, with no account adjustment. No clips were ordered for these examples.
+**One five-second Plus shot at 480p costs about US$0.060.** [Open an account](../START.md#account) · [Make one with a photo](product-shot.md) · [Check the actual charge](../START.md#recover).
+
+If you make two billed attempts at that rate and keep one, the generation cost of that keeper is US$0.120. You decide whether a clip is usable. These are calculations using [public list prices](https://minih3.dev/api/pricing) checked on **20 December 2026**, with no account adjustment. Estimates alone never start a job.
 
 | Your task | Per request at the listed tier |
 | --- | --- |
-| [Product photo](product-shot.md) | **US$0.060** · 480p · 5 s · r2v-1080p |
-| [New opening](hook.md) | **US$0.036** · 480p · 3 s · ref2va |
+| [Product photo](product-shot.md) | **US$0.060** · 480p · 5 s · ref2va-plus |
+| [New opening](hook.md) | **US$0.036** · 480p · 3 s · ref2va-plus |
 | [Bridge two frames](retake.md) | **US$0.075** · 768p · 5 s · fl2va |
-| Same photo at 1080p | **US$0.150** · 1080p · 5 s · r2v-1080p |
+| Silent photo shot at 1080p | **US$0.150** · 1080p · 5 s · r2v-1080p |
 
 Rates apply to the specified generation step. Check your account and the [model limits](https://minih3.dev/api-docs/en/guides/models) before committing. A direct three-second request and a segment from a remake plan have different duration rules. A silent bridge needs two images. Product review, editing and final assembly are separate.
 
@@ -18,8 +20,8 @@ Rates apply to the specified generation step. Check your account and the [model 
 Run from the repository root with Python 3.9+. Each command makes one anonymous GET to the [price catalog](https://minih3.dev/api/pricing). Input stays on your computer. No API key, media, account lookup or paid request is involved.
 
 ```sh
-python3 tools/h3_cost.py product
-python3 tools/h3_cost.py opening --takes 2
+python3 tools/h3_cost.py photo
+python3 tools/h3_cost.py video --model minimax-h3-ref2va-plus --resolution 480p --seconds 3 --takes 2
 python3 tools/h3_cost.py bridge
 python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p --seconds 5 --json
 ```
@@ -30,13 +32,13 @@ Use the exact tier name. For the 1080p model, `1920x1080` can resolve to the uns
 
 ### How many tries fit in a dollar?
 
-At the 19 December list price, US$1 covers **16 attempts** at US$0.060 each with US$0.040 left. Each request here is 5 s at 480p. Actual video quality and the count of keepers still need review.
+At the 20 December list price, US$1 covers **16 attempts** at US$0.060 each with US$0.040 left. Each request here is 5 s at 480p. Actual video quality and the count of keepers still need review.
 
 ```sh
-python3 tools/h3_cost.py product --budget-usd 1
+python3 tools/h3_cost.py photo --budget-usd 1
 ```
 
-For an agent, keep the complete [estimate-h3-cost](../skills/estimate-h3-cost/SKILL.md) folder, including its scripts and data. For actual video creation, follow the [official MiniH3 integration guide](https://minih3.dev/api-docs/en/guides/agents) separately.
+For an agent, keep the complete [estimate-h3-cost](../skills/estimate-h3-cost/SKILL.md) folder, including its scripts and data. The `photo` preset matches the [first clip](../START.md#run). The older `product` preset still estimates the silent r2v-1080p model at 480p. The [one-file API example](api.md) uses 768p, about US$0.075 for five seconds.
 
 <a name="check-charge"></a>
 
@@ -63,8 +65,8 @@ Suppose you own a 12-second reference, already have the required media, and your
 ```sh
 python3 tools/h3_cost.py breakdown --seconds 12 --contents shot,story,asset
 python3 tools/h3_cost.py adapt --stages outline,script,shots
-python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7
-python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --redo 2
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va-plus --resolution 480p --segments 5,7
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va-plus --resolution 480p --segments 5,7 --redo 2
 ```
 
 The fourth command replaces the third estimate. Use the **billable integer seconds** in the real plan, 5–15 per segment. Segment 1 is the first one. The remake calculator covers the two listed 480p/768p video lines. Check account availability and use the service plan for other combinations.
@@ -73,20 +75,22 @@ If all you need is the shot list, a single started minute of `shot` is US$0.020.
 
 ## 中文
 
-**一张商品图，先试 5 秒。** 选 H3 `minimax-h3-r2v-1080p` 的 480p 档，按 2026 年 12 月 19 日[公开目录](https://minih3.dev/api/pricing)，一次生成约 **0.060 美元**。同价付费两次只采用一条，生成费就是每条 0.120 美元。这里是算例，未下单出片。账号价格与真实扣退要看账单。
+**一张商品图，先试 5 秒。** [快速开通](../START.zh-CN.md#account) · [提交一条](product-shot.md#中文) · [查实扣](../START.zh-CN.md#recover)。
+
+选 H3 `minimax-h3-ref2va-plus` 的 480p 档，按 2026 年 12 月 20 日[公开目录](https://minih3.dev/api/pricing)，一次生成约 **0.060 美元**。同价付费两次只采用一条，生成费就是每条 0.120 美元。估价操作本身不会下单。账号价格与真实扣退要看账单。
 
 | 想交付什么 | 单次生成估价和条件 |
 | --- | --- |
-| [商品镜头](product-shot.md) | **0.060 美元** · 480p 档 5 秒 · r2v-1080p |
-| [广告新开头](hook.md) | **0.036 美元** · 480p 档 3 秒 · ref2va |
-| [补中间一镜](retake.md) | **0.075 美元** · 768p 档 5 秒 · fl2va，需两帧，无声 |
-| 更高清的商品镜头 | **0.150 美元** · 1080p 档 5 秒 · r2v-1080p |
+| [商品镜头](product-shot.md#中文) | **0.060 美元** · 480p 档 5 秒 · ref2va-plus |
+| [广告新开头](hook.md#同一段实拍正文两种进入方式) | **0.036 美元** · 480p 档 3 秒 · ref2va-plus |
+| [补中间一镜](retake.md#先看有没有可用备选) | **0.075 美元** · 768p 档 5 秒 · fl2va，需两帧，无声 |
+| 1080p 无声商品镜头 | **0.150 美元** · 1080p 档 5 秒 · r2v-1080p |
 
 从仓库根目录运行。需要 Python 3.9 或以上。每次只匿名读取一次价格，输入留在本机，无需登录，不提交任务。末尾加 `--snapshot` 才会用[历史价格](../skills/estimate-h3-cost/scripts/h3-rates.json)。取不到现价或遇到未知规则会停止。加 `--json` 可交给其他工具读取。
 
 ```sh
-python3 tools/h3_cost.py product --lang zh
-python3 tools/h3_cost.py opening --takes 2 --lang zh
+python3 tools/h3_cost.py photo --lang zh
+python3 tools/h3_cost.py video --model minimax-h3-ref2va-plus --resolution 480p --seconds 3 --takes 2 --lang zh
 python3 tools/h3_cost.py bridge --lang zh
 python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p --seconds 5 --lang zh
 ```
@@ -97,13 +101,13 @@ python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p -
 
 ### 1 美元预算能试几次？
 
-按 12 月 19 日 480p 档每次 5 秒估算，1 美元可覆盖 **16 次请求**，每次约 0.060 美元，余 0.040 美元。只计同规格视频生成，能采用几条要逐条看。
+按 12 月 20 日 480p 档每次 5 秒估算，1 美元可覆盖 **16 次请求**，每次约 0.060 美元，余 0.040 美元。只计同规格视频生成，能采用几条要逐条看。
 
 ```sh
-python3 tools/h3_cost.py product --budget-usd 1 --lang zh
+python3 tools/h3_cost.py photo --budget-usd 1 --lang zh
 ```
 
-给 Agent 时保留完整的[估价技能目录](../skills/estimate-h3-cost/SKILL.md)，包含脚本和数据。要生成视频可另查 [MiniH3 官方接入指南](https://minih3.dev/api-docs/zh/guides/agents)。
+给 Agent 时保留完整的[估价技能目录](../skills/estimate-h3-cost/SKILL.md)，包含脚本和数据。`photo` 与[首次出片](../START.zh-CN.md#run)的模型和档位一致。旧的 `product` 仍估算 r2v-1080p 的 480p 无声片。[单图直传例子](api.md#中文)选 768p，五秒约 0.075 美元。
 
 <a name="check-charge-zh"></a>
 
@@ -128,8 +132,8 @@ python3 tools/h3_cost.py product --budget-usd 1 --lang zh
 ```sh
 python3 tools/h3_cost.py breakdown --seconds 12 --contents shot,story,asset --lang zh
 python3 tools/h3_cost.py adapt --stages outline,script,shots --lang zh
-python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --lang zh
-python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --redo 2 --lang zh
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va-plus --resolution 480p --segments 5,7 --lang zh
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va-plus --resolution 480p --segments 5,7 --redo 2 --lang zh
 ```
 
 最后一行已包含两段第一次生成费。段号从 1 开始。本工具的复刻估价只覆盖 ref2va 与 ref2va-plus 两条线的 480p 和 768p 档。账号能用哪条、分几段，以实际计划为准。

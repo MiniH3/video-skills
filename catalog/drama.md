@@ -1,6 +1,8 @@
 # Short drama · 短剧与漫剧
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Replace one shot / 只换一镜](tasks.md#task-01) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 [One episode](../guides/remake.md#episode) · [Series](../guides/remake.md#series) · [One shot](../guides/retake.md)
 

@@ -4,6 +4,8 @@
 
 [One episode](#episode) · [Multiple episodes](#series) · [One replacement shot](retake.md) · [中文](#中文)
 
+**Start with a clip** · [Set up MiniH3](../START.md#account) → [Analyze an authorized reference](workflow.md#breakdown) → [Prepare the first segment](workflow.md#remake).
+
 **Choose what to keep.** Write down the event and its timing. Record what must change and what you have permission to use. A public link alone does not establish permission.
 
 | Decision | Original planning exercise | Your new version |
@@ -18,11 +20,15 @@ The [reelbench-skills timing example](https://github.com/eternityspring/reelbenc
 
 ## Adapt one episode
 
+[Open the segment workflow](workflow.md#remake) · [Set up MiniH3](../START.md#account)
+
 Use the [MiniH3 episode workflow](https://minih3.dev/api-docs/en/guides/remake-flow) with a video you have permission to adapt. Approve the outline, script and shots as you go. An agent makes the individual calls. You can stop at the storyboard.
 
 1. [Break it down](breakdown.md), [adapt the story](adapt.md) and [confirm the boards](storyboard.md). For an authorized product video, see the [MiniH3 product replacement guide](https://minih3.dev/api-docs/en/guides/ecommerce-tiktok).
 2. Review the [remake plan](https://minih3.dev/api-docs/en/tool_remake_v1). Choose references deliberately. Check segment lengths, model, required media and expected charges. Preserve each new run state privately. Only pay after confirming the scope.
-3. Review one segment at a time. If the connection drops, recover the original task first. For a creative redo, check the new cost. Watch the joins, the action order and the audio in the finished cut.
+3. Submit only segment 1. Watch it and record your approval if it works. Submit the rest in order. A continuation of the same shot needs the preceding segment accepted and its last frame retrieved first. For other segments you can proceed once the previous submission is recorded. Check the joins and sound before assembly.
+
+A long section can split into more segments. Each split can add up to one billed second, already included in the quote. Check the current plan and the framing of close-ups. [Recover an edit](workflow.md#recover) before ordering a redo.
 
 **What counts as a second?** For the 480p example, a planned five-second segment is about US$0.060. A three-second action inside a five-second segment still uses the five billable seconds. Each segment uses 5–15 integer seconds. See [the worked budget](cost.md) for analysis, adaptation and repeats. Keeping one beat is an editorial choice you check yourself.
 
@@ -40,6 +46,8 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 
 ## 中文
 
+**从授权片源开始**　[开通 MiniH3](../START.zh-CN.md#account) → [拉出镜头、剧情和资产](workflow.md#breakdown) → [准备第一段复刻](workflow.md#remake)。
+
 [改一集](#episode-zh) · [多集共用设定](#series-zh) · [剪好后只补一镜](retake.md#先看有没有可用备选)
 
 **先写清保留什么。** [纸星星练习](../examples/mitten/README.md)里，手套翻过来，星星才出现。换成花店，卷叶打开，水滴才滚到收据上。可以保留「寻找、翻开、发现」的顺序。人物、场景、画面和声音使用自己有权用的素材，逐项核对。只借一个节拍需要人工把关。
@@ -48,13 +56,17 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 
 ### 改一集并拼成片
 
+[直接开始分段](workflow.md#remake) · [快速开通 MiniH3](../START.zh-CN.md#account)
+
 从有权改编的片源开始。按 [MiniH3 单集流程](https://minih3.dev/api-docs/zh/guides/remake-flow)，由 Agent 逐步调用，你依次确认大纲、剧本和分镜。只要分镜时，可以在这里停下。
 
 1. 先看[拉片](breakdown.md#中文)中的人物、剧情和镜头，再做[改编](adapt.md#中文)并核对[分镜](storyboard.md#中文)。做带货片换品，直接看[换品指南](product-swap.md#中文)。
 2. 看 [MiniH3 复刻计划](https://minih3.dev/api-docs/zh/tool_remake_v1)，核实选中的参考、还缺的图片和声音、模型、段数和费用。保留最新进度。没确认前不发付费任务。
-3. 按段看候选，断线先查原任务。若要改创意，确认重做这一段的费用。导出后看接缝、动作节拍、音轨和实际片长。
+3. 先只交第一段。看完且满意才记为接受，再按顺序提交其余段。接拍同一个镜头要先验收前段并取尾帧，其他段在前段登记提交后即可继续。拼接前后检查接缝和声音。
 
-按 2026 年 12 月 19 日的 480p [估算例](cost.md#中文)，复刻计划每段 5 至 15 整秒。三秒动作落在五秒段里，视频生成部分按五秒算，约 0.060 美元。拉片、改编、素材和重做另列。
+长段可能拆开，每拆一次最多多计 1 秒，已包含在报价里。核对新段数、近景远近和特写位置。中断先[找回改稿](workflow.md#recover-zh)，需要重做时另核费用。
+
+按 2026 年 12 月 20 日的 480p [估算例](cost.md#中文)，复刻计划每段 5 至 15 整秒。三秒动作落在五秒段里，视频生成部分按五秒算，约 0.060 美元。拉片、改编、素材和重做另列。
 
 **第二段说错了台词怎么办？** 先查说话人和剧本，再确认重做这一段的报价。把验收过的分段拼起来，复查两侧接缝有没有截断对白。已有剪辑只需改一镜时，看[保留前后画面的补镜方法](retake.md#先看有没有可用备选)。
 

@@ -1,6 +1,8 @@
 # Product videos · 电商商品展示
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Make a product shot / 单图出片](tasks.md#task-08) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 **Have a photo?** [Show one product detail](../guides/product-shot.md). **Have a demo you can adapt?** [Replace the product](../guides/product-swap.md).
 

@@ -1,6 +1,6 @@
 # Specialty tools · 专用素材与运营工具
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Plan an app preview / 做商店预览](tasks.md#task-15) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 4 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

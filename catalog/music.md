@@ -1,6 +1,6 @@
 # Music videos · 音乐与节奏影像
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Mark motion cues / 标动作节拍](tasks.md#task-20) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 7 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

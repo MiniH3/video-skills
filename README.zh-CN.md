@@ -1,14 +1,18 @@
-[![Video Skills · MiniH3，海岸灯塔从远景到近景的三镜分镜](assets/video-skills.svg)](catalog/README.md)
+# MiniH3 视频工作流
 
-[English](README.md) · [24 个任务](catalog/tasks.md) · [287 个项目](catalog/README.md) · [只看技能](catalog/skills.md) · [算费用](guides/cost.md#中文)
+[English](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up)** → **[建密钥](https://minih3.dev/keys)** → **[做第一条视频](START.zh-CN.md)**
 
-**手里有照片、视频或剧本，想交一条什么样的片子？** 直接选下方任务，每篇都给出一个动手前能核对的细节。
+**一张图做 5 秒镜头，约 0.06 美元。** Plus 480p 单次生成，按 [2026 年 12 月 20 日公开价](guides/cost.md#中文)估算，账号费率可能不同。
 
-**H3 生成 5 秒 480p 镜头，一次约 0.06 美元。** 按 [2026 年 12 月 19 日公开价](guides/cost.md#中文)估算，账号倍率和其他步骤另计。看指南、用镜表、[查实时估价](guides/cost.md#中文)都无需账号。
+[让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [单图直传 API](guides/api.md#中文) · [免登录估价](guides/cost.md#中文)
 
-[给 Agent 使用的估价技能](skills/estimate-h3-cost/references/zh.md) · [1 美元预算能试几次？](guides/cost.md#one-dollar-zh)
+**[MiniH3 更新](guides/updates.md#中文)**　视频包 28、电商包 9 开始支持先查版本、同意后更新。[旧包升级](START.zh-CN.md#refresh) · [官方最新说明](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+
+[24 个任务](catalog/tasks.md) · [287 个项目](catalog/README.md) · [技能目录](catalog/skills.md) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
 
 ## 从手里的素材开始
+
+[![Video Skills · MiniH3，海岸灯塔从远景到近景的三镜分镜](assets/video-skills.svg)](catalog/README.md)
 
 | 手里有什么 | 想拿到什么 |
 | --- | --- |

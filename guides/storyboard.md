@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
 
+**Already approved a script?** [Run the shots stage](workflow.md#shots) with your confirmed version or [fill in the editable template](../examples/mitten/shots.csv) locally. [Open a MiniH3 account](../START.md#account).
+
 **Take away** a shot list that says who is visible, who is speaking, which picture belongs to the shot and how much time the edit needs. Start with a script, a board you can use, or the shots stage of an [adaptation](adapt.md).
 
 | In the [mitten exercise](../examples/mitten/README.md) | What belongs in the shot | What would spoil it |
@@ -17,6 +19,8 @@
 **H3 scope.** The [shots stage](https://minih3.dev/api-docs/en/tool_adapt_v1) can turn a current adaptation into a shot list. It is one of the three stages already counted in the [US$0.060 example](cost.md). A user-supplied grid needs separate preparation. The plan does not order any video.
 
 ## 中文
+
+**剧本已确认**　[用已确认版本调用分镜阶段](workflow.md#shots)，或下载[可编辑镜表](../examples/mitten/shots.csv)自己填。[开通 MiniH3](../START.zh-CN.md#account) · [找回改稿](workflow.md#recover-zh)。
 
 **要交一张可以分开执行的镜表。** 一镜一行，填写原文段号、画内人物、说话人、动作、参考图、入片时长和两端预留。已有剧本或四格图，可从[纸星星镜表](../examples/mitten/shots.csv)开始。
 

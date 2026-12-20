@@ -2,6 +2,10 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Commerce projects](../catalog/product.md) · [Estimate](cost.md)
 
+**In MiniH3** · [Get set up](../START.md#account) → [Analyze the demo](workflow.md#breakdown) → [Change the product](workflow.md#adapt) → [Review the first segment](workflow.md#remake). [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [Check its version](../START.md#refresh).
+
+> Keep the reveal timing. Replace every button press with the verified twist motion. Check the prop, hands, sound and spoken claim together. Show the revised board before quoting generation.
+
 **Have only a still?** Use the [single-photo guide](product-shot.md). This workflow starts with a video you can adapt and verified material for your product.
 
 A reference clip shows a cup with a push-button lid. Your cup twists open. Keep the timing of the reveal, then shoot or verify the twist using your product. A push-button opening could misrepresent how it works.
@@ -23,6 +27,10 @@ A reference clip shows a cup with a push-button lid. Your cup twists open. Keep 
 For the MiniH3 route, see the [TikTok product guide](https://minih3.dev/api-docs/en/guides/ecommerce-tiktok). The [worked budget](cost.md) shows why one generation request covers just part of the process. A third-party project link credits the author. It carries no claim of MiniH3 compatibility.
 
 ## 中文
+
+**使用 MiniH3**　[快速开通](../START.zh-CN.md#account) → [拆参考片](workflow.md#breakdown) → [清单里换商品](workflow.md#adapt) → [验第一段](workflow.md#remake)。[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [开工前核版本](../START.zh-CN.md#refresh)。
+
+> 保留卖点揭晓时间，把按键动作换成有实拍证据的旋盖动作。逐镜核对道具、手势、声音和口播。先交修改后的分镜，再报生成费。
 
 **只有商品照时看[单图展示](product-shot.md#中文)。** 这条路线适合已有能改编的带货视频、自己产品的实物证据和明确交付要求的人。
 

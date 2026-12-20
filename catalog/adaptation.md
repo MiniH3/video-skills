@@ -1,6 +1,8 @@
 # Adaptation · 小说改编与分集
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Adapt a passage / 原文出大纲](tasks.md#task-05) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 9 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

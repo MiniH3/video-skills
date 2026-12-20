@@ -1,6 +1,6 @@
 # App demos · App 与软件演示
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 新功能做演示](../guides/launch.md)
+[Project index](README.md) · [Update one screen / 替换过时录屏](tasks.md#task-13) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 新功能做演示](../guides/launch.md)
 
 28 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

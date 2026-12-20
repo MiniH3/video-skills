@@ -1,6 +1,8 @@
 # Ad creative · 广告创意与变体
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 固定广告正文换开头](../guides/hook.md)
+[Project index](README.md) · [Replace an opening / 广告换头](tasks.md#task-03) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 固定广告正文换开头](../guides/hook.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 21 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

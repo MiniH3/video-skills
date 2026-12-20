@@ -1,6 +1,6 @@
 # Explainers · 讲解与教学动画
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Storyboard a claim / 拆解一个知识点](tasks.md#task-21) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 19 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

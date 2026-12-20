@@ -1,6 +1,6 @@
 # Property tours · 房源展示
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Show a room / 做单间带看](tasks.md#task-24) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 6 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

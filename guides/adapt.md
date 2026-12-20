@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Adaptation projects](../catalog/adaptation.md) · [Estimate](cost.md)
 
+**Choose a route** · [Set up MiniH3](../START.md#account) · [Use your text](workflow.md#text) · [Start with a video breakdown](workflow.md#adapt) · [Recover an edit](workflow.md#recover).
+
 **Pick the input you actually have.** A chapter you can adapt and a MiniH3 breakdown are different starting points.
 
 | Start with | First step | Result |
@@ -18,11 +20,13 @@ In the [mitten scene](../examples/mitten/README.md), S2 only needs “Found it?�
 
 Keep a short record of what you kept, removed and added. If you change a beat, mark affected dialogue and boards for review. The [shuohao-skills script schema](https://github.com/eternityspring/shuohao-skills/blob/d40251d278d60b0e88c812685fb005e835334125/skills/novel-script/references/schema.md#L34-L38) offers a useful example of scene and cast fields. A cast list alone cannot tell you who appears in a particular image.
 
-**Price by input.** A standalone outline, script and shot list cost US$0.020 each when the model runs and the stage is fully delivered. All three cost US$0.060 at [19 December 2026 list prices](cost.md). Text skips breakdown. For video, add the source breakdown separately. The video intake checklist is free. Review outdated stages before continuing. Video generation costs extra.
+**Price by input.** A standalone outline, script and shot list cost US$0.020 each when the model runs and the stage is fully delivered. All three cost US$0.060 at [20 December 2026 list prices](cost.md). Text skips breakdown. For video, add the source breakdown separately. The video intake checklist is free. Review outdated stages before continuing. Video generation costs extra.
 
 **If the story stays the same**, check `billable_stages` after completing the video checklist. When only `shots` has `calls: true`, estimate US$0.020 for adaptation. Check `billed` and `not_billed` on delivery. For a finished standalone shot, an edit to the action can replace its timed events. Include the whole action you want to keep. Compare the result with the product card before generating a video.
 
 ## 中文
+
+**从已有进度接着做**　[开通 MiniH3](../START.zh-CN.md#account) · [有文字，出大纲](workflow.md#text) · [有拉片，选改动](workflow.md#adapt) · [改完没收到，找回最新版](workflow.md#recover-zh)。
 
 **只有原文**，先用[原创短场景](../examples/mitten/README.md)练一次。给原文标段号，写下必须保留的事件、能拍到的动作和新增信息。S2 的阿禾在帘子后面问「找到了吗」。改成「找到纸星星了吗」就提前揭了谜底。把两版读出来，分清说话者、画外对白和旁白，再定每句时长。交一场戏时同时交删改理由。
 

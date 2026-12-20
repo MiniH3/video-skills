@@ -1,6 +1,8 @@
 # Video studios · 跨题材工作台
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Plan a product scene / 商品进剧情](tasks.md#task-11) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 21 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

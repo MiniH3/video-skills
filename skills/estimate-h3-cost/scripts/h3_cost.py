@@ -12,6 +12,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 SOURCE = "https://minih3.dev/api/pricing"
 BOOK = Path(__file__).with_name("h3-rates.json")
 PRESETS = {
+    "photo": ("minimax-h3-ref2va-plus", 5, "480p"),
     "product": ("minimax-h3-r2v-1080p", 5, "480p"),
     "opening": ("minimax-h3-ref2va", 3, "480p"),
     "bridge": ("minimax-h3-fl2va", 5, "768p"),

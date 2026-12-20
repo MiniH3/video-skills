@@ -37,6 +37,15 @@ class Estimates(unittest.TestCase):
                             ("bridge", "0.075"), ("product --takes 2", "0.120")]:
             self.assertEqual(self.invoke(cmd)["estimate_usd"], target)
 
+    def test_quickstart_and_legacy_product(self):
+        quick = self.invoke("photo --takes 2 --budget-usd 1")
+        self.assertEqual(quick["request"], {"model": "minimax-h3-ref2va-plus", "resolution": "480p",
+                                            "seconds": 5, "takes": 2})
+        self.assertEqual(quick["estimate_usd"], "0.120")
+        self.assertEqual(quick["budget"]["individual_requests"], 16)
+        self.assertEqual(self.invoke("product")["request"]["model"], "minimax-h3-r2v-1080p")
+        self.assertEqual(self.invoke("opening")["request"]["model"], "minimax-h3-ref2va")
+
     def test_budget_counts_single_requests(self):
         for label, cap, cost, count in [("product","1","0.06",16), ("product","0.059","0.06",0),
                                         ("opening","0.108","0.036",3), ("opening","0","0.036",0),

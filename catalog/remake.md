@@ -1,6 +1,8 @@
 # Restaging · 授权参考片改造
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Restage one action / 复刻一个动作](tasks.md#task-07) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 11 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

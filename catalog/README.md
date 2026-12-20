@@ -2,13 +2,15 @@
 
 [English home](../README.md) · [中文首页](../README.zh-CN.md) · [24 tasks](tasks.md) · [Data](projects.csv) · [Method](../research/survey.md)
 
+**MiniH3**　[Quick start](../START.md) · [快速开通](../START.zh-CN.md#account) · [Make one clip](../START.md#run) · [试一条](../START.zh-CN.md#run) · [Updates / 更新](../guides/updates.md)
+
 Choose the result you want. Each of the 287 public repositories appears once under a representative task. Follow the project name to the author or open the pinned source to check its documentation. Entries are organized by task and repository name.
 
 这里有 22 类项目和 66 种交付结果。每个项目只列一次，按代表用途归类。点项目名找原作者，点「依据」查当时的文档。
 
 **Start with a format** · [135 skill repositories](skills.md) · [Offline search](explore.html)
 
-To search offline, download the raw HTML file and open it in a browser. The catalog is embedded. Only links you choose to follow lead to GitHub.
+To search offline, download the raw HTML file and open it in a browser. The catalog is embedded. Filtering runs locally. Only links you choose to open lead to GitHub or MiniH3.
 
 **2026-12-15** · Descriptions reflect public documentation. Check the original project for current installation instructions, licenses, dependencies and fees. Inclusion implies neither endorsement nor tested integration.
 

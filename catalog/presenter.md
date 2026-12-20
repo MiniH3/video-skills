@@ -1,6 +1,6 @@
 # Presenters · 口播与数字人
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Cover a gap / 补口播空档](tasks.md#task-04) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 8 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

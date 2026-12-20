@@ -2,6 +2,10 @@
 
 [All projects](README.md) · [24 tasks](tasks.md) · [Method](../research/survey.md)
 
+**MiniH3**　[Install and check versions](../START.md#agent) · [开通、安装和核对版本](../START.zh-CN.md#agent) · [Updates / 更新](../guides/updates.md)
+
+[Video · EN](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [Estimate only / 只估价](../skills/estimate-h3-cost/SKILL.md)
+
 135 repositories classified primarily as skills in the 2026-12-15 sample. Some contain several skills. Follow the original project to check the host, dependencies and installation instructions.
 
 按用户主要交付任务分组。一个仓库可能包含多个技能。此处未测试安装，先核对作者文档与所需权限。

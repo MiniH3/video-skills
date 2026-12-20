@@ -1,6 +1,8 @@
 # Shot breakdown · 参考片拉片
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 拉片得到镜头表](../guides/breakdown.md)
+[Project index](README.md) · [Extract a shot table / 拉片取镜表](tasks.md#task-02) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 拉片得到镜头表](../guides/breakdown.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 17 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

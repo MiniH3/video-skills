@@ -11,8 +11,24 @@ A correction to a single step is welcome. Open an issue or propose a small chang
 
 We group projects by deliverable and sort entries alphabetically within each group. Corrections to a historical observation should identify the date and, when available, the relevant commit. A new release can be documented separately. No backlink, payment or MiniH3 integration is required. Please leave credentials, personal data and private footage out of public submissions.
 
+## When MiniH3 changes
+
+Use the [live pack list](https://minih3.dev/skill/latest.json), [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), the affected endpoint documentation and [public prices](https://minih3.dev/api/pricing). Use the rolling official downloads. Keep release archives and credentials out of this repository.
+
+1. Tell readers who needs to act, what old installations need and where to resume. Update both home pages, [the first clip](START.md), [release notes](guides/updates.md) and every affected guide, example and estimate. Date the review separately from the project-index snapshot.
+2. Start from a direct guide link as well as the home page. Check the mobile path from sign-up to the first result. Separate price checks from paid submissions. Include recovery after a lost response. Identify which steps were actually run. A third-party app needs independent verification.
+3. Run `python3 -ISB tools/test_h3_cost.py` and `python3 -ISB research/recount.py` from a clean checkout. Check links and anchors in both languages. Never incur charges or upload private media just to submit a documentation change.
+
 ## 中文
 
 欢迎指出一个步骤、一处分类或一条链接的问题。提议新项目时，请说明使用者、输入和具体交付，附原仓库和可核对的说明位置，标明你和项目的关系。说明必要的上传、账号、硬件及费用，举一个适用和不适用的情况。实测请附版本和可公开的复现步骤。
 
 按交付结果分组，组内按仓库全名排序。历史版本与新版分开记录。收录无需回链、付费或接入服务。请勿提交凭据、个人信息或私人素材。
+
+### MiniH3 更新时
+
+先核对[当前包清单](https://minih3.dev/skill/latest.json)、[官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)、对应接口说明和[公开价格](https://minih3.dev/api/pricing)。只链接官网持续更新的下载入口，仓库内不放安装包副本和密钥。
+
+1. 说清谁需要改、旧版怎么升级、从哪一步继续。同步中英文首页、[首次使用](START.zh-CN.md)、[更新说明](guides/updates.md#中文)和受影响的指南、示例与估价。核对日期和项目调研日期分开。
+2. 从首页和单篇直达分别验证手机版操作，检查开通、估价、付费边界、结果和断线恢复。标清哪些步骤亲自跑过。第三方应用需要单独验证。
+3. 在干净目录运行上方两项离线检查，核对双语链接和锚点。文档贡献无需为此付费或上传私人素材。

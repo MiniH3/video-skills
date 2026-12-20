@@ -1,14 +1,18 @@
-[![Video Skills by MiniH3. Three shots of a lighthouse, from a wide shot to a close-up.](assets/video-skills.svg)](catalog/README.md)
+# Video Skills by MiniH3
 
-[简体中文](README.zh-CN.md) · [24 tasks](catalog/tasks.md) · [287 projects](catalog/README.md) · [Skills only](catalog/skills.md) · [Estimate costs](guides/cost.md)
+[中文](README.zh-CN.md) · **[Sign up](https://minih3.dev/sign-up)** → **[Get a key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
-**Pick a task.** Each guide starts with material you have and ends with a check you can run.
+**One photo, five seconds, about US$0.06.** One 480p Plus request at the [20 Dec 2026 list price](guides/cost.md). Your rate may differ.
 
-**5 seconds of H3 video at 480p ≈ US$0.06** for one request at [19 December 2026 list prices](guides/cost.md). Account rates may differ. [Check live rates](guides/cost.md) without a key.
+[Use an agent](START.md#agent) · [Terminal](START.md#terminal) · [Direct API](guides/api.md) · [Estimate without a key](guides/cost.md)
 
-[Use the estimate skill](skills/estimate-h3-cost/SKILL.md) · [How many attempts fit in US$1?](guides/cost.md#one-dollar)
+**[MiniH3 updates](guides/updates.md)** · From Video 28 and Commerce 9, agents check for updates and ask first. [Upgrade older packs](START.md#refresh) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
+
+[24 tasks](catalog/tasks.md) · [287 projects](catalog/README.md) · [Agent skills](catalog/skills.md) · [What does US$1 buy?](guides/cost.md#one-dollar)
 
 ## Start with your material
+
+[![Video Skills by MiniH3. Three shots of a lighthouse, from a wide shot to a close-up.](assets/video-skills.svg)](catalog/README.md)
 
 | I have | I want to |
 | --- | --- |

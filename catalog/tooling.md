@@ -1,6 +1,8 @@
 # Video tools · 基础工具与服务连接
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Find shot boundaries / 定位切点](tasks.md#task-02) · [All tasks](tasks.md) · [Method](../research/survey.md)
+
+**MiniH3** · [Get started](../START.md) · [快速开通和使用](../START.zh-CN.md) · [Updates / 更新](../guides/updates.md)
 
 16 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

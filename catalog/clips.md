@@ -1,6 +1,6 @@
 # Clips · 长视频切短片
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Cut an interview / 按话题剪访谈](tasks.md#task-19) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 17 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

@@ -1,6 +1,6 @@
 # Dubbing · 翻译、配音与字幕
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+[Project index](README.md) · [Replace a line / 改一句配音](tasks.md#task-23) · [All tasks](tasks.md) · [Method](../research/survey.md)
 
 10 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

@@ -9,6 +9,12 @@ description: Estimate MiniH3 list prices for H3 clips, opening variants, retakes
 
 Give a price for a clearly defined step. Use the user's language. For Chinese instructions read [中文速查](references/zh.md). From this skill's own directory run [the calculator](scripts/h3_cost.py) with Python 3.9+. Keep [the price snapshot](scripts/h3-rates.json) beside it. The script depends only on the standard library.
 
+## If the user wants to make a clip
+
+Keep estimation read-only. When asked how to proceed, point to [account setup](https://minih3.dev/sign-up), [limited key creation](https://minih3.dev/keys) and the [first clip](https://github.com/MiniH3/video-skills/blob/main/START.md). Never request a key in chat. Use the official [English](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese](https://minih3.dev/skill/minih3-video.tar.gz) video pack for generation. For batch product work see the [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz).
+
+Before a new generation project, compare the active pack’s `VERSION` with the [keyless version list](https://minih3.dev/skill/latest.json). Report available changes from the [changelog](https://minih3.dev/api-docs/en/guides/agents#changelog). Ask before installing, switching packs, uploading or submitting. If `scripts/update.py` is missing in an old generation pack, explain the one-time manual upgrade from the official download. A price check needs no generation pack or installation.
+
 ## Choose the right estimate
 
 - **One video request.** Get the model, tier, requested integer seconds and planned attempts. If details are missing, offer a labeled example or ask about the detail that changes the price. Use named tiers such as `1080p`. Never silently change resolution or model to get a price.
@@ -19,10 +25,10 @@ Give a price for a clearly defined step. Use the user's language. For Chinese in
 
 ## Run the read-only command
 
-These presets estimate a 5 s silent product shot at 480p, two 3 s openings at 480p, and a silent 5 s first-to-last-frame bridge at 768p. The last needs two images for actual generation. No files are needed to estimate.
+Use `photo` for the five-second Plus quickstart. The original `product` preset is a silent r2v-1080p shot at 480p. The other examples estimate two 3 s openings with ref2va at 480p and a silent 5 s first-to-last-frame bridge at 768p. The last needs two images for actual generation. No files are needed to estimate.
 
 ```sh
-python3 -ISB scripts/h3_cost.py product --budget-usd 1 --json
+python3 -ISB scripts/h3_cost.py photo --budget-usd 1 --json
 python3 -ISB scripts/h3_cost.py opening --takes 2 --json
 python3 -ISB scripts/h3_cost.py bridge --json
 ```

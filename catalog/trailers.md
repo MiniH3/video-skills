@@ -1,6 +1,6 @@
 # Game trailers · 游戏预告与买量
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 网页游戏预告](../guides/game.md)
+[Project index](README.md) · [Cut a gameplay trailer / 剪实机预告](tasks.md#task-16) · [All tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 网页游戏预告](../guides/game.md)
 
 9 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

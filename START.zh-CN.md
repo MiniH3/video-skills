@@ -1,0 +1,113 @@
+# 从一张照片到第一条 MiniH3 视频
+
+[English](START.md) · [首页](README.zh-CN.md) · [助手](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover)
+
+**先准备一张你有权上传的商品照片。** 我们用 Plus 做一条 5 秒、480p 的方形视频。按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)估算，一次约 **0.06 美元**，第二次再算一笔。只想看价格，直接跳到[免登录估价](#terminal)。
+
+<a name="account"></a>
+
+## 开通 MiniH3
+
+1. [注册](https://minih3.dev/sign-up)并验证邮箱，或使用 Google 登录。按 [12 月 20 日开通说明](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，新账号的试用额度为 0.50 美元。先查可用余额，够用就跳过充值。
+2. [创建 API 密钥](https://minih3.dev/keys)，设置消费上限，确保允许 `minimax-h3-ref2va-plus` 且剩余额度足够。把密钥放进运行环境的密钥管理器，变量名为 `MINIH3_API_KEY`。不要发到对话、截图、代码或 Issue。
+3. 任选下面一种方式。同一条片只提交一次。生成请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原任务](#recover)。
+
+<a name="agent"></a>
+
+## 让助手做
+
+在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
+
+<a name="refresh"></a>
+
+### 保持技能包最新
+
+**先让助手读出实际加载目录里的 `VERSION`。** [官网当前版本](https://minih3.dev/skill/latest.json)无需密钥。视频包和电商包分开核对。[这次改了什么](guides/updates.md#中文) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)
+
+- **视频包 27 及以下，或电商包 8 及以下**　先手动升级一次。可以告诉助手「请从 minih3.dev 重新下载我用的 MiniH3 技能包，保留旧包，更新并重新加载，告诉我实际使用的目录和版本号。」如果仍是旧版，检查是否装了两份。
+- **从视频包 28、电商包 9 开始**　技能要求助手每次会话首次使用前检查。发现新版先说明变化，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
+- **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让助手重读 `SKILL.md` 并核对 `VERSION`。
+
+### 交给助手的第一项任务
+
+把图片放在助手能读取的工作目录，文件名用 `product.jpg`。可直接交代这项任务。
+
+> 先确认当前 MiniH3 视频技能包的版本。用本地 product.jpg 规划一条 5 秒方形商品镜头，模型 minimax-h3-ref2va-plus，480p。让镜头略微推近，保留原色、形状和标记，最后一秒停稳，不要配乐。先报一次的价格，等我同意再上传和提交一条。记下任务号，下载到 output，告诉我实际扣费和文件位置。超时查原任务，不重发。
+
+<a name="terminal"></a>
+
+## 用终端先估价，再生成
+
+macOS 或 Linux，使用 Bash 或 Zsh、Python 3.9+、curl 和 tar。无需克隆仓库。以下命令在同一终端执行，下载到用户目录，和助手插件目录分开。只用官方默认服务地址。首次安装时运行这段，确认显示的版本号。已有旧包请先[核对版本并备份](#refresh)。下载失败就停下检查。
+
+```sh
+pack_dir="$HOME/.local/share/minih3"
+mkdir -p "$pack_dir" &&
+  curl -fsS --proto '=https' https://minih3.dev/skill/minih3-video.tar.gz -o "$pack_dir/minih3-video.tar.gz" &&
+  tar -xzf "$pack_dir/minih3-video.tar.gz" -C "$pack_dir" &&
+  cat "$pack_dir/minih3-video/VERSION"
+```
+
+下次开新项目可先运行 `python3 "$HOME/.local/share/minih3/minih3-video/scripts/update.py"` 查版本。
+
+**只查单价，不用密钥，不上传。** 确认显示的是 Plus、5 秒和 480p。账号费率可能不同。
+
+```sh
+H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
+python3 "$H3" estimate --model minimax-h3-ref2va-plus --seconds 5 --resolution 480p
+```
+
+<a name="key"></a>
+
+**配置密钥。** 已安全设置环境变量可跳过。否则在自己的终端单独运行下面这一行。等它开始读取后输入密钥并回车，屏幕上不显示输入。不要把密钥拼进命令。
+
+```sh
+read -rs MINIH3_API_KEY && export MINIH3_API_KEY
+```
+
+<a name="run"></a>
+
+### 生成并保存一条视频
+
+在 `product.jpg` 所在目录执行。**这一步会上传图片，受理后会扣费。** 只在同意本次费用时运行一次。脚本会提交、等待并把原片保存到 `./output`。
+
+```sh
+H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
+python3 "$H3" submit --model minimax-h3-ref2va-plus \
+  --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
+  --prompt '展示 <Picture 1> 中的实物。保持原有形状、颜色和标记。相机缓慢推近一点，最后一秒停稳，不要配乐。' \
+  --wait --out ./output
+```
+
+**5 秒是请求的片长。** [排队和生成](https://minih3.dev/api-docs/zh/get_video#wait-time)可能需要数分钟或更久。记下终端输出的任务号和文件位置。完成后 24 小时内取片，以 `expires_at` 为准。实际时长可能略有不同。打开原片，核对首帧、中间和最后一帧的形状、颜色与文字，再听一遍声音。提示词不能保证无音乐。先看[商品镜头的验收方法](guides/product-shot.md#中文)，再决定是否花钱重做。
+
+<a name="recover"></a>
+
+## 查实扣、找回任务与下载
+
+看最近 5 条的任务号、状态和扣费。按你的任务号核对**单条**金额，也可查看[用量记录](https://minih3.dev/usage-logs)。提交超时或终端关闭后，先在新终端[恢复密钥](#key)再查询。没查到先核对时间与账号，别重新生成。
+
+```sh
+H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
+python3 "$H3" list --limit 5
+```
+
+把原任务号设为变量。只在本机保留，不要公开。
+
+```sh
+read -r TASK
+```
+
+输入任务号并回车。查询状态，`queued` 或 `in_progress` 时稍后再查，`failed` 时查失败原因与退款。
+
+```sh
+python3 "$H3" status "$TASK"
+```
+
+只有 `completed` 且仍在有效期内，才在需要补下载时执行。原片已在本地就不用再取。
+
+```sh
+python3 "$H3" fetch "$TASK" --out ./output
+```
+
+如果临时输入了密钥，用完执行 `unset MINIH3_API_KEY`。接下来可[拉片](guides/breakdown.md#中文)、[换开头](guides/hook.md#同一段实拍正文两种进入方式)或[查看全部任务](catalog/tasks.md)。
