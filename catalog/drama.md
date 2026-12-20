@@ -1,6 +1,10 @@
 # Short drama · 短剧与漫剧
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 短剧补拍一镜](../guides/retake.md)
+[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+
+[One episode](../guides/remake.md#episode) · [Series](../guides/remake.md#series) · [One shot](../guides/retake.md)
+
+[改一集](../guides/remake.md#episode-zh) · [整剧共用设定](../guides/remake.md#series-zh) · [补一镜](../guides/retake.md#先看有没有可用备选)
 
 26 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 

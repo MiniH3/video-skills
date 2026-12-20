@@ -1,6 +1,10 @@
 # Product videos · 电商商品展示
 
-[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md) · [Guide · 一张商品图做一镜](../guides/product-shot.md)
+[Project index](README.md) · [Tasks](tasks.md) · [Method](../research/survey.md)
+
+**Have a photo?** [Show one product detail](../guides/product-shot.md). **Have a demo you can adapt?** [Replace the product](../guides/product-swap.md).
+
+**只有商品图**　[拍清一个卖点](../guides/product-shot.md#中文)　·　**有授权带货片**　[换成自家商品](../guides/product-swap.md#中文)
 
 20 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
@@ -27,7 +31,19 @@
   Analyze a product clip, regenerate shots and export an editing project.<br>
   反推商品原片，重生成，交付剪辑工程。[Source · 依据](https://github.com/wangcanyu/daihuo-fanpai/blob/3de5fbcbab6092e2f23b24056767235b95d0a55b/README.md#L4-L10)
 
+<a name="photos-and-listings"></a>
+
 ## Commerce videos from photos or listings · 商品图或商品页做销售视频
+
+**Choose by input.** These three projects gained the most stars in this group of nine from 15 November through 12 December 2026. The weekly counts measure interest in each repository as a whole. Check the linked workflow before choosing.
+
+**先看手里有什么。** 2026 年 11 月 15 日至 12 月 12 日，这组 9 个项目中下列 3 个新增星标最多。数字覆盖整个仓库，不能说明某个功能的使用量。[逐周数据](projects.csv) · [Recount / 离线复算](../research/README.md)
+
+| Starting point / 起点 | Project / 项目 | New stars by week / 逐周新增 |
+| --- | --- | --- |
+| One photo to a sales script / 用单图生成卖点脚本 | [ClipForge](https://github.com/xixihhhh/clipforge/blob/dd3b0193060a6c5e7db3d9daaff20a0ca7c5c602/README.md#L9-L13) | 81 + 103 + 95 + 102 = **381** |
+| A product page to import / 已有商品页 | [OmniMux](https://github.com/omnimux-ai/omnimux-client/blob/e0a94cbea37175e01738776002da995561ca84ce/README.md#L51-L60) | 4 + 145 + 25 + 4 = **178** |
+| One photo, then voice and editing / 一张图，分步配音剪辑 | [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills/blob/9c5363ea354c720d88762832763d94554c2afece/README.md#L4-L6) | 14 + 6 + 10 + 19 = **49** |
 
 - [aaadanzghe/ecommerce-content-agent](https://github.com/aaadanzghe/ecommerce-content-agent) · App · New footage<br>
   Draft copy, images and video for a product.<br>

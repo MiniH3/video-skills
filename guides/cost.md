@@ -1,0 +1,139 @@
+# What does one usable shot cost? · 一条能用的镜头花多少钱
+
+[Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py)
+
+**US$0.060 for one five-second H3 request at 480p.** If you make two billed attempts at that rate and keep one, the generation cost of that keeper is US$0.120. You decide whether a clip is usable. These are calculations using [public list prices](https://minih3.dev/api/pricing) checked on **19 December 2026**, with no account adjustment. No clips were ordered for these examples.
+
+| Your task | Per request at the listed tier |
+| --- | --- |
+| [Product photo](product-shot.md) | **US$0.060** · 480p · 5 s · r2v-1080p |
+| [New opening](hook.md) | **US$0.036** · 480p · 3 s · ref2va |
+| [Bridge two frames](retake.md) | **US$0.075** · 768p · 5 s · fl2va |
+| Same photo at 1080p | **US$0.150** · 1080p · 5 s · r2v-1080p |
+
+Rates apply to the specified generation step. Check your account and the [model limits](https://minih3.dev/api-docs/en/guides/models) before committing. A direct three-second request and a segment from a remake plan have different duration rules. A silent bridge needs two images. Product review, editing and final assembly are separate.
+
+## Get the current price
+
+Run from the repository root with Python 3.9+. Each command makes one anonymous GET to the [price catalog](https://minih3.dev/api/pricing). Input stays on your computer. No API key, media, account lookup or paid request is involved.
+
+```sh
+python3 tools/h3_cost.py product
+python3 tools/h3_cost.py opening --takes 2
+python3 tools/h3_cost.py bridge
+python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p --seconds 5 --json
+```
+
+Use the exact tier name. For the 1080p model, `1920x1080` can resolve to the unsupported 1088p tier in the [official client](https://minih3.dev/api-docs/en/create_video). If the catalog is unavailable or its rules change, the command stops. Add `--snapshot` to explicitly use the [dated price file](../skills/estimate-h3-cost/scripts/h3-rates.json) offline. Run `python3 -ISB tools/test_h3_cost.py` for [local checks](../tools/test_h3_cost.py).
+
+<a name="one-dollar"></a>
+
+### How many tries fit in a dollar?
+
+At the 19 December list price, US$1 covers **16 attempts** at US$0.060 each with US$0.040 left. Each request here is 5 s at 480p. Actual video quality and the count of keepers still need review.
+
+```sh
+python3 tools/h3_cost.py product --budget-usd 1
+```
+
+For an agent, keep the complete [estimate-h3-cost](../skills/estimate-h3-cost/SKILL.md) folder, including its scripts and data. For actual video creation, follow the [official MiniH3 integration guide](https://minih3.dev/api-docs/en/guides/agents) separately.
+
+<a name="check-charge"></a>
+
+### Check the charge after a run
+
+1. Keep the task ID private. Match it in [List your videos](https://minih3.dev/api-docs/en/list_videos). Each entry has `metadata.charged_usd`, which reads zero after a refund. A missing amount needs a check.
+2. If a submission times out, check the original request using its idempotency key. When its status is `unresolved`, wait and check again. A new request could create a second billable job.
+3. Sum the final charges for **all** attempts, including discarded takes. Divide by the number of shots you kept. If none passed, report what you spent and zero usable shots. Keep analysis, additional assets and editing separate.
+
+## Budget a remake one decision at a time
+
+**Stop at a storyboard.** For a reference up to one minute long, the first complete shot, story and asset breakdown costs US$0.250 at the default rate. If the [adaptation checklist](adapt.md) shows that only the shot list will call a model, add US$0.020. That comes to **US$0.270 before video generation**. Estimate this second step with `adapt --stages shots`. If you already have a usable breakdown, count its cost once.
+
+Suppose you own a 12-second reference, already have the required media, and your actual plan allocates two billable segments of 5 and 7 seconds. The following example assumes the default analysis model, first complete delivery and one standalone adaptation. Every listed stage uses a model.
+
+| Decision | Calculation | Subtotal |
+| --- | --- | ---: |
+| [Analyze](https://minih3.dev/api-docs/en/tool_breakdown_v1) the reference for adaptation | One started minute of shots, story and assets | US$0.250 |
+| [Adapt](https://minih3.dev/api-docs/en/tool_adapt_v1) through storyboards | Three stages × US$0.020 | US$0.060 |
+| [Generate](https://minih3.dev/api-docs/en/tool_remake_v1) both planned segments at 480p | (5 + 7) × US$0.012 | US$0.144 |
+| **Total for these items** | One pass | **US$0.454** |
+| Repeat just segment 2 | Add 7 × US$0.012 | **US$0.538 including the repeat** |
+
+```sh
+python3 tools/h3_cost.py breakdown --seconds 12 --contents shot,story,asset
+python3 tools/h3_cost.py adapt --stages outline,script,shots
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --redo 2
+```
+
+The fourth command replaces the third estimate. Use the **billable integer seconds** in the real plan, 5–15 per segment. Segment 1 is the first one. The remake calculator covers the two listed 480p/768p video lines. Check account availability and use the service plan for other combinations.
+
+If all you need is the shot list, a single started minute of `shot` is US$0.020. Requesting `asset` also selects `shot` and `story`. A `script` breakdown also needs `story`. The adaptation estimate counts only the stages you specify. Existing results, partial delivery, series, alternative models, link retrieval, new images, voice, editing, account rates and refunds may change your budget. Check the actual bill. A completed task may still be rejected at review.
+
+## 中文
+
+**一张商品图，先试 5 秒。** 选 H3 `minimax-h3-r2v-1080p` 的 480p 档，按 2026 年 12 月 19 日[公开目录](https://minih3.dev/api/pricing)，一次生成约 **0.060 美元**。同价付费两次只采用一条，生成费就是每条 0.120 美元。这里是算例，未下单出片。账号价格与真实扣退要看账单。
+
+| 想交付什么 | 单次生成估价和条件 |
+| --- | --- |
+| [商品镜头](product-shot.md) | **0.060 美元** · 480p 档 5 秒 · r2v-1080p |
+| [广告新开头](hook.md) | **0.036 美元** · 480p 档 3 秒 · ref2va |
+| [补中间一镜](retake.md) | **0.075 美元** · 768p 档 5 秒 · fl2va，需两帧，无声 |
+| 更高清的商品镜头 | **0.150 美元** · 1080p 档 5 秒 · r2v-1080p |
+
+从仓库根目录运行。需要 Python 3.9 或以上。每次只匿名读取一次价格，输入留在本机，无需登录，不提交任务。末尾加 `--snapshot` 才会用[历史价格](../skills/estimate-h3-cost/scripts/h3-rates.json)。取不到现价或遇到未知规则会停止。加 `--json` 可交给其他工具读取。
+
+```sh
+python3 tools/h3_cost.py product --lang zh
+python3 tools/h3_cost.py opening --takes 2 --lang zh
+python3 tools/h3_cost.py bridge --lang zh
+python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p --seconds 5 --lang zh
+```
+
+[按模型选档](https://minih3.dev/api-docs/zh/guides/models)。填档位名 `1080p`，写 `1920x1080` 可能会被[提交接口](https://minih3.dev/api-docs/zh/create_video)折算到此模型不支持的 1088p。
+
+<a name="one-dollar-zh"></a>
+
+### 1 美元预算能试几次？
+
+按 12 月 19 日 480p 档每次 5 秒估算，1 美元可覆盖 **16 次请求**，每次约 0.060 美元，余 0.040 美元。只计同规格视频生成，能采用几条要逐条看。
+
+```sh
+python3 tools/h3_cost.py product --budget-usd 1 --lang zh
+```
+
+给 Agent 时保留完整的[估价技能目录](../skills/estimate-h3-cost/SKILL.md)，包含脚本和数据。要生成视频可另查 [MiniH3 官方接入指南](https://minih3.dev/api-docs/zh/guides/agents)。
+
+<a name="check-charge-zh"></a>
+
+### 生成后核对实扣
+
+1. 保管好自己的任务编号，在[本人视频列表](https://minih3.dev/api-docs/zh/list_videos)中找到同一条记录。每条的 `metadata.charged_usd` 是实际扣费，退款后为零。字段缺失时标为待核。
+2. 提交超时，先用原幂等键查询。返回 `unresolved` 时继续查原单。直接换键重发可能多扣一次。
+3. 计入所有尝试的最终扣费，包括成功但没采用的镜头。总额除以实际采用数，得到一镜的生成成本。如一条也没采用，列出实际总开销，采用数填 0，单镜成本留空。拉片、素材和剪辑费用分开列。
+
+### 只交分镜
+
+一分钟以内的参考视频，按默认费率首次完整交付镜头、剧情和资产，约 0.250 美元。若[改编清单](adapt.md#中文)显示只有分镜调用模型，加 0.020 美元，合计 **0.270 美元**。估价时，改编这一步选 `adapt --stages shots`。已有可复用的拉片结果，原拉片费只记一次。这里还没算视频生成。
+
+### 复刻一条 12 秒参考片
+
+假设你有权使用原片，已有所需素材。默认模型首次完整交付，单集改编三个阶段都调用模型。计划给出 5 秒、7 秒两段。
+
+1. [拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)按一个计费分钟算。只要镜头表约 0.020 美元。要继续改编，镜头、剧情、资产三项合计约 0.250 美元。单选资产也会补上前两项。单选台词本会补剧情。
+2. [改编](https://minih3.dev/api-docs/zh/tool_adapt_v1)按需选择大纲、剧本、分镜。三个阶段都调用模型并完整交付，合计 0.060 美元。
+3. [复刻](https://minih3.dev/api-docs/zh/tool_remake_v1)要看计划里的**计费整秒**，每段 5 至 15 秒。480p 档两段算 12 秒，约 0.144 美元。以上三项合计 **0.454 美元**。若只付费重做第 2 段，多 0.084 美元，合计 **0.538 美元**。
+
+```sh
+python3 tools/h3_cost.py breakdown --seconds 12 --contents shot,story,asset --lang zh
+python3 tools/h3_cost.py adapt --stages outline,script,shots --lang zh
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --lang zh
+python3 tools/h3_cost.py remake --model minimax-h3-ref2va --resolution 480p --segments 5,7 --redo 2 --lang zh
+```
+
+最后一行已包含两段第一次生成费。段号从 1 开始。本工具的复刻估价只覆盖 ref2va 与 ref2va-plus 两条线的 480p 和 768p 档。账号能用哪条、分几段，以实际计划为准。
+
+另计链接抓取、额外出图、配音、剪辑等费用。整剧、其他分析模型、复用、部分交付和退款按实际账单处理。最终看采用成本时，把同批已扣款减去已收到的退款，再除以通过验收的成片数。**没有一条通过时，只报已花金额和未采用原因。**
+
+[任务索引](../catalog/tasks.md) · [拉片](breakdown.md) · [改编](adapt.md) · [分镜](storyboard.md) · [复刻](remake.md)

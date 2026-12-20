@@ -1,0 +1,29 @@
+# Turn a board into individual shots · 分镜与单镜交接
+
+[Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
+
+**Take away** a shot list that says who is visible, who is speaking, which picture belongs to the shot and how much time the edit needs. Start with a script, a board you can use, or the shots stage of an [adaptation](adapt.md).
+
+| In the [mitten exercise](../examples/mitten/README.md) | What belongs in the shot | What would spoil it |
+| --- | --- | --- |
+| B, 2–5 s | Nell holding one red mitten. Ivo speaks from behind the curtain. | Putting Ivo on camera because his name appears in the dialogue. |
+| C, 5–8 s | Nell turns the same mitten inside out. | Using the full four-panel page as the single image reference. |
+| D, 8–12 s | The paper star drops. Leave a moment for the viewer to see it. | Showing the star before the turn or cutting before it lands. |
+
+1. If you have a grid, separate and label each panel. Check borders, lettering and speech bubbles. If a drawing crosses two cells, ask for the original panel before cropping it.
+2. Read the dialogue with pauses. Allocate time to actions that must follow the line. Record the frames needed for the edit plus any extra frames needed at both ends.
+3. Select one authorized reference for each intended use. Preserve the board for context. Check the [shot-list schema](https://github.com/zyz254009-crypto/script-to-shootable-storyboard/blob/e1ee698cf5cc94b035560937540134fb7bdb0a07/references/schemas/shot-list.schema.json#L537-L547) for duration fields, then verify the footage can cover the actual cut.
+
+**H3 scope.** The [shots stage](https://minih3.dev/api-docs/en/tool_adapt_v1) can turn a current adaptation into a shot list. It is one of the three stages already counted in the [US$0.060 example](cost.md). A user-supplied grid needs separate preparation. The plan does not order any video.
+
+## 中文
+
+**要交一张可以分开执行的镜表。** 一镜一行，填写原文段号、画内人物、说话人、动作、参考图、入片时长和两端预留。已有剧本或四格图，可从[纸星星镜表](../examples/mitten/shots.csv)开始。
+
+- B 镜只有小宁拿着一只手套。阿禾在帘后说话，别因为他有台词就把他放入画面。
+- C 镜翻手套。若只有四格板，先分格查边框、文字和跨格物体。跨格无法切清就补单图。交这一镜时明确哪张图能用。
+- D 镜才掉出纸星星。先把动作和对白读一遍，看清落下的时间，再查剪辑需要的两端余量。
+
+已有有效改编结果可走 [MiniH3 分镜阶段](https://minih3.dev/api-docs/zh/tool_adapt_v1)。它已包含在[三阶段 0.060 美元算例](cost.md)中，别重复计费。外部镜表和四格图需自行整理。生成视频另行确认。
+
+[Restage / 复刻](remake.md) · [Replace one shot / 短剧补一镜](retake.md) · [Revise the script / 调整剧本](adapt.md)

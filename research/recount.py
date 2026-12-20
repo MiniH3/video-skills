@@ -41,3 +41,9 @@ for scope, rows in (("all", complete),
     for key, numbers in sorted(groups.items(), key=lambda x: -median(x[1])):
         if len(numbers) >= 5:
             print(key, len(numbers), median(numbers))
+
+# All formats, including projects that assemble existing material.
+sales = [r for r in complete if r["deliverable_zh"] == "商品图或商品页做销售视频"]
+print("Product photos or listings, all formats / 商品图或商品页，所有形式", len(sales))
+for row in sorted(sales, key=lambda r: (-r["stars"], r["repository"].casefold())):
+    print(row["repository"], " + ".join(row[k] for k in weeks), "=", row["stars"])

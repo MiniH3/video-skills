@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-19T09:08:59+08:00",
+  "source": "https://minih3.dev/api/pricing",
+  "guide": "https://minih3.dev/api-docs/en/guides/models",
+  "models": {
+    "minimax-h3-fl2va": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015"
+      }
+    },
+    "minimax-h3-lipsync": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1080p": "0.03"
+      }
+    },
+    "minimax-h3-r2v-1080p": {
+      "max_seconds": 10,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1080p": "0.03"
+      }
+    },
+    "minimax-h3-r2v-2k": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1088p": "0.03",
+        "1440p": "0.03"
+      }
+    },
+    "minimax-h3-ref2va": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "768p": "0.015",
+        "480p": "0.012"
+      }
+    },
+    "minimax-h3-ref2va-1080p": {
+      "max_seconds": 10,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1080p": "0.03"
+      }
+    },
+    "minimax-h3-ref2va-2k": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1088p": "0.03",
+        "1440p": "0.03"
+      }
+    },
+    "minimax-h3-ref2va-plus": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "768p": "0.015",
+        "480p": "0.012"
+      }
+    },
+    "minimax-h3-t2v-2k": {
+      "max_seconds": 15,
+      "usd_per_second": {
+        "480p": "0.012",
+        "768p": "0.015",
+        "1088p": "0.03",
+        "1440p": "0.03"
+      }
+    }
+  },
+  "breakdown_usd_per_started_minute": {
+    "shot": "0.02",
+    "story": "0.15",
+    "asset": "0.08",
+    "script": "0.05"
+  },
+  "adapt_usd_per_completed_model_stage": "0.02"
+}

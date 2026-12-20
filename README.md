@@ -1,21 +1,32 @@
 [![Video Skills by MiniH3. Three shots of a lighthouse, from a wide shot to a close-up.](assets/video-skills.svg)](catalog/README.md)
 
-[简体中文](README.zh-CN.md) · [Project index](catalog/README.md) · [Skills only](catalog/skills.md) · [24 tasks](catalog/tasks.md) · [Research](research/README.md) · [Contribute](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [24 tasks](catalog/tasks.md) · [287 projects](catalog/README.md) · [Skills only](catalog/skills.md) · [Estimate costs](guides/cost.md)
 
-**Find a video workflow for the material you already have.** Explore 287 public GitHub projects by what they help you deliver. Each entry links to the original project and the version of its documentation we reviewed.
+**Pick a task.** Each guide starts with material you have and ends with a check you can run.
 
-[Browse 22 categories](catalog/README.md) · [Search offline](catalog/explore.html) · [Get the CSV](catalog/projects.csv)
+**5 seconds of H3 video at 480p ≈ US$0.06** for one request at [19 December 2026 list prices](guides/cost.md). Account rates may differ. [Check live rates](guides/cost.md) without a key.
 
-## What are you making?
+[Use the estimate skill](skills/estimate-h3-cost/SKILL.md) · [How many attempts fit in US$1?](guides/cost.md#one-dollar)
 
-| Start with | Get |
+## Start with your material
+
+| I have | I want to |
 | --- | --- |
-| A product photo | [A product shot you can check against the original](guides/product-shot.md) |
-| An edited scene | [A new middle shot with the surrounding cuts and audio intact](guides/retake.md) |
-| A filmed ad | [Two openings that share the same main cut](guides/hook.md) |
-| A reference clip | [An editable shot list with timecodes](guides/breakdown.md) |
-| A web app feature | [A short launch demo](guides/launch.md) |
-| A browser game | [A trailer made from gameplay](guides/game.md) |
+| Drama footage I can adapt | [Remake one episode](guides/remake.md#episode) or [keep a cast consistent across episodes](guides/remake.md#series) |
+| One product photo | [Make a product shot and check the label](guides/product-shot.md) |
+| An authorized product video | [Adapt the demo to my own product](guides/product-swap.md) |
+| A finished ad | [Change only the first three seconds](guides/hook.md) |
+| Two approved shots | [Replace the shot between them](guides/retake.md) |
+| A reference clip | [Make an editable shot list](guides/breakdown.md) or [restage one action](guides/remake.md) |
+| A story or a script | [Adapt one scene](guides/adapt.md) or [plan each shot](guides/storyboard.md) |
+| A working app | [Demonstrate a new feature](guides/launch.md) |
+| Gameplay footage | [Cut a trailer](guides/game.md) |
+
+**Working from a cleared video?** [Break it down](guides/breakdown.md) → [adapt the story](guides/adapt.md) → [plan shots](guides/storyboard.md) → [restage](guides/remake.md). Stop as soon as you have the deliverable you need.
+
+**Looking for a project?** [22 categories](catalog/README.md) · [Search offline](catalog/explore.html) · [Project CSV](catalog/projects.csv) · [Research](research/README.md) · [Contribute](CONTRIBUTING.md)
+
+**Need an example?** [Four shots, one reveal](examples/mitten/README.md) comes with an editable [shot table](examples/mitten/shots.csv).
 
 ## Would you catch a one-frame slip?
 

@@ -1,0 +1,5 @@
+shot_id,source_ids,fps,start_frame,end_exclusive,visible,speaker,voice_position,action_en,action_zh
+A,S1,24,0,48,,,,Dryer stops,烘干机停下
+B,S1+S2,24,48,120,Nell,Ivo,offscreen,One red mitten comes out of the basket,小宁拿起一只红手套
+C,S3,24,120,192,Nell,,,Turn the mitten inside out,翻出手套内里
+D,S3,24,192,288,,,,A paper star lands,纸星星落在柜台上

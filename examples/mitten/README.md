@@ -1,0 +1,36 @@
+# The missing star · 星星到哪儿去了
+
+[Home](../../README.md) · [中文首页](../../README.zh-CN.md) · [Shot table / 镜表](shots.csv)
+
+A short original scene for planning. There is no source movie, generation result or customer case behind it. All timings below are editorial choices.
+
+这是我们写的分镜练习。时间由编排者指定。练习只提供文字和镜表，没有生成视频。
+
+| Source | English | 中文 |
+| --- | --- | --- |
+| S1 | The dryer stops. Nell lifts a single red mitten from the laundry basket. | 烘干机停了。小宁从衣篮里拎出一只红手套。 |
+| S2 | Ivo calls from behind the curtain, “Found it?” | 帘子后面，阿禾问，「找到了吗？」 |
+| S3 | Nell turns the mitten inside out. A paper star falls onto the counter. | 小宁把手套翻过来。一颗纸星星掉在柜台上。 |
+
+## Four shots, one reveal · 四镜交代一次发现
+
+| Shot | Seconds | Frames at 24 fps | What to check · 验收 |
+| --- | ---: | --- | --- |
+| A | 0–2 | [0, 48) | The dryer stops. No star yet. 烘干机停下，星星还没出现。 |
+| B | 2–5 | [48, 120) | Nell lifts one mitten. Ivo speaks offscreen. 小宁拿起一只手套，阿禾在画外说话。 |
+| C | 5–8 | [120, 192) | The same hand turns the mitten inside out. 同一只手翻出手套内里。 |
+| D | 8–12 | [192, 288) | The star lands. Hold long enough to recognize it. 星星落下，留出看清它的时间。 |
+
+Frame numbers start at zero. The end of each range is the first excluded frame. The cut from B to C falls between frames 119 and 120. Only Ivo speaks. A person heard in the scene can be absent from the picture.
+
+帧号从 0 起，区间左含右不含。B 到 C 的切点在第 119 帧和第 120 帧之间。说话的只有阿禾，画面里可以没有他。
+
+## Change one decision · 只改一个决定
+
+- **Cut.** Move the boundary between B and C by two frames. Keep A and D intact. Review the new B and C, then reconfirm the seam and any timing that depends on it.
+- **Dialogue.** Try “Did you find my little paper star?” Check whether saying the name early spoils the reveal. Read the line aloud before fixing its length.
+- **Restaging.** Keep only the order “search, turn, reveal”. In a new scene, a florist opens a folded leaf and a drop of rain rolls onto a receipt. Record the new action and assets separately.
+
+改切点时把 B 和 C 的交界后移两帧。A、D 的边界不变，复核 B、C 的动作和依赖它们的时序。把台词换成「找到我的纸星星了吗」再读一遍，听听谜底是否说早了。若只借动作节奏，另写一场花店戏，翻开卷叶，一滴雨水落在收据上。新动作和素材另列。
+
+[Breakdown / 拉片](../../guides/breakdown.md) · [Adaptation / 改编](../../guides/adapt.md) · [Storyboard / 分镜](../../guides/storyboard.md) · [Restaging / 复刻](../../guides/remake.md)

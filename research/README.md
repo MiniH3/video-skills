@@ -4,6 +4,8 @@
 
 - [What counts as a product video? · 商家与软件团队怎么选](product-video.md)<br>
   129 promo entries, recategorized by their main input and example.
+- [Product photos and listings · 商品图和商品页](../catalog/product.md#photos-and-listings)<br>
+  Compare nine projects by their starting material. The last section of the recount lists their weekly figures.
 - [Which tasks need new footage? · 哪些交付需要新镜头](survey.md)<br>
   A snapshot of 287 projects, with a reproducible comparison of selected workflows.
 - [Can you catch a one-frame slip? · 多改一帧如何发现](../examples/one-shot/README.md)<br>
