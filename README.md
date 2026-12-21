@@ -14,7 +14,7 @@
 
 ## Start with your material
 
-[Shop](#from-photo) · [Drama](#from-episode) · [Ads](#from-hook) · [Edit](#from-finish) · [Apps](#from-app) · [Games](#from-game)
+[Shop](README.md#from-photo) · [Drama](README.md#from-episode) · [Ads](README.md#from-hook) · [Edit](README.md#from-finish) · [Apps](README.md#from-app) · [Games](README.md#from-game)
 
 <table>
 <thead><tr><th align="left">Scene</th><th align="left">I have → I want to</th></tr></thead>
