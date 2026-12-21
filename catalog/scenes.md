@@ -2,19 +2,28 @@
 
 [中文](#中文) · [Sign up and set a limit](../START.md#account) · [Use an agent](../START.md#agent) · [Check the price](../guides/cost.md) · [Updates](../guides/updates.md)
 
-[Commerce](#commerce) · [Drama & comics](#drama) · [Advertising](#ads) · [Creators](#creators) · [All 24 tasks](tasks.md) · [Worked edits](../workflows/README.md) · [Find a project](../research/selection.md)
+[Commerce](#commerce) · [Drama & comics](#drama) · [Advertising](#ads) · [Creators](#creators) · [Apps](#app) · [Games](#game) · [All 24 tasks](tasks.md) · [Worked edits](../workflows/README.md) · [Find a project](../research/selection.md)
 
-Choose a result. With the [official pack](../START.md#agent) loaded, give the agent the request beside it. Add your non-negotiable detail, like “the lid twists open.” Use only material you have permission to share. Ask for the upload list and price **before** every paid step. Keep keys out of chat.
+Choose a starting point. The [skills](../skills/README.md), [tools](../tools/README.md) and [worked edits](../workflows/README.md) here come from this repository. [Community projects](README.md) are independent.
+
+Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the numbered requests and add a detail it must preserve, such as “the lid twists open.” Use cleared material. Ask what will be uploaded and what it will cost before approving each step. Keep keys out of chat.
 
 <a name="commerce"></a>
 
 ## Commerce
 
-[MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
+| I have | My next step |
+| --- | --- |
+| **One product photo**<br><a href="../guides/product-shot.md"><img src="../assets/scenes/ec-photo.webp" width="186" alt="Move in from a cup photo to the lid"></a> | **[Make a product shot and check the label](../guides/product-shot.md)**<br>[Try in MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Review skill](../skills/product-shot/SKILL.md) · [Read the model number](../workflows/08-product-photo.md) · [Compare two real takes](../examples/field-test/README.md) |
+| **An authorized product video**<br><a href="../guides/product-swap.md"><img src="../assets/scenes/ec-reference.webp" width="186" alt="Keep the timing and replace the bottle with a cup"></a> | **[Swap in my product](../guides/product-swap.md) · [Price the first 10 seconds](../guides/product-swap.md#budget) · [Plan several versions](scenes.md#products)**<br>[Swap in MiniH3](https://minih3.dev/catalog/swap-product?lang=en) · [Check the twist cap](../workflows/09-swap.md) · [Review segment one](../guides/first-segment.md) |
 
-<a href="../guides/product-swap.md"><img src="../assets/scenes/ec-reference.webp" width="48%" alt="Keep the timing and replace the bottle with a cup"></a> <a href="../guides/product-shot.md"><img src="../assets/scenes/ec-photo.webp" width="48%" alt="Move in from a cup photo to the lid"></a>
+AI illustrations [for display only](../RIGHTS.md).
 
-[Swap a product](../guides/product-swap.md) · [Start with a photo](../guides/product-shot.md) · AI illustrations for display only. Choose a picture for instructions.
+**One photo from the terminal**　[`quote`](../tools/README.md#photo) → [`submit`](../tools/README.md#submit) → [`status`](../tools/README.md#status) → [`fetch`](../tools/README.md#fetch). Only `submit` uploads the photo and starts a paid job. If the connection drops, look up the original job before doing anything else.
+
+**Try another edit**　[Cut an unboxing](../workflows/10-unboxing.md) · [Write one product into a scene](../workflows/11-product-scene.md)
+
+[MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [Prices](https://minih3.dev/prices?lang=en) · [Back to my material](../README.md#from-photo)
 
 1. **[Rebuild a reference ad around my product](../guides/product-swap.md).** I have a video and photos of my own item. Preserve the reveal time. Check every action and line against my product. Show me the first segment plan before making a clip.
 2. **[Make a product shot from one photo](../guides/product-shot.md).** I need a five-second shot of the front label. Quote one 480p Plus take and stop after that take. [Use the terminal](../START.md#terminal) or [try the API at 768p](../guides/api.md).
@@ -35,9 +44,17 @@ Choose a result. With the [official pack](../START.md#agent) loaded, give the ag
 
 ## Drama and comics
 
-<a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="49%" alt="A passage becomes a wide shot and a close-up in the rain"></a>
+| I have | My next step |
+| --- | --- |
+| **Drama footage I can adapt** | **[Remake one episode](../guides/remake.md#episode) · [Keep the same cast across episodes](../guides/remake.md#series)**<br>[Break down the episode](../guides/workflow.md#breakdown) · [What five dramas taught us](../research/drama.md) |
+| **A story or a script**<br><a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="186" alt="A passage becomes a wide shot and a close-up in the rain"></a> | **[Adapt one scene](../guides/adapt.md) · [Plan each shot](../guides/storyboard.md)**<br>[Adaptation skill](../skills/video-adaptation/SKILL.md) · [Storyboard skill](../skills/video-storyboard/SKILL.md)<br>[Save the reveal](../workflows/05-adapt.md) · [Split a four-panel board](../workflows/06-storyboard.md) |
+| **Two approved shots** | **[Replace only the shot in between](../guides/retake.md)**<br>[Retake skill](../skills/shot-retake/SKILL.md) · [Repair a hand at a cut](../workflows/01-retake.md) · [Find the one-frame error](../examples/one-shot/README.md) |
 
-[From a script to a scene](../guides/workflow.md#text) · AI illustration for display only.
+AI illustrations [for display only](../RIGHTS.md).
+
+**Check the replacement locally**　[`plan-shot`](../tools/README.md#edit) → [`preview`](../tools/README.md#edit) → [`compare`](../tools/README.md#edit). Inspect the frames and sound on both sides of the replacement.
+
+[Try the four-shot script](../examples/mitten/README.md) · [Back to my material](../README.md#from-episode)
 
 1. **[Turn a story or script into a first scene](../guides/workflow.md#text).** Start from my authorized passage. Quote an outline only. After approval, check inferred speakers and [plan the shots](../guides/workflow.md#shots).
 2. **[Track characters across episodes](../guides/remake.md#series).** Break down the episodes in order. Show uncertain identity matches before merging the cast list.
@@ -49,12 +66,33 @@ Choose a result. With the [official pack](../START.md#agent) loaded, give the ag
 
 ## Advertising
 
+| I have | My next step |
+| --- | --- |
+| **A finished ad** | **[Change only the first three seconds](../guides/hook.md)**<br>[Opening skill](../skills/ad-hook-swap/SKILL.md) · [Keep the body intact](../workflows/03-ad-opening.md) · [Watch the H3 attempts](../examples/field-test/README.md#hooks) |
+| **A reference clip** | **[Get an editable shot list](../guides/breakdown.md) · [Restage one action](../guides/remake.md)**<br>[Breakdown skill](../skills/video-breakdown/SKILL.md) · [Restaging skill](../skills/video-remake/SKILL.md)<br>[Find the end of the push](../workflows/02-breakdown.md) · [Change the gesture](../workflows/07-restage.md) |
+
+**Use a local clip**　[`inspect`](../tools/README.md#inspect) → [`frames`](../tools/README.md#inspect). Check the file and extract the frames on either side of the cut. [Trace the lantern clip](../examples/field-test/README.md#trace).
+
+[Community ad projects](ads.md) · [Back to my material](../README.md#from-hook)
+
 1. **[Build a brand ad from a reference](../guides/workflow.md#breakdown).** Mark the opening, proof and call to action. Replace each with a cleared brand asset. Use [real app screens](../guides/launch.md) or [captured gameplay](../guides/game.md) where viewers need to see the product work.
 2. **[Test two openings](../guides/hook.md).** Use the same cut point, body and offer. Compare the transition before running a campaign. [Join approved shots](../guides/finish.md#join) if the files qualify.
 
 <a name="creators"></a>
 
 ## Creators
+
+**Several finished shots** → [Join clips, add music and captions, then check the cut](../guides/finish.md)
+
+[Join](../guides/finish.md#join) → [Voice](../guides/finish.md#voice) → [Music](../guides/finish.md#music) → [Captions](../guides/finish.md#captions) → [Check](../guides/finish.md#checks) → [Download](../guides/finish.md#download)
+
+Check the [source requirements](../guides/finish.md) first. To cut a local MP4, [extract timecodes](../guides/workflow.md#local) and use a [local editor](clips.md).
+
+**Edit speech**　[Cover a pause](../workflows/04-voice-gap.md) · [Shorten an interview](../workflows/19-interview.md) · [Match narration to shots](../workflows/22-narration.md) · [Replace one line](../workflows/23-voice-repair.md)
+
+**Explain with pictures**　[Keep text editable](../workflows/20-editable-motion.md) · [Explain two charges](../workflows/21-explain.md) · [Preserve room layout](../workflows/24-one-room.md)
+
+[Back to my material](../README.md#from-finish)
 
 <a name="portrait"></a>
 
@@ -74,23 +112,56 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 
 [Find projects by output](README.md) · [Compare costs](../guides/cost.md#finish)
 
+<a name="app"></a>
+
+## Apps
+
+**A working app** → [Demonstrate a new feature](../guides/launch.md)
+
+Record one real tap and the resulting screen. Hide personal details. Keep the before and after states long enough to read.
+
+**Use your recording**　[Loop the action](../workflows/14-feature-loop.md) · [Cut a store preview](../workflows/15-store-preview.md) · [Update one screen](../workflows/13-update-screen.md) · [Lead into the click](../workflows/12-silent-reaction.md)
+
+[Community recording tools](apps.md) · [Back to my material](../README.md#from-app)
+
+<a name="game"></a>
+
+## Games
+
+**Gameplay footage** → [Cut a trailer](../guides/game.md)
+
+Keep the input, the action and the result from the same play. Can a new viewer explain what the player did?
+
+**Use your gameplay**　[Plan 15 seconds](../workflows/16-game-trailer.md) · [Compare two openings](../workflows/17-game-openings.md) · [Keep the setup for a highlight](../workflows/18-highlight.md)
+
+[Community gameplay projects](gameplay.md) · [Back to my material](../README.md#from-game)
+
 ## 中文
 
 [开通 MiniH3 和设限额](../START.zh-CN.md#account) · [让助手做](../START.zh-CN.md#agent) · [查费用](../guides/cost.md#中文) · [版本更新](../guides/updates.md#中文)
 
-[电商带货](#commerce-zh) · [短剧与漫剧](#drama-zh) · [广告](#ads-zh) · [自媒体](#creators-zh) · [全部 24 个任务](tasks.md) · [照着做](../workflows/README.md) · [按任务选开源项目](../research/selection.md)
+[电商带货](#commerce-zh) · [短剧与漫剧](#drama-zh) · [广告](#ads-zh) · [自媒体](#creators-zh) · [App](#app-zh) · [游戏](#game-zh) · [全部 24 个任务](tasks.md) · [照着做](../workflows/README.md) · [按任务选开源项目](../research/selection.md)
 
-按想拿到的结果选。加载[官方技能包](../START.zh-CN.md#agent)后，可以把对应的要求交给助手，加上不能拍错的细节，例如「瓶盖是旋开的」。只交有权使用的素材。每一步先确认要上传什么、花多少钱，密钥不要放进对话。
+先按手里的素材选。这里的[技能](../skills/README.md#中文)、[命令行工具](../tools/README.md#中文)和[练习](../workflows/README.md)由我们编写。[社区项目](README.md)由各自的作者维护。
+
+用 [MiniH3 官方技能包](../START.zh-CN.md#agent)时，可把下方一条编号要求交给助手，加上不能拍错的细节，例如「瓶盖是旋开的」。只交有权使用的素材。每一步先确认上传清单和费用，密钥不要放进对话。
 
 <a name="commerce-zh"></a>
 
 ### 电商带货
 
-[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
+| 手里有什么 | 从哪一步开始 |
+| --- | --- |
+| **一张商品图**<br><a href="../guides/product-shot.md#中文"><img src="../assets/scenes/ec-photo.webp" width="186" alt="从随行杯全貌推到杯盖细节"></a> | **[试拍并核对标签](../guides/product-shot.md#中文)**<br>[去 MiniH3 试拍](https://minih3.dev/catalog/product-photo?lang=zh) · [验片技能](../skills/product-shot/references/guide.zh.md) · [练习看清型号](../workflows/08-product-photo.md#中文) · [对比两条真实试片](../examples/field-test/README.zh-CN.md) |
+| **一条授权带货片**<br><a href="../guides/product-swap.md#中文"><img src="../assets/scenes/ec-reference.webp" width="186" alt="把瓶子换成随行杯，保留原片机位"></a> | **[换成我的商品](../guides/product-swap.md#中文) · [算首段 10 秒的费用](../guides/product-swap.md#budget-zh) · [逐款做片](scenes.md#products-zh)**<br>[去 MiniH3 换品](https://minih3.dev/catalog/swap-product?lang=zh) · [旋盖杯练习](../workflows/09-swap.md#中文) · [只审第一段](../guides/first-segment.md#中文) |
 
-<a href="../guides/product-swap.md#中文"><img src="../assets/scenes/ec-reference.webp" width="48%" alt="把瓶子换成随行杯，保留原片机位"></a> <a href="../guides/product-shot.md#中文"><img src="../assets/scenes/ec-photo.webp" width="48%" alt="从随行杯全貌推到杯盖细节"></a>
+图为 AI 步骤示意，[仅作展示](../RIGHTS.md#中文)。
 
-[参考片换品](../guides/product-swap.md#中文) · [从一张图开始](../guides/product-shot.md#中文) · AI 步骤示意，点图看做法。仅作展示。
+**用终端从单图出片**　[`quote`](../tools/README.md#photo-zh) → [`submit`](../tools/README.md#submit-zh) → [`status`](../tools/README.md#status-zh) → [`fetch`](../tools/README.md#status-zh)。其中只有 `submit` 会上传图片并发起付费任务。断线先查原单。
+
+**更多练习**　[拆开箱片](../workflows/10-unboxing.md#中文) · [把商品放进剧情](../workflows/11-product-scene.md#中文)
+
+[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [价格](https://minih3.dev/prices?lang=zh) · [回首页按素材选](../README.zh-CN.md#from-photo)
 
 1. **[参考一条视频，换成我的商品](../guides/product-swap.md#中文)**　我有参考片和自己的商品图。保留揭晓卖点的时机，逐镜核对自家商品的动作和台词。出片前先给我看第一段计划。
 2. **[一张商品图做展示短片](../guides/product-shot.md#中文)**　用五秒展示正面标签。先报一次 Plus 480p 的费用，只做一条给我看。[用终端做](../START.zh-CN.md#terminal)或[用 768p 接口](../guides/api.md#中文)。
@@ -111,9 +182,17 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 
 ### 短剧与漫剧
 
-<a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="49%" alt="一段文字拆成雨中远景和回头近景"></a>
+| 手里有什么 | 从哪一步开始 |
+| --- | --- |
+| **有权改编的短剧** | **[改编一集](../guides/remake.md#episode-zh) · [跨集统一角色](../guides/remake.md#series-zh)**<br>[按集拉片](../guides/workflow.md#breakdown) · [五部剧对照记录](../research/drama.md#中文) |
+| **原文或剧本**<br><a href="../guides/workflow.md#text"><img src="../assets/scenes/dr-script.webp" width="186" alt="一段文字拆成雨中远景和回头近景"></a> | **[改编一场戏](../guides/adapt.md#中文) · [逐镜做分镜](../guides/storyboard.md#中文)**<br>[改编技能](../skills/video-adaptation/references/guide.zh.md) · [分镜技能](../skills/video-storyboard/references/guide.zh.md)<br>[别提前揭底](../workflows/05-adapt.md#中文) · [把四格分成独立镜头](../workflows/06-storyboard.md#中文) |
+| **已确认的前后两镜** | **[只补中间一镜，保留原声](../guides/retake.md#先看有没有可用备选)**<br>[补镜技能](../skills/shot-retake/references/guide.zh.md) · [只修穿帮的手](../workflows/01-retake.md#中文) · [找出一帧误差](../examples/one-shot/README.md) |
 
-[从剧本到第一场戏](../guides/workflow.md#text) · AI 步骤示意，仅作展示。
+图为 AI 步骤示意，[仅作展示](../RIGHTS.md#中文)。
+
+**在本机检查补镜**　[`plan-shot`](../tools/README.md#edit) → [`preview`](../tools/README.md#edit) → [`compare`](../tools/README.md#edit)。查替换区间两侧的画面和声音。
+
+[跟做原创四镜戏](../examples/mitten/README.md#中文) · [回首页按素材选](../README.zh-CN.md#from-episode)
 
 1. **[从小说或剧本做第一场戏](../guides/workflow.md#text)**　用我有权改编的片段，先报大纲费用。确认后核对推断的说话人和新增情节，再[分步做剧本和分镜](../guides/workflow.md#shots)。
 2. **[拆解整部剧，理清人物和剧情](../guides/remake.md#series-zh)**　按集序拆解。合并人物名单前，先给我看可能是同一人的角色和依据。
@@ -125,12 +204,33 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 
 ### 广告
 
+| 手里有什么 | 从哪一步开始 |
+| --- | --- |
+| **一条实拍广告** | **[只换开头三秒](../guides/hook.md#同一段实拍正文两种进入方式)**<br>[换开头技能](../skills/ad-hook-swap/references/guide.zh.md) · [正文逐帧不变](../workflows/03-ad-opening.md#中文) · [看 H3 试片](../examples/field-test/README.zh-CN.md#hooks) |
+| **一段参考片** | **[拉成可改的镜表](../guides/breakdown.md#中文) · [复刻一个动作](../guides/remake.md#中文)**<br>[拉片技能](../skills/video-breakdown/references/guide.zh.md) · [复刻技能](../skills/video-remake/references/guide.zh.md)<br>[找到推近结束处](../workflows/02-breakdown.md#中文) · [保留节奏换动作](../workflows/07-restage.md#中文) |
+
+**用本地片源**　[`inspect`](../tools/README.md#inspect) → [`frames`](../tools/README.md#inspect)。先读规格，再取切点两边的帧。[用露营灯实片跟做](../examples/field-test/README.zh-CN.md#trace)。
+
+[社区广告项目](ads.md) · [回首页按素材选](../README.zh-CN.md#from-hook)
+
 1. **[按参考广告的结构做品牌短片](../guides/workflow.md#breakdown)**　拆出开头、证明和结尾动作，逐项换成有权使用的品牌素材。需要证明功能时，用[真实 App 录屏](../guides/launch.md#最重要的是点击前后)或[游戏实机画面](../guides/game.md#让没玩过的人复述一遍)。
 2. **[同一条广告，试几个开头](../guides/hook.md#同一段实拍正文两种进入方式)**　接点、正文、优惠不动。先比较两个开头接回正文是否顺畅，投放效果另测。符合来源要求时可[拼接已确认的镜头](../guides/finish.md#join)。
 
 <a name="creators-zh"></a>
 
 ### 自媒体
+
+**几段已做好的镜头** → [剪拼、加人声配乐、上字幕、查成片](../guides/finish.md#中文)
+
+[拼接](../guides/finish.md#join) → [人声](../guides/finish.md#voice) → [配乐](../guides/finish.md#music) → [字幕](../guides/finish.md#captions) → [验片](../guides/finish.md#checks) → [下载](../guides/finish.md#download)
+
+先核对[剪拼支持的素材来源](../guides/finish.md#中文)。手头是本地 MP4 时，可以[取时间码](../guides/workflow.md#local)，再用[本机剪辑工具](clips.md)。
+
+**口播练习**　[口播空档补画面](../workflows/04-voice-gap.md#中文) · [拆访谈](../workflows/19-interview.md#中文) · [旁白配画面](../workflows/22-narration.md#中文) · [补一句配音](../workflows/23-voice-repair.md#中文)
+
+**图解练习**　[保留可改的文字](../workflows/20-editable-motion.md#中文) · [讲清两次费用](../workflows/21-explain.md#中文) · [带看同一间房](../workflows/24-one-room.md#中文)
+
+[回首页按素材选](../README.zh-CN.md#from-finish)
 
 <a name="portrait-zh"></a>
 
@@ -149,3 +249,27 @@ At [20 Dec 2026 list prices](https://minih3.dev/api/pricing) this generation is 
 按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)，这次生成约 0.060 美元。录音变长或变短，记得改请求秒数，音频提前结束仍按请求的秒数计费。[只用横屏或竖屏](https://minih3.dev/api-docs/zh/guides/models#lipsync)。[查单与取片](../START.zh-CN.md#recover)。已有画面只想叠人声，可以[放入已有录音](../guides/finish.md#voice)。
 
 [按交付结果找项目](README.md) · [看成片费用](../guides/cost.md#finish-zh)
+
+<a name="app-zh"></a>
+
+### App 演示
+
+**可操作的 App** → [演示新功能](../guides/launch.md#最重要的是点击前后)
+
+录下真实点击和结果，遮住个人信息。让观众看得清点击前后的状态。
+
+**用自己的录屏跟做**　[循环演示](../workflows/14-feature-loop.md#中文) · [商店预览](../workflows/15-store-preview.md#中文) · [只重录改版页](../workflows/13-update-screen.md#中文) · [反应镜头接点击](../workflows/12-silent-reaction.md#中文)
+
+[社区录屏工具](apps.md) · [回首页按素材选](../README.zh-CN.md#from-app)
+
+<a name="game-zh"></a>
+
+### 游戏实机
+
+**游戏实机画面** → [剪第一条预告](../guides/game.md#让没玩过的人复述一遍)
+
+保留同一次操作的起因、动作和结果。让没玩过的人看一遍，能复述玩家做了什么吗？
+
+**用自己的实机画面跟做**　[15 秒预告](../workflows/16-game-trailer.md#中文) · [对比两个开头](../workflows/17-game-openings.md#中文) · [保留高光起因](../workflows/18-highlight.md#中文)
+
+[社区游戏项目](gameplay.md) · [回首页按素材选](../README.zh-CN.md#from-game)

@@ -12,15 +12,59 @@
 
 **[MiniH3 更新](guides/updates.md#中文)**　[视频包 30 · 电商包 11](guides/versions.zh-CN.md) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
-[电商带货](catalog/scenes.md#commerce-zh) · [短剧与漫剧](catalog/scenes.md#drama-zh) · [广告](catalog/scenes.md#ads-zh) · [自媒体](catalog/scenes.md#creators-zh)
+## 从手里的素材开始
 
-<p align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="23%" alt="电商带货 · 购物袋和一只绿色随行杯"></a> <a href="catalog/scenes.md#drama-zh"><img src="assets/scenes/drama.webp" width="23%" alt="短剧与漫剧 · 红伞下回头的女子"></a> <a href="catalog/scenes.md#ads-zh"><img src="assets/scenes/ads.webp" width="23%" alt="广告 · 运动鞋与两张细节图"></a> <a href="catalog/scenes.md#creators-zh"><img src="assets/scenes/creators.webp" width="23%" alt="自媒体 · 戴耳机在麦克风前录音的创作者"></a></p>
+[电商](#from-photo) · [短剧](#from-episode) · [广告](#from-hook) · [剪辑](#from-finish) · [App](#from-app) · [游戏](#from-game)
 
-AI 场景示意，点图选任务。[仅作展示](RIGHTS.md#中文)
+<table>
+<thead><tr><th align="left">场景</th><th align="left">手里的素材 → 想做什么</th></tr></thead>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="166" alt="电商带货 · 购物袋和一只绿色随行杯"></a><br><strong><a href="catalog/scenes.md#commerce-zh">电商</a></strong></td>
+<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/field-test/README.zh-CN.md">两次试片</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-swap"></a><strong>一条授权带货片</strong> → <a href="guides/product-swap.md#中文">换成我的商品</a> · <a href="guides/product-swap.md#budget-zh">算首段 10 秒的费用</a> · <a href="catalog/scenes.md#products-zh">逐款做片</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=zh">MiniH3 换品</a> · <a href="workflows/09-swap.md#中文">旋盖杯练习</a></sub></td>
+</tr>
+<tr>
+<td rowspan="3" align="center"><a href="catalog/scenes.md#drama-zh"><img src="assets/scenes/drama.webp" width="166" alt="短剧与漫剧 · 红伞下回头的女子"></a><br><strong><a href="catalog/scenes.md#drama-zh">短剧</a></strong></td>
+<td><a name="from-episode"></a><strong>有权改编的短剧</strong> → <a href="guides/remake.md#episode-zh">改编一集</a> · <a href="guides/remake.md#series-zh">跨集统一角色</a><br><sub><a href="guides/workflow.md#breakdown">按集拉片</a> · <a href="research/drama.md#中文">五部剧实测</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-script"></a><strong>原文或剧本</strong> → <a href="guides/adapt.md#中文">改编一场戏</a> · <a href="guides/storyboard.md#中文">逐镜做分镜</a><br><sub><a href="skills/video-adaptation/references/guide.zh.md">改编技能</a> · <a href="skills/video-storyboard/references/guide.zh.md">分镜技能</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-retake"></a><strong>已确认的前后两镜</strong> → <a href="guides/retake.md#先看有没有可用备选">只补中间一镜，保留原声</a><br><sub><a href="skills/shot-retake/references/guide.zh.md">补镜技能</a> · <a href="tools/README.md#只换中间一秒">查两处接点</a></sub></td>
+</tr>
+<tr>
+<td rowspan="2" align="center"><a href="catalog/scenes.md#ads-zh"><img src="assets/scenes/ads.webp" width="166" alt="广告 · 运动鞋与两张细节图"></a><br><strong><a href="catalog/scenes.md#ads-zh">广告</a></strong></td>
+<td><a name="from-hook"></a><strong>一条实拍广告</strong> → <a href="guides/hook.md#同一段实拍正文两种进入方式">只换开头三秒</a><br><sub><a href="skills/ad-hook-swap/references/guide.zh.md">换开头技能</a> · <a href="workflows/03-ad-opening.md#中文">对照练习</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-reference"></a><strong>一段参考片</strong> → <a href="guides/breakdown.md#中文">拉成可改的镜表</a> · <a href="guides/remake.md#中文">复刻一个动作</a><br><sub><a href="skills/video-breakdown/references/guide.zh.md">拉片技能</a> · <a href="skills/video-remake/references/guide.zh.md">复刻技能</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><a href="catalog/scenes.md#creators-zh"><img src="assets/scenes/creators.webp" width="166" alt="自媒体 · 戴耳机在麦克风前录音的创作者"></a><br><strong><a href="catalog/scenes.md#creators-zh">自媒体</a></strong></td>
+<td><a name="from-finish"></a><strong>几段已做好的镜头</strong> → <a href="guides/finish.md#中文">剪拼、加人声配乐、上字幕、查成片</a><br><sub><a href="tools/README.md#中文">本机验片</a> · <a href="workflows/23-voice-repair.md#中文">补一句配音</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><strong><a href="catalog/scenes.md#app-zh">App</a></strong></td>
+<td><a name="from-app"></a><strong>可操作的 App</strong> → <a href="guides/launch.md#最重要的是点击前后">演示新功能</a><br><sub><a href="workflows/14-feature-loop.md#中文">单次操作循环</a> · <a href="workflows/15-store-preview.md#中文">商店预览</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><strong><a href="catalog/scenes.md#game-zh">游戏</a></strong></td>
+<td><a name="from-game"></a><strong>游戏实机画面</strong> → <a href="guides/game.md#让没玩过的人复述一遍">剪第一条预告</a><br><sub><a href="workflows/16-game-trailer.md#中文">15 秒预告表</a> · <a href="workflows/17-game-openings.md#中文">同一局换开头</a></sub></td>
+</tr>
+</tbody>
+</table>
 
-[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
+AI 场景示意，[仅作展示](RIGHTS.md#中文)。
 
-**[7 个技能](skills/README.md#中文) · [9 个工具](tools/README.md#中文) · [24 个练习](workflows/README.md) · [287 个项目](catalog/README.md)**
+**我们自建**　[7 个技能](skills/README.md#中文) · [9 个工具](tools/README.md#中文) · [24 个练习](workflows/README.md)
+
+**社区项目**　[287 个项目](catalog/README.md) · [按任务选项目](catalog/tasks.md)
+
+[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [价格](https://minih3.dev/prices?lang=zh) · [使用手册](guides/README.md) · [本机 API 会话](examples/minih3/README.md#open) · [只交首段复刻](guides/first-segment.md#中文)
 
 ## 六条 H3 试片，哪一条你会留？
 
@@ -43,25 +87,6 @@ AI 场景示意，点图选任务。[仅作展示](RIGHTS.md#中文)
 团队归档了 189 条 H3 试片。我们还从五部短剧各选一集，每集做两版，查画面描述会不会被念成台词。[为什么只有一集能看出差别？](research/drama.md#中文) · [拿一场原创戏试试](examples/mitten/README.md)
 
 你可以[分享一次有用的改动](CONTRIBUTING.md#中文)，也可以[说说卡在哪一镜](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)。写几行就够了。想拍什么？哪里不对？改了什么？还有什么没解决？请勿公开私有素材和密钥。
-
-## 从手里的素材开始
-
-[按素材找任务](catalog/tasks.md) · [MiniH3 使用手册](guides/README.md) · [打开本机 API 会话](examples/minih3/README.md#open) · [只交首段复刻](guides/first-segment.md#中文)
-
-[![Video Skills · MiniH3，海岸灯塔从远景到近景的三镜分镜](assets/video-skills.svg)](catalog/README.md)
-
-| 手里有什么 | 想拿到什么 |
-| --- | --- |
-| 有权改编的短剧 | [改编一集](guides/remake.md#episode-zh)或[多集共用角色和设定](guides/remake.md#series-zh) |
-| 一张商品图 | [做一镜商品展示，核对标签](guides/product-shot.md#中文) |
-| 一条授权带货片 | [换成自己的商品](guides/product-swap.md#中文) · [算到首段 10 秒的费用](guides/product-swap.md#budget-zh) · [逐款做片](catalog/scenes.md#products-zh) |
-| 一条实拍广告 | [只换开头三秒](guides/hook.md#同一段实拍正文两种进入方式) |
-| 几段已做好的镜头 | [剪拼、加人声配乐、上字幕、查成片](guides/finish.md#中文) |
-| 剪好的短剧 | [只补中间一镜，保留前后镜和原声](guides/retake.md#先看有没有可用备选) |
-| 一段参考片 | [拉成可改的镜表](guides/breakdown.md#中文)或[复刻一个动作](guides/remake.md#中文) |
-| 原文或剧本 | [改编成一场戏](guides/adapt.md#中文)或[逐镜做分镜](guides/storyboard.md#中文) |
-| 已能操作的 App | [演示新功能](guides/launch.md#最重要的是点击前后) |
-| 游戏实机画面 | [剪第一条预告](guides/game.md#让没玩过的人复述一遍) |
 
 **按工序找**　[拉片](guides/breakdown.md#中文) → [改编](guides/adapt.md#中文) → [分镜](guides/storyboard.md#中文) → [复刻](guides/remake.md#中文)。拿到要交的东西就可以停。
 

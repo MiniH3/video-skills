@@ -12,15 +12,59 @@
 
 **[Updates](guides/updates.md)** · [Video 30 · Commerce 11](guides/versions.md) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
-[Commerce](catalog/scenes.md#commerce) · [Drama](catalog/scenes.md#drama) · [Ads](catalog/scenes.md#ads) · [Creators](catalog/scenes.md#creators)
+## Start with your material
 
-<p align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="23%" alt="Commerce · Shopping bag and a green cup"></a> <a href="catalog/scenes.md#drama"><img src="assets/scenes/drama.webp" width="23%" alt="Drama · A woman looks back under a red umbrella"></a> <a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="23%" alt="Ads · A sneaker and two detail shots"></a> <a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="23%" alt="Creators · A creator recording at a microphone"></a></p>
+[Shop](#from-photo) · [Drama](#from-episode) · [Ads](#from-hook) · [Edit](#from-finish) · [Apps](#from-app) · [Games](#from-game)
 
-Choose a scene. AI illustrations [for display only](RIGHTS.md).
+<table>
+<thead><tr><th align="left">Scene</th><th align="left">I have → I want to</th></tr></thead>
+<tbody>
+<tr>
+<td rowspan="2" align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="166" alt="Commerce · Shopping bag and a green cup"></a><br><strong><a href="catalog/scenes.md#commerce">Commerce</a></strong></td>
+<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/field-test/README.md">Two takes</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a></sub></td>
+</tr>
+<tr>
+<td rowspan="3" align="center"><a href="catalog/scenes.md#drama"><img src="assets/scenes/drama.webp" width="166" alt="Drama · A woman looks back under a red umbrella"></a><br><strong><a href="catalog/scenes.md#drama">Drama</a></strong></td>
+<td><a name="from-episode"></a><strong>Drama footage I can adapt</strong> → <a href="guides/remake.md#episode">Remake one episode</a> · <a href="guides/remake.md#series">Keep the same cast across episodes</a><br><sub><a href="guides/workflow.md#breakdown">Break down footage</a> · <a href="research/drama.md">Five dramas tested</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-retake"></a><strong>Two approved shots</strong> → <a href="guides/retake.md">Replace only the shot in between</a><br><sub><a href="skills/shot-retake/SKILL.md">Retake skill</a> · <a href="tools/README.md#edit">Check the cuts</a></sub></td>
+</tr>
+<tr>
+<td rowspan="2" align="center"><a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="166" alt="Ads · A sneaker and two detail shots"></a><br><strong><a href="catalog/scenes.md#ads">Ads</a></strong></td>
+<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a></sub></td>
+</tr>
+<tr>
+<td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="166" alt="Creators · A creator recording at a microphone"></a><br><strong><a href="catalog/scenes.md#creators">Creators</a></strong></td>
+<td><a name="from-finish"></a><strong>Several finished shots</strong> → <a href="guides/finish.md">Join clips, add music and captions, then check the cut</a><br><sub><a href="tools/README.md#inspect">Inspect a file</a> · <a href="workflows/23-voice-repair.md">Replace one line</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><strong><a href="catalog/scenes.md#app">Apps</a></strong></td>
+<td><a name="from-app"></a><strong>A working app</strong> → <a href="guides/launch.md">Demonstrate a new feature</a><br><sub><a href="workflows/14-feature-loop.md">Loop one tap</a> · <a href="workflows/15-store-preview.md">Store preview</a></sub></td>
+</tr>
+<tr>
+<td rowspan="1" align="center"><strong><a href="catalog/scenes.md#game">Games</a></strong></td>
+<td><a name="from-game"></a><strong>Gameplay footage</strong> → <a href="guides/game.md">Cut a trailer</a><br><sub><a href="workflows/16-game-trailer.md">15s shot list</a> · <a href="workflows/17-game-openings.md">Two openings</a></sub></td>
+</tr>
+</tbody>
+</table>
 
-[Catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Product swap](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
+AI illustrations [for display only](RIGHTS.md).
 
-**[7 skills](skills/README.md) · [9 tools](tools/README.md) · [24 worked edits](workflows/README.md) · [287 projects](catalog/README.md)**
+**Our work**　[7 skills](skills/README.md) · [9 tools](tools/README.md) · [24 worked edits](workflows/README.md)
+
+**Community**　[287 projects](catalog/README.md) · [Choose by task](catalog/tasks.md)
+
+[MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [Prices](https://minih3.dev/prices?lang=en) · [All guides](guides/README.md) · [API session](examples/minih3/README.md#open) · [First segment](guides/first-segment.md)
 
 ## Six H3 takes. Which would you keep?
 
@@ -43,25 +87,6 @@ I’ve spent a lot of time on problems like this. Another take is cheap. The har
 Our team archived 189 H3 test videos. We also ran one episode from each of five dramas twice to check whether visual directions could end up in the dialogue. [See what changed in just one episode](research/drama.md) or [try it on an original scene](examples/mitten/README.md).
 
 [Share what worked](CONTRIBUTING.md) or [tell us where you got stuck](https://github.com/MiniH3/video-skills/issues/new?template=shot.md). A few lines are enough. What were you trying to shoot? What went wrong? What did you change? What still needs work? Keep private footage and keys out of public posts.
-
-## Start with your material
-
-[Choose by input](catalog/tasks.md) · [All MiniH3 guides](guides/README.md) · [Run a private API session](examples/minih3/README.md#open) · [Review segment one](guides/first-segment.md)
-
-[![Video Skills by MiniH3. Three shots of a lighthouse, from a wide shot to a close-up.](assets/video-skills.svg)](catalog/README.md)
-
-| I have | I want to |
-| --- | --- |
-| Drama footage I can adapt | [Remake one episode](guides/remake.md#episode) or [keep a cast consistent across episodes](guides/remake.md#series) |
-| One product photo | [Make a product shot and check the label](guides/product-shot.md) |
-| An authorized product video | [Swap in my product](guides/product-swap.md) · [Price the first 10 seconds](guides/product-swap.md#budget) · [Plan several versions](catalog/scenes.md#products) |
-| A finished ad | [Change only the first three seconds](guides/hook.md) |
-| Several finished shots | [Join them, add music and captions, then check the cut](guides/finish.md) |
-| Two approved shots | [Replace the shot between them](guides/retake.md) |
-| A reference clip | [Make an editable shot list](guides/breakdown.md) or [restage one action](guides/remake.md) |
-| A story or a script | [Adapt one scene](guides/adapt.md) or [plan each shot](guides/storyboard.md) |
-| A working app | [Demonstrate a new feature](guides/launch.md) |
-| Gameplay footage | [Cut a trailer](guides/game.md) |
 
 **Working from a cleared video?** [Break it down](guides/breakdown.md) → [adapt the story](guides/adapt.md) → [plan shots](guides/storyboard.md) → [restage](guides/remake.md). Stop as soon as you have the deliverable you need.
 
