@@ -2,7 +2,7 @@
 
 [中文直接调用](#中文) · [Home](../README.md) · [Product projects](../catalog/product.md) · [What changed](updates.md)
 
-**New to MiniH3?** [Sign up](https://minih3.dev/sign-up) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
+**New to MiniH3?** [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
 
 [One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Compare two tries](../examples/field-test/README.md) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en)
 
@@ -61,7 +61,7 @@ These are separate projects and resources. For clients that send a local image, 
 
 [MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [看同图两次实测](../examples/field-test/README.zh-CN.md) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh)
 
-**第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
+**第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
 ### 用自己的商品图试一条方形镜头
 

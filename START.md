@@ -12,7 +12,7 @@ Want a different task? [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [
 
 ## Open an account
 
-1. [Sign up](https://minih3.dev/sign-up) and verify your email, or sign in with Google. The [20 Dec setup guide](https://minih3.dev/api-docs/en/guides/start-and-billing#get-started) lists US$0.50 in starter credit. Skip the top-up if your available balance covers the shot.
+1. [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start) and verify your email, or sign in with Google. The [20 Dec setup guide](https://minih3.dev/api-docs/en/guides/start-and-billing#get-started) lists US$0.50 in starter credit. Skip the top-up if your available balance covers the shot.
 2. [Create an API key](https://minih3.dev/keys). Set a spending limit, allow `minimax-h3-ref2va-plus` and check your remaining allowance. Use your runtime’s secret manager to provide `MINIH3_API_KEY`. Keep the key out of chats, screenshots, code and issues.
 3. Pick **one** path below. MiniH3 charges on acceptance. Rejected requests cost nothing and jobs that fail during processing are automatically refunded. If a response goes missing, [find the original job](#recover) first.
 

@@ -12,7 +12,7 @@
 
 ## 开通 MiniH3
 
-1. [注册](https://minih3.dev/sign-up)并验证邮箱，或使用 Google 登录。按 [12 月 20 日开通说明](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，新账号的试用额度为 0.50 美元。先查可用余额，够用就跳过充值。
+1. [注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start)并验证邮箱，或使用 Google 登录。按 [12 月 20 日开通说明](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，新账号的试用额度为 0.50 美元。先查可用余额，够用就跳过充值。
 2. [创建 API 密钥](https://minih3.dev/keys)，设置消费上限，确保允许 `minimax-h3-ref2va-plus` 且剩余额度足够。把密钥放进运行环境的密钥管理器，变量名为 `MINIH3_API_KEY`。不要发到对话、截图、代码或 Issue。
 3. 任选下面一种方式。同一条片只提交一次。生成请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原任务](#recover)。
 

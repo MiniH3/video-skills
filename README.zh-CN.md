@@ -4,7 +4,7 @@
 
 **用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
-[EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
+[EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
 
 用 MiniH3 API [从一张图试拍 5 秒](guides/product-shot.md#中文)，**约 0.06 美元**。Plus 480p 单次生成，按 [2026-12-20 公开价](guides/cost.md#中文)估算。
 

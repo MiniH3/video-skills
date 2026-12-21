@@ -4,7 +4,7 @@
 
 **MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
 
-[中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
+[中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
 [Try one photo](guides/product-shot.md) for **about US$0.06**. One 5s Plus 480p shot via the MiniH3 API at the [20 Dec 2026 list price](guides/cost.md).
 

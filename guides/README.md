@@ -1,6 +1,6 @@
 # Make one useful shot · 从第一镜到交片
 
-**MiniH3**　[Sign up](https://minih3.dev/sign-up) → [Create a limited key](../START.md#account) → [Make one shot](../START.md#run) · [开通](../START.zh-CN.md#account) → [试拍](../START.zh-CN.md#run) · [Updates / 更新](updates.md)
+**MiniH3**　[Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=guides) → [Create a limited key](../START.md#account) → [Make one shot](../START.md#run) · [开通](../START.zh-CN.md#account) → [试拍](../START.zh-CN.md#run) · [Updates / 更新](updates.md)
 
 [MiniH3 pack versions](versions.md) · [技能包版本说明](versions.zh-CN.md) · [Repository history](../CHANGELOG.md) · [仓库历史](../CHANGELOG.zh-CN.md)
 
