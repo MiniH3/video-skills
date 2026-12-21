@@ -195,8 +195,19 @@ def task_id(data):
     return value
 
 
+def check_prior_receipts(folder):
+    """An interrupted restore may leave the receipt without the request file."""
+    for name in ("accepted.json", "first-request.json", "first-result.json"):
+        prior = folder / name
+        ensure(not prior.exists() and not prior.is_symlink(),
+               "Prior order files found. Keep this folder. Do not resubmit. "
+               "If you have the ID, see guides/api.md#bill. "
+               "/ 发现原单文件，保留目录，勿重发。有任务号请看 guides/api.md#bill。")
+
+
 def checked_plan(folder, args):
-    ensure(not (folder / "request.json").exists(), RECOVER)
+    check_prior_receipts(folder)
+    ensure(not (folder / "request.json").exists() and not (folder / "request.json").is_symlink(), RECOVER)
     plan = json.loads(read_file(folder / "quote.json", 4096))
     inputs = inspect_inputs(args)
     values = spec(inputs, plan["resolution"], plan["orientation"], plan["seconds"])
@@ -212,12 +223,13 @@ def checked_plan(folder, args):
 
 
 def submit(folder, args):
-    headers = auth()
     plan, inputs = checked_plan(folder, args)
+    headers = auth()
     content_type, body = multipart(plan, inputs)
     ref = uuid.uuid4().hex
     headers.update({"Content-Type": content_type, "Idempotency-Key": ref})
     # O_EXCL makes a second invocation stop before the POST, even after a lost response.
+    check_prior_receipts(folder)
     save_once(folder / "request.json", {"request": ref})
     with request("POST", VIDEOS, headers, body) as res:
         job = task_id(parse_reply(res))

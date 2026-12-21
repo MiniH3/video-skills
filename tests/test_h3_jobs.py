@@ -93,6 +93,40 @@ class Preflight(Case):
         self.reject(job.checked_plan, self.args.out, self.args)
         self.reject(job.lookup, self.args.out)
 
+    def test_existing_receipt_without_request_blocks_resubmission(self):
+        self.stored()
+        folder = self.args.out
+        for name in ("accepted.json", "first-request.json", "first-result.json"):
+            for content in (b"", b'{"id":"task_A"}'):
+                with self.subTest(name=name, empty=not content):
+                    receipt = folder / name
+                    receipt.write_bytes(content)
+                    with patch.object(job, "price") as quote, patch.object(job, "auth") as auth, \
+                            patch.object(job, "request") as send:
+                        self.reject(job.submit, folder, self.args)
+                        quote.assert_not_called()
+                        auth.assert_not_called()
+                        send.assert_not_called()
+                    self.assertEqual(receipt.read_bytes(), content)
+                    self.assertFalse((folder / "request.json").exists())
+                    receipt.unlink()
+
+    def test_receipt_restored_during_quote_stops_before_sending(self):
+        self.stored()
+        folder = self.args.out
+
+        def restore(*args):
+            job.save_once(folder / "accepted.json", {"id": "task_A"})
+            return "0.060"
+
+        with patch.object(job, "price", side_effect=restore), patch.object(job, "auth", return_value={}), \
+                patch.object(job, "request") as send:
+            with self.assertRaisesRegex(Problem, "Prior order files"):
+                job.submit(folder, self.args)
+            send.assert_not_called()
+        self.assertTrue((folder / "accepted.json").is_file())
+        self.assertFalse((folder / "request.json").exists())
+
     def test_missing_credential_and_unsafe_path(self):
         with patch.dict(os.environ, {}, clear=True):
             self.reject(job.auth)
