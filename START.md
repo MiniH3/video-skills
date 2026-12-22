@@ -24,13 +24,19 @@ A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-o
 
 Choose the official [English video pack](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese video pack](https://minih3.dev/skill/minih3-video.tar.gz). Follow the enclosed `INSTALL.md` for your trusted local agent’s skills directory, then reload. For a batch of products, see the [commerce pack in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz) and [product replacement guide](guides/product-swap.md). This repository’s [estimate skill](skills/estimate-h3-cost/SKILL.md) only calculates costs.
 
-**Starting with a product link?** Pair Commerce 15 in Chinese with one Video 33 pack. Ask the agent to confirm the active directories and locate `scripts/h3.py` in the video pack. [Price your site](guides/cost.md#listing), then [request one card and choose a variant](guides/updates.md#shopping). Each step has a separate price. If you have the facts and a photo you can use, skip to your first shot below.
+**Starting with a product link?** Use the Chinese Commerce 16 pack with one Video 34 pack. [Check which copy is active](#refresh). [Price your site](guides/cost.md#listing), then [request one card and choose a variant](guides/updates.md#shopping). Each step has a separate price. If you have the facts and a photo you can use, skip to your first shot below.
 
 <a name="refresh"></a>
 
 ### Keep the pack current
 
-**Ask your agent to read `VERSION` from the directory it actually loaded.** Compare video and commerce separately against [the live version list](https://minih3.dev/skill/latest.json), which needs no key. [Recent changes](guides/updates.md) · [Browse by version](guides/versions.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
+**First, check which copy is active.** Run this check without credentials or a product link.
+
+> Stay on my machine. For each MiniH3 pack you loaded, show the project-relative folder of `SKILL.md` and check its version against the adjacent `VERSION`. Confirm that the video pack contains `scripts/h3.py`. Stop if a copy is missing or ambiguous. No installation, submission or uploads.
+
+If two copies are active or the paths disagree, [check old jobs in their original folder](#recover). Keep the receipts, media and `.h3-submits.json` there. For new work, use a fresh project with one verified video pack and add commerce only if you need it. Changing a key cannot fix a missing script.
+
+**Then check for updates.** Compare video and commerce separately against [the live version list](https://minih3.dev/skill/latest.json), which needs no key. [Recent changes](guides/updates.md) · [Browse by version](guides/versions.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog)
 
 - **Video 27 or earlier, Commerce 8 or earlier.** Upgrade manually once. Try “Download my MiniH3 pack again from minih3.dev. Back up the old pack, update it, reload it and report the active directory and version.” If the old version persists, check for a second installation.
 - **From Video 28 and Commerce 9.** The pack tells the agent to check before its first use in a session, tell you the available version, link to the changes and ask before installing. At the start of each new project, ask for the active version. Keep the version stable during a project.
@@ -95,7 +101,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 
 ## Check the charge or recover a download
 
-**Which request did you send?** For Video 33, keep `.h3-submits.json` in the original directory and [check the submission](guides/updates.md#retry). Moving folders or adding `--new` can start another paid job. For a `pd_` product job, [retrieve the same result](guides/updates.md#collect). First delivery can incur a charge.
+**Which request did you send?** For a submission from Video 33 or 34, keep `.h3-submits.json` in the original directory and [check the submission](guides/updates.md#retry). Moving folders or adding `--new` can start another paid job. For a `pd_` product job, [retrieve the same result](guides/updates.md#collect). First delivery can incur a charge.
 
 List the five most recent jobs with IDs, statuses and charges. Match your job ID to its **individual** charge or check [usage records](https://minih3.dev/usage-logs). After a disconnect, [restore your key](#key) in a new terminal first. If the job is missing, check the time and account before considering another submission.
 
@@ -121,5 +127,7 @@ If the job is `completed`, still available and missing from your computer, downl
 ```sh
 python3 "$H3" fetch "$TASK" --out ./output
 ```
+
+**Completed but no download?** [Check the expiry and look for an existing copy](guides/updates.md#file). If the batch command exits with code 4, [check which rows were accepted](guides/updates.md#batch) before spending again.
 
 After a temporary key entry, run `unset MINIH3_API_KEY` when finished. Next you can [join approved shots](guides/finish.md), [break down a clip](guides/breakdown.md), [change the opening](guides/hook.md) or [pick another task](catalog/tasks.md).

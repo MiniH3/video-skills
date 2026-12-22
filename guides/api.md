@@ -95,9 +95,9 @@ printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
     --output product.part && mv -n product.part product.mp4
 ```
 
-Open `product.mp4` and [check the result](product-shot.md#sound). If the file is still being prepared (HTTP 409), wait and retry **only the download**. Media is available for 24 hours. Keep the original. Check dimensions, duration and sound. A 768p portrait render can differ from the requested pixel size.
+Open `product.mp4` and [check the result](product-shot.md#sound). For a [download still being prepared](https://minih3.dev/api-docs/en/get_video_content) (HTTP 409), retry **only the download** after the documented five seconds if that still leaves time before `expires_at`. Follow any longer `Retry-After`. A 410 or an expired original calls for a [saved copy](updates.md#file). Save the original within its 24-hour window. Check dimensions, duration and sound. A 768p portrait render can differ from the requested pixel size.
 
-打开 `product.mp4` 并[检查成片](product-shot.md#sound-zh)。刚完成时文件可能还在准备，遇到 HTTP 409 稍后**只重试下载**。成片保留 24 小时，及时保存，核对尺寸、实际时长和声音。768p 竖片的实际像素数可能与请求不同。
+打开 `product.mp4` 并[检查成片](product-shot.md#sound-zh)。如果[文件还在准备](https://minih3.dev/api-docs/zh/get_video_content)（HTTP 409），按文档等 5 秒。如果 `Retry-After` 更长，以它为准。确认等完仍早于 `expires_at` 才**重试下载**。遇到 410 或原片到期，改[找已有副本](updates.md#file-zh)。成片保留 24 小时，请及时保存，核对尺寸、实际时长和声音。768p 竖片的实际像素数可能与请求不同。
 
 <a name="bill"></a>
 

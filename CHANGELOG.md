@@ -6,6 +6,10 @@ Our first guide said to check the color and the label against the photo. Then we
 
 [Compare both takes](examples/field-test/README.md) · [Check each charge](examples/field-test/takes.csv) · [Browse releases](https://github.com/MiniH3/video-skills/releases)
 
+## Dec 22 · My clip finished. Where is it?
+
+A completed job can still be missing from your computer. [Find the original or a saved copy](guides/updates.md#file) before paying again. If a batch reports inconsistent counts, [check the accepted rows](guides/updates.md#batch). [Video 34 and Commerce 16](guides/versions.md#v34) also help your agent identify the active pack. API endpoints and unit prices stayed the same in this update.
+
 ## Dec 22 · How far does a product link get me?
 
 A 1688 link saves a search page. One product card plus one five-second Plus 480p attempt comes to about US$0.066 at list prices. Start with a nonempty keyword page and the estimate rises to US$0.086. Have the facts and your own photo already? Just price the shot. [Pick the exact variant](guides/updates.md#shopping) · [Compare the steps](guides/cost.md#listing)

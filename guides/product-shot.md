@@ -20,7 +20,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --wait --out ./output
 ```
 
-Open the original in `./output`. Keep its job ID. If the terminal closes, [look up the job, check the charge and download](../START.md#recover) before ordering another take. A new invocation can create another charge.
+Open the original in `./output`. Keep its job ID. If the terminal closes, [look up the job, check the charge and download](../START.md#recover) before ordering another take. A new invocation can create another charge. If the job says `completed` but the file is missing, [look for an existing copy](updates.md#file).
 
 ### A five-second mug demo
 
@@ -75,7 +75,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --wait --out ./output
 ```
 
-打开 `./output` 里的原片，保留任务号。终端中断就[查原单、看实扣、补下载](../START.zh-CN.md#recover)。重新运行生成命令可能再扣一次钱。
+打开 `./output` 里的原片，保留任务号。终端中断就[查原单、看实扣、补下载](../START.zh-CN.md#recover)。重新运行生成命令可能再扣一次钱。显示 `completed` 但没拿到文件，先[找原片和已有副本](updates.md#file-zh)。
 
 ### 杯子怎么拍
 

@@ -2,7 +2,7 @@
 
 [English](versions.md) · [中文首页](../README.zh-CN.md) · [第一次使用](../START.zh-CN.md) · [最近变化](updates.md#中文) · [仓库历史](../CHANGELOG.zh-CN.md)
 
-**核对到 2026 年 12 月 22 日，视频包 33，电商包 15。** 先让助手读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
+**核对到 2026 年 12 月 22 日，视频包 34，电商包 16。** 先让助手读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
 
 ## 我现在该做什么？
 
@@ -11,9 +11,21 @@
 - **已有任务在跑**　保留原编号[查进度和取片](../START.zh-CN.md#recover)。升级技能包无需重新提交。新请求可能再扣费。
 - **已有几段好镜头**　从[剪拼与配乐](finish.md#中文)开始，先核对可接收的素材和每一步费用。只想先看效果，可[下载六条去声试片](../examples/field-test/README.zh-CN.md)。
 
-[电商 15 选款](#commerce15) · [33–32 查单与核账](#v33) · [31 地区榜单](#v31) · [30 托管与转存](#v30) · [29–26 后期与检查](#v29) · [25–21 交付与排队](#v25) · [20–15 剧本与请求](#v20) · [14–10 文档与拉片](#v14) · [9–3 改编与参考图](#v9)
+[34 找成片](#v34) · [电商 16 核对安装](#commerce16) · [电商 15 选款](#commerce15) · [33–32 查单与核账](#v33) · [31 地区榜单](#v31) · [30 托管与转存](#v30) · [29–26 后期与检查](#v29) · [25–21 交付与排队](#v25) · [20–15 剧本与请求](#v20) · [14–10 文档与拉片](#v14) · [9–3 改编与参考图](#v9)
 
 以下按[官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)逐版选出会影响实际操作的变化。每版下方都能点开完整说明。记录从第 3 版开始。电商包另按[官方清单](https://minih3.dev/skill/latest.json)和包内版本核对。旧版行为可能已经改变，执行前以[当前说明](updates.md#中文)和[实时公开价](https://minih3.dev/api/pricing)为准。后期全流程按文档整理，[生成实测](../examples/field-test/README.zh-CN.md)另列。
+
+<a name="v34"></a>
+
+## 视频包 34 · 找已完成的片子
+
+[找原片或已有副本](updates.md#file-zh)。[批量回执对不上](updates.md#batch-zh)时先核对已受理的行。包内 `references/tools.md` 也补上了[四类商品查询](updates.md#shopping-zh)。[官方记录](https://minih3.dev/api-docs/zh/guides/agents#v34)确认本次接口和单价不变。
+
+<a name="commerce16"></a>
+
+## 电商包 16 · 看助手在用哪份包
+
+配合视频包 34，助手先[在本机核对实际目录](../START.zh-CN.md#refresh)。原来的任务回原目录查，回执留在原处。另建项目只做新任务。[同次更新的视频包](#v34)
 
 <a name="commerce15"></a>
 

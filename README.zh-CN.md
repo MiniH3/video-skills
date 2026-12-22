@@ -10,7 +10,7 @@
 
 [让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
 
-**[MiniH3 更新](guides/updates.md#中文)**　[视频包 33 · 电商包 15](guides/versions.zh-CN.md) · [用商品链接选款](guides/updates.md#shopping-zh) · [提交中断](guides/updates.md#retry-zh) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
+**[MiniH3 更新](guides/updates.md#中文)**　[视频包 34 · 电商包 16](guides/versions.zh-CN.md) · [找成片](guides/updates.md#file-zh) · [用商品链接选款](guides/updates.md#shopping-zh) · [提交中断](guides/updates.md#retry-zh) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
 ## 从手里的素材开始
 

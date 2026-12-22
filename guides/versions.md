@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 22 Dec 2026 against Video 33 and Commerce 15.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked 22 Dec 2026 against Video 34 and Commerce 16.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,21 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
 These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v34"></a>
+
+## Video 34 · Find a completed clip
+
+[Recover the original or a saved copy](updates.md#file). If a [batch receipt is inconsistent](updates.md#batch), check accepted rows first. The pack also documents [four product lookups](updates.md#shopping) in `references/tools.md`. [Official notes](https://minih3.dev/api-docs/en/guides/agents#v34) confirm no change to API endpoints or unit prices.
+
+<a name="commerce16"></a>
+
+## Commerce 16 · Check the active project
+
+With Video 34, the agent first [checks the loaded folders locally](../START.md#refresh). Keep old receipts with their original project. A fresh folder is for new work. [See the paired release](#v34)
 
 <a name="commerce15"></a>
 

@@ -6,6 +6,10 @@
 
 [看两次试拍](examples/field-test/README.zh-CN.md) · [核对逐条费用](examples/field-test/takes.csv) · [看每次发布](https://github.com/MiniH3/video-skills/releases)
 
+## 12 月 22 日 · 任务完成了，片子在哪？
+
+本地没看到文件，先按任务号[找原片和已有副本](guides/updates.md#file-zh)，避免重付一笔。批量提交的数字对不上时，[先查哪些行已受理](guides/updates.md#batch-zh)。[视频包 34 和电商包 16](guides/versions.zh-CN.md#v34)还让助手先核对实际加载的包。这次更新的接口和单价都没变。
+
 ## 12 月 22 日 · 只有商品链接，要花多少才能试拍？
 
 同一件 1688 商品，有链接就能少搜一页。按公开价，查一张卡再试拍一条 5 秒 Plus 480p 约 0.066 美元。从关键词多搜一页有结果，共约 0.086 美元。已有资料和授权图可只付试拍费。先[核到具体款式](guides/updates.md#shopping-zh)，再[核对每步费用](guides/cost.md#listing-zh)。

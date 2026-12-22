@@ -2,19 +2,41 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 22 Dec 2026 · Video pack 33 · Commerce pack 15.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 22 Dec 2026 · Video pack 34 · Commerce pack 16.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
-[Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
+[Find a finished clip](#file) · [Check a batch](#batch) · [Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
+
+<a name="file"></a>
+
+### Completed, but I have no file
+
+**Keep the job ID.** Check the [original job and charge](../START.md#recover) in the account you used. A missing download can still be a paid, completed video.
+
+| What you see | What to do next |
+| --- | --- |
+| `completed` and still within `expires_at` | Check your output folder for the same ID. If the file is missing, [download that job](api.md#download). The original is kept for 24 hours after completion. |
+| HTTP 409 with `artifact_not_ready` on download | Wait for `Retry-After` only if the wait ends before expiry. Retry the download only. If you cannot check the expiry, check the job first. |
+| HTTP 410 or the original has expired | Stop retrying. The original charge stands. Look for an existing copy below. |
+
+**Already requested a transfer?** Find the same video in [your exports](https://minih3.dev/api-docs/en/exports_list), then [check its `export_id`](https://minih3.dev/api-docs/en/export_get) and open the destination file. For an earlier `store-v1` copy, [list saved assets](https://minih3.dev/api-docs/en/assets_list) and [get a fresh link](https://minih3.dev/api-docs/en/asset_get) for an active asset. Check other local project folders too. Keep private links out of shared logs. A new generation needs a new spending decision.
+
+<a name="batch"></a>
+
+### My batch exited with code 4
+
+Video 34 reports an inconsistent receipt if a row lacks `attempt` or the `accepted` and `refused` counts are missing or inconsistent. **Some rows may already have been charged.** Keep the input list and all `.tasks*.json` receipts. Ask your agent to look up [the original batch](https://minih3.dev/api-docs/en/create_video_batch) with `GET /v1/videos?batch=…`, substituting the original name. Follow [all pages](https://minih3.dev/api-docs/en/list_videos) and match each row and attempt to its job and charge. Leave anything you cannot match open. Do not rerun the whole batch.
+
+We checked both official clients with controlled download and batch responses, without submitting paid jobs. [Video 34 release notes](https://minih3.dev/api-docs/en/guides/agents#v34)
 
 <a name="shopping"></a>
 
-### Commerce 15 · I have a listing, no product photo yet
+### I have a listing, no product photo yet
 
 **Start with one product page.** A [product card](https://minih3.dev/api-docs/en/tool_product_card_v1#from-a-link) can tell you which colors have a photo and which prices are missing. If you already have verified facts and your own photo, [make the shot](product-shot.md) without buying product data.
 
-1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 15 and Video 33, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
+1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 16 and Video 34, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
 2. [Check the price for your site](cost.md#listing). Use a full, public product page for one item. Remove tracking and private information. Short links, search results and store pages do not qualify. The link goes to an outside data service.
 3. Give your agent the request below. Send the cleaned link only after deciding it may leave your device. If you prefer writing code, follow the [API example](https://minih3.dev/api-docs/en/tool_product_card_v1). Pick one route.
 
@@ -36,15 +58,15 @@
 - `unknown tool` means stop and check availability. Ask the seller for the exact variant, a cleared photo, verified claims and price conditions. Enter only facts they can confirm.
 - No ID after a timeout? Check the original request and usage. Do not submit again automatically.
 
-We checked the official docs and prices and tested installing Commerce 15 with each video pack. The examples here do not claim a live order on every site.
+We checked the official docs and prices and tested installing Commerce 16 with each Video 34 pack in a temporary project. The examples here do not claim a live order on every site.
 
 <a name="retry"></a>
 
-### Video 33 · Did a submission go through?
+### Did my submission go through?
 
 For `h3.py submit` keep `.h3-submits.json` in the original working directory. [Find the original job](../START.md#recover) before a retry. `list --idempotency-key` takes the original request key, never your API key. Keep command arguments private. With `unresolved`, wait. `not_found` can mean an expired key.
 
-Video 33 stops for a damaged record, a failed initial save or a matching recorded request at least 24 hours old. **A missing file, another directory or `--new` can start a separate paid job.** Follow `--after` for every page of charges. Leave the total open if any page or receipt is missing. [Versions 32 and 33](versions.md#v33)
+Video 33 and 34 stop for a damaged record, a failed initial save or a matching recorded request at least 24 hours old. **A missing file, another directory or `--new` can start a separate paid job.** Follow `--after` for every page of charges. Leave the total open if any page or receipt is missing. [Versions 32 and 33](versions.md#v33)
 
 <a name="country"></a>
 
@@ -99,19 +121,41 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 22 日核对 · 视频包第 33 版 · 电商包第 15 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 22 日核对 · 视频包第 34 版 · 电商包第 16 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
-[看款式](#shopping-zh) · [取商品结果](#collect-zh) · [查视频原单](#retry-zh) · [地区榜单](#country-zh)
+[找已完成的片子](#file-zh) · [核对批量回执](#batch-zh) · [看款式](#shopping-zh) · [取商品结果](#collect-zh) · [查视频原单](#retry-zh) · [地区榜单](#country-zh)
+
+<a name="file-zh"></a>
+
+### 已经完成，为什么没拿到文件？
+
+**先保留任务号。** 用原账号[查原单和实扣](../START.zh-CN.md#recover)。本地没文件，也可能已经生成并扣费。
+
+| 看到的状态 | 下一步 |
+| --- | --- |
+| `completed` 且没到 `expires_at` | 先在下载目录按任务号找。没找到就[只下载原单](api.md#download)。原片从生成完成起保留 24 小时。 |
+| 下载返回 HTTP 409 和 `artifact_not_ready` | 看 `Retry-After`。等完仍早于到期时间，才等待并只重试下载。有效期不明就先查任务。 |
+| HTTP 410 或原片已经到期 | 停止重试。原费用照常保留。按下方步骤找副本。 |
+
+**申请过转存？** 在[转存列表](https://minih3.dev/api-docs/zh/exports_list)里按同一个任务号找，拿 `export_id` [查转存状态](https://minih3.dev/api-docs/zh/export_get)，再到自己的存储里打开文件。以前用 `store-v1` 存过的，在[资产列表](https://minih3.dev/api-docs/zh/assets_list)里找到仍有效的副本，再[取新下载链接](https://minih3.dev/api-docs/zh/asset_get)。也检查本机其他项目目录。私有链接别贴进共享日志。实在找不到，再决定是否付费重做。
+
+<a name="batch-zh"></a>
+
+### 批量提交退出码为 4
+
+视频包 34 发现某行缺少 `attempt`、缺少 `accepted` 或 `refused`，或计数与明细对不上，会提示回执有问题。**部分行可能已经扣费。** 保留原清单和所有 `.tasks*.json` 回执。请助手用[原批次名](https://minih3.dev/api-docs/zh/create_video_batch)替换省略号，只查 `GET /v1/videos?batch=…`，[翻完所有页](https://minih3.dev/api-docs/zh/list_videos)。逐行核对尝试次数、任务号和实扣。对不上就留作待核，别重交整批。
+
+我们用受控的下载和批量回包复核了中英文正式客户端，没有提交付费任务。[视频包 34 官方说明](https://minih3.dev/api-docs/zh/guides/agents#v34)
 
 <a name="shopping-zh"></a>
 
-### 电商包 15 · 只有商品链接，还没有商品图
+### 只有商品链接，还没有商品图
 
 **先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
 
-1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 15、视频 33。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 16、视频 34。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
 2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
 3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
 
@@ -133,15 +177,15 @@ The feature list follows [the documented changes in video pack 27](https://minih
 - `unknown tool` 时停下核可用范围。请商家提供确切款式、授权图、能证实的卖点和价格条件，只填能确认的内容。
 - 超时没拿到编号，先追原请求和用量，别自动重发。
 
-我们核对了正式文档、公开价和两种视频包搭配电商 15 的安装。尚未逐站验证实际交付。
+我们核对了正式文档、公开价和两个视频包 34 分别搭配电商包 16 在临时项目中的安装。尚未逐站验证实际交付。
 
 <a name="retry-zh"></a>
 
-### 视频包 33 · 提交超时，原单受理了吗？
+### 提交超时，原单受理了吗？
 
 用 `h3.py submit` 时保留原运行目录里的 `.h3-submits.json`。重试前先[找原单](../START.zh-CN.md#recover)。`list --idempotency-key` 填原请求键，切勿填 API 密钥。不要公开进程参数。`unresolved` 先等。`not_found` 也可能是请求键过期。
 
-视频包 33 遇到记录损坏、首次保存失败，或同一笔记录满 24 小时，会停止。**记录丢失、换目录或使用 `--new` 可能另开付费单。** 按 `--after` 翻完所有页，缺页或缺回执时总额待核。[第 32 和 33 版说明](versions.zh-CN.md#v33)
+视频包 33 和 34 遇到记录损坏、首次保存失败，或同一笔记录满 24 小时，会停止。**记录丢失、换目录或使用 `--new` 可能另开付费单。** 按 `--after` 翻完所有页，缺页或缺回执时总额待核。[第 32 和 33 版说明](versions.zh-CN.md#v33)
 
 <a name="country-zh"></a>
 

@@ -10,7 +10,7 @@
 
 [Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar)
 
-**[Updates](guides/updates.md)** · [Video 33 · Commerce 15](guides/versions.md) · [Start with a listing](guides/updates.md#shopping) · [Lost a response?](guides/updates.md#retry) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+**[Updates](guides/updates.md)** · [Video 34 · Commerce 16](guides/versions.md) · [Done but no file?](guides/updates.md#file) · [Start with a listing](guides/updates.md#shopping) · [Lost a response?](guides/updates.md#retry) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 ## Start with your material
 
