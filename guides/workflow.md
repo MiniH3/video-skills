@@ -30,11 +30,24 @@ Use [a limited key](../START.md#key) that permits the selected tools. In a priva
 
 先[私下设置限额密钥](../START.zh-CN.md#key)，确认允许所选工具。在 Git 之外的私人目录把下方代码存成 `session.py`，执行 `python3 -ISB -i session.py`。启动时不发请求。在 Python 提示符下一次执行一段，函数定义后空行回车，遇到输入提示再逐项填写。结束时执行 `raise SystemExit`，回到终端后清除临时密钥。
 
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
+
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
+
 ```python
 import http.client, json, os, re, uuid
 from pathlib import Path
 
-def _request(path, data=None, kind="application/json", request_id=None):
+VIDEO_SKILLS_VERSION = "0.2.0"
+
+def source_headers():
+    """Fixed release labels for this client. No extra request or local identifier."""
+    if os.environ.get("MINIH3_NO_SOURCE"):
+        return {}
+    return {"X-MiniH3-Source": "github-video-skills",
+            "X-MiniH3-Source-Version": VIDEO_SKILLS_VERSION}
+
+def _request(path, data=None, kind="application/json", request_id=None, *, submission=False):
     if path in ("/uploads", "/uploads?for=music"):
         host = "minih3.dev"
     elif re.fullmatch(r"/v1/tools/[a-z0-9_-]+(?:/[A-Za-z0-9_-]+)?", path):
@@ -45,6 +58,8 @@ def _request(path, data=None, kind="application/json", request_id=None):
     if not key or not re.fullmatch(r"[!-~]+", key):
         raise ValueError("Set MINIH3_API_KEY privately first")
     headers = {"Authorization": "Bearer " + key, "Content-Type": kind}
+    if submission and data is not None and host == "api.minih3.dev":
+        headers.update(source_headers())
     if request_id is not None:
         if path != "/v1/tools/clip-v1" or not re.fullmatch(r"[a-f0-9]{32}", request_id):
             raise ValueError("Use a fresh clip request ID for a new edit")
@@ -78,7 +93,11 @@ def tool(route, body=None, request_id=None):
         if route not in allowed:
             raise ValueError("Check the tool name")
         data = json.dumps(body, allow_nan=False).encode()
-    return _request("/v1/tools/" + route, data, request_id=request_id)
+    # Label paid submissions only. The free remake plan and segment preparation stay unlabelled.
+    submit = route in {"breakdown-v1", "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
+    if route == "adapt-v1" and isinstance(body, dict):
+        submit = body.get("stage") in ("outline", "script", "shots", "all") and "edits" not in body
+    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit)
 
 def upload(file, music=False):
     p = Path(file)

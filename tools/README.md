@@ -43,6 +43,8 @@ mkdir -m 700 "$WORK" &&
 
 ### Submit only after reviewing both files and the quote
 
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before submitting.
+
 [Set the key privately](../START.md#key). The next command uploads the original image, including its metadata, and the prompt. It creates **one real paid request** if accepted. Review the file for private content first. Use the exact quoted amount. The example uses the [20 December 2026 public price](https://minih3.dev/api/pricing). The estimate check is local. Your account rate may differ. **Set a spending limit on the key itself.**
 
 ```sh
@@ -138,6 +140,8 @@ mkdir -m 700 "$WORK" &&
 <a name="submit-zh"></a>
 
 ### 确认后只提交一次
+
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在提交前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
 
 先[私下配置密钥](../START.zh-CN.md#key)。下面会上传图片原文件和提示词，**真实受理即扣费**。先检查照片元数据和画面有没有隐私。示例按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)填写，金额须和实时估算一致。本地核价不能约束服务端账号费率，务必在密钥本身设置消费上限。
 

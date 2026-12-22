@@ -15,6 +15,8 @@ For one authorized action, list what must stay and what must be reshot. Use an e
 
 Run the local reviewer from this skill directory. For a service request, use a trusted client separately. Confirm upload rights, selected files, public estimate and the user's spending limit before any upload or paid step. Use a secret manager. Keep credentials and job records out of chat. Recover an uncertain request before retrying. Distinguish local work, API results and remaining manual checks.
 
+For an approved paid submission to MiniH3, explain that optional labels help measure usage and charges. If `python3 -ISB scripts/run.py --version` reports `0.2.0` and the official client supports labels, set `MINIH3_SOURCE=github-video-skills` and `MINIH3_SOURCE_VERSION=0.2.0` for that command only. Skip both for free plans, uploads, lookups, a version mismatch or an opt-out (`MINIH3_NO_SOURCE=1`). Let the official client report its own pack version. Never resubmit to add labels.
+
 ## Local review
 
 Preserve the approved timing while making a version with the user's own content. Work locally with Python 3.10+. Reading or assembling video also requires FFmpeg and ffprobe. Run paths relative to the skill, with a new output directory each time.

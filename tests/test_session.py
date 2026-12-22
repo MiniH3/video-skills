@@ -137,3 +137,158 @@ class Session(Case):
         for change in ({}, {"model": "other"}, {"images": []}, {"resolution": "4k"}, {"seconds": 16}):
             with self.assertRaises(ValueError):
                 api.packet_info({"run": {"test": 1}, "body": {**body, **change}, "headers": {}})
+
+
+class RequestLabels(Case):
+    """Inspect the bytes and headers at the HTTP boundary without making a request."""
+
+    labels = {"X-MiniH3-Source": "github-video-skills",
+              "X-MiniH3-Source-Version": "0.2.0"}
+
+    def setUp(self):
+        super().setUp()
+        env = patch.dict(os.environ, {"MINIH3_API_KEY": "offline", "MINIH3_NO_SOURCE": "",
+                                      "MINIH3_SOURCE": "private", "MINIH3_SOURCE_VERSION": "local"})
+        env.start()
+        self.addCleanup(env.stop)
+        guard = patch("http.client.HTTPSConnection", autospec=True)
+        self.connect = guard.start()
+        self.addCleanup(guard.stop)
+        self.requests = []
+
+        def capture(method, url, body=None, headers=None):
+            host = self.connect.call_args.args[0]
+            self.requests.append((host, method, url, body, headers.copy()))
+
+        conn = self.connect.return_value
+        conn.request.side_effect = capture
+        response = conn.getresponse.return_value
+        response.status = 200
+        response.getheader.return_value = None
+        response.headers.get_content_type.return_value = "application/json"
+        response.read.return_value = b'{"id":"task_offline"}'
+
+    def check(self, marked):
+        self.assertEqual(len(self.requests), 1)
+        host, method, path, body, headers = self.requests.pop()
+        labels = {k: v for k, v in headers.items() if k.lower().startswith("x-")}
+        self.assertEqual(labels, self.labels if marked else {})
+        if marked:
+            self.assertEqual((host, method), ("api.minih3.dev", "POST"))
+        return path, body, headers
+
+    def test_only_new_tool_work(self):
+        for route in ("breakdown-v1", "fetch-kuaishou-v1", "clip-v1", "qc-v1", "subtitle-v1", "bgm-v1"):
+            api.tool(route, {"async": True})
+            self.check(True)
+        for stage in ("outline", "script", "shots", "all"):
+            api.tool("adapt-v1", {"stage": stage})
+            self.check(True)
+
+    def test_no_new_attribution_on_recovery_or_upload(self):
+        api.tool("jobs/known")
+        self.check(False)
+        for route, body in [("records", {"action": "get"}), ("records", {"action": "report"}),
+                            ("adapt-v1", {"stage": "intake"}),
+                            ("adapt-v1", {"stage": "script", "edits": [{}]})]:
+            api.tool(route, body)
+            self.check(False)
+        for action in ("start", "plan", "approve_budget", "submit_body", "resume", "next", "record"):
+            api.tool("remake-v1", {"action": action})
+            self.check(False)
+        for path in ("/uploads", "/uploads?for=music"):
+            api._request(path, b"local")
+            self.check(False)
+
+    def test_edit_key_and_payload_are_identical_when_disabled(self):
+        data = {"action": "join", "seconds": 5}
+        rid = "a" * 32
+        api.tool("clip-v1", data, rid)
+        path, body, headers = self.check(True)
+        self.assertEqual(headers["Idempotency-Key"], rid)
+        self.assertEqual(json.loads(body), data)
+        with patch.dict(os.environ, {"MINIH3_NO_SOURCE": "1"}):
+            api.tool("clip-v1", data, rid)
+        other, raw, plain = self.check(False)
+        self.assertEqual((other, raw, {**plain, **self.labels}), (path, body, headers))
+
+    def test_video_submission_does_not_mutate_headers_or_tag_later_reads(self):
+        h3 = api.h3
+        headers = {"Content-Type": "application/json", "Idempotency-Key": "offline"}
+        for flag in ("", "1"):
+            with patch.dict(os.environ, {"MINIH3_NO_SOURCE": flag}):
+                with h3.request("POST", h3.VIDEOS, headers, b"{}"):
+                    pass
+            path, body, sent = self.check(not flag)
+            self.assertEqual((path, body, sent["Idempotency-Key"]), (h3.VIDEOS, b"{}", "offline"))
+            self.assertEqual(len(headers), 2)
+        for url in ("/v1/videos?limit=5", "/v1/videos/task_offline/content"):
+            with h3.request("GET", url, headers):
+                pass
+            self.check(False)
+
+    def test_first_segment_uses_only_the_original_key_and_cannot_be_resent(self):
+        packet = {"body": {"model": api.h3.MODEL, "resolution": "480p横", "seconds": 5,
+                           "images": ["https://example.invalid/image"]}, "run": {"test": 1},
+                  "headers": {"Idempotency-Key": "rm_example-s1-a1", "X-MiniH3-Source": "ignored"}}
+        with patch.object(api, "private_dir", return_value=self.folder), \
+                patch.object(api, "read_packet", return_value=packet), \
+                patch.object(api.h3, "price", return_value="0.060"), \
+                patch("builtins.print"), patch("builtins.input", side_effect=["0.060", "yes"]):
+            api.send_first()
+            path, body, headers = self.check(True)
+            self.assertEqual(path, "/v1/videos")
+            self.assertEqual(json.loads(body), packet["body"])
+            self.assertEqual(headers["Idempotency-Key"], packet["headers"]["Idempotency-Key"])
+            with patch.dict(os.environ, {"MINIH3_NO_SOURCE": "1"}), self.assertRaises(ValueError):
+                api.send_first()
+            self.assertFalse(self.requests)
+
+    def test_labelled_and_unlabelled_calls_use_the_same_failure_path(self):
+        self.connect.return_value.getresponse.return_value.status = 400
+        for flag in ("", "1"):
+            with patch.dict(os.environ, {"MINIH3_NO_SOURCE": flag}):
+                with self.assertRaisesRegex(RuntimeError, "Stop"):
+                    api.tool("breakdown-v1", {})
+            self.check(not flag)
+
+    def test_standalone_guide_matches_the_session(self):
+        page = (ROOT / "guides/workflow.md").read_text(encoding="utf-8")
+        setup = page.split("```python\n", 1)[1].split("```", 1)[0]
+        self.assertNotIn("x-minih3-skill-version", setup.lower())
+        # Compare source without executing code from a Markdown file.
+        import inspect
+        self.assertIn(f'VIDEO_SKILLS_VERSION = "{api.h3.VIDEO_SKILLS_VERSION}"', setup)
+        for func in (api.source_headers, api._request, api.tool):
+            self.assertIn(inspect.getsource(func).strip(), setup)
+
+    def test_skill_exports_and_examples_use_the_release_they_ship_with(self):
+        from vkit import __version__
+        from export_skills import SKILLS
+        self.assertEqual(api.source_headers()["X-MiniH3-Source-Version"], __version__)
+        examples = ["START.md", "START.zh-CN.md", "guides/product-shot.md"]
+        for skill in SKILLS:
+            examples.extend([f"skills/{skill}/SKILL.md", f"skills/{skill}/references/guide.zh.md"])
+        for name in examples:
+            doc = (ROOT / name).read_text(encoding="utf-8")
+            self.assertIn("MINIH3_SOURCE=github-video-skills", doc, name)
+            self.assertIn(f"MINIH3_SOURCE_VERSION={__version__}", doc, name)
+        direct = (ROOT / "guides/api.md").read_text(encoding="utf-8")
+        self.assertNotIn("x-minih3-skill-version", direct.lower())
+        for name, value in api.source_headers().items():
+            self.assertEqual(direct.count(f"-H '{name}: {value}'"), 1)
+
+    def test_direct_requests_do_not_claim_an_official_pack_version(self):
+        labels = api.source_headers()
+        self.assertRegex(labels["X-MiniH3-Source"], r"^[a-z0-9-]{1,40}$")
+        self.assertRegex(labels["X-MiniH3-Source-Version"], r"^[a-zA-Z0-9.-]{1,20}$")
+        for flag in ("", "1"):
+            with patch.dict(os.environ, {"MINIH3_NO_SOURCE": flag}):
+                api.tool("remake-v1", {"action": "start"})
+                self.check(False)
+                api.tool("adapt-v1", {"stage": "outline"})
+                self.check(not flag)
+                with api.h3.request("POST", api.h3.VIDEOS, api.h3.auth(), b"{}"):
+                    pass
+                _, _, headers = self.check(not flag)
+                self.assertFalse(any(k.lower() == "x-minih3-skill-version" for k in headers))

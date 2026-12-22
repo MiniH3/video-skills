@@ -24,6 +24,10 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 
 ## 1. Submit once · 只提交一次
 
+The two `X-MiniH3-Source` headers identify this GitHub example and its release for usage and billing reports. To opt out, delete both lines before submitting. Keep `Idempotency-Key`.
+
+两行以 `X-MiniH3-Source` 开头的请求头标记此 GitHub 示例及版本，供汇总调用与扣费。要关闭，提交前删掉这两行即可。保留 `Idempotency-Key`，便于断线后查原单。
+
 **Uploads and charges on acceptance.** This creates a unique request key in `.minih3-request` before sending. Keep that file. If the file already exists or a connection drops, [look up the job](#lookup) before doing anything else.
 
 **这一步会上传，受理即扣费。** 命令先在本地新建 `.minih3-request` 保存本次请求标识，再提交。请保留文件。同名文件已存在或中途掉线时，直接[查原任务](#lookup)。
@@ -43,6 +47,8 @@ except FileExistsError:
   printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
   curl -q -fsS --header @- \
     -H "Idempotency-Key: $(cat .minih3-request)" \
+    -H 'X-MiniH3-Source: github-video-skills' \
+    -H 'X-MiniH3-Source-Version: 0.2.0' \
     -F 'model=minimax-h3-ref2va-plus' \
     -F 'input_reference=@product.jpg;type=image/jpeg' \
     -F 'seconds=5' -F 'size=720x1280' \

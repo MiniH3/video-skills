@@ -15,6 +15,8 @@ Start with a scene or a timed rewrite. A multi-panel board can help with blockin
 
 Run the local reviewer from this skill directory. For a service request, use a trusted client separately. Confirm upload rights, selected files, public estimate and the user's spending limit before any upload or paid step. Use a secret manager. Keep credentials and job records out of chat. Recover an uncertain request before retrying. Distinguish local work, API results and remaining manual checks.
 
+For an approved paid submission to MiniH3, explain that optional labels help measure usage and charges. If `python3 -ISB scripts/run.py --version` reports `0.2.0` and the official client supports labels, set `MINIH3_SOURCE=github-video-skills` and `MINIH3_SOURCE_VERSION=0.2.0` for that command only. Skip both for free plans, uploads, lookups, a version mismatch or an opt-out (`MINIH3_NO_SOURCE=1`). Let the official client report its own pack version. Never resubmit to add labels.
+
 ## Local review
 
 Produce a shootable set of distinct panels and a silent timing review. Python 3.10+ is sufficient for the diagrams. Local photo references also need FFmpeg and ffprobe. No generated imagery or provider account is required.

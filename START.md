@@ -46,9 +46,23 @@ If two copies are active or the paths disagree, [check old jobs in their origina
 
 ### Your first request
 
-Put `product.jpg` in the agent’s working folder. You can give it this request.
+Put `product.jpg` in the agent’s working folder. Copy both paragraphs, or omit the optional second paragraph to leave out the source labels.
 
 > Check which MiniH3 video pack version you’re using. Plan one five-second square shot of the product in product.jpg with minimax-h3-ref2va-plus at 480p. Push in slightly, preserve shape, color and markings, and hold for the last second. No music. Quote one attempt and wait for my approval before uploading or submitting a single job. Save the job ID, download the clip to output and report the actual charge and file location. If you lose the response, look up the original job.
+>
+> If supported, explain the labels and set `MINIH3_SOURCE=github-video-skills` and `MINIH3_SOURCE_VERSION=0.2.0` for this submission only. Respect my opt-out.
+
+<a name="source"></a>
+
+### How to omit the source labels
+
+To help measure usage and charges by release, a paid submission can include `X-MiniH3-Source: github-video-skills` and `X-MiniH3-Source-Version: 0.2.0`. Both labels are the same for everyone. They add no separate request.
+
+- **Agent** — Ask it to leave out the labels.
+- **Official command below** — Skip the `MINIH3_SOURCE=…` line. Video pack 34 ignores it.
+- **Python clients in this repository** — Run `export MINIH3_NO_SOURCE=1` before starting.
+
+Run `python3 -ISB tools/video.py --version` in a checkout to check the GitHub release. The official pack has its own version. Labels do not change billing. Never resubmit to add them.
 
 <a name="terminal"></a>
 
@@ -87,8 +101,11 @@ read -rs MINIH3_API_KEY && export MINIH3_API_KEY
 
 Run in the folder containing `product.jpg`. **This uploads the image and incurs a charge when accepted.** Run once if you agree to the cost. The client submits the job, waits, then saves the original in `./output`.
 
+On supported packs, the `MINIH3_SOURCE=…` line adds this example’s source and version to the submission for usage and charge reports. Skip that line to opt out. Video pack 34 ignores it. Never resubmit to add labels.
+
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt 'Show the object in <Picture 1>. Preserve its shape, color and markings. Push in slightly and hold for the last second. No music.' \

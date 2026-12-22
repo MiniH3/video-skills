@@ -9,7 +9,13 @@ import sys
 import http.client, json, os, re, uuid
 from pathlib import Path
 
-def _request(path, data=None, kind="application/json", request_id=None):
+PROJECT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(PROJECT / "tools"))
+import h3_job as h3
+from h3_job import source_headers
+
+
+def _request(path, data=None, kind="application/json", request_id=None, *, submission=False):
     if path in ("/uploads", "/uploads?for=music"):
         host = "minih3.dev"
     elif re.fullmatch(r"/v1/tools/[a-z0-9_-]+(?:/[A-Za-z0-9_-]+)?", path):
@@ -20,6 +26,8 @@ def _request(path, data=None, kind="application/json", request_id=None):
     if not key or not re.fullmatch(r"[!-~]+", key):
         raise ValueError("Set MINIH3_API_KEY privately first")
     headers = {"Authorization": "Bearer " + key, "Content-Type": kind}
+    if submission and data is not None and host == "api.minih3.dev":
+        headers.update(source_headers())
     if request_id is not None:
         if path != "/v1/tools/clip-v1" or not re.fullmatch(r"[a-f0-9]{32}", request_id):
             raise ValueError("Use a fresh clip request ID for a new edit")
@@ -53,7 +61,11 @@ def tool(route, body=None, request_id=None):
         if route not in allowed:
             raise ValueError("Check the tool name")
         data = json.dumps(body, allow_nan=False).encode()
-    return _request("/v1/tools/" + route, data, request_id=request_id)
+    # Label paid submissions only. The free remake plan and segment preparation stay unlabelled.
+    submit = route in {"breakdown-v1", "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
+    if route == "adapt-v1" and isinstance(body, dict):
+        submit = body.get("stage") in ("outline", "script", "shots", "all") and "edits" not in body
+    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit)
 
 def upload(file, music=False):
     p = Path(file)
@@ -82,11 +94,6 @@ def check(job):
         if result.get("status") in ("failed", "canceled", "cancelled"):
             raise RuntimeError("Review the original job. Do not resubmit")
         return result
-
-PROJECT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(PROJECT / "tools"))
-import h3_job as h3
-
 
 def fetch_one():
     link = input("Authorized share URL / 有权使用的分享链接 ").strip()

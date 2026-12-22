@@ -12,8 +12,11 @@
 
 Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [22 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
 
+On supported packs, the `MINIH3_SOURCE=…` line adds this example’s source and version to the submission for usage and charge reports. Skip that line to opt out. Video pack 34 ignores it. Never resubmit to add labels.
+
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt 'Show the object in <Picture 1>. Preserve its shape, color and markings. Push in slightly and hold for the last second. No music.' \
@@ -67,8 +70,11 @@ These are separate projects and resources. For clients that send a local image, 
 
 把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
 
+支持来源标记的包会读取 `MINIH3_SOURCE=…` 这一行，随提交注明示例来源和版本，供汇总用量和扣费。删掉这行即可关闭。视频包 34 会忽略它，别为补标重复提交。
+
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt '展示 <Picture 1> 中的实物。保持原有形状、颜色和标记。相机缓慢推近一点，最后一秒停稳，不要配乐。' \

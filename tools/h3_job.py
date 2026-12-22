@@ -20,6 +20,7 @@ import tempfile
 from urllib.parse import urlencode
 import uuid
 
+from vkit import __version__ as VIDEO_SKILLS_VERSION
 from vkit.core import Problem, ensure
 
 
@@ -161,8 +162,18 @@ def auth():
     return {"Authorization": "Bearer " + key}
 
 
+def source_headers():
+    """Fixed release labels for this client. No extra request or local identifier."""
+    if os.environ.get("MINIH3_NO_SOURCE"):
+        return {}
+    return {"X-MiniH3-Source": "github-video-skills",
+            "X-MiniH3-Source-Version": VIDEO_SKILLS_VERSION}
+
+
 @contextmanager
 def request(method, path, headers, body=None):
+    if method == "POST" and path == VIDEOS and HOST == "api.minih3.dev":
+        headers = {**headers, **source_headers()}
     conn = http.client.HTTPSConnection(HOST, timeout=75)
     try:
         conn.request(method, path, body=body, headers=headers)

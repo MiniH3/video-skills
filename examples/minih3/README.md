@@ -10,6 +10,10 @@
 
 ## Open a private session · 在本机开一个私人目录
 
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
+
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
+
 Start in the root of your copy of [this repository](../README.md#local). Keep the whole folder. [session.py](session.py) uses local modules. Use Python 3.10+ and a terminal in Bash or Zsh. The commands below create a private folder outside the checkout, without uploading anything. If the folder exists, use a different name for a new project. To resume, use the existing folder and [restore the key](../../START.md#key).
 
 在[下载的完整仓库根目录](../README.md#local-zh)，使用 Python 3.10 以上版本和 Bash 或 Zsh。以下命令在仓库外建立私人工作目录，不会上传。已有同名目录时，新项目另取名。找回已有工作时继续用旧目录并[恢复密钥](../../START.zh-CN.md#key)。请保留整个仓库，脚本依赖里面的模块。

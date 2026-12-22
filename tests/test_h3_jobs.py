@@ -134,6 +134,25 @@ class Preflight(Case):
         self.reject(job.task_id, {"id": "invalid/id"})
         self.reject(job.lookup_request, "ref?token=bad")
 
+    def test_timeout_then_opt_out_cannot_create_a_second_job(self):
+        self.stored()
+        folder = self.args.out
+        with patch.object(job, "price", return_value="0.060"), \
+                patch.dict(os.environ, {"MINIH3_API_KEY": "offline", "MINIH3_NO_SOURCE": ""}), \
+                patch("http.client.HTTPSConnection") as connect:
+            conn = connect.return_value
+            conn.getresponse.side_effect = TimeoutError()
+            self.reject(job.submit, folder, self.args)
+            os.environ["MINIH3_NO_SOURCE"] = "1"
+            self.reject(job.submit, folder, self.args)
+            conn.request.assert_called_once()
+            sent = conn.request.call_args.kwargs["headers"]
+            record = json.loads((folder / "request.json").read_text())
+            self.assertEqual(record, {"request": sent["Idempotency-Key"]})
+            self.assertEqual(sent["X-MiniH3-Source"], "github-video-skills")
+            self.assertEqual(sent["X-MiniH3-Source-Version"], job.VIDEO_SKILLS_VERSION)
+            self.assertFalse((folder / "accepted.json").exists())
+
     def test_existing_download_cannot_be_replaced(self):
         self.stored()
         self.args.key = "fetch"
