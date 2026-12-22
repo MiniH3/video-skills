@@ -12,6 +12,8 @@ Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the 
 
 ## Commerce
 
+A listing and no photo yet? [Pick the variant](../guides/updates.md#shopping) · [Price the lookup](../guides/cost.md#listing)
+
 | I have | My next step |
 | --- | --- |
 | **One product photo**<br><a href="../guides/product-shot.md"><img src="../assets/scenes/ec-photo.webp" width="186" alt="Move in from a cup photo to the lid"></a> | **[Make a product shot and check the label](../guides/product-shot.md)**<br>[Try in MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Review skill](../skills/product-shot/SKILL.md) · [Read the model number](../workflows/08-product-photo.md) · [Compare two real takes](../examples/field-test/README.md) |
@@ -149,6 +151,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="commerce-zh"></a>
 
 ### 电商带货
+
+只有商品页，还没准备好图片？[先选款](../guides/updates.md#shopping-zh) · [查每步费用](../guides/cost.md#listing-zh)
 
 | 手里有什么 | 从哪一步开始 |
 | --- | --- |

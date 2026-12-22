@@ -6,11 +6,11 @@
 
 [EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
 
-用 MiniH3 API [从一张图试拍 5 秒](guides/product-shot.md#中文)，**约 0.06 美元**。Plus 480p 单次生成，按 [2026-12-20 公开价](guides/cost.md#中文)估算。
+用 MiniH3 API [从一张图试拍 5 秒](guides/product-shot.md#中文)，**约 0.06 美元**。Plus 480p 单次生成，按 [2026-12-22 公开价](guides/cost.md#中文)估算。
 
 [让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
 
-**[MiniH3 更新](guides/updates.md#中文)**　[视频包 30 · 电商包 11](guides/versions.zh-CN.md) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
+**[MiniH3 更新](guides/updates.md#中文)**　[视频包 33 · 电商包 15](guides/versions.zh-CN.md) · [用商品链接选款](guides/updates.md#shopping-zh) · [提交中断](guides/updates.md#retry-zh) · [托管与转存](guides/updates.md#hosted-zh) · [剪拼](guides/finish.md#中文) · [旧包升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
 ## 从手里的素材开始
 
@@ -21,7 +21,7 @@
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="166" alt="电商带货 · 购物袋和一只绿色随行杯"></a><br><strong><a href="catalog/scenes.md#commerce-zh">电商</a></strong></td>
-<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/field-test/README.zh-CN.md">两次试片</a></sub></td>
+<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/field-test/README.zh-CN.md">两次试片</a> · <a href="guides/cost.md#listing-zh">查商品另计</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>一条授权带货片</strong> → <a href="guides/product-swap.md#中文">换成我的商品</a> · <a href="guides/product-swap.md#budget-zh">算首段 10 秒的费用</a> · <a href="catalog/scenes.md#products-zh">逐款做片</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=zh">MiniH3 换品</a> · <a href="workflows/09-swap.md#中文">旋盖杯练习</a></sub></td>

@@ -2,9 +2,55 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 20 Dec 2026 · Video pack 30 · Commerce pack 11.** These are the versions reviewed for this page. [Refresh your installation](../START.md#refresh) before starting a project. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 22 Dec 2026 · Video pack 33 · Commerce pack 15.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+[Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
+
+<a name="shopping"></a>
+
+### Commerce 15 · I have a listing, no product photo yet
+
+**Start with one product page.** A [product card](https://minih3.dev/api-docs/en/tool_product_card_v1#from-a-link) can tell you which colors have a photo and which prices are missing. If you already have verified facts and your own photo, [make the shot](product-shot.md) without buying product data.
+
+1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 15 and Video 33, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
+2. [Check the price for your site](cost.md#listing). Use a full, public product page for one item. Remove tracking and private information. Short links, search results and store pages do not qualify. The link goes to an outside data service.
+3. Give your agent the request below. Send the cleaned link only after deciding it may leave your device. If you prefer writing code, follow the [API example](https://minih3.dev/api-docs/en/tool_product_card_v1). Pick one route.
+
+> Quote one product card for my listing. Wait for permission before sending anything. If I approve, request only that card asynchronously. Save the job ID privately and retrieve the same result. Show the returned market, currency, time and minimum order. For each variant, show its own photo availability, price type and missing fields. Stop there. Ask me which variant I want. No search, extra lookup, image download, upload or video yet.
+
+**Check the card.** Match the market and currency before writing the script. Use `strict_market: true` to reject a mismatched market. Compare single, group, quantity tiers, original, discounted and shipping amounts separately. A missing price stays blank. A delivered card can cost money even when a variant lacks a price. Check image rights separately. Confirm permission and use a verified local image for [one photo](product-shot.md) or [a swap](product-swap.md).
+
+**A variant is missing.** Only Taobao and AliExpress offer [a fill](https://minih3.dev/api-docs/en/tool_product_variants_v1). Use your delivered `card_id` within 24 hours, with `async: true`. Omit the URL and market settings. Taobao requires asynchronous requests even for an existing card. You pay the extra fee only if `added` lists new data. Sending a URL instead can buy a new card. On `nothing_more_to_fetch`, review the gaps with the seller.
+
+**Still looking?** A [keyword search](https://minih3.dev/api-docs/en/tool_product_search_v1#then-card) sends the terms outside MiniH3. Each page with candidates costs extra. Only 1688, Pinduoduo, JD and Taobao offer another page. Use the returned `next_cursor` only after approving its cost. Check a listing only after picking one. [Picture search](https://minih3.dev/api-docs/en/tool_product_image_search_v1#consent) is limited to 1688, up to five candidates. It sends the image to an outside service. Get the picture owner's explicit permission first. Candidates and their listed prices need verification.
+
+<a name="collect"></a>
+
+#### I sent a request. Should I send it again?
+
+**Keep the original ID.** For all four tools use `"async": true`. Save the `pd_` job ID from HTTP 202. [Check that same ID](https://minih3.dev/api-docs/en/tool_job) with `GET /v1/tools/jobs/{job_id}`, at least ten seconds apart. Follow a longer `Retry-After`. The first delivery of a billable result can charge the account. Use a key that may incur that charge. Keep the result privately and [check actual usage](https://minih3.dev/usage-logs). Results are kept for 24 hours. Collect finished jobs promptly. Uncollected results still count toward the three-job limit.
+
+- `no_candidates` means an empty, unbilled page. `job_not_found` can mean expiry. Check usage before another order.
+- `unknown tool` means stop and check availability. Ask the seller for the exact variant, a cleared photo, verified claims and price conditions. Enter only facts they can confirm.
+- No ID after a timeout? Check the original request and usage. Do not submit again automatically.
+
+We checked the official docs and prices and tested installing Commerce 15 with each video pack. The examples here do not claim a live order on every site.
+
+<a name="retry"></a>
+
+### Video 33 · Did a submission go through?
+
+For `h3.py submit` keep `.h3-submits.json` in the original working directory. [Find the original job](../START.md#recover) before a retry. `list --idempotency-key` takes the original request key, never your API key. Keep command arguments private. With `unresolved`, wait. `not_found` can mean an expired key.
+
+Video 33 stops for a damaged record, a failed initial save or a matching recorded request at least 24 hours old. **A missing file, another directory or `--new` can start a separate paid job.** Follow `--after` for every page of charges. Leave the total open if any page or receipt is missing. [Versions 32 and 33](versions.md#v33)
+
+<a name="country"></a>
+
+### Video 31 and Commerce 12 · Find a reference by country
+
+The [TikTok list](https://minih3.dev/api-docs/en/tool_trending) is free. Check whether you got the weekly video chart or a hashtag list. Example videos under a hashtag can come from other countries. [Retrieving a clip](https://minih3.dev/api-docs/en/tool_fetch_tiktok_v1) is a separate charge and requires rights. Skip this if you already have a reference.
 
 <a name="hosted"></a>
 
@@ -53,9 +99,55 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 20 日核对 · 视频包第 30 版 · 电商包第 11 版。** 这里标的是本页核对过的版本。开新项目前请[更新并核对实际加载的版本](../START.zh-CN.md#refresh)。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 22 日核对 · 视频包第 33 版 · 电商包第 15 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
+
+[看款式](#shopping-zh) · [取商品结果](#collect-zh) · [查视频原单](#retry-zh) · [地区榜单](#country-zh)
+
+<a name="shopping-zh"></a>
+
+### 电商包 15 · 只有商品链接，还没有商品图
+
+**先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
+
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 15、视频 33。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
+3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
+
+> 先报查一张商品卡的费用，等我批准再发。批准后只异步请求这张卡，私下留好任务号，查同一笔结果。列出实际市场、币种、读取时间和起订量。逐款告诉我有没有自己的图片、属于哪种价格、缺哪些值。到这里停下，让我挑款。先不搜索、不补查、不下载或上传图片、不出片。
+
+**拿到卡先对市场和币种。** 希望市场不符时就停下，可加 `strict_market: true`。把单买价、拼单价、阶梯价、原价、促销价和运费分开。款式缺价就留空，部分缺价的卡也可能收费。图片链接不代表已获使用权。确认授权，拿到同一款的本地图，再[试拍单图](product-shot.md#中文)或[换进参考片](product-swap.md#中文)。
+
+**少了款式怎么办？** 只有淘宝和速卖通可[另补一次](https://minih3.dev/api-docs/zh/tool_product_variants_v1)。在 24 小时内使用已交付的 `card_id`，带 `async: true`，不用链接或市场参数。淘宝用原卡补查也必须异步。`added` 有新增才收补查费。改传链接可能另买一张卡。遇到 `nothing_more_to_fetch`，让商家逐项核缺口。
+
+**还在选货。** [关键词搜索](https://minih3.dev/api-docs/zh/tool_product_search_v1#then-card)会把关键词发给外部服务。每个有候选的页面单独计费。只有 1688、拼多多、京东、淘宝可翻页，确认费用后再用返回的 `next_cursor` 查下一页。先选一件，再决定是否查卡。[以图找货](https://minih3.dev/api-docs/zh/tool_product_image_search_v1#consent)只支持 1688，最多五条候选。图片会发给外部服务，必须先征得图片主人明确同意。候选与标价仍要核实。
+
+<a name="collect-zh"></a>
+
+#### 请求发出去了，要再发一次吗？
+
+**先留好原编号。** 四种工具都建议带 `"async": true`。HTTP 202 时保存 `pd_` 任务号。用 `GET /v1/tools/jobs/{job_id}` [查同一笔](https://minih3.dev/api-docs/zh/tool_job)，间隔至少 10 秒。`Retry-After` 更长就按它等。第一次拿到应付费的结果时可能扣款，需要有相应扣费权限的密钥。结果保留 24 小时。完成后尽快领取并私下保存，按[用量记录](https://minih3.dev/usage-logs)核对实扣。最多同时占用三个任务名额，完成未领也占用。
+
+- `no_candidates` 是空页，免费。`job_not_found` 可能是过期，先查历史扣款。
+- `unknown tool` 时停下核可用范围。请商家提供确切款式、授权图、能证实的卖点和价格条件，只填能确认的内容。
+- 超时没拿到编号，先追原请求和用量，别自动重发。
+
+我们核对了正式文档、公开价和两种视频包搭配电商 15 的安装。尚未逐站验证实际交付。
+
+<a name="retry-zh"></a>
+
+### 视频包 33 · 提交超时，原单受理了吗？
+
+用 `h3.py submit` 时保留原运行目录里的 `.h3-submits.json`。重试前先[找原单](../START.zh-CN.md#recover)。`list --idempotency-key` 填原请求键，切勿填 API 密钥。不要公开进程参数。`unresolved` 先等。`not_found` 也可能是请求键过期。
+
+视频包 33 遇到记录损坏、首次保存失败，或同一笔记录满 24 小时，会停止。**记录丢失、换目录或使用 `--new` 可能另开付费单。** 按 `--after` 翻完所有页，缺页或缺回执时总额待核。[第 32 和 33 版说明](versions.zh-CN.md#v33)
+
+<a name="country-zh"></a>
+
+### 视频包 31 和电商包 12 · 按国家找参考片
+
+[查看 TikTok 榜单](https://minih3.dev/api-docs/zh/tool_trending)免费。先看拿到的是视频周榜还是标签榜，标签里的例子可能来自别国。[取回一条片](https://minih3.dev/api-docs/zh/tool_fetch_tiktok_v1)需要授权，另算费用。已有参考片就跳过。
 
 <a name="hosted-zh"></a>
 

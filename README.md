@@ -6,11 +6,11 @@
 
 [中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
-[Try one photo](guides/product-shot.md) for **about US$0.06**. One 5s Plus 480p shot via the MiniH3 API at the [20 Dec 2026 list price](guides/cost.md).
+[Try one photo](guides/product-shot.md) for **about US$0.06**. One 5s Plus 480p shot via the MiniH3 API at the [22 Dec 2026 list price](guides/cost.md).
 
 [Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar)
 
-**[Updates](guides/updates.md)** · [Video 30 · Commerce 11](guides/versions.md) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+**[Updates](guides/updates.md)** · [Video 33 · Commerce 15](guides/versions.md) · [Start with a listing](guides/updates.md#shopping) · [Lost a response?](guides/updates.md#retry) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 ## Start with your material
 
@@ -21,7 +21,7 @@
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="166" alt="Commerce · Shopping bag and a green cup"></a><br><strong><a href="catalog/scenes.md#commerce">Commerce</a></strong></td>
-<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/field-test/README.md">Two takes</a></sub></td>
+<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/field-test/README.md">Two takes</a> · <a href="guides/cost.md#listing">Lookup costs</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a></sub></td>

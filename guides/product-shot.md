@@ -4,13 +4,13 @@
 
 **New to MiniH3?** [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
 
-[One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Compare two tries](../examples/field-test/README.md) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en)
+[One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Compare two tries](../examples/field-test/README.md) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en) · [Link only? Pick a variant](updates.md#shopping) · [Lookup fees](cost.md#listing)
 
 **Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Fix a take / 拍错了怎么改](problems.md)
 
 ### Try one square shot
 
-Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [20 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
+Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [22 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
@@ -59,13 +59,13 @@ These are separate projects and resources. For clients that send a local image, 
 
 ## 中文
 
-[MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [看同图两次实测](../examples/field-test/README.zh-CN.md) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh)
+[MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [看同图两次实测](../examples/field-test/README.zh-CN.md) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh) · [只有链接？先选款](updates.md#shopping-zh) · [查询费](cost.md#listing-zh)
 
 **第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
 ### 用自己的商品图试一条方形镜头
 
-把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
+把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"

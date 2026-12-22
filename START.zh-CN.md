@@ -2,7 +2,7 @@
 
 [English](START.md) · [首页](README.zh-CN.md) · [助手](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover)
 
-**先准备一张你有权上传的商品照片。** 我们用 Plus 做一条 5 秒、480p 的方形视频。按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)估算，一次约 **0.06 美元**，第二次再算一笔。只想看价格，直接跳到[免登录估价](#terminal)。
+**先准备一张你有权上传的商品照片。** 我们用 Plus 做一条 5 秒、480p 的方形视频。按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)估算，一次约 **0.06 美元**，第二次再算一笔。只想看价格，直接跳到[免登录估价](#terminal)。
 
 也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
 
@@ -23,6 +23,8 @@
 ## 让助手做
 
 在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
+
+**手里只有商品链接？** 中文电商包 15 搭配一个视频包 33。让助手确认实际加载目录和视频包里的 `scripts/h3.py`。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
 
 <a name="refresh"></a>
 
@@ -92,6 +94,8 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 <a name="recover"></a>
 
 ## 查实扣、找回任务与下载
+
+**先分清是哪一笔。** 用视频包 33 提交过，保留原目录和 `.h3-submits.json`，[先查是否受理](guides/updates.md#retry-zh)。换目录或加 `--new` 可能另开付费单。查商品收到 `pd_` 任务号，按[原编号领取商品结果](guides/updates.md#collect-zh)。第一次领取可能扣费。
 
 看最近 5 条的任务号、状态和扣费。按你的任务号核对**单条**金额，也可查看[用量记录](https://minih3.dev/usage-logs)。提交超时或终端关闭后，先在新终端[恢复密钥](#key)再查询。没查到先核对时间与账号，别重新生成。
 

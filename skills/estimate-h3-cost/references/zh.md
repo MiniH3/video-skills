@@ -26,6 +26,8 @@ python3 -ISB scripts/h3_cost.py bridge --lang zh
 
 ## 按步骤计费
 
+**查商品资料单列。** 按[各站价格表](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md#listing-zh)手动加上交付的商品卡、有结果的搜索页、1688 图搜和确实补出数据的补查费。已有准确资料和授权图就跳过。估价无需商品链接、任务号或图片。
+
 ```sh
 python3 -ISB scripts/h3_cost.py breakdown --seconds 12 --contents asset --lang zh
 python3 -ISB scripts/h3_cost.py adapt --stages outline,script,shots --lang zh

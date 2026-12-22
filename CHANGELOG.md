@@ -6,6 +6,12 @@ Our first guide said to check the color and the label against the photo. Then we
 
 [Compare both takes](examples/field-test/README.md) · [Check each charge](examples/field-test/takes.csv) · [Browse releases](https://github.com/MiniH3/video-skills/releases)
 
+## Dec 22 · How far does a product link get me?
+
+A 1688 link saves a search page. One product card plus one five-second Plus 480p attempt comes to about US$0.066 at list prices. Start with a nonempty keyword page and the estimate rises to US$0.086. Have the facts and your own photo already? Just price the shot. [Pick the exact variant](guides/updates.md#shopping) · [Compare the steps](guides/cost.md#listing)
+
+Our notes for [Commerce 15 and Video 31–33](guides/versions.md) cover country charts, [lost responses](guides/updates.md#retry) and when a product delivery can incur a charge. We checked installation, official documentation and published rates. Paid delivery across all sites remains untested.
+
 ## Dec 20 · Should I update the pack I have?
 
 This edition pairs the history of this repository with [changes by MiniH3 pack version](guides/versions.md). The Git tag `notes-2026-12-20.2` marks this collection. To check the pack your agent uses, [read the loaded copy of `VERSION`](START.md#refresh). If you already have a job ID, [recover that job first](START.md#recover).

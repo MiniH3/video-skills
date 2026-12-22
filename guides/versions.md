@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 20 Dec 2026 against Video 30 and Commerce 11.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked 22 Dec 2026 against Video 33 and Commerce 15.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,47 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
-These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We include Commerce versions only where the original names them. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="commerce15"></a>
+
+## Commerce 15 · Pick the version of the product you want to show
+
+[Start with a listing](updates.md#shopping). Use a public product link to get one card. Ask for missing variants only if needed. You can also search by keyword or, with the owner's permission, by picture on 1688. [Prices vary by site](cost.md#listing). Have a product job ID? [Retrieve its result](updates.md#collect). If you already have verified facts and a photo you own, your existing workflow still works.
+
+[Official card guide](https://minih3.dev/api-docs/en/tool_product_card_v1) · [Check your installation](../START.md#agent)
+
+<a name="v33"></a>
+
+## Video 33 · Check an order without sending it again
+
+[Check the saved request](updates.md#retry). When the client cannot store a new request key or read a damaged record, it stops before uploading. With the original record in place, a matching request at least 24 hours old stops with exit 3. A missing file or different folder can still start a new order.
+
+`list --idempotency-key` reads the original order. A broken later page leaves the total unconfirmed. An empty task ID or an unexplained missing task fails batch verification. Commerce 14 adds [English video client installation steps](../START.md#agent).
+
+[Official version 33 notes](https://minih3.dev/api-docs/en/guides/agents#v33)
+
+<a name="v32"></a>
+
+## Video 32 · Recover a submission and check the amount
+
+[Find the original job](updates.md#retry) before running another generation. Keep the private request record, read every page of charges and save each batch receipt. The client also checks local image dimensions before uploading. The official note lists no change to rates or the API.
+
+The [download manifest](https://minih3.dev/skill/latest.json) and the commerce pack both read 13 when we checked Video 32. Its Chinese instructions pair with [either video client](../START.md#agent).
+
+[Official version 32 notes](https://minih3.dev/api-docs/en/guides/agents#v32)
+
+<a name="v31"></a>
+
+## Video 31 · Find a reference by country
+
+Commerce 12 adds the same guidance. [Ask for a country list](updates.md#country) and check which kind came back. A weekly video chart can help you study a specific market. A hashtag list can suggest a theme. Its example clips may come from anywhere. If you already have a video you can adapt, [start with that](product-swap.md).
+
+The lookup is free. [Fetching one TikTok video](https://minih3.dev/api-docs/en/tool_fetch_tiktok_v1) is a separate billed action. The pack update does not change unit prices.
+
+[Official version 31 notes](https://minih3.dev/api-docs/en/guides/agents#v31)
 
 <a name="v30"></a>
 

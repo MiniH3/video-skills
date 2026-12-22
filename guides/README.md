@@ -4,6 +4,8 @@
 
 [MiniH3 pack versions](versions.md) · [技能包版本说明](versions.zh-CN.md) · [Repository history](../CHANGELOG.md) · [仓库历史](../CHANGELOG.zh-CN.md)
 
+[I have a product link](updates.md#shopping) · [Price a lookup](cost.md#listing) · [只有商品链接](updates.md#shopping-zh) · [查资料多少钱](cost.md#listing-zh)
+
 **[The shot went wrong](problems.md)** · [拍错了怎么改](problems.md#中文) · [Interrupted order / 提交中断](problems.md#order)
 
 Start with your material. You can [study real results](../examples/README.md) and [run local skills](../skills/README.md) before opening an account. The official video pack, our local scripts and other projects have different scopes.

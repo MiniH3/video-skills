@@ -17,6 +17,8 @@ Before a new generation project, compare the active pack’s `VERSION` with the 
 
 ## Choose the right estimate
 
+**Product data.** Keep lookup and generation costs separate. Use the [site price table](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md#listing) to add delivered cards, nonempty search pages, 1688 picture searches and successful fills manually. Skip a lookup when verified facts and an authorized photo are ready. This estimate never needs a listing URL, a job ID or an image.
+
 - **One video request.** Get the model, tier, requested integer seconds and planned attempts. If details are missing, offer a labeled example or ask about the detail that changes the price. Use named tiers such as `1080p`. Never silently change resolution or model to get a price.
 - **Number of requests.** Add `--budget-usd 1` to a direct video estimate. Count individual attempts at the same unit price. A failed attempt or an unusable result can change the realized cost. Do not infer delivered clips from the count.
 - **Shot breakdown.** Use actual source or excerpt length. Select only the requested contents. Report any necessary additions. Estimates are for first complete delivery with the default model.

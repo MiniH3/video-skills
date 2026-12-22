@@ -4,6 +4,8 @@
 
 [Open product swap](https://minih3.dev/catalog/swap-product?lang=en) · [Start with only a photo](https://minih3.dev/catalog/product-photo?lang=en) · [Real storyboard failure](../examples/field-test/review.md) · [Prices](https://minih3.dev/prices?lang=en)
 
+Have a listing but no confirmed variant? [Compare the options](updates.md#shopping) and confirm the photo rights before changing the demo. [Product data fees](cost.md#listing) are separate from the video budget.
+
 **In MiniH3** · [Get set up](../START.md#account) → [Analyze the demo](workflow.md#breakdown) → [Change the product](workflow.md#adapt) → [Review the first segment](workflow.md#remake). [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [Check its version](../START.md#refresh).
 
 **Worked edit / 跟做**　[Swap / 换品](../workflows/09-swap.md) · [See the answer format / 清单怎么填](../examples/minih3/README.md#answers) · [Order just one segment / 只提交首段](first-segment.md)
@@ -46,7 +48,7 @@ About **US$0.51 from the start** in this example. You have permission to adapt [
 
 Each total includes earlier steps. The first covers one retrieval ($0.001), all four breakdowns at default rates ($0.300) and three completed model-written stages ($0.060). See the first segment and [check the charge](cost.md#check-charge) before approving more.
 
-These [20 Dec 2026 list prices](https://minih3.dev/api/pricing) assume one successful run. Check your account rate and segment plan. Extra assets, retakes and editing cost more.
+These [22 Dec 2026 list prices](https://minih3.dev/api/pricing) assume one successful run. Check your account rate and segment plan. Extra assets, retakes and editing cost more.
 
 <a name="variants"></a>
 
@@ -67,6 +69,8 @@ For a remake, [confirm the new lines and timing](workflow.md#adapt) and quote th
 ## 中文
 
 [打开换品场景](https://minih3.dev/catalog/swap-product?lang=zh) · [只有商品图](https://minih3.dev/catalog/product-photo?lang=zh) · [一次真实分镜退回](../examples/field-test/review.md#中文) · [价格](https://minih3.dev/prices?lang=zh)
+
+有商品链接，还没定款？先[逐款核对](updates.md#shopping-zh)，确认能用哪张照片再换品。[查询费](cost.md#listing-zh)在视频预算之外。
 
 **使用 MiniH3**　[快速开通](../START.zh-CN.md#account) → [拆参考片](workflow.md#breakdown) → [清单里换商品](workflow.md#adapt) → [验第一段](workflow.md#remake)。[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [开工前核版本](../START.zh-CN.md#refresh)。
 
@@ -100,7 +104,7 @@ For a remake, [confirm the new lines and timing](workflow.md#adapt) and quote th
 
 累计已含前面各步。第一行包括取回一次 0.001 美元、默认拉片四项 0.300 美元、模型写完大纲、剧本和分镜 0.060 美元。先验第一段并[核实扣款](cost.md#check-charge-zh)，再决定是否继续。
 
-上表按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)和一次成功估算。实际按账户费率和分段计划重算，新增素材、重拍和剪辑另计。
+上表按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)和一次成功估算。实际按账户费率和分段计划重算，新增素材、重拍和剪辑另计。
 
 <a name="variants-zh"></a>
 

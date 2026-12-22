@@ -2,7 +2,7 @@
 
 [中文](START.zh-CN.md) · [Home](README.md) · [Agent](#agent) · [Terminal](#terminal) · [Direct API](guides/api.md) · [Find a result](#recover)
 
-**Start with a product photo you have permission to upload.** Make one square, five-second clip with Plus at 480p. One attempt is about **US$0.06** at [20 Dec 2026 list prices](https://minih3.dev/api/pricing). A second take costs extra. Just curious about the price? [Check it without a key](#terminal).
+**Start with a product photo you have permission to upload.** Make one square, five-second clip with Plus at 480p. One attempt is about **US$0.06** at [22 Dec 2026 list prices](https://minih3.dev/api/pricing). A second take costs extra. Just curious about the price? [Check it without a key](#terminal).
 
 Want a different task? [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
 
@@ -23,6 +23,8 @@ A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-o
 ## Ask an agent
 
 Choose the official [English video pack](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese video pack](https://minih3.dev/skill/minih3-video.tar.gz). Follow the enclosed `INSTALL.md` for your trusted local agent’s skills directory, then reload. For a batch of products, see the [commerce pack in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz) and [product replacement guide](guides/product-swap.md). This repository’s [estimate skill](skills/estimate-h3-cost/SKILL.md) only calculates costs.
+
+**Starting with a product link?** Pair Commerce 15 in Chinese with one Video 33 pack. Ask the agent to confirm the active directories and locate `scripts/h3.py` in the video pack. [Price your site](guides/cost.md#listing), then [request one card and choose a variant](guides/updates.md#shopping). Each step has a separate price. If you have the facts and a photo you can use, skip to your first shot below.
 
 <a name="refresh"></a>
 
@@ -92,6 +94,8 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 <a name="recover"></a>
 
 ## Check the charge or recover a download
+
+**Which request did you send?** For Video 33, keep `.h3-submits.json` in the original directory and [check the submission](guides/updates.md#retry). Moving folders or adding `--new` can start another paid job. For a `pd_` product job, [retrieve the same result](guides/updates.md#collect). First delivery can incur a charge.
 
 List the five most recent jobs with IDs, statuses and charges. Match your job ID to its **individual** charge or check [usage records](https://minih3.dev/usage-logs). After a disconnect, [restore your key](#key) in a new terminal first. If the job is missing, check the time and account before considering another submission.
 

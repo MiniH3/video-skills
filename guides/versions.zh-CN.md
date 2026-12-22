@@ -2,7 +2,7 @@
 
 [English](versions.md) · [中文首页](../README.zh-CN.md) · [第一次使用](../START.zh-CN.md) · [最近变化](updates.md#中文) · [仓库历史](../CHANGELOG.zh-CN.md)
 
-**核对到 2026 年 12 月 20 日，视频包 30，电商包 11。** 先让助手读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
+**核对到 2026 年 12 月 22 日，视频包 33，电商包 15。** 先让助手读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
 
 ## 我现在该做什么？
 
@@ -11,9 +11,47 @@
 - **已有任务在跑**　保留原编号[查进度和取片](../START.zh-CN.md#recover)。升级技能包无需重新提交。新请求可能再扣费。
 - **已有几段好镜头**　从[剪拼与配乐](finish.md#中文)开始，先核对可接收的素材和每一步费用。只想先看效果，可[下载六条去声试片](../examples/field-test/README.zh-CN.md)。
 
-[30 托管与转存](#v30) · [29–26 后期与检查](#v29) · [25–21 交付与排队](#v25) · [20–15 剧本与请求](#v20) · [14–10 文档与拉片](#v14) · [9–3 改编与参考图](#v9)
+[电商 15 选款](#commerce15) · [33–32 查单与核账](#v33) · [31 地区榜单](#v31) · [30 托管与转存](#v30) · [29–26 后期与检查](#v29) · [25–21 交付与排队](#v25) · [20–15 剧本与请求](#v20) · [14–10 文档与拉片](#v14) · [9–3 改编与参考图](#v9)
 
-以下按[官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)逐版选出会影响实际操作的变化。每版下方都能点开完整说明。记录从第 3 版开始，只在官方同时提到电商包时列出对应版本。旧版行为可能已经改变，执行前以[当前说明](updates.md#中文)和[实时公开价](https://minih3.dev/api/pricing)为准。后期全流程按文档整理，[生成实测](../examples/field-test/README.zh-CN.md)另列。
+以下按[官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)逐版选出会影响实际操作的变化。每版下方都能点开完整说明。记录从第 3 版开始。电商包另按[官方清单](https://minih3.dev/skill/latest.json)和包内版本核对。旧版行为可能已经改变，执行前以[当前说明](updates.md#中文)和[实时公开价](https://minih3.dev/api/pricing)为准。后期全流程按文档整理，[生成实测](../examples/field-test/README.zh-CN.md)另列。
+
+<a name="commerce15"></a>
+
+## 电商包 15 · 先看要拍的是哪一款
+
+[从一件商品开始](updates.md#shopping-zh)。用公开链接查商品卡，有需要再补款式。也可以先用关键词找候选，或经图片主人同意后在 1688 以图找货。[按站点分别计费](cost.md#listing-zh)。已经拿到商品任务号，按[原编号取结果](updates.md#collect-zh)。有自己核准的商品资料和图片，原流程仍能用。
+
+[官方商品卡说明](https://minih3.dev/api-docs/zh/tool_product_card_v1) · [核对实际安装](../START.zh-CN.md#agent)
+
+<a name="v33"></a>
+
+## 视频包 33 · 超时后只查原单
+
+[从原目录查单](updates.md#retry-zh)。新请求键存不进去，或旧记录损坏、读不了，脚本会在上传前停下。保留记录时，相同请求满 24 小时会以 3 退出。删掉文件或换目录仍可能发起新任务。
+
+`list --idempotency-key` 可以只读查单。后续页缺失或重复，合计标待核。批量返回空任务号，或没有任务也没有报错，都会停止验收。电商包 14 补上[英文视频客户端的装法](../START.zh-CN.md#agent)。
+
+[官方第 33 版说明](https://minih3.dev/api-docs/zh/guides/agents#v33)
+
+<a name="v32"></a>
+
+## 视频包 32 · 提交中断怎么查，费用怎么算
+
+先[找回原单](updates.md#retry-zh)。私下保留提交记录，查完每页金额，批量回执每次单独保存。本地图片会在上传前检查尺寸。本版说明写明接口和单价未变。
+
+核对视频包 32 时，[下载清单](https://minih3.dev/skill/latest.json)与电商包内的版本都写 13。电商说明仍用中文，可[配中文或英文视频客户端](../START.zh-CN.md#agent)。
+
+[官方第 32 版说明](https://minih3.dev/api-docs/zh/guides/agents#v32)
+
+<a name="v31"></a>
+
+## 视频包 31 · 按国家找参考
+
+电商包同步到第 12 版。[请助手查一份地区榜单](updates.md#country-zh)，先分辨返回的是哪种。研究当地的热门视频可以看周榜。找选题可以看热门标签，其中的示例片可能来自任何国家。手上已经有授权片，可以[从换品开始](product-swap.md#中文)。
+
+查询免费。[抓取一条 TikTok 视频](https://minih3.dev/api-docs/zh/tool_fetch_tiktok_v1)单独收费。本版没有调单价。
+
+[官方第 31 版说明](https://minih3.dev/api-docs/zh/guides/agents#v31)
 
 <a name="v30"></a>
 
