@@ -2,7 +2,7 @@
 
 # MiniMax H3 Video Skills
 
-**MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
+<a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 on GitHub"></a> **MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
 
 [中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 

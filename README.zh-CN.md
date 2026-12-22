@@ -2,7 +2,7 @@
 
 # MiniMax H3 视频工作流
 
-**用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
+<a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 组织首页"></a> **用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
 [EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
 
