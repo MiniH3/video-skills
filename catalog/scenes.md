@@ -12,6 +12,15 @@ Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the 
 
 ## Commerce
 
+**[Keep the roller in frame](../examples/showcase/README.md#shop)** · 4 takes · $0.24 · [Try it with your own material](../examples/showcase/README.md#try-shop)
+
+<table>
+<tr><th>Input</th><th>MiniH3 result</th></tr>
+<tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="Open the original reference" width="148"></a></td><td align="center"><a href="../examples/showcase/README.md#shop"><img src="../examples/showcase/paint-wide.webp" alt="A hand rolling blue paint onto a white board" width="148"></a></td></tr>
+</table>
+
+Muted preview. AI media for display only.
+
 A listing and no photo yet? [Pick the variant](../guides/updates.md#shopping) · [Price the lookup](../guides/cost.md#listing)
 
 | I have | My next step |
@@ -46,6 +55,15 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Drama and comics
 
+**[Hide a star in a mitten](../examples/showcase/README.md#drama)** · 2 takes + tools · $0.44 · [Try it with your own material](../examples/showcase/README.md#try-drama)
+
+<table>
+<tr><th>Input</th><th>MiniH3 result</th></tr>
+<tr><td align="center"><a href="../examples/showcase/mitten.png"><img src="../examples/showcase/mitten-input.jpg" alt="Open the original reference" width="310"></a></td><td align="center"><a href="../examples/showcase/README.md#drama"><img src="../examples/showcase/star-retry.webp" alt="A woman shakes a yellow paper star out of a red mitten" width="310"></a></td></tr>
+</table>
+
+Muted preview. AI media for display only.
+
 | I have | My next step |
 | --- | --- |
 | **Drama footage I can adapt** | **[Remake one episode](../guides/remake.md#episode) · [Keep the same cast across episodes](../guides/remake.md#series)**<br>[Break down the episode](../guides/workflow.md#breakdown) · [What five dramas taught us](../research/drama.md) |
@@ -68,6 +86,15 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Advertising
 
+**[Paint a sea across a plaza](../examples/showcase/README.md#ad)** · 1 take · $0.12 · [Try it with your own material](../examples/showcase/README.md#try-ad)
+
+<table>
+<tr><th>Input</th><th>MiniH3 result</th></tr>
+<tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="Open the original reference" width="148"></a></td><td align="center"><a href="../examples/showcase/README.md#ad"><img src="../examples/showcase/plaza.webp" alt="A giant roller leaves a wave between two rows of cafés" width="148"></a></td></tr>
+</table>
+
+Muted preview. AI media for display only.
+
 | I have | My next step |
 | --- | --- |
 | **A finished ad** | **[Change only the first three seconds](../guides/hook.md)**<br>[Opening skill](../skills/ad-hook-swap/SKILL.md) · [Keep the body intact](../workflows/03-ad-opening.md) · [Watch the H3 attempts](../examples/field-test/README.md#hooks) |
@@ -83,6 +110,15 @@ AI illustrations [for display only](../RIGHTS.md).
 <a name="creators"></a>
 
 ## Creators
+
+**[Light up a hedgehog](../examples/showcase/README.md#creator)** · 2 takes + captions · $0.237 · [Try it with your own material](../examples/showcase/README.md#try-creator)
+
+<table>
+<tr><th>Input</th><th>MiniH3 result</th></tr>
+<tr><td align="center"><a href="../examples/showcase/hedgehog.png"><img src="../examples/showcase/hedgehog-input.jpg" alt="Open the original reference" width="310"></a></td><td align="center"><a href="../examples/showcase/README.md#creator"><img src="../examples/showcase/glow-captioned.webp" alt="A firefly lands on a felt hedgehog and its blue glass spines turn amber" width="310"></a></td></tr>
+</table>
+
+Muted preview. AI media for display only.
 
 **Several finished shots** → [Join clips, add music and captions, then check the cut](../guides/finish.md)
 
@@ -152,6 +188,15 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 电商带货
 
+**[滚筒别出画](../examples/showcase/README.zh-CN.md#shop)** · 4 次共 $0.24 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-shop)
+
+<table>
+<tr><th>输入图</th><th>MiniH3 成片</th></tr>
+<tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="打开原参考图" width="148"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#shop"><img src="../examples/showcase/paint-wide.webp" alt="手握橙柄滚筒在白色样板上滚出一道蓝漆" width="148"></a></td></tr>
+</table>
+
+去声预览。AI 素材仅作展示。
+
 只有商品页，还没准备好图片？[先选款](../guides/updates.md#shopping-zh) · [查每步费用](../guides/cost.md#listing-zh)
 
 | 手里有什么 | 从哪一步开始 |
@@ -186,6 +231,15 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 短剧与漫剧
 
+**[把星星藏进手套](../examples/showcase/README.zh-CN.md#drama)** · 2 次含工具 $0.44 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-drama)
+
+<table>
+<tr><th>输入图</th><th>MiniH3 成片</th></tr>
+<tr><td align="center"><a href="../examples/showcase/mitten.png"><img src="../examples/showcase/mitten-input.jpg" alt="打开原参考图" width="310"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#drama"><img src="../examples/showcase/star-retry.webp" alt="洗衣店里，一颗黄色纸星星从红手套中掉出来" width="310"></a></td></tr>
+</table>
+
+去声预览。AI 素材仅作展示。
+
 | 手里有什么 | 从哪一步开始 |
 | --- | --- |
 | **有权改编的短剧** | **[改编一集](../guides/remake.md#episode-zh) · [跨集统一角色](../guides/remake.md#series-zh)**<br>[按集拉片](../guides/workflow.md#breakdown) · [五部剧对照记录](../research/drama.md#中文) |
@@ -208,6 +262,15 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 广告
 
+**[把广场刷成海](../examples/showcase/README.zh-CN.md#ad)** · 1 次 $0.12 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-ad)
+
+<table>
+<tr><th>输入图</th><th>MiniH3 成片</th></tr>
+<tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="打开原参考图" width="148"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#ad"><img src="../examples/showcase/plaza.webp" alt="放大的滚筒在广场两排咖啡桌之间刷出一条水面，浪花涌起" width="148"></a></td></tr>
+</table>
+
+去声预览。AI 素材仅作展示。
+
 | 手里有什么 | 从哪一步开始 |
 | --- | --- |
 | **一条实拍广告** | **[只换开头三秒](../guides/hook.md#同一段实拍正文两种进入方式)**<br>[换开头技能](../skills/ad-hook-swap/references/guide.zh.md) · [正文逐帧不变](../workflows/03-ad-opening.md#中文) · [看 H3 试片](../examples/field-test/README.zh-CN.md#hooks) |
@@ -223,6 +286,15 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="creators-zh"></a>
 
 ### 自媒体
+
+**[让刺猬亮起来](../examples/showcase/README.zh-CN.md#creator)** · 2 次含字幕 $0.237 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-creator)
+
+<table>
+<tr><th>输入图</th><th>MiniH3 成片</th></tr>
+<tr><td align="center"><a href="../examples/showcase/hedgehog.png"><img src="../examples/showcase/hedgehog-input.jpg" alt="打开原参考图" width="310"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#creator"><img src="../examples/showcase/glow-captioned.webp" alt="萤火虫落在小刺猬鼻尖上，蓝色玻璃刺一排排发出金光" width="310"></a></td></tr>
+</table>
+
+去声预览。AI 素材仅作展示。
 
 **几段已做好的镜头** → [剪拼、加人声配乐、上字幕、查成片](../guides/finish.md#中文)
 

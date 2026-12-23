@@ -6,6 +6,14 @@
 
 **Try it / 跟做**　[Layers / 可编辑动效](../workflows/20-editable-motion.md) · [Compare projects / 怎么选](../research/selection.md#task-20)
 
+**MiniH3** · [From blue glass to gold](../examples/showcase/README.md#creator) · [萤火虫点亮玻璃刺](../examples/showcase/README.zh-CN.md#creator) · [US$0.237](../examples/showcase/takes.csv)
+
+<table>
+<tr><td align="center"><a href="../examples/showcase/hedgehog-input.jpg">Input · 原图</a><br><a href="../examples/showcase/README.md#creator"><img src="../examples/showcase/hedgehog-input.jpg" alt="Input · 原图" width="302"></a></td><td align="center"><a href="../examples/showcase/glow.jpg">Result · 发光后</a><br><a href="../examples/showcase/README.zh-CN.md#creator"><img src="../examples/showcase/glow.jpg" alt="Result · 发光后" width="302"></a></td></tr>
+</table>
+
+AI reference and video frame, for display only. Both takes and captions included. AI 参考图与截帧，仅作展示。费用含重拍，不含另制参考图。
+
 2 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

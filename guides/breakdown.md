@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Projects](../catalog/breakdown.md) · [Estimate](cost.md)
 
+[MiniH3 · Verify four cuts against the frames](../examples/showcase/cuts.md) · [逐帧核对四个剪点](../examples/showcase/cuts.zh-CN.md)
+
 **Worked edit / 跟做**　[Cut points / 核剪点](../workflows/02-breakdown.md) · [From upload to CSV / 上传到导表](../examples/minih3/README.md)
 
 **Run it** · [MiniH3 account](../START.md#account) → [Send a finished video and fetch the table](workflow.md#breakdown). Want to cut it yourself? Mark the first frame after each cut.
@@ -15,6 +17,10 @@
 | Analyze content with MiniH3 | [Breakdown v1](https://minih3.dev/api-docs/en/tool_breakdown_v1) | Check the source, the file’s actual duration and which contents your next step needs. |
 
 **Choose one source.** The API accepts exactly one of `task_id`, `video_url` and `upload_id`. Set `seconds` to the actual file length, including any fraction. Use `async: true` and keep the returned analysis job ID private.
+
+Before sending, [check frame count and size](workflow.md#video-limits). Already waiting or seeing `409 breakdown_in_progress`? [Resume that job](workflow.md#resume-analysis). The first collection can still charge you.
+
+Already collected? [Read the local file](../examples/minih3/README.md#resume) even if the job is no longer available.
 
 - **Your own completed MiniH3 video, under 24 hours old.** Supply the video task ID as `task_id`. This skips paid storage. Request any missing analysis within the same window. A collected video from [editing, music or captions](finish.md) can also supply a `task_id` within its 24-hour window.
 - **An authorized video link.** Put a direct, accessible HTTPS link in `video_url`. If your task has expired, use an authorized link to the same saved file. For Kuaishou, [fetch one eligible video](workflow.md#kuaishou) and use the returned media URL.
@@ -33,6 +39,10 @@
 **有授权参考片，想交一张能改的镜表。** 先记源片时间基准、镜号、入点和下一镜首帧。画面可见的事实、声音、推测和待查项分栏。只交镜表就可以结束。
 
 **选一种片源。** `task_id`、`video_url`、`upload_id` 三选一。`seconds` 填文件实际秒数，保留小数。使用 `async: true`，私下保存返回的拉片作业编号。
+
+提交前先[核帧数和尺寸](workflow.md#video-limits)。还在等，或看到 `409 breakdown_in_progress`，直接[查原单](workflow.md#resume-analysis)。首次成功领取可能扣费。
+
+已经领过？优先[读本机文件](../examples/minih3/README.md#resume)，原单过期也能看自己保存的镜表。
 
 - **本人在 MiniH3 生成、已完成且还在 24 小时内**　把视频任务编号填入 `task_id`，省去付费存储。补拉缺失内容也要在这 24 小时内完成。[剪拼、配乐或压字幕](finish.md#中文)领到的视频结果编号也可在 24 小时内填入 `task_id`。
 - **有授权直链**　用 `video_url` 填服务可读取的 HTTPS 视频直链。任务过期后，可使用已保存的同一文件的授权直链。快手可先[抓取有授权的单条](workflow.md#kuaishou)，使用返回的视频直链。

@@ -2,9 +2,9 @@
 
 [中文操作](#中文) · [Home](../../README.md) · [中文首页](../../README.zh-CN.md) · [Shot table / 镜表](shots.csv)
 
-A short original scene for planning. There is no source movie, generation result or customer case behind it. All timings below are editorial choices.
+The four timings below are our original exercise. We later filmed a [five-shot version](../showcase/README.md#drama) with MiniH3. [Compare the plan and the actual cuts](../showcase/cuts.md).
 
-这是我们写的分镜练习。时间由编排者指定。练习只提供文字和镜表，没有生成视频。
+下面四镜是最初的原创练习，时间由我们编排。后来用 MiniH3 拍了[五镜版](../showcase/README.zh-CN.md#drama)，可以[把计划和成片剪点对起来](../showcase/cuts.zh-CN.md)。
 
 | Source | English | 中文 |
 | --- | --- | --- |

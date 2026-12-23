@@ -2,6 +2,8 @@
 
 [Set up a key](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Costs / 费用](cost.md) · [Updates / 更新](updates.md)
 
+[MiniH3 · Compare planned and measured shots](../examples/showcase/cuts.md) · [对照镜表和成片](../examples/showcase/cuts.zh-CN.md)
+
 | I have · 手里有 | Start here · 从哪一步开始 |
 | --- | --- |
 | A local file · 本地视频 | [Upload an MP4 or MOV · 私下上传](#local) |
@@ -30,15 +32,15 @@ Use [a limited key](../START.md#key) that permits the selected tools. In a priva
 
 先[私下设置限额密钥](../START.zh-CN.md#key)，确认允许所选工具。在 Git 之外的私人目录把下方代码存成 `session.py`，执行 `python3 -ISB -i session.py`。启动时不发请求。在 Python 提示符下一次执行一段，函数定义后空行回车，遇到输入提示再逐项填写。结束时执行 `raise SystemExit`，回到终端后清除临时密钥。
 
-**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.1` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
 
-**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.1`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
 
 ```python
 import http.client, json, os, re, uuid
 from pathlib import Path
 
-VIDEO_SKILLS_VERSION = "0.2.0"
+VIDEO_SKILLS_VERSION = "0.2.1"
 
 def source_headers():
     """Fixed release labels for this client. No extra request or local identifier."""
@@ -47,7 +49,55 @@ def source_headers():
     return {"X-MiniH3-Source": "github-video-skills",
             "X-MiniH3-Source-Version": VIDEO_SKILLS_VERSION}
 
-def _request(path, data=None, kind="application/json", request_id=None, *, submission=False):
+def _safe_error(response):
+    """Read only the structured error. Never echo server text, request contents or IDs."""
+    if response.headers.get_content_type() != "application/json":
+        return {}
+    try:
+        raw = response.read(65537)
+        if len(raw) > 65536:
+            return {}
+        reply = json.loads(raw)
+    except (ValueError, RecursionError, OSError, http.client.HTTPException):
+        return {}
+    error = reply.get("error") if isinstance(reply, dict) else None
+    return error if isinstance(error, dict) else {}
+
+
+def _check_lookup_error(response):
+    code = _safe_error(response).get("code")
+    if (response.status, code) == (403, "insufficient_user_quota"):
+        raise RuntimeError(
+            "403 insufficient_user_quota. Keep this job ID. Once the balance covers the price, "
+            "check the same ID before expiry only if you approve the charge. "
+            "Do not submit again. / 额度不足。保留原编号，补足额度并同意费用后在有效期内只查原单。")
+    if (response.status, code) == (503, "job_lookup_failed"):
+        raise RuntimeError(
+            "503 job_lookup_failed. Wait at least 10 s or the longer Retry-After, then check the same ID. "
+            "Do not submit again. / 稍后用原编号再查，至少等 10 秒或按更长的 Retry-After。不要重交。")
+    if (response.status, code) == (500, "job_interrupted"):
+        raise RuntimeError(
+            "500 job_interrupted. Stop and check usage. If charged, contact support privately with the job ID. "
+            "Do not resubmit automatically. / 任务中断，先查用量。已扣款就凭编号私下联系支持，不自动重交。")
+    if (response.status, code) == (404, "job_not_found"):
+        raise RuntimeError(
+            "404 job_not_found. Verify the account, ID, 24 h window and usage. "
+            "If charged, ask support before another order. / 核账号、编号、24 小时保留期和用量。已扣款先找支持。")
+
+def _existing_breakdown(response):
+    """Keep collection separate from recovering the original job ID."""
+    error = _safe_error(response)
+    if error.get("code") != "breakdown_in_progress":
+        raise RuntimeError("HTTP 409. Stop and check the original request.")
+    details = error.get("details")
+    job = details.get("job_id") if isinstance(details, dict) else None
+    if not isinstance(job, str) or not re.fullmatch(r"bk_[A-Za-z0-9_-]+", job):
+        raise RuntimeError("HTTP 409 breakdown_in_progress. No usable async ID. Wait and check the "
+                           "earlier call and usage. / 未取得可用的异步编号，先等前次调用结束，核对原单和用量。")
+    return 409, {"job_id": job}
+
+
+def _request(path, data=None, kind="application/json", request_id=None, *, submission=False, before_send=None):
     if path in ("/uploads", "/uploads?for=music"):
         host = "minih3.dev"
     elif re.fullmatch(r"/v1/tools/[a-z0-9_-]+(?:/[A-Za-z0-9_-]+)?", path):
@@ -66,10 +116,17 @@ def _request(path, data=None, kind="application/json", request_id=None, *, submi
         headers["Idempotency-Key"] = request_id
     conn = http.client.HTTPSConnection(host, timeout=90)
     try:
+        if before_send is not None:
+            before_send()
         conn.request("GET" if data is None else "POST", path, data, headers)
         r = conn.getresponse()
-        if r.getheader("Retry-After"):
-            print("Retry-After", r.getheader("Retry-After"))
+        wait = r.getheader("Retry-After")
+        if wait and re.fullmatch(r"[0-9]{1,10}", wait):
+            print("Retry-After", wait)
+        if data is None and path.startswith("/v1/tools/jobs/") and r.status in (403, 404, 500, 503):
+            _check_lookup_error(r)
+        if r.status == 409 and data is not None and path == "/v1/tools/breakdown-v1":
+            return _existing_breakdown(r)
         if r.status not in (200, 201, 202):
             raise RuntimeError("HTTP %d. Stop and check the original request." % r.status)
         raw = r.read(32_000_001)
@@ -82,7 +139,7 @@ def _request(path, data=None, kind="application/json", request_id=None, *, submi
     finally:
         conn.close()
 
-def tool(route, body=None, request_id=None):
+def tool(route, body=None, request_id=None, *, before_send=None):
     allowed = {"breakdown-v1", "adapt-v1", "remake-v1", "records",
                "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
     if body is None:
@@ -97,7 +154,8 @@ def tool(route, body=None, request_id=None):
     submit = route in {"breakdown-v1", "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
     if route == "adapt-v1" and isinstance(body, dict):
         submit = body.get("stage") in ("outline", "script", "shots", "all") and "edits" not in body
-    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit)
+    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit,
+                    before_send=before_send)
 
 def upload(file, music=False):
     p = Path(file)
@@ -136,10 +194,48 @@ def check(job):
 | --- | --- |
 | 400 | File type, duration, source and required fields. / 文件格式、时长、片源和必填字段。 |
 | 401 or 403 | Key validity, tool access and read-only restrictions. / 密钥有效期、工具范围、是否只读。 |
-| 409 | Conflicting edit key, stale version or existing soundtrack. / 剪辑键是否冲突、版本是否过期、原片是否已有音乐。 |
+| 409 | [Existing breakdown · 拉片原单](#resume-analysis) for `breakdown_in_progress`. For edits, check the request key, version or soundtrack. / 剪辑另查请求键、版本、原声。 |
 | 429 | Check limits and wait for the stated interval. / 检查额度和限流，按返回时间等待。 |
+| 500 or 503 | [Check the exact tool error · 按错误码处理](#recover-tool). |
 
 Keep the session private. Inspect signed links only on your own device. / 请在私人环境操作，带签名的链接只在自己设备查看。
+
+<a name="recover-tool"></a>
+
+### Did my tool stop? · 工具中断了怎么办？
+
+[Open a local copy first](../examples/minih3/README.md#resume). The [current service](https://minih3.dev/api-docs/en/tool_job) keeps async results for 24 hours from completion across restarts for jobs submitted after 07:23:18 UTC+8 on 23 Dec 2026. Use the **same account and job ID**. Older results may be unavailable. Check a video generation separately in [video status](../START.md#recover).
+
+[先找本机副本](../examples/minih3/README.md#resume)。[当前异步工具](https://minih3.dev/api-docs/zh/tool_job)支持 2026 年 12 月 23 日 07:23:18（UTC+8）之后提交的异步任务在完成后 24 小时内跨重启领取。仍用**原账号和原编号**。旧单可能已无法找回。视频生成另走[视频查单](../START.zh-CN.md#recover)。
+
+- **202 or 503 `job_lookup_failed`** · 202 means waiting or working. The named 503 means the record is temporarily unreadable. Wait at least ten seconds or the longer `Retry-After` and repeat only `check(job)`. No new submission. / 202 表示排队或处理中。这个 503 表示暂时读不到。至少等十秒，`Retry-After` 更长就按它等。用原编号再查，不重交。
+- **403 `insufficient_user_quota`** · On collection, keep the job ID. If funds are restored before expiry, run `check(job)` again only when you agree to the charge. On submission, check for an existing receipt first. / 领取时额度不够，保留原编号。补足额度且同意本次费用后，在保留期内用原号再查。若是提交时报错，先查受理记录。
+
+- **500 `job_interrupted`** · A job interrupted before completion is unbilled. Stop and verify usage. If a previously paid result is missing, send the job ID to support privately. / 未完成就中断的任务不收费。先查用量。已付款却拿不到结果，用原编号私下找支持。
+- **404 `job_not_found`** · Check your local copy, account, ID and retention window. If charged, contact support before ordering again. / 先找本地副本，核对账号、编号和保留期。已扣款就带原号私下找支持，别再下单。
+- **200** · Verify delivery before moving on. The first successful collection of a paid result can charge you. / 看清交付内容。付费结果首次成功领取可能扣费。
+
+**Have a saved record ID?** Read `rc_` or your latest `ap_` version with `get`. Use `report` for a `bi_` ID. For a private backup, `export` takes a record ID starting with `rc_`. [Record operations](https://minih3.dev/api-docs/en/tool_records) use a different endpoint from job collection.
+
+**有记录号？** 用 `get` 读 `rc_` 或 `ap_` 最新版。拆解编号 `bi_` 用 `report`。私下备份可用 `rc_` 做 `export`。这些[记录操作](https://minih3.dev/api-docs/zh/tool_records)和领取异步任务是两条路径。
+
+Only start a replacement after confirming the old job ended, resolving any charge and approving the new cost. For a new order that requires an idempotency key, use a new one. Never change a key just because the response was lost. / 只有原任务已终止、账目已核清、获准重新付费时，才开另一单。新订单如需幂等键，换新键。仅仅丢了响应时保留原键。
+
+<a name="video-limits"></a>
+
+### Will my clip fit? · 片源能用吗？
+
+**Check duration, frame count and picture size separately.** For [breakdown](https://minih3.dev/api-docs/en/tool_breakdown_v1) and [captions](https://minih3.dev/api-docs/en/tool_subtitle_v1), keep the picture within 4K (about 9.4 million pixels, e.g. 4096 × 2304), at most 110,000 frames, and allow at most 300 seconds for the service to download a link. The respective failures `picture_too_large`, `too_many_frames` and `download_failed` at this step are free. An upload can fit the byte limit and still exceed a processing limit.
+
+**时长、帧数、画面大小分开看。** [拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)和[字幕](https://minih3.dev/api-docs/zh/tool_subtitle_v1)上限为 4K（约 940 万像素，例如 4096 × 2304）、110,000 帧。服务从链接下载最多 300 秒。以上三项分别报 `picture_too_large`、`too_many_frames`、`download_failed`，这一步不扣费。上传成功后仍要核这些限制。
+
+For example, 1,800 s at 60 fps gives 108,000 frames. At 120 fps, even 1,000 s gives 120,000 frames. For a file you can read locally, use [ffprobe](https://ffmpeg.org/ffprobe.html) to count decoded frames. / 30 分钟、恒定 60 帧每秒共 108,000 帧。恒定 120 帧每秒时，1,000 秒已有 120,000 帧。可在本机用下面的命令数帧，不传文件。
+
+```sh
+ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=width,height,nb_read_frames:format=duration -of json clip.mp4
+```
+
+Check `nb_read_frames` and the actual duration including fractions. Missing values need review. / 看 `nb_read_frames` 和含小数的真实秒数。缺项先核片源，别按零填。
 
 <a name="local"></a>
 
@@ -194,7 +290,7 @@ Choose the source when prompted. Use `local` for the upload above, `kuaishou` fo
 按提示选片源。`local` 用刚上传的编号，`kuaishou` 用刚取回的单条，`link` 用授权的 HTTPS 视频直链，`task` 用本人近期已完成的视频。实际秒数保留小数。只要镜表选 `shot`，要接改编选 `adapt`。还需带说话人的台词就选 `all`，增加 `script`，默认每开始一分钟另加 0.050 美元。确认[相应费用](cost.md#中文)后再发。
 
 ```python
-def analyze():
+def analyze(*, before_send=None):
     origin = input("Source / 片源 [local, kuaishou, link, task] ").strip()
     if origin == "local":
         src = {"upload_id": video_upload}
@@ -229,12 +325,29 @@ def analyze():
     if input("Send for analysis and pay? / 同意交给模型分析并付费？ [yes] ") != "yes":
         raise ValueError("Cancelled")
     body = {**src, "seconds": seconds, "contents": parts, "model": "minimax", "async": True}
-    return tool("breakdown-v1", body)[1]["job_id"]
+    status, reply = tool("breakdown-v1", body, before_send=before_send)
+    job = reply.get("job_id")
+    if not isinstance(job, str) or not re.fullmatch(r"bk_[A-Za-z0-9_-]+", job):
+        raise RuntimeError("Check your original analysis and usage. / 先核对原拉片和用量。")
+    if status == 409:
+        print("Found the earlier job. First collection can charge you. / 已找回原拉片，首次领取可能扣费。")
+    return job
 
 job = analyze()
 ```
 
-Use `print(job)` in private and save the ID. If the session closed, reuse the original ID with `job = input("Job ID ").strip()` after the [setup](#setup). Do not order another analysis. / 在本机用 `print(job)` 查看并记下编号。会话关闭后，重新[准备](#setup)，用 `job = input("作业编号 ").strip()` 恢复原编号，不要重交。
+<a name="resume-analysis"></a>
+
+### Recover a breakdown · 找回原拉片
+
+- **Already have a `bk_` ID?** Skip `analyze()`. Use the same account, [load the helpers](#setup) and set `job = input("Job ID ").strip()`. With the [project example](../examples/minih3/README.md#resume), use the saved receipt.
+- **Received `409 breakdown_in_progress`?** The duplicate was free. This example returns the earlier async ID in `job` when MiniH3 supplies one. For another client, look in `error.details.job_id`. A synchronous call has no async ID. Without a usable ID, wait and check the original call and usage. Keep other 409 errors separate.
+- **已有 `bk_` 编号**　跳过 `analyze()`。用原账号[加载函数](#setup)，执行 `job = input("作业编号 ").strip()`。用[项目示例](../examples/minih3/README.md#resume)时读原目录的回执。
+- **收到 `409 breakdown_in_progress`**　这次重复请求免费。如果服务返回原异步任务号，示例会把它留在 `job` 里。其他客户端读 `error.details.job_id`。原调用为同步时没有异步编号。拿不到可用的编号就等前次调用结束，核对用量。其他 409 另查原因。
+
+**Collect only if approved.** The first successful collection can cost money. Wait at least ten seconds, or longer if `Retry-After` says so. / **确认费用后再领。** 首次成功领取可能扣费。至少等十秒，`Retry-After` 更长就按它等。
+
+Save the ID privately before collecting. / 领取前在本机私下保存编号。
 
 Check later. Only repeat this read while waiting. / 稍后查询，等待期间只重复这一行。
 

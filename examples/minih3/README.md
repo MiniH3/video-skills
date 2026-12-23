@@ -2,17 +2,21 @@
 
 [MiniH3 account](../../START.md#account) · [快速开通](../../START.zh-CN.md#account) · [Prices / 估价](../../guides/cost.md) · [Updates / 更新](../../guides/updates.md) · [Source / 代码](session.py)
 
+**MiniH3** · [Inspect the timed shot list from our completed film](../showcase/cuts.md) · [看完成后用原单拉出的五个镜头](../showcase/cuts.zh-CN.md)
+
 **Only need cut points?** [Try the local breakdown first](../field-test/README.md#trace). For a MiniH3 report, follow the steps below. [Only have a script?](../../guides/workflow.md#text) Skip video analysis. [Already have a board?](../../guides/first-segment.md) Go straight to the segment plan.
 
 **只找剪点**　可先[在本地拉一条实片](../field-test/README.zh-CN.md#trace)。需要 MiniH3 报告再按下方步骤做。只有[原文](../../guides/workflow.md#text)可以跳过视频分析，已确认分镜可[直接看分段](../../guides/first-segment.md#中文)。
+
+**Coming back?** [Resume a saved analysis](#resume). Skip the upload and the submission. / **中断回来？** [按回执继续拉片](#resume)，跳过上传和提交。
 
 <a name="open"></a>
 
 ## Open a private session · 在本机开一个私人目录
 
-**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.1` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before starting Python.
 
-**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.1`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在启动 Python 前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
 
 Start in the root of your copy of [this repository](../README.md#local). Keep the whole folder. [session.py](session.py) uses local modules. Use Python 3.10+ and a terminal in Bash or Zsh. The commands below create a private folder outside the checkout, without uploading anything. If the folder exists, use a different name for a new project. To resume, use the existing folder and [restore the key](../../START.md#key).
 
@@ -40,9 +44,53 @@ Only continue when the session says **Ready**. Enter one Python block at a time.
 
 仅在看到“就绪”后继续。下方每次执行一个 Python 代码块。文件重名会停止，新版本另命名。退出用 `raise SystemExit`，回到终端后执行 `unset MINIH3_API_KEY`。
 
+**First run** → [Select a source](#analyze). **Existing order** → [Use its receipt](#resume). / **第一次** → [选片源](#analyze)。**已提交过** → [读回执](#resume)。
+
+<a name="resume"></a>
+
+## Resume an earlier job · 从上次中断处继续
+
+[Tool restarted or lookup failed?](../../guides/workflow.md#recover-tool) · [重启后用原编号找结果](../../guides/workflow.md#recover-tool)
+
+Use one private folder per analysis. If `analysis-job.json` exists, confirm that this is the right project. The helper reopens the original job locally. If only `analysis-attempt.json` exists, stop and check your earlier submission and usage. [A duplicate 409](../../guides/workflow.md#resume-analysis) can recover the old async ID, but there is no need to submit a second time to check progress.
+
+每个拉片用单独的私人目录。已有 `analysis-job.json` 时，先确认目录对应这条片，再从本机取回原编号。只有 `analysis-attempt.json` 时，先核对前次提交和用量。服务若返回[重复拉片 409](../../guides/workflow.md#resume-analysis)，示例可识别原异步编号。查进度直接用原编号。
+
+**After reopening the terminal**, start in the repository root. Use your original folder name. Read a saved copy without a key. Restore your [key](../../START.md#key) privately before starting Python if you intend to collect from MiniH3. / **重开终端后**，从仓库根目录开始。目录名改成原来用的那一个，读本机副本不需要密钥。要连 MiniH3 领取时，启动 Python 前先私下[恢复密钥](../../START.zh-CN.md#key)。
+
+```sh
+PROJECT="$PWD"
+umask 077
+cd "$HOME/mini-video-review" && python3 -ISB -i "$PROJECT/examples/minih3/session.py"
+```
+
+**Already saved `analysis.json`?** Open that trusted project copy first. This block only reads local data. Skip collection. A saved file can contain private links, and an old link may expire. For a saved `shots.csv` or `read-through.md`, just open it in your editor.
+
+**已有 `analysis.json`？** 先打开自己保存的项目文件。以下步骤只读本机，跳过领取。文件可能包含私人链接，链接也可能过期。已有 `shots.csv` 或 `read-through.md` 时直接用编辑器打开。
+
+```python
+report = saved_analysis()
+source = report["breakdown_id"]
+print({name: part.get("coverage") for name, part in report["contents"].items()})
+```
+
+If this fails, check the saved file and prior charge. Do not order a new breakdown to replace a missing download. / 读不到时先核本地文件和已扣费用，不要为了补下载再交一单。
+
+**Only have the receipt? / 只剩任务回执？**
+
+Wait for **Ready**. This line only reads the local receipt. If the folder or receipt is missing, stop. / 看到**就绪**再执行。下行只读本机回执，目录或回执缺失就停下。
+
+```python
+job = project_analysis(resume_only=True)
+```
+
+**Skip to [collection](#collect-job)** after confirming the folder. Only have a `bk_` ID? [Check it directly](../../guides/workflow.md#resume-analysis). / **核对目录后直接跳到[领取](#collect-job)**。只有 `bk_` 编号时[按原号查](../../guides/workflow.md#resume-analysis)。
+
 <a name="analyze"></a>
 
 ## Send one file for analysis · 交一条视频拉片
+
+**New work only.** [Resume instead](#resume) if you have an order. / **仅首次提交用这一节。** 有原单就[直接按原单继续](#resume)。
 
 **Upload.** Check [the supported file sizes](../../guides/workflow.md#local) and [measure the whole file](../../tools/README.md#inspect) first. For a completed video from your own account within 24 hours, skip the upload and choose `task` below. Use `link` only for an authorized direct HTTPS video link. Start with the [official shopping guide](https://minih3.dev/api-docs/en/guides/ecommerce-tiktok) for a TikTok share.
 
@@ -58,13 +106,20 @@ save_local("source.json", {"upload": video_upload})
 **付费拉片**　上一步上传的文件选 `local`。输入含小数的实际总秒数。只要剪点选 `shot`，要改编选 `adapt`，另需台词选 `all`。显示的是 [2026 年 12 月 20 日 MiniMax 标价](../../guides/workflow.md#breakdown)，61 秒按两分钟算。对照[当前价格](https://minih3.dev/api/pricing)和密钥限额后才输入 `yes`。首次成功取回结果可能扣费。
 
 ```python
-job = analyze()
-save_local("analysis-job.json", {"job": job})
+job = project_analysis()
 ```
 
-Wait at least ten seconds or longer if `Retry-After` says so. Repeat **only this check** for HTTP 202. If you closed the terminal, reopen [the same session](#open) in this folder and load `job = json.loads(Path("analysis-job.json").read_text())["job"]`. If the submission itself timed out without an ID, check usage first.
+If you see an error, stop. [What the code means](../../guides/workflow.md#recover-tool). / 看见报错先停下，[按错误码处理](../../guides/workflow.md#recover-tool)。
 
-至少等十秒，若 `Retry-After` 要更久就按它等。HTTP 202 时只重复下面这一行。重开终端后在原目录[重新启动脚本](#open)，执行 `job = json.loads(Path("analysis-job.json").read_text())["job"]`。提交超时连编号都没收到时先核用量。
+<a name="collect-job"></a>
+
+### Collect the result · 领取结果
+
+**First collection can charge you.** Confirm the job and price. If any step failed, stop before using a previous variable. / **首次成功领取可能扣费。** 核清任务和费用。前一步报错就停下，别用上一次的变量继续查。
+
+Wait at least ten seconds or longer if `Retry-After` says so. Repeat **only this check** for HTTP 202. If you closed the terminal, [resume in the same folder](#resume). If the submission itself timed out without an ID, check usage first.
+
+至少等十秒，若 `Retry-After` 要更久就按它等。HTTP 202 时只重复下面这一行。重开终端后在原目录[从回执继续](#resume)。提交超时连编号都没收到时先核用量。
 
 ```python
 report = check(job)
@@ -77,6 +132,8 @@ HTTP 200 后检查 `contents`、覆盖范围、提醒和待人工确认的问题
 <a name="save"></a>
 
 ## Save a report you can use · 保存能读、能改的结果
+
+New delivery only. If you already loaded a local copy, keep it and skip the save below. / 新领到的结果才执行下面的保存。已读本机副本就保留原文件，跳过这步。
 
 ```python
 save_local("analysis.json", report)
@@ -191,6 +248,10 @@ Read `missing` after every answer and use the new version next time. When the li
 每轮读 `missing`，下一次用新版本号。答完后核 `billable_stages`，[逐阶段审批](../../guides/workflow.md#shots)。修改超时先[取回最新稿](../../guides/workflow.md#recover)。看[为什么我们改过动作后还要退回分镜](../field-test/review.md#中文)。
 
 ## What was checked · 验证范围
+
+Two paid tool jobs from before the restart change returned `404 job_not_found` when checked again within nine hours. We had already received both. Neither lookup added a charge. Keep your own copy. / 两笔升级前已领取的任务，一笔拉片、一笔改编，九小时内重查都返回 `404 job_not_found`，没有多扣钱。请及时自己保存。
+
+Our offline tests cover conflict handling and local receipts. We did not force a duplicate paid submission. / 重复提交的处理和本地回执已做离线测试，没有为验收重复发起付费请求。
 
 Our [lamp case](../field-test/review.md) used real MiniH3 analysis, adaptation, a shot edit and version recovery. This session is a new example. Its local checks cover inputs, exports and refusal paths. The optional report, cut edit and subsequent segment calls above or in linked instructions follow the documented API. We did not buy a new render to demonstrate them.
 

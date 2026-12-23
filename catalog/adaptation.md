@@ -6,6 +6,8 @@
 
 **Try it / 跟做**　[Adapt / 改编](../workflows/05-adapt.md) · [Storyboard / 分镜](../workflows/06-storyboard.md) · [Compare projects / 怎么选](../research/selection.md#task-05)
 
+**MiniH3** · [Three lines, five planned shots, two takes](../examples/showcase/README.md#drama) · [三行故事、五镜计划和两条试片](../examples/showcase/README.zh-CN.md#drama)
+
 9 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

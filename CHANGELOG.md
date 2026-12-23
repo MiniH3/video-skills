@@ -2,6 +2,24 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+## Dec 23 · Resume a download or collect a whole batch
+
+[Video 36 and Commerce 18](guides/versions.md#v36) cover [batch downloads](guides/updates.md#fetch-batch), choices when an item looks wrong and the cost of another take. No change to the published rates for existing endpoints.
+
+**GitHub client 0.2.1** keeps verified partial downloads on interruption. Repeat the original [download command](tools/README.md) in the same directory. We tested two existing orders and recovered both without a new charge. Keep private progress files out of Git. Paid submissions through this client include its version and source by default. [How to turn off source labels](START.md#source)
+
+## Dec 23 · Recover a shot list you haven't collected
+
+[The project session](examples/minih3/README.md#resume) checks its saved receipt first. When `409 breakdown_in_progress` supplies the earlier async ID, the example keeps that ID. You decide when to collect. If only the attempt was saved, check usage first. [See file limits and charges](guides/updates.md#analysis) and [what to do after a restart](guides/updates.md#tool-status).
+
+## Dec 23 · What does the price of one take leave out?
+
+We used the same product picture for a [roller demo](examples/showcase/README.md#shop) and an [ad opening](examples/showcase/README.md#ad). Each demo cost US$0.06. Four attempts cost US$0.24. For our short drama you can [compare the same frame across two takes](examples/showcase/cuts.md). For a narrated clip, see [what the caption step adds](examples/showcase/README.md#creator).
+
+[Nine video requests and five tool charges](examples/showcase/takes.csv) totaled US$1.037, excluding the separately made AI images and human work. The examples use the existing generation commands. The [earlier tests](examples/field-test/README.md) are still available.
+
+### Earlier color check
+
 Our first guide said to check the color and the label against the photo. Then we tried it with an orange camping lantern. We could read the label both times. The first take turned the housing dark red. **The price of one attempt left out what it cost to get a usable picture.**
 
 [Compare both takes](examples/field-test/README.md) · [Check each charge](examples/field-test/takes.csv) · [Browse releases](https://github.com/MiniH3/video-skills/releases)

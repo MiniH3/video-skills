@@ -173,3 +173,174 @@ class Preflight(Case):
         for tier, orientation, seconds in (("4k", "1:1", 5), ("480p", "16:9", 5),
                                            ("480p", "1:1", 0), ("480p", "1:1", 16)):
             self.reject(job.spec, self.inputs, tier, orientation, seconds)
+
+
+class Retrieval(Case):
+    """Local read interruption tests. Never contact a server or upload a file."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.stream = (ROOT / "examples/field-test/hook-480.mp4").read_bytes()
+
+    def setUp(self):
+        super().setUp()
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        # Like a real user, keep downloads outside the checkout even for tests/run.py work/...
+        outside = TemporaryDirectory(prefix="private h3 download ")
+        self.addCleanup(outside.cleanup)
+        self.folder = Path(outside.name)
+        self.ident = "task_this-is-a-local-example"
+        self.path = self.folder / "clip.mp4"
+        self.cache = job.cache_path(self.ident, self.path)
+        self.auth = patch.object(job, "auth", return_value={})
+        self.auth.start()
+        self.addCleanup(self.auth.stop)
+        forbid = patch("http.client.HTTPSConnection.request", side_effect=AssertionError("network"))
+        self.addCleanup(forbid.stop)
+        forbid.start()
+
+    def response(self, content, code=200, declared=None, tag='"sample"', interval=None, mime="video/mp4"):
+        from email.message import Message
+        from io import BytesIO
+        h = Message()
+        h["Content-Type"] = mime
+        if declared is not False:
+            h["Content-Length"] = str(len(content) if declared is None else declared)
+        if tag:
+            h["ETag"] = tag
+        if interval:
+            h["Content-Range"] = interval
+        b = BytesIO(content)
+        return SimpleNamespace(headers=h, getheader=h.get, read=b.read, read1=b.read1, status=code)
+
+    def get(self, response, offset=0, ident=None):
+        from contextlib import contextmanager
+        order = ident or self.ident
+        @contextmanager
+        def send(method, endpoint, headers):
+            self.assertEqual((method, endpoint), ("GET", job.VIDEOS + "/" + order + "/content"))
+            self.assertEqual(headers.get("Range"), f"bytes={offset}-" if offset else None)
+            self.assertEqual(headers["Accept-Encoding"], "identity")
+            yield response
+        with patch.object(job, "request", send):
+            return job.fetch_completed(order, self.path)
+
+    def cut(self, n=811):
+        with self.assertRaisesRegex(Problem, "Partial file saved"):
+            self.get(self.response(self.stream[:n], declared=len(self.stream)))
+        self.assertFalse(self.path.exists())
+        stored = self.cache.read_bytes()
+        self.assertEqual(stored.split(b"\n", 1)[1], self.stream[:n])
+        self.assertNotIn(self.ident.encode(), stored)
+        self.assertNotIn(b'"sample"', stored)
+        self.assertNotIn(self.ident, self.cache.name)
+        if os.name == "posix":
+            self.assertEqual(self.cache.stat().st_mode & 0o777, 0o600)
+        return n
+
+    def range(self, n):
+        return f"bytes {n}-{len(self.stream)-1}/{len(self.stream)}"
+
+    def test_three_gets_recover_same_bytes_without_restarting(self):
+        n = self.cut()
+        second = self.response(self.stream[n:10032], 206, len(self.stream)-n, interval=self.range(n))
+        with self.assertRaisesRegex(Problem, "Partial file saved"):
+            self.get(second, n)
+        n = 10032
+        result = self.get(self.response(self.stream[n:], 206, interval=self.range(n)), n)
+        self.assertEqual(result["resumed_from"], n)
+        self.assertEqual(self.stream, self.path.read_bytes())
+        self.assertFalse(self.cache.exists())
+        with self.assertRaises(Problem):
+            self.get(self.response(b"new"))
+        self.assertEqual(self.stream, self.path.read_bytes())
+
+    def test_whole_response_to_range_replaces_only_the_partial(self):
+        n = self.cut()
+        video = (ROOT / "examples/field-test/hook-768.mp4").read_bytes()
+        report = self.get(self.response(video, tag='"other"'), n)
+        self.assertEqual(report["resumed_from"], 0)
+        self.assertEqual(self.path.read_bytes(), video)
+        self.assertFalse(self.cache.exists())
+
+    def test_no_range_without_strong_tag_and_length(self):
+        for tag in [None, 'W/"old"', 'unquoted', '""']:
+            with self.subTest(tag=tag), self.assertRaises(Problem):
+                self.get(self.response(self.stream[:300], declared=len(self.stream), tag=tag))
+            self.assertFalse(self.cache.exists())
+        response = self.response(b"", declared=False)
+        with patch.object(response, "read1", side_effect=ConnectionResetError), self.assertRaises(Problem):
+            self.get(response)
+        self.assertFalse(self.path.exists())
+        self.assertFalse(self.cache.exists())
+
+    def test_wrong_range_never_combines_versions(self):
+        n = self.cut()
+        saved = self.cache.read_bytes()
+        for kw in ({"tag":'"other"'}, {"tag":None}, {"tag":'W/"sample"'}, {"interval":self.range(n-1)},
+                   {"interval":"bytes 811-999/1000"}, {"interval":None}, {"mime":"text/html"},
+                   {"declared":123}, {"code":200}, {"code":202}, {"declared":job.MAX_FILE+1}):
+            cfg = dict(code=206, interval=self.range(n))
+            cfg.update(kw)
+            with self.subTest(kw=kw), self.assertRaises(Problem):
+                self.get(self.response(self.stream[n:], **cfg), n)
+            self.assertEqual(self.cache.read_bytes(), saved)
+            self.assertFalse(self.path.exists())
+
+    def test_unexpected_partial_without_prior_is_rejected(self):
+        with self.assertRaises(Problem):
+            self.get(self.response(self.stream, 206, interval=self.range(0)))
+        self.assertFalse(self.path.exists())
+
+    def test_other_job_never_uses_stale_partial(self):
+        self.cut()
+        before = self.cache.read_bytes()
+        self.get(self.response(self.stream), ident="task_other")
+        self.assertEqual(before, self.cache.read_bytes())
+        self.assertEqual(self.path.read_bytes(), self.stream)
+
+    def test_corrupt_partial_rejected_before_http(self):
+        self.cut()
+        self.cache.write_bytes(self.cache.read_bytes()[:-2]+b"xy")
+        with patch.object(job, "request", side_effect=AssertionError("should not request")):
+            with self.assertRaises(Problem):
+                job.fetch_completed(self.ident, self.path)
+        self.assertFalse(self.path.exists())
+
+    def test_dangling_link_is_not_replaced(self):
+        try:
+            self.cache.symlink_to(self.folder / "other")
+        except OSError:
+            self.skipTest("no symbolic links")
+        with self.assertRaises(Problem):
+            self.get(self.response(self.stream))
+        self.assertTrue(self.cache.is_symlink())
+        self.assertFalse(self.path.exists())
+
+    def test_keyboard_interrupt_preserves_partial(self):
+        response = self.response(b"", declared=len(self.stream))
+        with patch.object(response, "read1", side_effect=[self.stream[:127], KeyboardInterrupt]):
+            with self.assertRaises(KeyboardInterrupt):
+                self.get(response)
+        self.assertFalse(self.path.exists())
+        out = self.get(self.response(self.stream[127:], 206, interval=self.range(127)), 127)
+        self.assertEqual(out["resumed_from"],127)
+        self.assertEqual(self.path.read_bytes(),self.stream)
+
+    def test_oversize_or_malformed_file_not_published(self):
+        for response in [self.response(self.stream, declared=job.MAX_FILE+1), self.response(b"invalid"),
+                         self.response(self.stream,declared=2),self.response(self.stream, mime="text/plain")]:
+            with self.assertRaises(Problem):
+                self.get(response)
+            self.assertFalse(self.path.exists())
+
+    def test_cannot_resume_from_cache_for_another_output_name(self):
+        self.cut()
+        other = self.folder / "other.mp4"
+        other_cache = job.cache_path(self.ident, other)
+        other_cache.write_bytes(self.cache.read_bytes())
+        other_cache.chmod(0o600)
+        with self.assertRaises(Problem):
+            job.fetch_completed(self.ident, other)
+        self.assertFalse(other.exists())

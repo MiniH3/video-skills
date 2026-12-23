@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Adaptation projects](../catalog/adaptation.md) · [Estimate](cost.md)
 
+[MiniH3 · From three lines to a filmed scene](../examples/showcase/README.md#drama) · [三行剧本拍成一场戏](../examples/showcase/README.zh-CN.md#drama)
+
 **Worked edit / 跟做**　[Adapt / 改编](../workflows/05-adapt.md) · [Four-shot example / 试改四镜](../examples/mitten/README.md)
 
 **Choose a route** · [Set up MiniH3](../START.md#account) · [Use your text](workflow.md#text) · [Start with a video breakdown](workflow.md#adapt) · [Recover an edit](workflow.md#recover).

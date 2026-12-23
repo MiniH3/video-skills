@@ -43,7 +43,7 @@ mkdir -m 700 "$WORK" &&
 
 ### Submit only after reviewing both files and the quote
 
-**Request labels** · Paid submissions include `github-video-skills` and `0.2.0` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before submitting.
+**Request labels** · Paid submissions include `github-video-skills` and `0.2.1` to measure usage and charges by release. These labels are the same for everyone and add no extra request. To omit them, run `export MINIH3_NO_SOURCE=1` before submitting.
 
 [Set the key privately](../START.md#key). The next command uploads the original image, including its metadata, and the prompt. It creates **one real paid request** if accepted. Review the file for private content first. Use the exact quoted amount. The example uses the [20 December 2026 public price](https://minih3.dev/api/pricing). The estimate check is local. Your account rate may differ. **Set a spending limit on the key itself.**
 
@@ -79,6 +79,8 @@ After reopening your terminal, restore `WORK` and the key. Use the original acco
 python3 -ISB tools/video.py fetch --run "$WORK/job" --out "$WORK/take.mp4" &&
   python3 -ISB tools/video.py inspect "$WORK/take.mp4" --out "$WORK/inspection"
 ```
+
+**Interrupted?** Keep the private folder and run the same `fetch` command with the same `--out` path. This reads the existing job and never submits another generation. A clean transfer failure or Ctrl+C can leave a hidden `.minih3-*.part` beside your output. It contains private video bytes. Leave it in place. Only a matching file, byte range and total length can resume. A server that returns the whole file starts a fresh download. If the partial file fails validation, choose a different output filename and run `fetch` only. A force quit may lose progress.
 
 A 409 can mean the completed file is still being prepared. Wait and try **fetch only**. Stop on 410 or expiry. The [download endpoint](https://minih3.dev/api-docs/en/get_video_content) retains outputs for 24 hours. The client checks for a readable video stream and never replaces an existing file. It needs a filesystem that supports hard links and accepts up to 256 MiB. Review the actual color, crop, label, final motion and sound with the [product skill](../skills/product-shot/SKILL.md). Unset a temporary key with `unset MINIH3_API_KEY` when finished.
 
@@ -141,7 +143,7 @@ mkdir -m 700 "$WORK" &&
 
 ### 确认后只提交一次
 
-**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.0`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在提交前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
+**调用来源** · 提交付费任务时会随请求带上 `github-video-skills` 和 `0.2.1`，便于 MiniH3 按版本汇总调用与扣费。两个值人人相同，不另发请求。在提交前执行 `export MINIH3_NO_SOURCE=1` 即可关闭。
 
 先[私下配置密钥](../START.zh-CN.md#key)。下面会上传图片原文件和提示词，**真实受理即扣费**。先检查照片元数据和画面有没有隐私。示例按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)填写，金额须和实时估算一致。本地核价不能约束服务端账号费率，务必在密钥本身设置消费上限。
 
@@ -170,6 +172,8 @@ python3 -ISB tools/video.py status --run "$WORK/job"
 python3 -ISB tools/video.py fetch --run "$WORK/job" --out "$WORK/take.mp4" &&
   python3 -ISB tools/video.py inspect "$WORK/take.mp4" --out "$WORK/inspection"
 ```
+
+**下载断了**，保留原目录和 `--out` 路径，重新运行同一条 `fetch`。它只读取原单。连接中断或按 Ctrl+C 后，输出旁可能留下一份隐藏的 `.minih3-*.part`。里面有部分视频，请留在私人目录。只有同一份文件、正确区间和一致总长才会续取。服务器返回整份文件时就从头下载。临时文件校验失败时，改一个新的输出文件名，只重试 `fetch`。强制结束进程可能丢失进度。
 
 遇到 409 先等一会，**只重试下载**。410 或已过期就停。[成片保留 24 小时](https://minih3.dev/api-docs/zh/get_video_content)。工具要求文件系统支持硬链接，单次下载上限 256 MiB，已有文件不会被覆盖。再用[商品技能](../skills/product-shot/references/guide.zh.md)人工核对颜色、裁切、型号、末秒和声音。临时密钥用完执行 `unset MINIH3_API_KEY`。
 

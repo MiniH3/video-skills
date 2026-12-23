@@ -6,7 +6,7 @@
 
 也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
 
-[先看六条试片](examples/field-test/README.zh-CN.md) · [用仓库里的命令行](tools/README.md#photo-zh)
+[先看四类 MiniH3 实片](examples/showcase/README.zh-CN.md) · [用仓库里的命令行](tools/README.md#photo-zh)
 
 <a name="account"></a>
 
@@ -24,7 +24,7 @@
 
 在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
 
-**手里只有商品链接？** 用中文电商包 16 搭配一个视频包 34。[先核对助手用的是哪一份](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
+**手里只有商品链接？** 用中文电商包 18 搭配一个视频包 36。[先核对助手用的是哪一份](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
 
 <a name="refresh"></a>
 
@@ -50,16 +50,16 @@
 
 > 先确认当前 MiniH3 视频技能包的版本。用本地 product.jpg 规划一条 5 秒方形商品镜头，模型 minimax-h3-ref2va-plus，480p。让镜头略微推近，保留原色、形状和标记，最后一秒停稳，不要配乐。先报一次的价格，等我同意再上传和提交一条。记下任务号，下载到 output，告诉我实际扣费和文件位置。超时查原任务，不重发。
 >
-> 如支持，向我说明用途后，仅为本次提交设置 `MINIH3_SOURCE=github-video-skills` 和 `MINIH3_SOURCE_VERSION=0.2.0`。如我已关闭标记就省略。
+> 如支持，向我说明用途后，仅为本次提交设置 `MINIH3_SOURCE=github-video-skills` 和 `MINIH3_SOURCE_VERSION=0.2.1`。如我已关闭标记就省略。
 
 <a name="source"></a>
 
 ### 如何关闭来源标记
 
-提交付费任务时，可随请求带上 `X-MiniH3-Source: github-video-skills` 和 `X-MiniH3-Source-Version: 0.2.0`，供 MiniH3 按版本汇总用量和扣费。这两个值人人相同，不另发请求。
+提交付费任务时，可随请求带上 `X-MiniH3-Source: github-video-skills` 和 `X-MiniH3-Source-Version: 0.2.1`，供 MiniH3 按版本汇总用量和扣费。这两个值人人相同，不另发请求。
 
 - **助手**　告诉助手省略来源标记。
-- **下方官方命令**　去掉 `MINIH3_SOURCE=…` 那一行。视频包 34 会忽略这一行。
+- **下方官方命令**　把 `MINIH3_SOURCE=…` 那一行替换为 `MINIH3_NO_SOURCE=1` 并保留行末的反斜杠。环境里已有标记时也能关掉。
 - **仓库的 Python 客户端**　运行前执行 `export MINIH3_NO_SOURCE=1`。
 
 在仓库根目录执行 `python3 -ISB tools/video.py --version` 可查 GitHub 客户端版本。官方包有自己的版本号。标记不影响计费，无需为补标重新提交。
@@ -101,11 +101,11 @@ read -rs MINIH3_API_KEY && export MINIH3_API_KEY
 
 在 `product.jpg` 所在目录执行。**这一步会上传图片，受理后会扣费。** 只在同意本次费用时运行一次。脚本会提交、等待并把原片保存到 `./output`。
 
-支持来源标记的包会读取 `MINIH3_SOURCE=…` 这一行，随提交注明示例来源和版本，供汇总用量和扣费。删掉这行即可关闭。视频包 34 会忽略它，别为补标重复提交。
+视频包 36 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
-MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.1 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt '展示 <Picture 1> 中的实物。保持原有形状、颜色和标记。相机缓慢推近一点，最后一秒停稳，不要配乐。' \
@@ -118,7 +118,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 
 ## 查实扣、找回任务与下载
 
-**先分清是哪一笔。** 用视频包 33 或 34 提交过，保留原目录和 `.h3-submits.json`，[先查是否受理](guides/updates.md#retry-zh)。换目录或加 `--new` 可能另开付费单。查商品收到 `pd_` 任务号，按[原编号领取商品结果](guides/updates.md#collect-zh)。第一次领取可能扣费。
+**先分清是哪一笔。** 用视频包 33 至 36 提交过，保留原目录和 `.h3-submits.json`，[先查是否受理](guides/updates.md#retry-zh)。换目录或加 `--new` 可能另开付费单。查商品收到 `pd_` 任务号，按[原编号领取商品结果](guides/updates.md#collect-zh)。第一次领取可能扣费。
 
 看最近 5 条的任务号、状态和扣费。按你的任务号核对**单条**金额，也可查看[用量记录](https://minih3.dev/usage-logs)。提交超时或终端关闭后，先在新终端[恢复密钥](#key)再查询。没查到先核对时间与账号，别重新生成。
 
@@ -144,6 +144,8 @@ python3 "$H3" status "$TASK"
 ```sh
 python3 "$H3" fetch "$TASK" --out ./output
 ```
+
+**下载中断？** 用视频包 36，保留临时文件和输出目录，按原任务号只重跑上面的 `fetch`。多条片子可[按原批次名取回](guides/updates.md#fetch-batch-zh)。
 
 **已完成却没下载到？** [先看有效期，再找已有副本](guides/updates.md#file-zh)。批量提交遇到退出码 4，先[逐行查受理情况](guides/updates.md#batch-zh)，避免重复付费。
 

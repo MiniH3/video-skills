@@ -143,7 +143,7 @@ class RequestLabels(Case):
     """Inspect the bytes and headers at the HTTP boundary without making a request."""
 
     labels = {"X-MiniH3-Source": "github-video-skills",
-              "X-MiniH3-Source-Version": "0.2.0"}
+              "X-MiniH3-Source-Version": "0.2.1"}
 
     def setUp(self):
         super().setUp()
@@ -252,6 +252,343 @@ class RequestLabels(Case):
                     api.tool("breakdown-v1", {})
             self.check(not flag)
 
+    def conflict(self, job="bk_offline", code="breakdown_in_progress"):
+        response = self.connect.return_value.getresponse.return_value
+        response.status = 409
+        response.read.return_value = json.dumps({
+            "error": {"code": code, "message": "private-message", "details": {"job_id": job}},
+            "job_id": "bk_ignore"
+        }).encode()
+        return response
+
+    def test_async_conflict_preserves_the_original_id_and_http_status(self):
+        self.conflict()
+        for flag in ("", "1"):
+            with patch.dict(os.environ, {"MINIH3_NO_SOURCE": flag}):
+                code, result = api.tool("breakdown-v1", {"async": True})
+            self.assertEqual((code, result), (409, {"job_id": "bk_offline"}))
+            path, body, _ = self.check(not flag)
+            self.assertEqual((path, json.loads(body)), ("/v1/tools/breakdown-v1", {"async": True}))
+
+    def test_conflict_never_collects_or_prints_the_id(self):
+        self.conflict()
+        with patch("builtins.print") as shown, patch("builtins.input",
+                side_effect=["task", "task_local", "shot", "4", "yes"]):
+            job = api.analyze()
+        self.assertEqual(job, "bk_offline")
+        self.check(True)
+        self.assertIn("earlier job", str(shown.call_args_list))
+        for private in ("bk_offline", "bk_ignore", "private-message"):
+            self.assertNotIn(private, str(shown.call_args_list))
+
+    def test_collection_is_a_separate_unlabelled_request(self):
+        response = self.conflict()
+        _, record = api.tool("breakdown-v1", {"async": True})
+        self.check(True)
+        response.status = 202
+        response.read.return_value = b'{"status":"processing"}'
+        with patch("builtins.print"):
+            self.assertIsNone(api.check(record["job_id"]))
+        route, body, _ = self.check(False)
+        self.assertEqual((route, body), ("/v1/tools/jobs/bk_offline", None))
+
+    def test_other_conflicts_stop_even_with_a_job_id(self):
+        for route, code in (("clip-v1", "breakdown_in_progress"), ("breakdown-v1", "fill_limit_reached"),
+                            ("breakdown-v1", "other"), ("subtitle-v1", "breakdown_in_progress")):
+            self.conflict(code=code)
+            with self.assertRaisesRegex(RuntimeError, "Stop"):
+                api.tool(route, {"async": True})
+            self.check(True)
+        self.conflict()
+        with self.assertRaisesRegex(RuntimeError, "Stop"):
+            api.tool("jobs/bk_offline")
+        self.check(False)
+
+    def test_missing_or_incorrect_job_id_never_selects_a_different_operation(self):
+        for job in (None, False, 0, {}, [], "bk_", "bk_bad/path", "bk_bad\n", "st_test", "bk_?a", "bk_中文"):
+            self.conflict(job)
+            with self.assertRaisesRegex(RuntimeError, "No usable async ID"):
+                api.tool("breakdown-v1", {"async": True})
+            self.check(True)
+        r = self.conflict()
+        r.read.return_value = b'{"error":{"code":"breakdown_in_progress"},"job_id":"bk_ignore"}'
+        with self.assertRaisesRegex(RuntimeError, "No usable async ID"):
+            api.tool("breakdown-v1", {"async": True})
+        self.check(True)
+
+    def test_non_json_oversized_or_truncated_conflict_stops_privately(self):
+        r = self.conflict()
+        r.headers.get_content_type.return_value = "text/html"
+        with self.assertRaisesRegex(RuntimeError, "Stop"):
+            api.tool("breakdown-v1", {})
+        self.check(True)
+        r.headers.get_content_type.return_value = "application/json"
+        for raw in (b"private-message", b'{"broken":', b'{}', b'[]', b'{"error":"wrong"}',
+                    b" " * 65537, b"\xff\xff", b'{"error":{"details":{"job_id":"bk_wrong"}}}'):
+            r.read.return_value = raw
+            with self.assertRaisesRegex(RuntimeError, "Stop") as exc:
+                api.tool("breakdown-v1", {"async": True})
+            self.assertNotIn("private", str(exc.exception))
+            self.check(True)
+            r.read.assert_called_with(65537)
+        r.read.side_effect = TimeoutError("private-message")
+        with self.assertRaisesRegex(RuntimeError, "Stop"):
+            api.tool("breakdown-v1", {})
+        self.check(True)
+
+    def test_private_project_receipt_avoids_resubmission_after_409(self):
+        self.conflict()
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=["task", "task_local", "shot", "12", "yes", "yes", "no"]):
+            self.assertEqual(api.project_analysis(), "bk_offline")
+            self.check(True)
+            self.assertEqual(api.project_analysis(resume_only=True), "bk_offline")
+            with self.assertRaisesRegex(ValueError, "Cancelled"):
+                api.project_analysis()
+        self.assertEqual(json.loads((self.folder / "analysis-job.json").read_bytes()), {"job": "bk_offline"})
+        self.assertFalse(self.requests)
+
+    def test_normal_analysis_is_saved_and_never_collected_automatically(self):
+        r = self.conflict()
+        r.status = 202
+        r.read.return_value = b'{"job_id":"bk_original"}'
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=["task", "task_local", "all", "61", "yes", "yes"]):
+            self.assertEqual(api.project_analysis(), "bk_original")
+            self.check(True)
+            self.assertEqual(api.project_analysis(), "bk_original")
+            self.assertFalse(self.requests)
+
+    def test_reopening_with_no_receipt_stops_without_prompt_or_request(self):
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.input") as ask:
+            with self.assertRaisesRegex(RuntimeError, "No saved"):
+                api.project_analysis(resume_only=True)
+            ask.assert_not_called()
+        self.assertFalse(self.requests)
+
+    def test_bad_receipt_or_lost_response_stops_before_another_order(self):
+        saved = self.folder / "analysis-job.json"
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.input") as ask:
+            for raw in ("", "[]", '{"job":"st_wrong"}', '{"job":"bk_../"}', " " * 5000):
+                saved.write_text(raw)
+                with self.assertRaisesRegex(RuntimeError, "analysis-job.json"):
+                    api.project_analysis()
+            saved.unlink()
+            (self.folder / "analysis-attempt.json").write_text("{}")
+            with self.assertRaisesRegex(RuntimeError, "No saved"):
+                api.project_analysis()
+            ask.assert_not_called()
+        self.assertFalse(self.requests)
+
+    def test_inconclusive_submission_survives_a_restart(self):
+        response = self.conflict()
+        response.status = 202
+        response.read.return_value = b'{"job_id":null}'
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=["task", "task_local", "shot", "5", "yes"]):
+            with self.assertRaisesRegex(RuntimeError, "Check your original"):
+                api.project_analysis()
+            self.check(True)
+            (self.folder / "analysis-attempt.json").read_text()
+            self.assertFalse((self.folder / "analysis-job.json").exists())
+            with self.assertRaisesRegex(RuntimeError, "No saved"):
+                api.project_analysis()
+            self.assertFalse(self.requests)
+
+    def test_declined_price_leaves_no_attempt(self):
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=["task", "task_local", "shot", "5", "no"]):
+            with self.assertRaisesRegex(ValueError, "Cancelled"):
+                api.project_analysis()
+        self.assertFalse((self.folder / "analysis-attempt.json").exists())
+        self.assertFalse(self.requests)
+
+    def test_unavailable_job_preserves_the_id_without_resubmitting(self):
+        response = self.conflict(code="job_lookup_failed")
+        response.status = 503
+        response.getheader.return_value = "31"
+        with patch("builtins.print") as shown, self.assertRaisesRegex(RuntimeError, "503 job_lookup_failed") as exc:
+            api.check("bk_original")
+        shown.assert_called_once_with("Retry-After", "31")
+        self.assertNotIn("private-message", str(exc.exception))
+        self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/bk_original", None))
+        response.status = 200
+        response.read.return_value = b'{"status":"done","contents":{"shot":{}}}'
+        response.getheader.return_value = None
+        with patch("builtins.print"):
+            self.assertEqual(api.check("bk_original")["contents"], {"shot": {}})
+        self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/bk_original", None))
+
+    def test_interrupted_tool_never_promises_a_refund_or_resubmits(self):
+        for job in ("bk_sample", "st_sample", "qc_sample", "ad_sample", "pd_sample", "cl_sample", "bg_sample"):
+            response = self.conflict(code="job_interrupted")
+            response.status = 500
+            with self.assertRaisesRegex(RuntimeError, "500 job_interrupted") as exc:
+                api.check(job)
+            self.assertIn("support", str(exc.exception))
+            self.assertNotIn(job, str(exc.exception))
+            self.assertNotIn("private-message", str(exc.exception))
+            self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/" + job, None))
+
+    def test_unknown_or_expired_job_never_suggests_a_new_order(self):
+        response = self.conflict(code="job_not_found")
+        response.status = 404
+        with self.assertRaisesRegex(RuntimeError, "404 job_not_found") as exc:
+            api.check("pd_original")
+        self.assertIn("24 h", str(exc.exception))
+        self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/pd_original", None))
+
+    def test_collection_quota_shortfall_keeps_the_first_job(self):
+        for job in ("pd_original", "bk_original", "ad_original"):
+            response = self.conflict(code="insufficient_user_quota")
+            response.status = 403
+            with patch("builtins.print") as shown, self.assertRaisesRegex(RuntimeError, "403 insufficient_user_quota") as exc:
+                api.check(job)
+            self.assertIn("approve", str(exc.exception))
+            self.assertNotIn(job, str(exc.exception))
+            self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/" + job, None))
+            shown.assert_not_called()
+
+    def test_unknown_403_never_suggests_funding(self):
+        response = self.conflict(code="permission_denied")
+        response.status = 403
+        with self.assertRaisesRegex(RuntimeError, "Stop") as exc:
+            api.check("pd_original")
+        self.assertNotIn("balance", str(exc.exception))
+        self.check(False)
+
+    def test_quota_failure_on_submit_is_not_a_receipt(self):
+        response = self.conflict(code="insufficient_user_quota")
+        response.status = 403
+        with self.assertRaisesRegex(RuntimeError, "Stop") as exc:
+            api.tool("subtitle-v1", {"async": True})
+        self.assertNotIn("job ID", str(exc.exception))
+        self.check(True)
+
+    def test_job_errors_require_a_matching_status_and_code(self):
+        for status, code in ((500, "job_lookup_failed"), (503, "job_interrupted"), (503, "other"),
+                             (404, "job_interrupted"), (500, "job_not_found")):
+            response = self.conflict(code=code)
+            response.status = status
+            with self.assertRaisesRegex(RuntimeError, "Stop"):
+                api.check("bk_a")
+            self.check(False)
+
+    def test_job_lookup_errors_do_not_apply_to_paid_posts(self):
+        for status, code in ((503, "job_lookup_failed"), (500, "job_interrupted"), (404, "job_not_found")):
+            response = self.conflict(code=code)
+            response.status = status
+            with self.assertRaisesRegex(RuntimeError, "Stop"):
+                api.tool("subtitle-v1", {"async": True})
+            self.check(True)
+
+    def test_unexpected_error_response_cannot_print_private_fields(self):
+        response = self.conflict(code="job_lookup_failed")
+        response.status = 503
+        response.getheader.return_value = "private-header-value"
+        for malformed in (None, [], "problem", {"code": []}, {"code": None}):
+            response.read.return_value = json.dumps({"error": malformed, "job_id": "private"}).encode()
+            with patch("builtins.print") as shown, self.assertRaisesRegex(RuntimeError, "Stop") as exc:
+                api.check("st_id")
+            shown.assert_not_called()
+            self.assertNotIn("private", str(exc.exception))
+            self.check(False)
+
+    def test_interrupted_receipt_survives_resume_only(self):
+        response = self.conflict(code="job_interrupted")
+        response.status = 500
+        saved = self.folder / "analysis-job.json"
+        saved.write_text('{"job":"bk_a"}')
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.input", return_value="yes"):
+            job = api.project_analysis(resume_only=True)
+            with self.assertRaisesRegex(RuntimeError, "job_interrupted"):
+                api.check(job)
+            self.assertEqual(self.check(False)[:2], ("/v1/tools/jobs/bk_a", None))
+            self.assertEqual(api.project_analysis(resume_only=True), "bk_a")
+        self.assertFalse(self.requests)
+        self.assertEqual(saved.read_text(), '{"job":"bk_a"}')
+
+    def test_missing_key_cannot_create_an_attempt(self):
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch.dict(os.environ, {"MINIH3_API_KEY": ""}), \
+                patch("builtins.input", side_effect=["task", "task_local", "shot", "4", "yes"]):
+            with self.assertRaisesRegex(ValueError, "MINIH3_API_KEY"):
+                api.project_analysis()
+        self.assertFalse((self.folder / "analysis-attempt.json").exists())
+        self.assertFalse(self.requests)
+
+    def test_attempt_marker_is_exclusive_at_the_point_of_submission(self):
+        marker = self.folder / "analysis-attempt.json"
+        answers = iter(["task", "task_local", "shot", "8", "yes"])
+
+        def respond(prompt):
+            value = next(answers)
+            if value == "yes":
+                marker.write_text("other process")
+            return value
+
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=respond), self.assertRaises(FileExistsError):
+            api.project_analysis()
+        self.assertEqual(marker.read_text(), "other process")
+        self.assertFalse(self.requests)
+
+    def test_attempt_is_durable_when_post_loses_its_response(self):
+        self.connect.return_value.getresponse.side_effect = TimeoutError("offline timeout")
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.print"), \
+                patch("builtins.input", side_effect=["task", "task_local", "shot", "4", "yes"]):
+            with self.assertRaises(TimeoutError):
+                api.project_analysis()
+            self.check(True)
+            with self.assertRaisesRegex(RuntimeError, "No saved"):
+                api.project_analysis()
+            self.assertFalse(self.requests)
+        self.assertEqual(json.loads((self.folder / "analysis-attempt.json").read_text()),
+                         {"submission_attempted": True})
+
+    def test_saved_report_takes_priority_without_a_key_or_remote_call(self):
+        saved = {"breakdown_id": "bi_checked", "run_id": "bk_run",
+                 "contents": {"shot": {"record_id": "rc_local", "coverage": "full"}}}
+        with patch.object(api, "private_dir", return_value=self.folder), \
+                patch.dict(os.environ, {"MINIH3_API_KEY": ""}), patch("builtins.print") as show, \
+                patch("builtins.input") as ask:
+            (self.folder / "analysis.json").write_text(json.dumps(saved))
+            (self.folder / "analysis-job.json").write_text('{"job":"bk_local"}')
+            self.assertEqual(api.saved_analysis(), saved)
+            for resume in (True, False):
+                with self.assertRaisesRegex(RuntimeError, "saved_analysis"):
+                    api.project_analysis(resume_only=resume)
+            show.assert_not_called()
+            ask.assert_not_called()
+            self.assertFalse(self.requests)
+
+    def test_broken_local_copy_never_falls_back_to_a_paid_request(self):
+        path = self.folder / "analysis.json"
+        with patch.object(api, "private_dir", return_value=self.folder), patch("builtins.input") as ask:
+            for raw in ("{}", "[]", "not-json", '{"breakdown_id":"st_wrong","contents":{"shot":{}}}',
+                        '{"breakdown_id":"bi_local","contents":{"shot":"wrong"}}',
+                        '{"error":"private","breakdown_id":"bi_ok","contents":{"shot":{}}}'):
+                path.write_text(raw)
+                with self.assertRaises(RuntimeError):
+                    api.saved_analysis()
+                with self.assertRaisesRegex(RuntimeError, "saved_analysis"):
+                    api.project_analysis()
+                self.assertEqual(path.read_text(), raw)
+            ask.assert_not_called()
+            self.assertFalse(self.requests)
+
+    def test_saved_report_refuses_missing_or_symlinked_input(self):
+        with patch.object(api, "private_dir", return_value=self.folder):
+            with self.assertRaises(RuntimeError):
+                api.saved_analysis()
+            if os.name == "posix":
+                f = self.folder / "other.json"
+                f.write_text('{"breakdown_id":"bi_valid","contents":{"shot":{}}}')
+                (self.folder / "analysis.json").symlink_to(f)
+                with self.assertRaises(RuntimeError):
+                    api.saved_analysis()
+            self.assertFalse(self.requests)
+
     def test_standalone_guide_matches_the_session(self):
         page = (ROOT / "guides/workflow.md").read_text(encoding="utf-8")
         setup = page.split("```python\n", 1)[1].split("```", 1)[0]
@@ -259,7 +596,8 @@ class RequestLabels(Case):
         # Compare source without executing code from a Markdown file.
         import inspect
         self.assertIn(f'VIDEO_SKILLS_VERSION = "{api.h3.VIDEO_SKILLS_VERSION}"', setup)
-        for func in (api.source_headers, api._request, api.tool):
+        for func in (api.source_headers, api._safe_error, api._check_lookup_error,
+                     api._existing_breakdown, api._request, api.tool):
             self.assertIn(inspect.getsource(func).strip(), setup)
 
     def test_skill_exports_and_examples_use_the_release_they_ship_with(self):

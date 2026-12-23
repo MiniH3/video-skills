@@ -6,7 +6,9 @@
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。
 
-用户同意付费后，说明来源和版本标记供汇总用量与扣费，可关闭。若 `python3 -ISB scripts/run.py --version` 显示 `0.2.0` 且官方客户端支持，仅为本次提交设置 `MINIH3_SOURCE=github-video-skills` 和 `MINIH3_SOURCE_VERSION=0.2.0`。免费计划、上传、查询、本地操作、版本不符或用户关闭标记（`MINIH3_NO_SOURCE=1`）时省略。官方包自行报告其版本，不另发请求，不为补标重交。
+用户同意付费后，说明来源和版本标记供汇总用量与扣费，可关闭。若 `python3 -ISB scripts/run.py --version` 显示 `0.2.1` 且官方客户端支持，仅为本次提交设置 `MINIH3_SOURCE=github-video-skills` 和 `MINIH3_SOURCE_VERSION=0.2.1`。免费计划、上传、查询、本地操作、版本不符或用户关闭标记（`MINIH3_NO_SOURCE=1`）时省略。官方包自行报告其版本，不另发请求，不为补标重交。
+
+[先核片源](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#video-limits)，提交选异步。已有回执先查原单。仅遇到 `409 breakdown_in_progress` 才从 `error.details.job_id` 找回原异步编号。没拿到编号先停下核对。首次成功领取可能扣费，确认授权后用原账号按[查单步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#resume-analysis)办理。
 
 只处理有权查看的本地视频。需要 Python 3.10+、FFmpeg 和 ffprobe。以下命令均在本技能目录执行，输出目录每次换新。
 

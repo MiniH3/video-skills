@@ -4,24 +4,31 @@
 
 [Get the files and run a first check](#local) · [下载与第一次运行](#local-zh) · [Download ZIP / 整包下载](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip)
 
-[![Same input. Two real takes, different colors. 同一张输入图，两次试片的外壳颜色不同。](field-test/compare.webp)](field-test/README.md)
+[Four real MiniH3 examples](showcase/README.md) · [四种拍法、重拍与实扣](showcase/README.zh-CN.md)
 
-| Try this · 想看什么 | Open · 去哪里 | You can check · 能核对什么 |
-| --- | --- | --- |
-| Six H3 clips · 六条 H3 去声试片 | [English](field-test/README.md) · [中文](field-test/README.zh-CN.md) · [Charges / 实扣](field-test/takes.csv) | Which picture survived review, framing, color and length · 哪条能留、取景、颜色与时长 |
-| A flawed storyboard · 退回分镜 | [Lamp](field-test/review.md) · [灯具案例](field-test/review.md#中文) · [Checks / 对照表](field-test/checks.csv) | How a camera move turned into a product claim · 推镜怎么变成了商品功能 |
-| A local shot list · 本地拉片 | [Trace](field-test/README.md#trace) · [复现](field-test/README.zh-CN.md#trace) | One real take through cut detection, human review and a new plan · 从一镜到重拍计划 |
-| An original four-shot exercise · 原创四镜 | [Story](mitten/README.md) · [实操](mitten/README.md#中文) · [CSV](mitten/shots.csv) | Who appears, who speaks and when the surprise is revealed · 出镜人、画外音和揭晓帧 |
-| One changed frame · 多改了一帧 | [Run a splice test / 复现接缝检查](one-shot/README.md) | One passing and one deliberately failing local cut · 正例与故意错一帧的测试信号 |
-| Your own footage · 自有视频 | [MiniH3 report / 拉片到表格](minih3/README.md) · [First segment / 复刻首段](../guides/first-segment.md) | Upload, check, retrieve, revise and decide where to stop · 判断何时上传、付费和取回 |
+<table>
+<tr><td align="center"><a href="showcase/README.md#shop">Product demo</a> · <a href="showcase/README.zh-CN.md#shop">电商带货</a><br><a href="showcase/README.md#shop"><img src="showcase/paint-wide.webp" alt="A hand rolling blue paint onto a white board" width="170"></a><br><sub>4 takes · $0.24</sub></td><td align="center"><a href="showcase/README.md#ad">Ad opening</a> · <a href="showcase/README.zh-CN.md#ad">广告开头</a><br><a href="showcase/README.md#ad"><img src="showcase/plaza.webp" alt="A giant roller leaves a wave between two rows of cafés" width="170"></a><br><sub>1 take · $0.12</sub></td></tr>
+<tr><td align="center"><a href="showcase/README.md#drama">Short drama</a> · <a href="showcase/README.zh-CN.md#drama">短剧与漫剧</a><br><a href="showcase/README.md#drama"><img src="showcase/star-retry.webp" alt="A woman shakes a yellow paper star out of a red mitten" width="310"></a><br><sub>2 takes + tools · $0.44</sub></td><td align="center"><a href="showcase/README.md#creator">Creator video</a> · <a href="showcase/README.zh-CN.md#creator">自媒体</a><br><a href="showcase/README.md#creator"><img src="showcase/glow-captioned.webp" alt="A firefly lands on a felt hedgehog and its blue glass spines turn amber" width="310"></a><br><sub>2 takes + captions · $0.237</sub></td></tr>
+</table>
+
+Muted AI previews for display only. 去声 AI 试片，仅作展示。
+
+| Example · 练习 | Check · 看什么 |
+| --- | --- |
+| Earlier six takes · 旧版六条试片<br>[English](field-test/README.md) · [中文](field-test/README.zh-CN.md) · [Charges / 实扣](field-test/takes.csv) | Which picture survived review, framing, color and length · 哪条能留、取景、颜色与时长 |
+| A flawed storyboard · 退回分镜<br>[Lamp](field-test/review.md) · [灯具案例](field-test/review.md#中文) · [Checks / 对照表](field-test/checks.csv) | How a camera move turned into a product claim · 推镜怎么变成了商品功能 |
+| A local shot list · 本地拉片<br>[Trace](field-test/README.md#trace) · [复现](field-test/README.zh-CN.md#trace) | One real take through cut detection, human review and a new plan · 从一镜到重拍计划 |
+| An original four-shot exercise · 原创四镜<br>[Story](mitten/README.md) · [实操](mitten/README.md#中文) · [CSV](mitten/shots.csv) | Who appears, who speaks and when the surprise is revealed · 出镜人、画外音和揭晓帧 |
+| One changed frame · 多改了一帧<br>[Run a splice test / 复现接缝检查](one-shot/README.md) | One passing and one deliberately failing local cut · 正例与故意错一帧的测试信号 |
+| Your own footage · 自有视频<br>[MiniH3 report / 拉片到表格](minih3/README.md) · [First segment / 复刻首段](../guides/first-segment.md) | Upload, check, retrieve, revise and decide where to stop · 判断何时上传、付费和取回 |
 
 **Want to try it in a browser?** [Download the reviewer](../workflows/review.html) and open it locally. Select 02, then 08, with the [same clip](field-test/lantern-retry.mp4). What changes at the 5-second mark? [Check the answer](../workflows/08-product-photo.md).
 
 **想直接用浏览器试？** [下载审片页](../workflows/review.html)在本机打开。分别选 02 和 08，两次都选[同一条试片](field-test/lantern-retry.mp4)。五秒处哪里不一样？[看答案](../workflows/08-product-photo.md#中文)。
 
-Only the six files under `field-test` are recorded H3 generations. The paired preview and contact sheets are edited views. The other exercises produce plans or test signals. Use your own cleared material for production. [Rights and attribution](../RIGHTS.md).
+[Showcase](showcase/README.md) contains nine H3 generations and one captioned copy. The [earlier test](field-test/README.md) has six more. The previews and frame comparisons are for inspection. The remaining exercises produce plans or test signals. Use your own cleared material for production. [Rights and attribution](../RIGHTS.md).
 
-只有 `field-test` 的六条 MP4 是实测 H3 生成结果。并排预览和抽帧图经过后期排版。其他练习产出计划或测试信号。实际制作请用有权使用的素材。[使用范围与署名](../RIGHTS.md#中文)。
+[四个案例](showcase/README.zh-CN.md)含九次生成和一份另加字幕的版本。[早期实测](field-test/README.zh-CN.md)另有六条。动图和抽帧用于对照，其余练习产出计划或测试信号。实际制作请用有权使用的素材。[使用范围与署名](../RIGHTS.md#中文)。
 
 <a name="local"></a>
 

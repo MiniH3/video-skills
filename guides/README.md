@@ -2,6 +2,8 @@
 
 **MiniH3**　[Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=guides) → [Create a limited key](../START.md#account) → [Make one shot](../START.md#run) · [开通](../START.zh-CN.md#account) → [试拍](../START.zh-CN.md#run) · [Updates / 更新](updates.md)
 
+**MiniH3** · [Watch all four examples](../examples/showcase/README.md) · [四个案例，九次试拍](../examples/showcase/README.zh-CN.md)
+
 [MiniH3 pack versions](versions.md) · [技能包版本说明](versions.zh-CN.md) · [Repository history](../CHANGELOG.md) · [仓库历史](../CHANGELOG.zh-CN.md)
 
 [I have a product link](updates.md#shopping) · [Price a lookup](cost.md#listing) · [只有商品链接](updates.md#shopping-zh) · [查资料多少钱](cost.md#listing-zh)
@@ -10,7 +12,7 @@
 
 Start with your material. You can [study real results](../examples/README.md) and [run local skills](../skills/README.md) before opening an account. The official video pack, our local scripts and other projects have different scopes.
 
-从手里的素材选一步。可以先看[实片](../examples/field-test/README.zh-CN.md)，在本机试[七个技能](../skills/README.md#中文)，需要调用时再开通。官网安装包、本仓库代码与第三方项目各有适用范围。
+从手里的素材选一步。可以先看[实片](../examples/showcase/README.zh-CN.md)，在本机试[七个技能](../skills/README.md#中文)，需要调用时再开通。官网安装包、本仓库代码与第三方项目各有适用范围。
 
 | You have · 素材 | First step · 第一步 | Before you go on · 下一步 |
 | --- | --- | --- |

@@ -6,6 +6,14 @@
 
 **Try it / 跟做**　[Hook test / 换广告开头](../workflows/03-ad-opening.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Compare projects / 怎么选](../research/selection.md#task-03)
 
+**MiniH3** · [Roll a sea across a plaza](../examples/showcase/README.md#ad) · [把广场刷成海](../examples/showcase/README.zh-CN.md#ad) · [US$0.12](../examples/showcase/takes.csv)
+
+<table>
+<tr><td align="center"><a href="../examples/showcase/plaza-first.jpg">2.50s · 砖与水</a><br><a href="../examples/showcase/README.md#ad"><img src="../examples/showcase/plaza-first.jpg" alt="2.50s · 砖与水" width="156"></a></td><td align="center"><a href="../examples/showcase/plaza.jpg">6.96s · 浪花</a><br><a href="../examples/showcase/README.zh-CN.md#ad"><img src="../examples/showcase/plaza.jpg" alt="6.96s · 浪花" width="156"></a></td></tr>
+</table>
+
+AI stills from muted test clips, for display only. Total includes all attempts. AI 去声试片截帧，仅作展示。费用含重拍，不含另制参考图。
+
 21 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

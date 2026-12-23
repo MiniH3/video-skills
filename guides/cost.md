@@ -2,6 +2,8 @@
 
 [Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py) · [Product data](#listing) · [商品查询费](#listing-zh) · [Editing and checks](#finish) · [后期与检查](#finish-zh) · [Updates / 更新](updates.md)
 
+**MiniH3** · [Check all 14 charges across four examples](../examples/showcase/README.md#time) · [核对四个案例的 14 笔实扣](../examples/showcase/README.zh-CN.md#time)
+
 [MiniH3 prices](https://minih3.dev/prices?lang=en) · [What we actually paid for six attempts](../examples/field-test/README.md) · [Price the swap in stages](product-swap.md#budget)
 
 **One five-second Plus shot at 480p costs about US$0.060.** [Open an account](../START.md#account) · [Make one with a photo](product-shot.md) · [Check the actual charge](../START.md#recover).
@@ -99,6 +101,8 @@ python3 tools/h3_cost.py remake --model minimax-h3-ref2va-plus --resolution 480p
 The fourth command replaces the third estimate. Use the **billable integer seconds** in the real plan, 5–15 per segment. Segment 1 is the first one. The remake calculator covers the two listed 480p/768p video lines. Check account availability and use the service plan for other combinations.
 
 If all you need is the shot list, a single started minute of `shot` is US$0.020. Requesting `asset` also selects `shot` and `story`. A `script` breakdown also needs `story`. The adaptation estimate counts only the stages you specify. Existing results, partial delivery, series, alternative models, link retrieval, new images, voice, editing, account rates and refunds may change your budget. Check the actual bill. A completed task may still be rejected at review.
+
+A [duplicate in-progress breakdown](workflow.md#resume-analysis) costs nothing. Count the original delivery once. Use the actual duration. A mismatch that would add a billed minute is rejected with `stated_too_long`.
 
 <a name="finish"></a>
 
@@ -228,6 +232,8 @@ python3 tools/h3_cost.py finish --frames 1 --kuaishou 1 --lang zh
 假设你有权使用原片，已有所需素材。默认模型首次完整交付，单集改编三个阶段都调用模型。计划给出 5 秒、7 秒两段。
 
 1. [拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)按一个计费分钟算。只要镜头表约 0.020 美元。要继续改编，镜头、剧情、资产三项合计约 0.250 美元。单选资产也会补上前两项。单选台词本会补剧情。
+
+[重复拉片 409](workflow.md#resume-analysis)不另收，原任务首次交付按实际账单记一次。时长填多到会多计分钟时，服务会返回 `stated_too_long`，这次不收。
 2. [改编](https://minih3.dev/api-docs/zh/tool_adapt_v1)按需选择大纲、剧本、分镜。三个阶段都调用模型并完整交付，合计 0.060 美元。
 3. [复刻](https://minih3.dev/api-docs/zh/tool_remake_v1)要看计划里的**计费整秒**，每段 5 至 15 秒。480p 档两段算 12 秒，约 0.144 美元。以上三项合计 **0.454 美元**。若只付费重做第 2 段，多 0.084 美元，合计 **0.538 美元**。
 

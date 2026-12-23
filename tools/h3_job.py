@@ -299,27 +299,135 @@ def check_mp4(part):
         raise Problem("ffprobe could not verify the file. Check ffprobe and retry fetch only.") from None
 
 
-def download(res, path):
+RETRY_FILE = ("Repeat fetch with the same output path. Do not submit again. / "
+              "沿用原输出路径，只重试下载，勿重新提交。")
+NEW_PATH = ("Cannot verify the partial file. Use fetch with a different output name. / "
+            "无法确认临时文件。换一个输出文件名，只重试下载。")
+
+
+def file_tag(res):
+    value = res.getheader("ETag") or ""
+    return digest(value.encode("ascii")) if re.fullmatch(r'"[!#-~]{1,256}"', value) else None
+
+
+def cache_path(job, path):
+    # Never store a task ID, bearer token, URL or raw entity tag.
+    key = digest((job + "\0" + path.name).encode("utf-8"))
+    return path.with_name(".minih3-" + key + ".part")
+
+
+def read_partial(cache, target):
+    ensure(not cache.is_symlink(), NEW_PATH)
+    if not cache.exists():
+        return None
+    ensure(cache.is_file(), NEW_PATH)
+    with cache.open("rb") as src:
+        state = os.fstat(src.fileno())
+        ensure(state.st_nlink == 1 and state.st_size < MAX_FILE + 512, NEW_PATH)
+        if os.name == "posix":
+            ensure(state.st_uid == os.geteuid() and state.st_mode & 0o077 == 0, NEW_PATH)
+        head = re.fullmatch(rb"H3/1 ([a-f0-9]{64}) ([a-f0-9]{64}) ([0-9]{1,9}) ([a-f0-9]{64})\n",
+                            src.readline(512))
+        ensure(head and head[1].decode() == digest(cache.name.encode()), NEW_PATH)
+        tag, total, checksum = head[2].decode(), int(head[3]), head[4].decode()
+        count = state.st_size - src.tell()
+        ensure(0 < count < total <= MAX_FILE, NEW_PATH)
+        hash_ = hashlib.sha256()
+        with target.open("xb") as dst:
+            while block := src.read(131072):
+                ensure(dst.tell() + len(block) <= count, NEW_PATH)
+                dst.write(block)
+                hash_.update(block)
+            ensure(dst.tell() == count and hash_.hexdigest() == checksum, NEW_PATH)
+    return count, total, tag, state
+
+
+def current(cache, prior):
+    if prior is None:
+        return not cache.is_symlink() and not cache.exists()
+    try:
+        return not cache.is_symlink() and os.path.samestat(prior[3], cache.lstat())
+    except FileNotFoundError:
+        return False
+
+
+def keep_partial(part, cache, prior, size, tag):
+    if not cache or not size or not tag or not 0 < part.stat().st_size < size:
+        return False
+    # Copy into a private sibling and publish it atomically only on interruption.
+    temporary = part.with_name("checkpoint")
+    key = digest(cache.name.encode())
+    with part.open("rb") as src, temporary.open("xb") as dst:
+        dst.write(f"H3/1 {key} {tag} {size} ".encode() + b"0" * 64 + b"\n")
+        offset = dst.tell()
+        hash_ = hashlib.sha256()
+        while block := src.read(131072):
+            hash_.update(block)
+            dst.write(block)
+        dst.seek(offset - 65)
+        dst.write(hash_.hexdigest().encode())
+        dst.flush()
+        os.fsync(dst.fileno())
+    temporary.chmod(0o600)
+    if not current(cache, prior):
+        return False
+    if prior:
+        os.replace(temporary, cache)
+    else:
+        os.link(temporary, cache)
+    return True
+
+
+def write_video(res, path, part, prior=None, cache=None):
     ensure(res.headers.get_content_type() in ("video/mp4", "application/octet-stream"), "Expected MP4")
-    size = res.getheader("Content-Length")
-    expected = int(size) if size is not None else None
+    ensure(res.getheader("Content-Encoding") in (None, "identity"), NEW_PATH)
+    length = res.getheader("Content-Length")
+    ensure(length is None or re.fullmatch("[0-9]{1,9}", length), "Unexpected download size")
+    expected = int(length) if length is not None else None
+    tag = file_tag(res)
+    interval = res.getheader("Content-Range")
+    start = 0
+    if res.status == 206:
+        ensure(prior and tag and prior[2] == tag, NEW_PATH)
+        start, total = prior[:2]
+        ensure(interval == f"bytes {start}-{total - 1}/{total}", NEW_PATH)
+        ensure(expected is None or expected == total - start, NEW_PATH)
+        expected = total
+    else:
+        ensure(res.status == 200 and interval is None, NEW_PATH)
     ensure(expected is None or 0 < expected <= MAX_FILE, "Unexpected download size")
-    total = 0
-    with tempfile.TemporaryDirectory(prefix=".fetch-", dir=path.parent) as folder:
-        part = Path(folder) / "video.mp4"
-        with part.open("xb") as f:
-            while True:
-                block = res.read(131072)
-                if not block:
-                    break
-                total += len(block)
-                ensure(total <= MAX_FILE, "Download exceeds the local limit of 256 MiB")
+    read_chunk = getattr(res, "read1", res.read)
+    count = start
+    try:
+        with part.open("ab" if start else "wb") as f:
+            while block := read_chunk(131072):
+                count += len(block)
+                ensure(count <= (expected or MAX_FILE), "Download exceeds the expected size")
                 f.write(block)
-        ensure(total > 0 and (expected is None or total == expected), "Incomplete file. Retry fetch only")
-        report = check_mp4(part)
-        part.chmod(0o600)
-        os.link(part, path)
-    return {**report, "bytes": total}
+        if expected is not None and count < expected:
+            raise http.client.IncompleteRead(b"", expected - count)
+    except (KeyboardInterrupt, OSError, http.client.HTTPException) as exc:
+        saved = part.exists() and keep_partial(part, cache, prior, expected, tag)
+        if isinstance(exc, KeyboardInterrupt):
+            raise
+        prefix = "Partial file saved. / 已保留下载进度。" if saved else ""
+        raise Problem(prefix + RETRY_FILE) from None
+    ensure(count > 0 and count == part.stat().st_size, RETRY_FILE)
+    report = check_mp4(part)
+    part.chmod(0o600)
+    os.link(part, path)
+    if prior and current(cache, prior):
+        try:
+            cache.unlink()
+        except OSError:
+            report["partial_cleanup"] = "Keep the verified MP4. Delete the old .part file privately."
+    return {**report, "bytes": count, "resumed_from": start}
+
+
+def download(res, path):
+    """One full response without a job-specific checkpoint."""
+    with tempfile.TemporaryDirectory(prefix=".fetch-", dir=path.parent) as folder:
+        return write_video(res, path, Path(folder) / "video.mp4")
 
 
 def dispatch(args):
@@ -344,8 +452,17 @@ def dispatch(args):
 
 def fetch_completed(job, path):
     safe_id = task_id({"id": job})
-    with request("GET", f"{VIDEOS}/{safe_id}/content", auth()) as res:
-        return download(res, path)
+    path = private_path(path)
+    ensure(not path.exists() and path.parent.is_dir(), "Choose a new output file")
+    cache = cache_path(safe_id, path)
+    with tempfile.TemporaryDirectory(prefix=".fetch-", dir=path.parent) as folder:
+        part = Path(folder) / "video.mp4"
+        prior = read_partial(cache, part)
+        headers = {**auth(), "Accept-Encoding": "identity"}
+        if prior:
+            headers["Range"] = f"bytes={prior[0]}-"
+        with request("GET", f"{VIDEOS}/{safe_id}/content", headers) as res:
+            return write_video(res, path, part, prior, cache)
 
 
 def invoke(args):

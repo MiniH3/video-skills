@@ -6,7 +6,7 @@
 
 Want a different task? [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
 
-[See the six test clips first](examples/field-test/README.md) · [Use this repository’s command line](tools/README.md#photo)
+[See four real MiniH3 examples](examples/showcase/README.md) · [Use this repository’s command line](tools/README.md#photo)
 
 <a name="account"></a>
 
@@ -24,7 +24,7 @@ A [read-only key](https://minih3.dev/api-docs/en/guides/start-and-billing#read-o
 
 Choose the official [English video pack](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese video pack](https://minih3.dev/skill/minih3-video.tar.gz). Follow the enclosed `INSTALL.md` for your trusted local agent’s skills directory, then reload. For a batch of products, see the [commerce pack in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz) and [product replacement guide](guides/product-swap.md). This repository’s [estimate skill](skills/estimate-h3-cost/SKILL.md) only calculates costs.
 
-**Starting with a product link?** Use the Chinese Commerce 16 pack with one Video 34 pack. [Check which copy is active](#refresh). [Price your site](guides/cost.md#listing), then [request one card and choose a variant](guides/updates.md#shopping). Each step has a separate price. If you have the facts and a photo you can use, skip to your first shot below.
+**Starting with a product link?** Use the Chinese Commerce 18 pack with one Video 36 pack. [Check which copy is active](#refresh). [Price your site](guides/cost.md#listing), then [request one card and choose a variant](guides/updates.md#shopping). Each step has a separate price. If you have the facts and a photo you can use, skip to your first shot below.
 
 <a name="refresh"></a>
 
@@ -50,16 +50,16 @@ Put `product.jpg` in the agent’s working folder. Copy both paragraphs, or omit
 
 > Check which MiniH3 video pack version you’re using. Plan one five-second square shot of the product in product.jpg with minimax-h3-ref2va-plus at 480p. Push in slightly, preserve shape, color and markings, and hold for the last second. No music. Quote one attempt and wait for my approval before uploading or submitting a single job. Save the job ID, download the clip to output and report the actual charge and file location. If you lose the response, look up the original job.
 >
-> If supported, explain the labels and set `MINIH3_SOURCE=github-video-skills` and `MINIH3_SOURCE_VERSION=0.2.0` for this submission only. Respect my opt-out.
+> If supported, explain the labels and set `MINIH3_SOURCE=github-video-skills` and `MINIH3_SOURCE_VERSION=0.2.1` for this submission only. Respect my opt-out.
 
 <a name="source"></a>
 
 ### How to omit the source labels
 
-To help measure usage and charges by release, a paid submission can include `X-MiniH3-Source: github-video-skills` and `X-MiniH3-Source-Version: 0.2.0`. Both labels are the same for everyone. They add no separate request.
+To help measure usage and charges by release, a paid submission can include `X-MiniH3-Source: github-video-skills` and `X-MiniH3-Source-Version: 0.2.1`. Both labels are the same for everyone. They add no separate request.
 
 - **Agent** — Ask it to leave out the labels.
-- **Official command below** — Skip the `MINIH3_SOURCE=…` line. Video pack 34 ignores it.
+- **Official command below** — Use `MINIH3_NO_SOURCE=1` before `python3` to turn off labels for that command, even if your shell has set them.
 - **Python clients in this repository** — Run `export MINIH3_NO_SOURCE=1` before starting.
 
 Run `python3 -ISB tools/video.py --version` in a checkout to check the GitHub release. The official pack has its own version. Labels do not change billing. Never resubmit to add them.
@@ -101,11 +101,11 @@ read -rs MINIH3_API_KEY && export MINIH3_API_KEY
 
 Run in the folder containing `product.jpg`. **This uploads the image and incurs a charge when accepted.** Run once if you agree to the cost. The client submits the job, waits, then saves the original in `./output`.
 
-On supported packs, the `MINIH3_SOURCE=…` line adds this example’s source and version to the submission for usage and charge reports. Skip that line to opt out. Video pack 34 ignores it. Never resubmit to add labels.
+With Video 36 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
-MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.1 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt 'Show the object in <Picture 1>. Preserve its shape, color and markings. Push in slightly and hold for the last second. No music.' \
@@ -118,7 +118,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 
 ## Check the charge or recover a download
 
-**Which request did you send?** For a submission from Video 33 or 34, keep `.h3-submits.json` in the original directory and [check the submission](guides/updates.md#retry). Moving folders or adding `--new` can start another paid job. For a `pd_` product job, [retrieve the same result](guides/updates.md#collect). First delivery can incur a charge.
+**Which request did you send?** For a submission from Video 33–36, keep `.h3-submits.json` in the original directory and [check the submission](guides/updates.md#retry). Moving folders or adding `--new` can start another paid job. For a `pd_` product job, [retrieve the same result](guides/updates.md#collect). First delivery can incur a charge.
 
 List the five most recent jobs with IDs, statuses and charges. Match your job ID to its **individual** charge or check [usage records](https://minih3.dev/usage-logs). After a disconnect, [restore your key](#key) in a new terminal first. If the job is missing, check the time and account before considering another submission.
 
@@ -144,6 +144,8 @@ If the job is `completed`, still available and missing from your computer, downl
 ```sh
 python3 "$H3" fetch "$TASK" --out ./output
 ```
+
+**Download interrupted?** With Video 36 keep the same task ID, folder and partial files. Repeat only the `fetch` command above. For several clips, [fetch the existing batch into its own folder](guides/updates.md#fetch-batch).
 
 **Completed but no download?** [Check the expiry and look for an existing copy](guides/updates.md#file). If the batch command exits with code 4, [check which rows were accepted](guides/updates.md#batch) before spending again.
 

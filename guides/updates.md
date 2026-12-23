@@ -2,11 +2,48 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 22 Dec 2026 · Video pack 34 · Commerce pack 16.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 23 Dec 2026 · Video pack 36 · Commerce pack 18.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
-[Find a finished clip](#file) · [Check a batch](#batch) · [Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
+[Download a batch](#fetch-batch) · [Find a finished clip](#file) · [Check a batch](#batch) · [Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
+
+<a name="fetch-batch"></a>
+
+### Dec 23 · I need the finished clips from a batch
+
+Use **Video 36** and the account that submitted the batch. [Set up the CLI and key](../START.md#terminal). Paste the original batch name as input. Choose a different empty output folder for each batch. This only retrieves existing videos. It does not start generation.
+
+```sh
+H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
+printf 'Original batch name > '
+read -r batch_name && test -n "$batch_name" &&
+  python3 "$H3" fetch --batch "$batch_name" --out ./batch-01
+```
+
+- **Some clips are still running.** Keep the folder and repeat the same download later. Each clip expires 24 hours after it finishes. Check the attempts against [the original list](#batch).
+- **A file looks wrong.** A nonempty file with the expected name gets skipped. Open the clips and check the action, length and last frame. Move a wrong file aside, keep the rest and repeat the download. Never run `submit` or `batch` to replace a download.
+- **One download stopped.** Keep its temporary files. Retry [the same job](../START.md#recover) with the same destination. If it has expired, [look for a copy](#file).
+
+In our test, the two official clients recovered two existing paid clips after a dropped connection and a process restart respectively. Both matched the originals byte for byte. The batch tests used controlled replies and a real clip. A five-byte placeholder was skipped too. [Video 36 details](versions.md#v36)
+
+<a name="tool-status"></a>
+
+### Dec 23 · The service restarted. Can I still get my result?
+
+Start with [your local copy](../examples/minih3/README.md#resume). The [current service](https://minih3.dev/api-docs/en/tool_job) lets you collect an async result with the original ID for 24 hours after completion, even across a restart. This applies to jobs submitted after 23 Dec 2026 at 07:23:18 UTC+8. Two older orders we had collected returned 404 within nine hours. If a paid result is missing, contact support before placing another order. If you see `503 job_lookup_failed`, wait and check that ID again. For `500 job_interrupted`, [check the charge first](workflow.md#recover-tool). Keep your own copy once you have it.
+
+This service update also keeps spaces in highlighted captions. Check the spacing around names in the [captioned video](finish.md#captions). The restart cases were tested offline in the repository example. The caption styling change comes from the service team's notes.
+
+<a name="analysis"></a>
+
+### Dec 23 · My shot list is still running. Should I submit again?
+
+**Keep the original job.** If the same [breakdown](https://minih3.dev/api-docs/en/tool_breakdown_v1) is running or waiting for collection, a duplicate submission returns `409 breakdown_in_progress` at no charge. With an async job, use `error.details.job_id` to [check the earlier analysis](workflow.md#resume-analysis). First collection can still charge for the work delivered. If you already have the ID, go straight to that step.
+
+For a synchronous call that disconnected before the result was returned, [the result is lost and the call is free](https://minih3.dev/api-docs/en/guides/remake-flow). Wait for it to end and check usage. Use [async mode](workflow.md#breakdown) for your next approved analysis. Check [file limits](workflow.md#video-limits) first.
+
+These are service changes. The breakdown changes were independent of the pack release. Listed prices stayed the same. To get the new receipt checks, use [the current example](../examples/minih3/README.md#resume) in the same private folder.
 
 <a name="file"></a>
 
@@ -36,7 +73,7 @@ We checked both official clients with controlled download and batch responses, w
 
 **Start with one product page.** A [product card](https://minih3.dev/api-docs/en/tool_product_card_v1#from-a-link) can tell you which colors have a photo and which prices are missing. If you already have verified facts and your own photo, [make the shot](product-shot.md) without buying product data.
 
-1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 16 and Video 34, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
+1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 18 and Video 36, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
 2. [Check the price for your site](cost.md#listing). Use a full, public product page for one item. Remove tracking and private information. Short links, search results and store pages do not qualify. The link goes to an outside data service.
 3. Give your agent the request below. Send the cleaned link only after deciding it may leave your device. If you prefer writing code, follow the [API example](https://minih3.dev/api-docs/en/tool_product_card_v1). Pick one route.
 
@@ -52,13 +89,17 @@ We checked both official clients with controlled download and batch responses, w
 
 #### I sent a request. Should I send it again?
 
-**Keep the original ID.** For all four tools use `"async": true`. Save the `pd_` job ID from HTTP 202. [Check that same ID](https://minih3.dev/api-docs/en/tool_job) with `GET /v1/tools/jobs/{job_id}`, at least ten seconds apart. Follow a longer `Retry-After`. The first delivery of a billable result can charge the account. Use a key that may incur that charge. Keep the result privately and [check actual usage](https://minih3.dev/usage-logs). Results are kept for 24 hours. Collect finished jobs promptly. Uncollected results still count toward the three-job limit.
+**Keep the original ID.** For all four tools use `"async": true`. Save the `pd_` job ID from HTTP 202. [Check that same ID](https://minih3.dev/api-docs/en/tool_job) with `GET /v1/tools/jobs/{job_id}`, at least ten seconds apart. Follow a longer `Retry-After`. The first delivery of a billable result can charge the account. Use a key that may incur that charge. Keep the result privately and [check actual usage](https://minih3.dev/usage-logs). Collect and save finished jobs promptly during the 24-hour window. Uncollected results still count toward the three-job limit.
+
+[If the service restarts](#tool-status), use the same `pd_` ID within the retention window.
+
+- `403 insufficient_user_quota` at collection means the balance was checked again. If you choose to fund it, use the same ID before expiry. First delivery can still charge once. If this happened on submission, first check whether a job exists.
 
 - `no_candidates` means an empty, unbilled page. `job_not_found` can mean expiry. Check usage before another order.
 - `unknown tool` means stop and check availability. Ask the seller for the exact variant, a cleared photo, verified claims and price conditions. Enter only facts they can confirm.
 - No ID after a timeout? Check the original request and usage. Do not submit again automatically.
 
-We checked the official docs and prices and tested installing Commerce 16 with each Video 34 pack in a temporary project. The examples here do not claim a live order on every site.
+We checked the official docs and prices and tested pairing Commerce 18 with each Video 36 pack in a temporary project. The examples here do not claim a live order on every site.
 
 <a name="retry"></a>
 
@@ -121,11 +162,48 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 22 日核对 · 视频包第 34 版 · 电商包第 16 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 23 日核对 · 视频包第 36 版 · 电商包第 18 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
 [找已完成的片子](#file-zh) · [核对批量回执](#batch-zh) · [看款式](#shopping-zh) · [取商品结果](#collect-zh) · [查视频原单](#retry-zh) · [地区榜单](#country-zh)
+
+<a name="fetch-batch-zh"></a>
+
+### 12 月 23 日 · 怎么把整批做好的片子取回来？
+
+用**视频包 36** 和提交时的账号。[准备命令行和密钥](../START.zh-CN.md#terminal)，在提示后输入原批次名。每批第一次下载都单独选个空目录。这条命令只取已有结果，不会重新生成。
+
+```sh
+H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
+printf '输入原批次名 > '
+read -r batch_name && test -n "$batch_name" &&
+  python3 "$H3" fetch --batch "$batch_name" --out ./batch-01
+```
+
+- **还有几条没做完。** 保留目录，过会儿重跑同一条下载命令。每条片子从完成起各保留 24 小时。用[原清单和回执](#batch-zh)逐项核对重做次数和结果。
+- **文件有问题。** 同名非空文件会被跳过。逐条打开核对动作、时长和尾帧。把有问题的那条移到别处，保留其余文件，再跑下载命令。不要为了补下载再跑 `submit` 或 `batch`。
+- **单条下载中断。** 保留临时文件，在同一目录按[原任务号](../START.zh-CN.md#recover)续取。过期则[找已有副本](#file-zh)。
+
+我们用两笔已付费的原单验证。中文包在连接中断后续完，英文包退出进程重开后续完，两份原片都逐字节一致。整批验收用受控回包和真实影片，只有 5 个字节的占位文件也会被跳过。[视频包 36 说明](versions.zh-CN.md#v36)
+
+<a name="tool-status-zh"></a>
+
+### 12 月 23 日 · 重启后结果还能领吗？
+
+[先找本机副本](../examples/minih3/README.md#resume)。按[当前说明](https://minih3.dev/api-docs/zh/tool_job)，2026 年 12 月 23 日 07:23:18（UTC+8）之后提交的异步任务，完成后 24 小时内可用原编号跨重启领取。我们实查两笔升级前已领的旧单，九小时内再查都报 404。已扣款却拿不到结果，先找支持，不要重交。`503 job_lookup_failed` 先等再查原号。`500 job_interrupted` 先[核对原单和用量](workflow.md#recover-tool)。拿到结果及时保存。
+
+这次服务更新也调整了高亮字幕的空格。看[压好字幕的成片](finish.md#captions)，重点核对中英文姓名前后。仓库示例做了重启相关错误的离线测试。字幕样式改动来自服务团队说明。
+
+<a name="analysis-zh"></a>
+
+### 12 月 23 日 · 拉片还没拿到，需要再交一次吗？
+
+**先找原任务。** 同一份[拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)还在做，或做好了还没领，重复提交会收到 `409 breakdown_in_progress`，本次重复请求不收费。原来是异步任务时，用 `error.details.job_id` [取回原拉片](workflow.md#resume-analysis)。首次成功领取仍可能按交付内容收费。手里已有任务号就直接查。
+
+同步调用在返回结果前断线，[这次不收费，结果也取不到](https://minih3.dev/api-docs/zh/guides/remake-flow)。等原调用结束并核对用量。下次获准拉片先看[片源限制](workflow.md#video-limits)，选[异步提交](workflow.md#breakdown)。
+
+拉片查单由服务端更新，已有接口标价不变。要让本机自动查已有回执，可在原私人工作目录加载[新版示例](../examples/minih3/README.md#resume)。
 
 <a name="file-zh"></a>
 
@@ -155,7 +233,7 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 **先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
 
-1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 16、视频 34。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 18、视频 36。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
 2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
 3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
 
@@ -171,13 +249,17 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 #### 请求发出去了，要再发一次吗？
 
-**先留好原编号。** 四种工具都建议带 `"async": true`。HTTP 202 时保存 `pd_` 任务号。用 `GET /v1/tools/jobs/{job_id}` [查同一笔](https://minih3.dev/api-docs/zh/tool_job)，间隔至少 10 秒。`Retry-After` 更长就按它等。第一次拿到应付费的结果时可能扣款，需要有相应扣费权限的密钥。结果保留 24 小时。完成后尽快领取并私下保存，按[用量记录](https://minih3.dev/usage-logs)核对实扣。最多同时占用三个任务名额，完成未领也占用。
+**先留好原编号。** 四种工具都建议带 `"async": true`。HTTP 202 时保存 `pd_` 任务号。用 `GET /v1/tools/jobs/{job_id}` [查同一笔](https://minih3.dev/api-docs/zh/tool_job)，间隔至少 10 秒。`Retry-After` 更长就按它等。第一次拿到应付费的结果时可能扣款，需要有相应扣费权限的密钥。在 24 小时保留期内尽快领取并私下保存，按[用量记录](https://minih3.dev/usage-logs)核对实扣。最多同时占用三个任务名额，完成未领也占用。
+
+[服务重启](#tool-status-zh)后，保留期内仍用原 `pd_` 编号查。
 
 - `no_candidates` 是空页，免费。`job_not_found` 可能是过期，先查历史扣款。
 - `unknown tool` 时停下核可用范围。请商家提供确切款式、授权图、能证实的卖点和价格条件，只填能确认的内容。
+- 领取时若报 `403 insufficient_user_quota`，说明再次核验额度未通过。如决定补足余额，在保留期内只查原编号，首次成功领取可能扣费。提交时报 403 则先看有没有受理。
+
 - 超时没拿到编号，先追原请求和用量，别自动重发。
 
-我们核对了正式文档、公开价和两个视频包 34 分别搭配电商包 16 在临时项目中的安装。尚未逐站验证实际交付。
+我们核对了正式文档、公开价和两个视频包 36 分别搭配电商包 18 的临时目录，还跑了两份首镜估价。尚未逐站验证实际交付。
 
 <a name="retry-zh"></a>
 

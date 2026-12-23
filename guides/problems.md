@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Watch the tests](../examples/field-test/README.md) · [First clip](../START.md) · [Updates](updates.md) · [Report a problem](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)
 
+**MiniH3** · [Lost the product at the edge? Check the final frame](../examples/showcase/README.md#shop) · [商品出了画？对照两次末帧](../examples/showcase/README.zh-CN.md#shop)
+
 **What went wrong in the footage?** Check the file first. Save the original, mark the bad interval and change one thing you can judge on the next try. If the file never arrived, [find your first request](#order) before trying again.
 
 | What I see or hear | What I would check first | Next move |

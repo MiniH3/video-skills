@@ -6,11 +6,38 @@
 
 [中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
-[Try one photo](guides/product-shot.md) for **about US$0.06**. One 5s Plus 480p shot via the MiniH3 API at the [22 Dec 2026 list price](guides/cost.md).
+[One 5s product demo](guides/product-shot.md) cost **US$0.06** via the MiniH3 API. [Four takes cost US$0.24](examples/showcase/README.md#shop). [Plus 480p pricing](guides/cost.md).
 
 [Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar)
 
-**[Updates](guides/updates.md)** · [Video 34 · Commerce 16](guides/versions.md) · [Done but no file?](guides/updates.md#file) · [Start with a listing](guides/updates.md#shopping) · [Lost a response?](guides/updates.md#retry) · [Hosted remake & transfer](guides/updates.md#hosted) · [Edit](guides/finish.md) · [Upgrade](START.md#refresh) · [Official log](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+**[Updates](guides/updates.md)** · [Video 36 · Commerce 18](guides/versions.md#v36) · [Download a batch](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+
+[Find a workflow by input](#materials) · [Explore 287 projects](catalog/README.md)
+
+## What do you want to make?
+
+Open a clip to see the input, the brief and what we paid in USD, including retakes.
+
+<table>
+<tr>
+<td valign="middle" align="center"><strong><a href="examples/showcase/README.md#shop">Product</a></strong><br><a href="examples/showcase/README.md#shop"><img src="examples/showcase/paint-wide.webp" alt="A hand rolling blue paint onto a white board" width="240"></a><br><a href="examples/showcase/README.md#shop">Keep the roller in frame</a><br><sub>4 takes · $0.24</sub></td>
+<td valign="middle" align="center"><a href="examples/showcase/roller.png">Input</a><br><a href="examples/showcase/roller.png"><img src="examples/showcase/roller-input.jpg" alt="One white-background picture of a blue roller with an orange grip" width="155"></a></td>
+<td valign="middle" align="center"><strong><a href="examples/showcase/README.md#ad">Ad opening</a></strong><br><a href="examples/showcase/README.md#ad"><img src="examples/showcase/plaza.webp" alt="A giant roller leaves a wave between two rows of cafés" width="246"></a><br><a href="examples/showcase/README.md#ad">Paint a sea across a plaza</a><br><sub>1 take · $0.12</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="middle" align="center"><strong><a href="examples/showcase/README.md#drama">Short drama</a></strong><br><a href="examples/showcase/README.md#drama"><img src="examples/showcase/star-retry.webp" alt="A woman shakes a yellow paper star out of a red mitten" width="335"></a><br><a href="examples/showcase/README.md#drama">Hide a star in a mitten</a><br><sub>2 takes + tools · $0.44</sub></td>
+<td valign="middle" align="center"><strong><a href="examples/showcase/README.md#creator">Creator video</a></strong><br><a href="examples/showcase/README.md#creator"><img src="examples/showcase/glow-captioned.webp" alt="A firefly lands on a felt hedgehog and its blue glass spines turn amber" width="335"></a><br><a href="examples/showcase/README.md#creator">Light up a hedgehog</a><br><sub>2 takes + captions · $0.237</sub></td>
+</tr>
+</table>
+
+**[All four examples](examples/showcase/README.md)** · [Make one with your own image](examples/showcase/README.md#choose) · [Every charge](examples/showcase/takes.csv)
+
+Muted MiniH3 previews. AI inputs and outputs for display only. Input image costs excluded.
+
+<a name="materials"></a>
 
 ## Start with your material
 
@@ -21,7 +48,7 @@
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="166" alt="Commerce · Shopping bag and a green cup"></a><br><strong><a href="catalog/scenes.md#commerce">Commerce</a></strong></td>
-<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/field-test/README.md">Two takes</a> · <a href="guides/cost.md#listing">Lookup costs</a></sub></td>
+<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a></sub></td>
@@ -31,21 +58,21 @@
 <td><a name="from-episode"></a><strong>Drama footage I can adapt</strong> → <a href="guides/remake.md#episode">Remake one episode</a> · <a href="guides/remake.md#series">Keep the same cast across episodes</a><br><sub><a href="guides/workflow.md#breakdown">Break down footage</a> · <a href="research/drama.md">Five dramas tested</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a></sub></td>
+<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a> · <a href="examples/showcase/README.md#drama">Compare both cuts</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-retake"></a><strong>Two approved shots</strong> → <a href="guides/retake.md">Replace only the shot in between</a><br><sub><a href="skills/shot-retake/SKILL.md">Retake skill</a> · <a href="tools/README.md#edit">Check the cuts</a></sub></td>
 </tr>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="166" alt="Ads · A sneaker and two detail shots"></a><br><strong><a href="catalog/scenes.md#ads">Ads</a></strong></td>
-<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a></sub></td>
+<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a> · <a href="examples/showcase/README.md#ad">One generated opener</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a></sub></td>
 </tr>
 <tr>
 <td rowspan="1" align="center"><a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="166" alt="Creators · A creator recording at a microphone"></a><br><strong><a href="catalog/scenes.md#creators">Creators</a></strong></td>
-<td><a name="from-finish"></a><strong>Several finished shots</strong> → <a href="guides/finish.md">Join clips, add music and captions, then check the cut</a><br><sub><a href="tools/README.md#inspect">Inspect a file</a> · <a href="workflows/23-voice-repair.md">Replace one line</a></sub></td>
+<td><a name="from-finish"></a><strong>Several finished shots</strong> → <a href="guides/finish.md">Join clips, add music and captions, then check the cut</a><br><sub><a href="tools/README.md#inspect">Inspect a file</a> · <a href="workflows/23-voice-repair.md">Replace one line</a> · <a href="examples/showcase/README.md#creator">Creator example</a></sub></td>
 </tr>
 <tr>
 <td rowspan="1" align="center"><strong><a href="catalog/scenes.md#app">Apps</a></strong></td>
@@ -66,15 +93,7 @@ AI illustrations [for display only](RIGHTS.md).
 
 [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [Prices](https://minih3.dev/prices?lang=en) · [All guides](guides/README.md) · [API session](examples/minih3/README.md#open) · [First segment](guides/first-segment.md)
 
-## Six H3 takes. Which would you keep?
-
-[![One input, two attempts. The red lantern on the left was rejected. The second take recovered the orange finish.](examples/field-test/compare.webp)](examples/field-test/README.md)
-
-One lantern, two $0.06 attempts. The label survived both. The first take turned the housing dark red. We changed the lighting brief. The second take came closer to the original orange. Both came back with music we didn’t ask for.
-
-[Watch all six silent clips](examples/field-test/README.md) · [Check the billed amounts](examples/field-test/takes.csv) · [Why the action needed a rewrite](examples/field-test/review.md) · [Verify all 744 frames](examples/field-test/README.md#verify)
-
-[Follow one take into an editable shot list](examples/field-test/README.md#trace) · [Review a clip offline](workflows/review.html) · [Download and run locally](examples/README.md#local) · [More examples](examples/README.md) · **[Fix a bad take](guides/problems.md)**
+[Review a clip offline](workflows/review.html) · [Download and run locally](examples/README.md#local) · [More examples](examples/README.md) · **[Fix a bad take](guides/problems.md)**
 
 ## What changed between takes?
 

@@ -2,6 +2,24 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+## 12 月 23 日 · 单条续取，整批下载
+
+[视频包 36 和电商包 18](guides/versions.zh-CN.md#v36)补了[整批取片](guides/updates.md#fetch-batch-zh)、商品画错时的处理和重做费用。已有接口公开单价不变。
+
+**GitHub 客户端 0.2.1** 在下载中断时保留可核验的片段。在同一目录按原路径重跑[下载命令](tools/README.md)。两笔原单实测都找回了完整影片，没有新增扣费。私有临时文件请勿提交到 Git。用此客户端付费提交时默认附上来源和版本。[关闭方法](START.zh-CN.md#source)
+
+## 12 月 23 日 · 找回没领的镜表
+
+[拉片示例](examples/minih3/README.md#resume)先读已保存的回执。服务返回 `409 breakdown_in_progress` 和原异步任务号时，保留这个编号，由你决定何时领取。仅有发送记录、没有可用编号就停下核账。[看片源限制和费用](guides/updates.md#analysis-zh) · [工具重启后取结果](guides/updates.md#tool-status-zh)。
+
+## 12 月 23 日 · 只算最后一次，会少算多少？
+
+用同一张商品图做[滚筒演示](examples/showcase/README.zh-CN.md#shop)和[广告开头](examples/showcase/README.zh-CN.md#ad)。演示每次实扣 0.06 美元，四次试拍共 0.24 美元。想让观众晚一点看到星星，可以[对照短剧两版的同一帧](examples/showcase/cuts.zh-CN.md)。已有旁白的片子可以[查看加字幕前后](examples/showcase/README.zh-CN.md#creator)。
+
+[九次生成和五笔工具](examples/showcase/takes.csv)共 1.037 美元，另制参考图与人工不在内。案例沿用之前的生成命令。旧试片仍可在[原记录](examples/field-test/README.zh-CN.md)核对。
+
+### 早期的颜色检查
+
 最初的指南提醒大家对照原图检查颜色和标签。后来拿一盏橙色露营灯试了两次。型号两次都能读清，第一条却把外壳拍成了深红。**如果只报一次生成的价钱，你就不知道留下这条画面花了多少。**
 
 [看两次试拍](examples/field-test/README.zh-CN.md) · [核对逐条费用](examples/field-test/takes.csv) · [看每次发布](https://github.com/MiniH3/video-skills/releases)

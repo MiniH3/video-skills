@@ -4,7 +4,7 @@
 
 **New to MiniH3?** [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
 
-[One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Compare two tries](../examples/field-test/README.md) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en) · [Link only? Pick a variant](updates.md#shopping) · [Lookup fees](cost.md#listing)
+[One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Four passes with one roller photo](../examples/showcase/README.md#shop) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en) · [Link only? Pick a variant](updates.md#shopping) · [Lookup fees](cost.md#listing)
 
 **Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Fix a take / 拍错了怎么改](problems.md)
 
@@ -12,11 +12,11 @@
 
 Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [22 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
 
-On supported packs, the `MINIH3_SOURCE=…` line adds this example’s source and version to the submission for usage and charge reports. Skip that line to opt out. Video pack 34 ignores it. Never resubmit to add labels.
+With Video 36 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
-MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.1 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt 'Show the object in <Picture 1>. Preserve its shape, color and markings. Push in slightly and hold for the last second. No music.' \
@@ -32,6 +32,12 @@ Pick one visible detail. For a mug with a wide handle on its right, replace the 
 > Show the whole mug in `<Picture 1>`. Ease toward the handle on the right. Keep both joints in view. Hold the viewing angle and leave the last second still.
 
 Compare the first, middle and last frames with the photo at the size a shopper will see. Read the model number, cover the label and check the color and variant. If both ends of the product must stay visible, check for a side-on start or a zoom that crops them out. Look for an extra part or a handle that changes shape. If an ordinary crop will do, keep the original photo and animate the crop in your editor. For a functional claim such as a leakproof lid, use real footage and supporting evidence.
+
+<a name="product-fix"></a>
+
+### Is the product wrong?
+
+Before another paid take, compare the original with the first, middle and last frames. Wrong variant in the photo? Fix the input. A cropped handle? Back the camera up and test one change. If you only need a push-in, crop the original locally and avoid a generation charge. For a new five-second Plus take at 480p, add US$0.06 at the listed rate. [Quote any lookup or QC separately](cost.md).
 
 <a name="sound"></a>
 
@@ -62,7 +68,7 @@ These are separate projects and resources. For clients that send a local image, 
 
 ## 中文
 
-[MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [看同图两次实测](../examples/field-test/README.zh-CN.md) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh) · [只有链接？先选款](updates.md#shopping-zh) · [查询费](cost.md#listing-zh)
+[MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [一张滚筒图试拍四次](../examples/showcase/README.zh-CN.md#shop) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh) · [只有链接？先选款](updates.md#shopping-zh) · [查询费](cost.md#listing-zh)
 
 **第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
@@ -70,11 +76,11 @@ These are separate projects and resources. For clients that send a local image, 
 
 把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
 
-支持来源标记的包会读取 `MINIH3_SOURCE=…` 这一行，随提交注明示例来源和版本，供汇总用量和扣费。删掉这行即可关闭。视频包 34 会忽略它，别为补标重复提交。
+视频包 36 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
-MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.0 \
+MINIH3_SOURCE=github-video-skills MINIH3_SOURCE_VERSION=0.2.1 \
 python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --image ./product.jpg --seconds 5 --orientation square --resolution 480p \
   --prompt '展示 <Picture 1> 中的实物。保持原有形状、颜色和标记。相机缓慢推近一点，最后一秒停稳，不要配乐。' \
@@ -90,6 +96,12 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 > 展示 `<Picture 1>` 中的整只杯子。相机缓慢推向右侧把手，保留把手与杯身相接的两处位置。拍摄角度不变，最后一秒停稳。
 
 把原图和首、中、末帧放到买家实际观看的尺寸。先读型号，再遮住标签，看看能否凭颜色和外形认出同一款。如果两端要一直可见，查开头是否转成侧面、结尾是否推得太近而出框。检查零件数量、把手形状和连接处。只要缓慢放大就够时，可直接在剪辑软件中推近原图。防漏等性能要有实拍和其他证据。
+
+<a name="product-fix-zh"></a>
+
+### 商品画错了，下一笔钱要不要花？
+
+把原图和首、中、末帧摆在一起。原图就选错款，先换对输入。把手被裁掉，往后退一点，只改一个条件试拍。只想缓慢推近，直接裁切原图可以省一次生成费。按公开价，用 Plus 480p 再生成 5 秒另加 0.06 美元。[查商品与质检另算](cost.md#中文)。
 
 <a name="sound-zh"></a>
 

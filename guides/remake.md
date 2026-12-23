@@ -34,6 +34,10 @@ A long section can split into more segments. Each split can add up to one billed
 
 **What counts as a second?** For the 480p example, a planned five-second segment is about US$0.060. A three-second action inside a five-second segment still uses the five billable seconds. Each segment uses 5–15 integer seconds. See [the worked budget](cost.md) for analysis, adaptation and repeats. Keeping one beat is an editorial choice you check yourself.
 
+<a name="pause"></a>
+
+**Continuing tomorrow?** Keep your private `run.json`, approved script, asset bindings, receipts and original files. Download completed clips within 24 hours. Keep an [export of records](https://minih3.dev/api-docs/en/tool_records) separately from temporary links. On return, check which jobs finished and which files open. Quote only missing work and get approval before another generation. [Video 36](versions.md#v36) also protects the progress file on errors.
+
 **Need a correction?** If segment 2 has the wrong line, check the speaker and script first. Review the cost of generating that segment again, then join the accepted segments and check the dialogue at both cuts. For an existing edit with one bad shot, [keep the surrounding footage](retake.md).
 
 <a name="series"></a>
@@ -69,6 +73,10 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 长段可能拆开，每拆一次最多多计 1 秒，已包含在报价里。核对新段数、近景远近和特写位置。中断先[找回改稿](workflow.md#recover-zh)，需要重做时另核费用。
 
 按 2026 年 12 月 20 日的 480p [估算例](cost.md#中文)，复刻计划每段 5 至 15 整秒。三秒动作落在五秒段里，视频生成部分按五秒算，约 0.060 美元。拉片、改编、素材和重做另列。
+
+<a name="pause-zh"></a>
+
+**明天接着做？** 私下保留 `run.json`、确认过的剧本、素材对应表、回执和原文件。成片在完成后 24 小时内下载，另存[导出的记录](https://minih3.dev/api-docs/zh/tool_records)，不要只留临时链接。回来先对原单和能打开的文件，缺什么才给什么报价，确认后再生成。[视频包 36](versions.zh-CN.md#v36) 还会保护报错时的进度文件。
 
 **第二段说错了台词怎么办？** 先查说话人和剧本，再确认重做这一段的报价。把验收过的分段拼起来，复查两侧接缝有没有截断对白。已有剪辑只需改一镜时，看[保留前后画面的补镜方法](retake.md#先看有没有可用备选)。
 

@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Get a limited key](../START.md#account) · [Estimate first](cost.md#finish) · [Use an agent](../START.md#agent) · [Updates](updates.md)
 
+[MiniH3 · Watch the hedgehog short](../examples/showcase/README.md#creator) · [看刺猬片段](../examples/showcase/README.zh-CN.md#creator)
+
 **Worked edit / 跟做**　[Interview / 拆访谈](../workflows/19-interview.md) · [Narration / 讲解](../workflows/22-narration.md) · [Replace a line / 补一句](../workflows/23-voice-repair.md) · [Local cut / 本机剪辑](../tools/README.md#edit)
 
 **If you already have two shots, start with [one join](#join).** For a ten-second cut, joining them once is about US$0.002. Adding your own music, captions and basic QC brings those four steps together to about **US$0.024** at [20 Dec 2026 list prices](https://minih3.dev/api/pricing). Generation, a separate voice mix and repeat edits cost extra. Skip any steps you do not need.
@@ -59,6 +61,8 @@ def recent():
 **After every order** save the job ID, wait at least ten seconds, then use `result = check(job_id)`. On HTTP 202 repeat only that check, observing `Retry-After`. The first collection can charge you. Continue only after HTTP 200 and a usable result. For a lost response, look up the original job first. Only `clip-v1` supports the edit key here. Save that key before sending. An identical clip request with the same key is protected for 24 hours. Do not rerun a block that generates a fresh key.
 
 **每次提交后**记下作业编号，至少等十秒再用 `result = check(job_id)`。HTTP 202 时按 `Retry-After` 等待，只重复查询。第一次取到结果可能扣费。拿到 HTTP 200 并确认结果可用再继续。断线先查原单，这里的工具只有 `clip-v1` 支持幂等键。提交前私下保存本次键，同键同内容在 24 小时内受保护。不要重跑生成新键的代码。
+
+[Recover an async result · 重启后查原任务](workflow.md#recover-tool) · `503 job_lookup_failed` means wait and check the same ID. / 遇到这个错误码就等一等，再查原编号。
 
 <a name="join"></a>
 
@@ -179,6 +183,10 @@ Wait, then use `scored = check(music_id)`. Listen to the dialogue, music loops a
 
 ### Captions you can correct · 保留可修订的字幕
 
+For highlighted captions, inspect word spacing around a name or a change of script in the rendered video. / 用高亮样式时，检查成片里姓名和不同语言相邻处的空格。
+
+[Check the video](workflow.md#video-limits) before sending. Captions accept up to 600 seconds. Use async mode above 60 seconds. / 先[核源视频](workflow.md#video-limits)，字幕最长 600 秒。超过 60 秒必须异步提交。
+
 Use [the most recent approved source](#voice). If you have a transcript, save it as UTF-8 `lines.txt` with one utterance per line. Without a transcript the tool attempts speech recognition. / 用[最近验过的片子](#voice)。有台词时每句一行存成 UTF-8 的 `lines.txt`，没有原文才用语音识别。
 
 ```python
@@ -188,6 +196,8 @@ if input("Include the transcript? / 上传台词文本？ [yes] ") == "yes":
     lines = Path("lines.txt").read_text(encoding="utf-8").splitlines()
     captions["lines"] = [{"text": line} for line in lines if line.strip()]
 ```
+
+Need WebVTT? Set `captions["outputs"] = ["burned", "srt", "vtt"]` before the first order. Ordering it later through the subtitle service can cost another call. / 需要 VTT 就在首次提交前把上面三个格式一起选好，后补一次字幕可能再扣一次钱。
 
 Verify the transcript and language, then submit once. / 核对原文和语言后提交一次。
 

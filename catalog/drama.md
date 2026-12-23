@@ -6,6 +6,14 @@
 
 **Try it / 跟做**　[Retake / 补一镜](../workflows/01-retake.md) · [Adapt / 改编](../workflows/05-adapt.md) · [Storyboard / 分镜](../workflows/06-storyboard.md) · [Compare projects / 怎么选](../research/selection.md#task-01) · [Episode tests / 整集试验](../research/drama.md)
 
+**MiniH3** · [Did the star appear too early?](../examples/showcase/README.md#drama) · [星星露早了吗？](../examples/showcase/README.zh-CN.md#drama) · [US$0.44](../examples/showcase/takes.csv)
+
+<table>
+<tr><td align="center"><a href="../examples/showcase/early.jpg">Take 1 · 7.79 秒</a><br><a href="../examples/showcase/README.md#drama"><img src="../examples/showcase/early.jpg" alt="Take 1 · 7.79 秒" width="302"></a></td><td align="center"><a href="../examples/showcase/retry-cuff.jpg">Take 2 · 7.79 秒</a><br><a href="../examples/showcase/README.zh-CN.md#drama"><img src="../examples/showcase/retry-cuff.jpg" alt="Take 2 · 7.79 秒" width="302"></a></td></tr>
+</table>
+
+AI stills from muted test clips, for display only. Total includes all attempts. AI 去声试片截帧，仅作展示。费用含重拍，不含另制参考图。
+
 [One episode](../guides/remake.md#episode) · [Series](../guides/remake.md#series) · [One shot](../guides/retake.md)
 
 [改一集](../guides/remake.md#episode-zh) · [整剧共用设定](../guides/remake.md#series-zh) · [补一镜](../guides/retake.md#先看有没有可用备选)

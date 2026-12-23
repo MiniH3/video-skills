@@ -6,6 +6,8 @@
 
 **Try it / 跟做**　[Cut points / 核剪点](../workflows/02-breakdown.md) · [Restage / 复刻节奏](../workflows/07-restage.md) · [Compare projects / 怎么选](../research/selection.md#task-02)
 
+**MiniH3** · [Check four cut points against the frames](../examples/showcase/cuts.md) · [把四个剪点和实际画面对起来](../examples/showcase/cuts.zh-CN.md)
+
 17 projects · 2026-12-15 · One documented path per project. Follow the pinned source to check scope and requirements.
 
 按交付结果分组，组内按仓库全名排序。文档核对不代表已实际运行。

@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 22 Dec 2026 against Video 34 and Commerce 16.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked 23 Dec 2026 against Video 36 and Commerce 18.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,30 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
 These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v36"></a>
+
+## Video 36 · Download the shots that are ready
+
+[Fetch an existing batch](updates.md#fetch-batch) within 24 hours of each clip finishing. Use one folder per batch. Keep the original task IDs and check the files before delivery. If an individual download stops, repeat `fetch` with the same output path. We verified two previously paid clips against their original bytes after interruption.
+
+Ask for a total before work starts and approve each extra take. [Save your progress before a break](remake.md#pause). Request [VTT with the first subtitle order](finish.md#captions) if you need it. The [official notes](https://minih3.dev/api-docs/en/guides/agents#v36) also cover Windows key setup and preserving remake progress. Listed prices for existing endpoints stayed the same.
+
+<a name="commerce18"></a>
+
+## Commerce 18 · When the wrong product appears
+
+[Compare the photo and the result](product-shot.md#product-fix) before buying another take. Ask your agent for the cost of each fix separately. A new lookup, a generation and a quality check are different orders. Connect the Chinese commerce pack to either Video 36 pack. [Release details](https://minih3.dev/api-docs/en/guides/agents#v36)
+
+<a name="v35"></a>
+<a name="commerce17"></a>
+
+## Video 35 and Commerce 17 · Keep a receipt after an unclear reply
+
+[Video 35](https://minih3.dev/api-docs/en/guides/agents#v35) summarizes failures. If a submission returned no usable ID, leave the folder and request key intact and [check the original order](updates.md#retry). An unreadable status or an unconfirmed cancellation is unresolved. Only use `--save-raw` in a new private file if needed for support. Never post it in an issue. Commerce 17 updated the installer.
 
 <a name="v34"></a>
 

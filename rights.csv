@@ -78,6 +78,67 @@ examples/one-shot/README.md,CC-BY-4.0,original instructional text only
 examples/one-shot/cuts-en.svg,Exhibit,display only
 examples/one-shot/cuts-zh.svg,Exhibit,display only
 examples/one-shot/verify.py,MIT,original source or configuration
+examples/showcase/README.md,CC-BY-4.0,original instructional text only
+examples/showcase/README.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/showcase/curtain.jpg,Exhibit,display only
+examples/showcase/cuts.csv,Reference,source or measurement records
+examples/showcase/cuts.md,CC-BY-4.0,original instructional text only
+examples/showcase/cuts.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/showcase/early.jpg,Exhibit,display only
+examples/showcase/glow-before.jpg,Exhibit,display only
+examples/showcase/glow-captioned.jpg,Exhibit,display only
+examples/showcase/glow-captioned.mp4,Exhibit,display only
+examples/showcase/glow-captioned.webp,Exhibit,display only
+examples/showcase/glow-voice.jpg,Exhibit,display only
+examples/showcase/glow-voice.mp4,Exhibit,display only
+examples/showcase/glow-voice.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/glow-voice.webp,Exhibit,display only
+examples/showcase/glow.jpg,Exhibit,display only
+examples/showcase/glow.mp4,Exhibit,display only
+examples/showcase/glow.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/glow.webp,Exhibit,display only
+examples/showcase/glow.zh.srt,Exhibit,display only
+examples/showcase/glow.zh.vtt,Exhibit,display only
+examples/showcase/hedgehog-input.jpg,Exhibit,display only
+examples/showcase/hedgehog.png,Exhibit,display only
+examples/showcase/mitten-input.jpg,Exhibit,display only
+examples/showcase/mitten.png,Exhibit,display only
+examples/showcase/paint-first.jpg,Exhibit,display only
+examples/showcase/paint-first.mp4,Exhibit,display only
+examples/showcase/paint-first.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/paint-first.webp,Exhibit,display only
+examples/showcase/paint-grip.jpg,Exhibit,display only
+examples/showcase/paint-grip.mp4,Exhibit,display only
+examples/showcase/paint-grip.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/paint-grip.webp,Exhibit,display only
+examples/showcase/paint-last.jpg,Exhibit,display only
+examples/showcase/paint-pass.jpg,Exhibit,display only
+examples/showcase/paint-pass.mp4,Exhibit,display only
+examples/showcase/paint-pass.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/paint-pass.webp,Exhibit,display only
+examples/showcase/paint-wide.jpg,Exhibit,display only
+examples/showcase/paint-wide.mp4,Exhibit,display only
+examples/showcase/paint-wide.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/paint-wide.webp,Exhibit,display only
+examples/showcase/plaza-first.jpg,Exhibit,display only
+examples/showcase/plaza.jpg,Exhibit,display only
+examples/showcase/plaza.mp4,Exhibit,display only
+examples/showcase/plaza.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/plaza.webp,Exhibit,display only
+examples/showcase/retry-cuff.jpg,Exhibit,display only
+examples/showcase/retry-tip.jpg,Exhibit,display only
+examples/showcase/roller-input.jpg,Exhibit,display only
+examples/showcase/roller.png,Exhibit,display only
+examples/showcase/scene.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/star-first.jpg,Exhibit,display only
+examples/showcase/star-first.mp4,Exhibit,display only
+examples/showcase/star-first.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/star-first.webp,Exhibit,display only
+examples/showcase/star-retry.jpg,Exhibit,display only
+examples/showcase/star-retry.mp4,Exhibit,display only
+examples/showcase/star-retry.txt,CC-BY-4.0,original worksheet or example text
+examples/showcase/star-retry.webp,Exhibit,display only
+examples/showcase/takes.csv,Reference,source or measurement records
 guides/README.md,CC-BY-4.0,original instructional text only
 guides/adapt.md,CC-BY-4.0,original instructional text only
 guides/api.md,CC-BY-4.0,original instructional text only

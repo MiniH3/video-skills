@@ -48,7 +48,7 @@ except FileExistsError:
   curl -q -fsS --header @- \
     -H "Idempotency-Key: $(cat .minih3-request)" \
     -H 'X-MiniH3-Source: github-video-skills' \
-    -H 'X-MiniH3-Source-Version: 0.2.0' \
+    -H 'X-MiniH3-Source-Version: 0.2.1' \
     -F 'model=minimax-h3-ref2va-plus' \
     -F 'input_reference=@product.jpg;type=image/jpeg' \
     -F 'seconds=5' -F 'size=720x1280' \

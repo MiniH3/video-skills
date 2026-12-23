@@ -6,6 +6,14 @@
 
 **Try it / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Swap / 换品](../workflows/09-swap.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Compare projects / 怎么选](../research/selection.md#task-08) · [Watch the takes / 看试片](../examples/field-test/README.md)
 
+**MiniH3** · [Does the roller stay in frame?](../examples/showcase/README.md#shop) · [滚筒有没有出画？](../examples/showcase/README.zh-CN.md#shop) · [4 × US$0.06](../examples/showcase/takes.csv)
+
+<table>
+<tr><td align="center"><a href="../examples/showcase/paint-last.jpg">Take 1 · 首拍末帧</a><br><a href="../examples/showcase/README.md#shop"><img src="../examples/showcase/paint-last.jpg" alt="Take 1 · 首拍末帧" width="156"></a></td><td align="center"><a href="../examples/showcase/paint-wide.jpg">Take 2 · 重拍末帧</a><br><a href="../examples/showcase/README.zh-CN.md#shop"><img src="../examples/showcase/paint-wide.jpg" alt="Take 2 · 重拍末帧" width="156"></a></td></tr>
+</table>
+
+AI stills from muted test clips, for display only. Total includes all attempts. AI 去声试片截帧，仅作展示。费用含重拍，不含另制参考图。
+
 **Have a photo?** [Show one product detail](../guides/product-shot.md). **Have a demo you can adapt?** [Replace the product](../guides/product-swap.md).
 
 **只有商品图**　[拍清一个卖点](../guides/product-shot.md#中文)　·　**有授权带货片**　[换成自家商品](../guides/product-swap.md#中文)

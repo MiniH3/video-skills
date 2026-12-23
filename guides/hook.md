@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Ad projects](../catalog/ads.md)
 
+[MiniH3 · Watch a single opening built from a product photo](../examples/showcase/README.md#ad) · [实看一张商品图做一个开头](../examples/showcase/README.zh-CN.md#ad)
+
 **Worked edit / 跟做**　[Hook test / 换广告开头](../workflows/03-ad-opening.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Test with a local cut / 本地试剪](../skills/ad-hook-swap/SKILL.md)
 
 **Start with the ad you have.** [Find its first cut](workflow.md#breakdown) or mark it in an editor. To try a new image-led opening, [give the MiniH3 agent a photo](../START.md#agent) and the request below.

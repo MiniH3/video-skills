@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
 
+[MiniH3 · Five planned shots and the finished film](../examples/showcase/README.md#drama) · [五镜计划与成片](../examples/showcase/README.zh-CN.md#drama)
+
 **Worked edit / 跟做**　[Storyboard / 分镜](../workflows/06-storyboard.md) · [Check episode failures / 看整集穿帮](../research/drama.md)
 
 **Already approved a script?** [Run the shots stage](workflow.md#shots) with your confirmed version or [fill in the editable template](../examples/mitten/shots.csv) locally. [Open a MiniH3 account](../START.md#account).

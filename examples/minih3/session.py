@@ -15,7 +15,55 @@ import h3_job as h3
 from h3_job import source_headers
 
 
-def _request(path, data=None, kind="application/json", request_id=None, *, submission=False):
+def _safe_error(response):
+    """Read only the structured error. Never echo server text, request contents or IDs."""
+    if response.headers.get_content_type() != "application/json":
+        return {}
+    try:
+        raw = response.read(65537)
+        if len(raw) > 65536:
+            return {}
+        reply = json.loads(raw)
+    except (ValueError, RecursionError, OSError, http.client.HTTPException):
+        return {}
+    error = reply.get("error") if isinstance(reply, dict) else None
+    return error if isinstance(error, dict) else {}
+
+
+def _check_lookup_error(response):
+    code = _safe_error(response).get("code")
+    if (response.status, code) == (403, "insufficient_user_quota"):
+        raise RuntimeError(
+            "403 insufficient_user_quota. Keep this job ID. Once the balance covers the price, "
+            "check the same ID before expiry only if you approve the charge. "
+            "Do not submit again. / 额度不足。保留原编号，补足额度并同意费用后在有效期内只查原单。")
+    if (response.status, code) == (503, "job_lookup_failed"):
+        raise RuntimeError(
+            "503 job_lookup_failed. Wait at least 10 s or the longer Retry-After, then check the same ID. "
+            "Do not submit again. / 稍后用原编号再查，至少等 10 秒或按更长的 Retry-After。不要重交。")
+    if (response.status, code) == (500, "job_interrupted"):
+        raise RuntimeError(
+            "500 job_interrupted. Stop and check usage. If charged, contact support privately with the job ID. "
+            "Do not resubmit automatically. / 任务中断，先查用量。已扣款就凭编号私下联系支持，不自动重交。")
+    if (response.status, code) == (404, "job_not_found"):
+        raise RuntimeError(
+            "404 job_not_found. Verify the account, ID, 24 h window and usage. "
+            "If charged, ask support before another order. / 核账号、编号、24 小时保留期和用量。已扣款先找支持。")
+
+def _existing_breakdown(response):
+    """Keep collection separate from recovering the original job ID."""
+    error = _safe_error(response)
+    if error.get("code") != "breakdown_in_progress":
+        raise RuntimeError("HTTP 409. Stop and check the original request.")
+    details = error.get("details")
+    job = details.get("job_id") if isinstance(details, dict) else None
+    if not isinstance(job, str) or not re.fullmatch(r"bk_[A-Za-z0-9_-]+", job):
+        raise RuntimeError("HTTP 409 breakdown_in_progress. No usable async ID. Wait and check the "
+                           "earlier call and usage. / 未取得可用的异步编号，先等前次调用结束，核对原单和用量。")
+    return 409, {"job_id": job}
+
+
+def _request(path, data=None, kind="application/json", request_id=None, *, submission=False, before_send=None):
     if path in ("/uploads", "/uploads?for=music"):
         host = "minih3.dev"
     elif re.fullmatch(r"/v1/tools/[a-z0-9_-]+(?:/[A-Za-z0-9_-]+)?", path):
@@ -34,10 +82,17 @@ def _request(path, data=None, kind="application/json", request_id=None, *, submi
         headers["Idempotency-Key"] = request_id
     conn = http.client.HTTPSConnection(host, timeout=90)
     try:
+        if before_send is not None:
+            before_send()
         conn.request("GET" if data is None else "POST", path, data, headers)
         r = conn.getresponse()
-        if r.getheader("Retry-After"):
-            print("Retry-After", r.getheader("Retry-After"))
+        wait = r.getheader("Retry-After")
+        if wait and re.fullmatch(r"[0-9]{1,10}", wait):
+            print("Retry-After", wait)
+        if data is None and path.startswith("/v1/tools/jobs/") and r.status in (403, 404, 500, 503):
+            _check_lookup_error(r)
+        if r.status == 409 and data is not None and path == "/v1/tools/breakdown-v1":
+            return _existing_breakdown(r)
         if r.status not in (200, 201, 202):
             raise RuntimeError("HTTP %d. Stop and check the original request." % r.status)
         raw = r.read(32_000_001)
@@ -50,7 +105,7 @@ def _request(path, data=None, kind="application/json", request_id=None, *, submi
     finally:
         conn.close()
 
-def tool(route, body=None, request_id=None):
+def tool(route, body=None, request_id=None, *, before_send=None):
     allowed = {"breakdown-v1", "adapt-v1", "remake-v1", "records",
                "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
     if body is None:
@@ -65,7 +120,8 @@ def tool(route, body=None, request_id=None):
     submit = route in {"breakdown-v1", "clip-v1", "bgm-v1", "subtitle-v1", "qc-v1", "fetch-kuaishou-v1"}
     if route == "adapt-v1" and isinstance(body, dict):
         submit = body.get("stage") in ("outline", "script", "shots", "all") and "edits" not in body
-    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit)
+    return _request("/v1/tools/" + route, data, request_id=request_id, submission=submit,
+                    before_send=before_send)
 
 def upload(file, music=False):
     p = Path(file)
@@ -102,7 +158,7 @@ def fetch_one():
     raise ValueError("Cancelled")
 
 
-def analyze():
+def analyze(*, before_send=None):
     origin = input("Source / 片源 [local, kuaishou, link, task] ").strip()
     if origin == "local":
         src = {"upload_id": video_upload}
@@ -137,7 +193,13 @@ def analyze():
     if input("Send for analysis and pay? / 同意交给模型分析并付费？ [yes] ") != "yes":
         raise ValueError("Cancelled")
     body = {**src, "seconds": seconds, "contents": parts, "model": "minimax", "async": True}
-    return tool("breakdown-v1", body)[1]["job_id"]
+    status, reply = tool("breakdown-v1", body, before_send=before_send)
+    job = reply.get("job_id")
+    if not isinstance(job, str) or not re.fullmatch(r"bk_[A-Za-z0-9_-]+", job):
+        raise RuntimeError("Check your original analysis and usage. / 先核对原拉片和用量。")
+    if status == 409:
+        print("Found the earlier job. First collection can charge you. / 已找回原拉片，首次领取可能扣费。")
+    return job
 
 
 def outline():
@@ -174,6 +236,52 @@ def save_local(name, payload):
         f.flush()
         os.fsync(f.fileno())
     print("Saved / 已保存", name)
+
+
+def saved_analysis():
+    """Load a trusted local copy only. Never fetch, execute, print or upload saved content."""
+    path = private_dir() / "analysis.json"
+    try:
+        report = json.loads(h3.read_file(path, 64_000_000))
+    except (OSError, ValueError, RecursionError):
+        raise RuntimeError("Check your saved analysis.json. / 先核对本机的 analysis.json。") from None
+    groups = report.get("contents") if isinstance(report, dict) else None
+    source = report.get("breakdown_id") if isinstance(report, dict) else None
+    if not isinstance(groups, dict) or not groups or not all(isinstance(v, dict) for v in groups.values()):
+        raise RuntimeError("Inspect the saved analysis content. / 核对原交付内容。")
+    if report.get("error") or not isinstance(source, str) or not re.fullmatch(r"bi_[A-Za-z0-9_-]+", source):
+        raise RuntimeError("Check the saved breakdown ID. / 请核对原拉片编号。")
+    return report
+
+
+def project_analysis(*, resume_only=False):
+    """One analysis per private project folder. This function never collects results."""
+    name = "analysis-job.json"
+    saved = private_dir() / name
+    if os.path.lexists(saved.with_name("analysis.json")):
+        raise RuntimeError("Check saved_analysis() first. / 先检查本机已保存的拉片结果。")
+    if os.path.lexists(saved):
+        bad = "Check analysis-job.json before proceeding. / 请先核对已有的拉片回执。"
+        try:
+            record = json.loads(h3.read_file(saved, 4096))
+        except (ValueError, RecursionError, OSError, RuntimeError):
+            raise RuntimeError(bad) from None
+        job = record.get("job") if isinstance(record, dict) else None
+        if not isinstance(job, str) or not re.fullmatch(r"bk_[A-Za-z0-9_-]+", job):
+            raise RuntimeError(bad)
+        if input("Use this folder's earlier analysis? / 继续这个目录里的原拉片？ [yes] ") != "yes":
+            raise ValueError("Cancelled / 已取消")
+        return job
+    attempt = "analysis-attempt.json"
+    if resume_only or os.path.lexists(saved.with_name(attempt)):
+        raise RuntimeError("No saved job ID. Check the earlier request and usage. / 缺少编号，先核原单和用量。")
+
+    def remember_attempt():
+        save_local(attempt, {"submission_attempted": True})
+
+    job = analyze(before_send=remember_attempt)
+    save_local(name, {"job": job})
+    return job
 
 
 def row_sets(data):

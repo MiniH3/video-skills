@@ -10,6 +10,8 @@
 
 每次开始生成项目时，用[免密钥版本清单](https://minih3.dev/skill/latest.json)对照实际加载包的 `VERSION`，说明[版本变化](https://minih3.dev/api-docs/zh/guides/agents#changelog)。旧包没有 `scripts/update.py` 时，先从官网下载并手动更新一次。安装、切换版本、上传和付费都先取得用户同意。本技能只估价。
 
+视频包 36 与电商包 18 先报总价和各步明细。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
+
 ## 先试一条
 
 ```sh
