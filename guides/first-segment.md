@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Open a limited key](../START.md#account) · [Open the project session](../examples/minih3/README.md#open) · [Update notes](updates.md) · [Cost example](product-swap.md#budget)
 
+[Check Plus access](../START.md#check-plus). For a Plus-only plan, use 480p or 768p and one or more approved images per segment.
+
 **This example stops after one segment.** The [remake API](https://minih3.dev/api-docs/en/tool_remake_v1) asks for a budget covering the planned H3 segments. The separate **video submission** is what orders a segment and incurs generation charges. If only a one-segment budget is authorized, stop at the quote. Never increase a spending cap just to continue an example.
 
 1. If you have an authorized video, [get its shots, story and assets](../examples/minih3/README.md#analyze). If you have only a photo, [make a single product shot](product-shot.md) instead.
@@ -10,7 +12,7 @@
 
 ## 中文
 
-[快速开通](../START.zh-CN.md#account) · [启动项目会话](../examples/minih3/README.md#open) · [版本更新](updates.md#中文) · [看累计费用](product-swap.md#budget-zh)
+[快速开通](../START.zh-CN.md#account) · [启动项目会话](../examples/minih3/README.md#open) · [版本更新](updates.md#中文) · [看累计费用](product-swap.md#budget-zh) · [免费核对 Plus 权限](../START.zh-CN.md#check-plus)
 
 **本例只交第一段。** [复刻接口](https://minih3.dev/api-docs/zh/tool_remake_v1)先要求确认覆盖所有计划视频段的 H3 预算。真正下单并开始产生视频生成费的是后面的**视频提交**。如果用户只批准一段的预算，就停在报价处。不要为了跑示例提高限额。
 

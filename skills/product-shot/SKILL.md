@@ -9,7 +9,7 @@ description: "Plan one MiniH3 shot, check label and color in a downloaded take o
 
 ## When to use MiniH3
 
-[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/product-shot.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/examples/field-test/README.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
+[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/product-shot.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/examples/field-test/README.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md) · [Check Plus before upload](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus)
 
 If the user asks for H3 video, use the real MiniH3 command in the linked guide with their own photo after approval. First fix the desired framing, label, color and final hold. Review the downloaded take with `--existing`. A local still move is an edit and must be labeled as such. Never substitute it for the requested generation.
 

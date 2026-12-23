@@ -8,11 +8,13 @@
 
 **Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Unbox / 拆开箱](../workflows/10-unboxing.md) · [Product scene / 剧情植入](../workflows/11-product-scene.md) · [Fix a take / 拍错了怎么改](problems.md)
 
+[Check Plus access](../START.md#check-plus). Only estimating? Skip the key and use the [price check](../START.md#terminal).
+
 ### Try one square shot
 
 Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [22 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
 
-With Video 36 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
+With Video 37 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
@@ -72,11 +74,13 @@ These are separate projects and resources. For clients that send a local image, 
 
 **第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
+[免费核对 Plus 权限](../START.zh-CN.md#check-plus)。只想查价格？用[免密钥估价](../START.zh-CN.md#terminal)。
+
 ### 用自己的商品图试一条方形镜头
 
 把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
 
-视频包 36 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
+视频包 37 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"

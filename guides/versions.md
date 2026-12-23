@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 23 Dec 2026 against Video 36 and Commerce 18.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked 23 Dec 2026 against Video 37 and Commerce 19.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,23 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[37 Check access and files](#v37) · [Commerce 19 Prepare photos](#commerce19) · [36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
 These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v37"></a>
+
+## Video 37 · Can this key make the shot?
+
+Ask your agent to [check Plus for free](../START.md#check-plus). Use a project folder outside the pack. If you have only Plus, provide a picture for each segment and choose 480p or 768p. Your key may have access to fewer models than the price list shows. Sign in to [support](https://minih3.dev/support) for setup help. Keep the key private.
+
+[Batch downloads](updates.md#fetch-batch) save `.h3-films.json` beside your clips. For exit code 5, inspect the file named in the warning and any alternate path. Keep both until you know which one you need. Use the original ID to retrieve an existing clip without a new generation charge. [Official notes](https://minih3.dev/api-docs/en/guides/agents#v37)
+
+<a name="commerce19"></a>
+
+## Commerce 19 · Match a variant to each shot
+
+Pair the Chinese commerce pack with either Video 37 pack or a newer one. Approve the variant and select an authorized image for [each shot](product-shot.md). Quote each variant separately. Already have your materials? Skip the paid lookup. [Choosing a variant and checking the cost](updates.md#shopping)
 
 <a name="v36"></a>
 

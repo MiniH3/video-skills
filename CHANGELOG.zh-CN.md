@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+## 12 月 23 日 · 提交前核对型号，下载时核对同名文件
+
+[视频包 37、电商包 19](guides/versions.zh-CN.md#v37)更新了第一次使用的步骤。先[查看这把密钥能否使用 Plus](START.zh-CN.md#check-plus)。如果整批取片遇到同名文件，[先看另存路径和退出码](guides/updates.md#fetch-batch-zh)。需要账号或账单帮助时，登录[客服](https://minih3.dev/support)即可，无需把信息贴在公开 Issue。旧单沿用原编号。GitHub 客户端仍为 0.2.1，已有接口的公开单价不变。
+
 ## 12 月 23 日 · 单条续取，整批下载
 
 [视频包 36 和电商包 18](guides/versions.zh-CN.md#v36)补了[整批取片](guides/updates.md#fetch-batch-zh)、商品画错时的处理和重做费用。已有接口公开单价不变。

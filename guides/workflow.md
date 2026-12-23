@@ -492,6 +492,18 @@ Inspect the edited fields, then compare the outline, props and camera direction.
 
 ## 5. Remake one segment first · 先做一段复刻
 
+[Check the model](../START.md#check-plus) before budgeting. If this account has just one video model, [`start` and `plan`](https://minih3.dev/api-docs/en/tool_remake_v1) select it when `video_model` is omitted. For Plus, supply a picture for every segment and select 480p or 768p.
+
+- `403 model_not_for_account` means the requested model is unavailable to this account. Review the choice before making another request.
+- `400 invalid_quality` means the resolution needs correction. Recheck the quote.
+- `503 video_line_paused` means the line is paused. Preserve the current run. After service resumes, continue at the same step. Check for any accepted jobs before retrying an uncertain submission. Do not switch models after segment submissions have started.
+
+做预算前[免费核对型号](../START.zh-CN.md#check-plus)。如果账号只有一个视频型号，[`start` 和 `plan`](https://minih3.dev/api-docs/zh/tool_remake_v1) 在省略 `video_model` 时自动使用它。Plus 每一段至少配一张图，选 480p 或 768p。
+
+- `403 model_not_for_account` 表示账号用不了指定型号，先核对账号可用范围。
+- `400 invalid_quality` 表示需要改分辨率。改完重新核价。
+- `503 video_line_paused` 表示线路暂停。保留复刻进度，恢复后回到原步骤。提交是否受理不明时先查原单。已经开始提交片段就不要切换型号。
+
 > Start from my authorized breakdown. Use Plus at 480p and one approved reference image per segment. Show the segment plan, total billed seconds, split shots and estimated price. Stop. After my approval make only segment 1 and let me review it.
 >
 > 从我有权使用的拉片开始。选 Plus 480p，每段准备至少一张已批准的参考图。先给分段表、计费秒数、拆段和报价，等我确认后只做第一段，给我看片。

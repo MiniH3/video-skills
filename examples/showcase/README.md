@@ -277,7 +277,7 @@ mkdir -m 700 "$WORK" &&
     --tier "$TIER" --orientation "$ORIENTATION" --out "$WORK/job"
 ```
 
-**2. Submit once if you approve.** [Create an account and a capped key](../../START.md#account). Set [`MINIH3_API_KEY`](../../START.md#key) privately with your secret manager. Review the file and its metadata. Check your account rate and balance, and stop if the quote differs from `PRICE`. This sends the image and brief. Acceptance incurs a charge. Each new take is billed separately.
+**2. Submit once if you approve.** [Create an account and a capped key](../../START.md#account). Set [`MINIH3_API_KEY`](../../START.md#key) privately with your secret manager. [Check Plus access](../../START.md#check-plus). Review the file and its metadata. Check your account rate and balance, and stop if the quote differs from `PRICE`. This sends the image and brief. Acceptance incurs a charge. Each new take is billed separately.
 
 The client includes the fixed source `github-video-skills` and version `0.2.1`. To opt out, run `export MINIH3_NO_SOURCE=1` before submitting.
 

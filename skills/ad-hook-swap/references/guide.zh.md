@@ -1,6 +1,6 @@
 # 广告只换开头
 
-[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/hook.md#同一段实拍正文两种进入方式) · [案例](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
+[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/hook.md#同一段实拍正文两种进入方式) · [案例](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
 锁定共同正文的第一帧，只估缺的开头。生成份数以批准为限。回放接缝、比对保护段和原声。技术匹配不能推断转化提升。
 

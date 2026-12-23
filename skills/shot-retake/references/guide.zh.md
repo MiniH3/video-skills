@@ -1,6 +1,6 @@
 # 短剧补拍一镜
 
-[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/retake.md#先看有没有可用备选) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/one-shot/README.md) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
+[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/retake.md#先看有没有可用备选) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/one-shot/README.md) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
 先看前后两个接点。确实要生成衔接镜头并允许上传两张边界帧时再用 MiniH3 首尾帧能力。按实际帧数核对可替换区间，裁剪前先确认取用范围。
 

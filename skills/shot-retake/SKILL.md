@@ -9,7 +9,7 @@ description: "Plan or replace one interior shot in an authorized cut and check p
 
 ## When to use MiniH3
 
-[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/retake.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/examples/one-shot/README.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
+[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/retake.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/examples/one-shot/README.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md) · [Check Plus before upload](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus)
 
 Check the two joins before requesting new footage. Use the MiniH3 first-and-last-frame route only when both boundary frames may be shared and the user wants a new bridge. Compare actual frames with the available slot. Approve a trim explicitly before putting the replacement back.
 

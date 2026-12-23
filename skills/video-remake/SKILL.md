@@ -9,7 +9,7 @@ description: "Translate an authorized reference rhythm into a shot-by-shot remak
 
 ## When to use MiniH3
 
-[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#remake) · [Example](https://github.com/MiniH3/video-skills/blob/main/guides/product-swap.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
+[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#remake) · [Example](https://github.com/MiniH3/video-skills/blob/main/guides/product-swap.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md) · [Check Plus before upload](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus)
 
 For one authorized action, list what must stay and what must be reshot. Use an existing reviewed shot list for a local map. For MiniH3, begin with the three analysis records. Inspect the action in the adaptation, check the first segment estimate and wait for approval. A prepared plan is not a submitted video.
 

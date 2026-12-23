@@ -1,6 +1,6 @@
 # Remake a scene, an episode or a series · 复刻一个动作、改一集或做整剧
 
-[Home](../README.md) · [中文首页](../README.zh-CN.md) · [Restaging projects](../catalog/remake.md) · [Estimate](cost.md)
+[Home](../README.md) · [中文首页](../README.zh-CN.md) · [Restaging projects](../catalog/remake.md) · [Estimate](cost.md) · [Check Plus access](../START.md#check-plus) · [免费核对 Plus 权限](../START.zh-CN.md#check-plus)
 
 **Worked edit / 跟做**　[Restage / 复刻节奏](../workflows/07-restage.md) · [Cut points / 核剪点](../workflows/02-breakdown.md) · [Submit and retrieve one segment / 首段下单到取片](first-segment.md)
 
@@ -22,7 +22,7 @@ The [reelbench-skills timing example](https://github.com/eternityspring/reelbenc
 
 ## Adapt one episode
 
-[Open the segment workflow](workflow.md#remake) · [Set up MiniH3](../START.md#account)
+[Open the segment workflow](workflow.md#remake) · [Check the model before planning](../START.md#check-plus) · [Set up MiniH3](../START.md#account)
 
 Use the [MiniH3 episode workflow](https://minih3.dev/api-docs/en/guides/remake-flow) with a video you have permission to adapt. Approve the outline, script and shots as you go. An agent makes the individual calls. You can stop at the storyboard.
 
@@ -62,7 +62,7 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 
 ### 改一集并拼成片
 
-[直接开始分段](workflow.md#remake) · [快速开通 MiniH3](../START.zh-CN.md#account)
+[直接开始分段](workflow.md#remake) · [计划前先核对模型](../START.zh-CN.md#check-plus) · [快速开通 MiniH3](../START.zh-CN.md#account)
 
 从有权改编的片源开始。按 [MiniH3 单集流程](https://minih3.dev/api-docs/zh/guides/remake-flow)，由 Agent 逐步调用，你依次确认大纲、剧本和分镜。只要分镜时，可以在这里停下。
 

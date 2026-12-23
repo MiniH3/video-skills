@@ -2,6 +2,10 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+## Dec 23 · Check access before submitting and verify files when downloading
+
+[Video 37 and Commerce 19](guides/versions.md#v37) update the first run. [Check whether your key can use Plus](START.md#check-plus). When a batch finds an existing file, [review the alternate path and exit code](guides/updates.md#fetch-batch). Use [private support](https://minih3.dev/support) for account and billing questions. Keep existing job IDs. The GitHub client remains at 0.2.1. Published prices for existing endpoints are unchanged.
+
 ## Dec 23 · Resume a download or collect a whole batch
 
 [Video 36 and Commerce 18](guides/versions.md#v36) cover [batch downloads](guides/updates.md#fetch-batch), choices when an item looks wrong and the cost of another take. No change to the published rates for existing endpoints.

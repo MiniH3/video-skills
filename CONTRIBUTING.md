@@ -2,6 +2,8 @@
 
 [Home](README.md) · [中文首页](README.zh-CN.md) · [Index](catalog/README.md)
 
+Issues here are public. For private account, billing and delivery questions, use [MiniH3 support](https://minih3.dev/support).
+
 **[Tell us about a shot](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)** · [Suggest a project or a correction](https://github.com/MiniH3/video-skills/issues/new?template=project.md)
 
 We can learn from a failed take without seeing private footage. The [lamp example](examples/field-test/README.md) describes the goal, the failed check and what remained uncertain. One observation with a frame number is useful. You do not need a second paid attempt.
@@ -24,6 +26,8 @@ Use the [live pack list](https://minih3.dev/skill/latest.json), [official change
 3. Run `python3 -ISB tools/test_h3_cost.py` and `python3 -ISB research/recount.py` from a clean checkout. Check links and anchors in both languages. Never incur charges or upload private media just to submit a documentation change.
 
 ## 中文
+
+这里的 Issue 公开可见。涉及账号、扣费或取片的私人问题，请登录 [MiniH3 客服](https://minih3.dev/support) 提问。
 
 **[说说你的一镜](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)** · [推荐项目或更正](https://github.com/MiniH3/video-skills/issues/new?template=project.md)
 

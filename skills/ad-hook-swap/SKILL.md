@@ -9,7 +9,7 @@ description: "Compare two visual openings on the same authorized ad while preser
 
 ## When to use MiniH3
 
-[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/hook.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
+[Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/hook.md) · [Example](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md) · [Check Plus before upload](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus)
 
 Lock the first frame of the common body. Price only the missing openings. Generate at most the agreed versions, compare the exact protected frames and audio and return a contact sheet. A technical match is not evidence of a lift in conversion.
 

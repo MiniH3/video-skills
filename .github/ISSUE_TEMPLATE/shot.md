@@ -4,6 +4,10 @@ about: "Share a useful change or a failure you can describe safely · 分享一�
 title: ""
 ---
 
+For account, payment or download problems, contact MiniH3 support instead of opening a public issue. https://minih3.dev/support
+
+账号、费用或下载有问题？上方客服页面登录后即可提问。请勿公开密钥、订单号或私人链接。
+
 Please post only words and material you can make public. Leave out keys, private links, job IDs, original logs, faces and customer details. A text-only report is welcome.
 
 只写允许公开的内容。请勿贴密钥、私人链接、任务号、日志原文、人脸和客户资料。只写文字也欢迎。

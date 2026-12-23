@@ -277,7 +277,7 @@ mkdir -m 700 "$WORK" &&
     --tier "$TIER" --orientation "$ORIENTATION" --out "$WORK/job"
 ```
 
-**2. 确认后只交一次。** [注册并建限额密钥](../../START.zh-CN.md#account)，用密钥管理器在当前终端安全设置 [`MINIH3_API_KEY`](../../START.zh-CN.md#key)。检查原图及元数据的授权和隐私。只有本次报价与 `PRICE` 一致、账户费率和余额都核准后才执行。这里开始上传原图及文字，受理会扣费。后续重拍单独计费。
+**2. 确认后只交一次。** [注册并建限额密钥](../../START.zh-CN.md#account)，用密钥管理器在当前终端安全设置 [`MINIH3_API_KEY`](../../START.zh-CN.md#key)。先[核对 Plus 权限](../../START.zh-CN.md#check-plus)，再检查原图及元数据的授权和隐私。只有本次报价与 `PRICE` 一致、账户费率和余额都核准后才执行。这里开始上传原图及文字，受理会扣费。后续重拍单独计费。
 
 客户端附带固定来源 `github-video-skills` 和版本 `0.2.1`。要关闭，在提交前执行 `export MINIH3_NO_SOURCE=1`。
 

@@ -8,9 +8,9 @@
 
 一张图做[5 秒商品演示](guides/product-shot.md#中文)，用 MiniH3 API 单次实扣 **0.06 美元**。[试了四次，共 0.24 美元](examples/showcase/README.zh-CN.md#shop) · [Plus 480p 计价](guides/cost.md#中文)
 
-[让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh)
+[让助手做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh) · [查可用模型](START.zh-CN.md#check-plus) · [免密钥求助](https://minih3.dev/support)
 
-**[MiniH3 更新](guides/updates.md#中文)**　[视频包 36 · 电商包 18](guides/versions.zh-CN.md#v36) · [取回整批](guides/updates.md#fetch-batch-zh) · [找回镜表](guides/updates.md#tool-status-zh) · [升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
+**[MiniH3 更新](guides/updates.md#中文)**　[视频包 37 · 电商包 19](guides/versions.zh-CN.md#v37) · [整批取片遇到同名文件](guides/updates.md#fetch-batch-zh) · [找回镜表](guides/updates.md#tool-status-zh) · [升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
 [按手头素材找工作流](#materials) · [查 287 个社区项目](catalog/README.md)
 
@@ -104,6 +104,8 @@ AI 场景示意，[仅作展示](RIGHTS.md#中文)。
 我在这类问题上花了很多时间。再试一次很便宜，难的是知道下一次该改什么。
 
 团队归档了 189 条 H3 试片。我们还从五部短剧各选一集，每集做两版，查画面描述会不会被念成台词。[为什么只有一集能看出差别？](research/drama.md#中文) · [拿一场原创戏试试](examples/mitten/README.md)
+
+遇到扣费、账号或取片问题，登录 [MiniH3 客服](https://minih3.dev/support) 提问，回到同一页看回复。GitHub Issue 对所有人公开。
 
 你可以[分享一次有用的改动](CONTRIBUTING.md#中文)，也可以[说说卡在哪一镜](https://github.com/MiniH3/video-skills/issues/new?template=shot.md)。写几行就够了。想拍什么？哪里不对？改了什么？还有什么没解决？请勿公开私有素材和密钥。
 

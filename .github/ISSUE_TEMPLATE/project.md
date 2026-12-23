@@ -4,6 +4,10 @@ about: "Help someone find a project that fits the job · 让同一需求的人�
 title: ""
 ---
 
+For account, payment or download problems, contact MiniH3 support instead of opening a public issue. https://minih3.dev/support
+
+账号、费用或下载有问题？上方客服页面登录后即可提问。请勿公开密钥、订单号或私人链接。
+
 ### Project and relationship · 项目及你的关系
 
 Add the original repository URL. State whether you maintain, use or have another connection to it.

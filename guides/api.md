@@ -2,6 +2,10 @@
 
 [中文](#中文) · [Create a key](../START.md#account) · [Lower-cost 480p path](../START.md#terminal) · [Official API](https://minih3.dev/api-docs/en/create_video) · [Changes](updates.md)
 
+If the request timed out, [look it up first](#lookup). If you still need help, sign in to [MiniH3 support](https://minih3.dev/support) and return there for replies. Keep your key and raw logs private.
+
+[Check Plus access](../START.md#check-plus) before uploading. Plus needs a picture.
+
 **One vertical clip, five seconds, about US$0.075.** Here `720x1280` is made and billed at **768p**. Check the dimensions of the download before a strict 9∶16 delivery. The [20 Dec 2026 public price](https://minih3.dev/api/pricing) is US$0.015 per requested second. Check your account rate. Pick this route **or** the 480p terminal example for the same shot.
 
 Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git. Put your own authorized JPEG there as `product.jpg`. [Set the key privately](../START.md#key). Keep the terminal output private as well. This example sends one file, up to 10 MB. For PNG or WebP update both filename occurrences and the MIME type. A reference can guide the shot without matching its first frame exactly.
@@ -13,6 +17,10 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 ## 中文
 
 [快速开通](../START.zh-CN.md#account) · [480p 低价示例](../START.zh-CN.md#terminal) · [提交文档](https://minih3.dev/api-docs/zh/create_video) · [更新说明](updates.md#中文)
+
+提交超时先[查原单](#lookup)。仍有疑问可登录 [MiniH3 客服](https://minih3.dev/support) 提问，回到同一页看回复。不要发送密钥或原始日志。
+
+上传前先[免费核对 Plus 权限](../START.zh-CN.md#check-plus)。Plus 必须带图。
 
 **一条 5 秒竖片，约 0.075 美元。** 这里的 `720x1280` 按 **768p** 生成和计费。需要严格 9∶16 的交付，下载后先核文件尺寸。[2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)每请求秒 0.015 美元，账号费率可能不同。同一镜头与 480p 终端示例二选一即可。
 

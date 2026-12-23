@@ -2,7 +2,11 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**Checked 23 Dec 2026 · Video pack 36 · Commerce pack 18.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**23 Dec · Can this key make the shot?** [Check Plus before uploading](../START.md#check-plus). Video 37 can do this for free. Include `--model minimax-h3-ref2va-plus` because the default check asks about a different model. With an older client, check the API directly. Each Plus segment needs a picture and a choice of 480p or 768p.
+
+**23 Dec 2026 · Help before you have a key.** Sign in to [MiniH3 support](https://minih3.dev/support) without a key, an agent or a positive balance. Check the same page for replies. If your agent already has an API key, the [ticket tool](https://minih3.dev/api-docs/en/tool_ticket) is still available. Never paste the key into a ticket.
+
+**Checked 23 Dec 2026 · Video pack 37 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
@@ -12,7 +16,7 @@
 
 ### Dec 23 · I need the finished clips from a batch
 
-Use **Video 36** and the account that submitted the batch. [Set up the CLI and key](../START.md#terminal). Paste the original batch name as input. Choose a different empty output folder for each batch. This only retrieves existing videos. It does not start generation.
+Use **Video 37** and the account that submitted the batch. [Set up the CLI and key](../START.md#terminal). Paste the original batch name as input. Choose a different empty output folder for each batch. This only retrieves existing videos. It does not start generation.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
@@ -22,10 +26,11 @@ read -r batch_name && test -n "$batch_name" &&
 ```
 
 - **Some clips are still running.** Keep the folder and repeat the same download later. Each clip expires 24 hours after it finishes. Check the attempts against [the original list](#batch).
-- **A file looks wrong.** A nonempty file with the expected name gets skipped. Open the clips and check the action, length and last frame. Move a wrong file aside, keep the rest and repeat the download. Never run `submit` or `batch` to replace a download.
+- **Exit code 5.** Read the filenames in the warning. Version 37 leaves a questionable file intact. If the correct clip is available and a spare name is free, it can save another copy. Open that file first. Keep the originals and `.h3-films.json` private. If a file has no record and the original has expired, inspect it yourself. Move aside only files you know are wrong. Repeat `fetch` for missing clips. Do not run `submit` or `batch` for a download.
+- **Still on Video 36?** That version skips nonempty files with matching names. Use a new empty folder for each batch and verify the contents yourself.
 - **One download stopped.** Keep its temporary files. Retry [the same job](../START.md#recover) with the same destination. If it has expired, [look for a copy](#file).
 
-In our test, the two official clients recovered two existing paid clips after a dropped connection and a process restart respectively. Both matched the originals byte for byte. The batch tests used controlled replies and a real clip. A five-byte placeholder was skipped too. [Video 36 details](versions.md#v36)
+We recovered two existing paid clips after a dropped transfer and a restart. Both matched the original files byte for byte. In controlled batch tests with real footage, Video 37 flagged both a five-byte placeholder and a changed file of the same size. [What changed](versions.md#v37)
 
 <a name="tool-status"></a>
 
@@ -73,7 +78,7 @@ We checked both official clients with controlled download and batch responses, w
 
 **Start with one product page.** A [product card](https://minih3.dev/api-docs/en/tool_product_card_v1#from-a-link) can tell you which colors have a photo and which prices are missing. If you already have verified facts and your own photo, [make the shot](product-shot.md) without buying product data.
 
-1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 18 and Video 36, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
+1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 19 and Video 37, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
 2. [Check the price for your site](cost.md#listing). Use a full, public product page for one item. Remove tracking and private information. Short links, search results and store pages do not qualify. The link goes to an outside data service.
 3. Give your agent the request below. Send the cleaned link only after deciding it may leave your device. If you prefer writing code, follow the [API example](https://minih3.dev/api-docs/en/tool_product_card_v1). Pick one route.
 
@@ -99,7 +104,7 @@ We checked both official clients with controlled download and batch responses, w
 - `unknown tool` means stop and check availability. Ask the seller for the exact variant, a cleared photo, verified claims and price conditions. Enter only facts they can confirm.
 - No ID after a timeout? Check the original request and usage. Do not submit again automatically.
 
-We checked the official docs and prices and tested pairing Commerce 18 with each Video 36 pack in a temporary project. The examples here do not claim a live order on every site.
+We checked the official docs and prices and tested pairing Commerce 19 with each Video 37 pack in a temporary project. The examples here do not claim a live order on every site.
 
 <a name="retry"></a>
 
@@ -162,7 +167,11 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**2026 年 12 月 23 日核对 · 视频包第 36 版 · 电商包第 18 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**12 月 23 日 · 这把密钥能拍这一镜吗？** 上传前[免费检查 Plus](../START.zh-CN.md#check-plus)。在 37 版加上 `--model minimax-h3-ref2va-plus`，省略时检查的是另一个型号。旧包可直接查 API。只有 Plus 时，每一段都配图，选 480p 或 768p。
+
+**12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需助手或账户余额。请回到同一页看回复。已配置密钥的助手仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
+
+**2026 年 12 月 23 日核对 · 视频包第 37 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
@@ -172,7 +181,7 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 ### 12 月 23 日 · 怎么把整批做好的片子取回来？
 
-用**视频包 36** 和提交时的账号。[准备命令行和密钥](../START.zh-CN.md#terminal)，在提示后输入原批次名。每批第一次下载都单独选个空目录。这条命令只取已有结果，不会重新生成。
+用**视频包 37** 和提交时的账号。[准备命令行和密钥](../START.zh-CN.md#terminal)，在提示后输入原批次名。每批第一次下载都单独选个空目录。这条命令只取已有结果，不会重新生成。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
@@ -182,10 +191,11 @@ read -r batch_name && test -n "$batch_name" &&
 ```
 
 - **还有几条没做完。** 保留目录，过会儿重跑同一条下载命令。每条片子从完成起各保留 24 小时。用[原清单和回执](#batch-zh)逐项核对重做次数和结果。
-- **文件有问题。** 同名非空文件会被跳过。逐条打开核对动作、时长和尾帧。把有问题的那条移到别处，保留其余文件，再跑下载命令。不要为了补下载再跑 `submit` 或 `batch`。
+- **退出码 5。** 先看提示里的文件名和另存路径。37 版会保留可疑文件。确认同名文件不对时，如果原片仍在且备用文件名可用，还会另存正确版本。先打开另存的那份。保留原件和 `.h3-films.json`，不要公开。旧文件没有记录、原片也过期时，需要自己验片。确定不对才移走。缺片只重跑 `fetch`，别重交 `submit` 或 `batch`。
+- **仍用 36 版？** 同名非空文件会被跳过。每个批次先选空目录，再逐条核实内容。
 - **单条下载中断。** 保留临时文件，在同一目录按[原任务号](../START.zh-CN.md#recover)续取。过期则[找已有副本](#file-zh)。
 
-我们用两笔已付费的原单验证。中文包在连接中断后续完，英文包退出进程重开后续完，两份原片都逐字节一致。整批验收用受控回包和真实影片，只有 5 个字节的占位文件也会被跳过。[视频包 36 说明](versions.zh-CN.md#v36)
+我们用两笔已付费原单实测，中文包断线后续取，英文包退出重开后续取，均与原片逐字节相同。整批测试使用受控回包和真实影片，37 版标出了 5 字节占位文件，也识别出同样大小、内容已改的样本。[37 版变化](versions.zh-CN.md#v37)
 
 <a name="tool-status-zh"></a>
 
@@ -233,7 +243,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 **先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
 
-1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 18、视频 36。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 19、视频 37。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
 2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
 3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
 
@@ -259,7 +269,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 - 超时没拿到编号，先追原请求和用量，别自动重发。
 
-我们核对了正式文档、公开价和两个视频包 36 分别搭配电商包 18 的临时目录，还跑了两份首镜估价。尚未逐站验证实际交付。
+我们核对了正式文档、公开价和两个视频包 37 分别搭配电商包 19 的临时目录，还跑了两份首镜估价。尚未逐站验证实际交付。
 
 <a name="retry-zh"></a>
 

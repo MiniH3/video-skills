@@ -8,9 +8,9 @@
 
 [One 5s product demo](guides/product-shot.md) cost **US$0.06** via the MiniH3 API. [Four takes cost US$0.24](examples/showcase/README.md#shop). [Plus 480p pricing](guides/cost.md).
 
-[Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar)
+[Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar) · [Check Plus](START.md#check-plus) · [Get help without a key](https://minih3.dev/support)
 
-**[Updates](guides/updates.md)** · [Video 36 · Commerce 18](guides/versions.md#v36) · [Download a batch](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+**[Updates](guides/updates.md)** · [Video 37 · Commerce 19](guides/versions.md#v37) · [Check batch files](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 [Find a workflow by input](#materials) · [Explore 287 projects](catalog/README.md)
 
@@ -104,6 +104,8 @@ Later, when we tested full episodes, **the storyboard itself made it into the sh
 I’ve spent a lot of time on problems like this. Another take is cheap. The hard part is knowing what to change before you try again.
 
 Our team archived 189 H3 test videos. We also ran one episode from each of five dramas twice to check whether visual directions could end up in the dialogue. [See what changed in just one episode](research/drama.md) or [try it on an original scene](examples/mitten/README.md).
+
+For billing, account access or a missing video, sign in to [MiniH3 support](https://minih3.dev/support). Check back there for replies. GitHub issues are public.
 
 [Share what worked](CONTRIBUTING.md) or [tell us where you got stuck](https://github.com/MiniH3/video-skills/issues/new?template=shot.md). A few lines are enough. What were you trying to shoot? What went wrong? What did you change? What still needs work? Keep private footage and keys out of public posts.
 

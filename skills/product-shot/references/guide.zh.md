@@ -1,6 +1,6 @@
 # 商品一镜
 
-[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/product-shot.md#中文) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/field-test/README.zh-CN.md) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
+[开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/product-shot.md#中文) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/field-test/README.zh-CN.md) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
 需要 H3 生成时先定构图、标签、颜色和末秒要求，获准后用下方 MiniH3 命令提交自有图片。取回后用 `--existing` 对照。静图推近属于剪辑，不能作为 H3 生成结果交付。
 

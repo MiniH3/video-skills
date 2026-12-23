@@ -2,6 +2,10 @@
 
 [Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py) · [Product data](#listing) · [商品查询费](#listing-zh) · [Editing and checks](#finish) · [后期与检查](#finish-zh) · [Updates / 更新](updates.md)
 
+**Unexpected charge?** Check [your usage](https://minih3.dev/usage-logs) and ask [MiniH3 support](https://minih3.dev/support).
+
+**扣费和预计不同？** 先看[用量记录](https://minih3.dev/usage-logs)，还有疑问可登录 [MiniH3 客服](https://minih3.dev/support) 提问。
+
 **MiniH3** · [Check all 14 charges across four examples](../examples/showcase/README.md#time) · [核对四个案例的 14 笔实扣](../examples/showcase/README.zh-CN.md#time)
 
 [MiniH3 prices](https://minih3.dev/prices?lang=en) · [What we actually paid for six attempts](../examples/field-test/README.md) · [Price the swap in stages](product-swap.md#budget)

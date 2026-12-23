@@ -15,7 +15,7 @@ Keep estimation read-only. When asked how to proceed, point to [account setup](h
 
 Before a new generation project, compare the active pack’s `VERSION` with the [keyless version list](https://minih3.dev/skill/latest.json). Report available changes from the [changelog](https://minih3.dev/api-docs/en/guides/agents#changelog). Ask before installing, switching packs, uploading or submitting. If `scripts/update.py` is missing in an old generation pack, explain the one-time manual upgrade from the official download. A price check needs no generation pack or installation.
 
-For Video 36 and Commerce 18, quote one total and show each step. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
+For Video 37 and Commerce 19, quote one total and show each step. A public estimate needs no key. For a specific account, ask the user's agent to [verify Plus](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus) privately before picking a model. Never ask to see a key. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
 
 ## Choose the right estimate
 
