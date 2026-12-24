@@ -2,6 +2,18 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+## Dec 24 · Keep the copy you already have
+
+[Video 40](guides/versions.md#v40) checks a download before saving it. Learn [which file to open](guides/updates.md#single-file), how to resume after a disconnect and how to check a batch before you spend again.
+
+## Dec 24 · Check the shot before rendering and hand off the first cut
+
+[Price two storyboard images](guides/storyboard.md#stills), [cut the eight-second hedgehog example](guides/finish.md#handoff) and [check a saved clip](guides/updates.md#single-file). These are instructions for [Video 39](guides/versions.md#v39). The examples use the official pack, which you install separately.
+
+## Dec 23 · Check a key that only has Plus
+
+[Video 38](guides/versions.md#v38) lists available models, required inputs and the cost of five seconds. [The first product shot](START.md#check-plus) checks Plus directly. See [how to handle a failed breakdown](guides/workflow.md#resume-analysis) and [which videos you can edit](guides/finish.md). Commerce stays at 19 and the repository client at 0.2.1.
+
 ## Dec 23 · Check access before submitting and verify files when downloading
 
 [Video 37 and Commerce 19](guides/versions.md#v37) update the first run. [Check whether your key can use Plus](START.md#check-plus). When a batch finds an existing file, [review the alternate path and exit code](guides/updates.md#fetch-batch). Use [private support](https://minih3.dev/support) for account and billing questions. Keep existing job IDs. The GitHub client remains at 0.2.1. Published prices for existing endpoints are unchanged.

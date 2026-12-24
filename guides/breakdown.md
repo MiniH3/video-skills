@@ -8,17 +8,21 @@
 
 **Run it** · [MiniH3 account](../START.md#account) → [Send a finished video and fetch the table](workflow.md#breakdown). Want to cut it yourself? Mark the first frame after each cut.
 
+**[Retake one shot](../examples/comparisons/retake.md#en)** · The brief said 4 and 8 s. We found 6.50 and 9.50 s.
+
 **Start with** a video you can analyze. **Take away** a shot table, the timebase, and the cuts that still need review. You can stop here without making a new video.
 
-| Need | Where to start | One check |
-| --- | --- | --- |
-| Find changes locally | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect/blob/30337dd07c3ae399def2d685e3bff3c5c26518b8/README.md#L62-L66) | Review the end of each shot and the start of the next one. A flash can look like a cut. |
-| Exchange a timeline | [VIDEO.md schema](https://github.com/ReaVideoLab/videomd/blob/083722191572ec00710c6eb69a9351809ed443ce/schema/videomd-1.schema.json#L3-L7) or [OpenTimelineIO](https://opentimelineio.readthedocs.io/en/latest/tutorials/time-ranges.html) | Keep frame numbers and the original timebase alongside decimal seconds. |
-| Analyze content with MiniH3 | [Breakdown v1](https://minih3.dev/api-docs/en/tool_breakdown_v1) | Check the source, the file’s actual duration and which contents your next step needs. |
+- **Find changes locally.** Use [PySceneDetect](https://github.com/Breakthrough/PySceneDetect/blob/30337dd07c3ae399def2d685e3bff3c5c26518b8/README.md#L62-L66). Review the end of each shot and the start of the next one. A flash can look like a cut.
+- **Exchange a timeline.** Try [VIDEO.md schema](https://github.com/ReaVideoLab/videomd/blob/083722191572ec00710c6eb69a9351809ed443ce/schema/videomd-1.schema.json#L3-L7) or [OpenTimelineIO](https://opentimelineio.readthedocs.io/en/latest/tutorials/time-ranges.html). Keep frame numbers and the original timebase alongside decimal seconds.
+- **Analyze content with MiniH3.** Use [Breakdown v1](https://minih3.dev/api-docs/en/tool_breakdown_v1). Check the source, the file’s actual duration and which contents your next step needs.
+
+**Want a written report?** In [Breakdown v1](https://minih3.dev/api-docs/en/tool_breakdown_v1), `audio_language` describes the speech. Set `report_language` to `en` for English or `zh` for Chinese. For another language, ask your agent to translate the saved report and keep the shot numbers and timecodes.
 
 **Choose one source.** The API accepts exactly one of `task_id`, `video_url` and `upload_id`. Set `seconds` to the actual file length, including any fraction. Use `async: true` and keep the returned analysis job ID private.
 
 Before sending, [check frame count and size](workflow.md#video-limits). Already waiting or seeing `409 breakdown_in_progress`? [Resume that job](workflow.md#resume-analysis). The first collection can still charge you.
+
+If a Grok breakdown ends with `breakdown_failed`, check usage and [review the default analyzer](https://minih3.dev/api-docs/en/guides/agents#v38) with the user. The failed attempt is free. A different analyzer needs a fresh quote and consent. A timeout alone gives no final status.
 
 Already collected? [Read the local file](../examples/minih3/README.md#resume) even if the job is no longer available.
 
@@ -36,11 +40,17 @@ Already collected? [Read the local file](../examples/minih3/README.md#resume) ev
 
 **直接开始**　[开通 MiniH3](../START.zh-CN.md#account) → [提交成片，取回镜表](workflow.md#breakdown)。想手工剪辑，就先标出每次切换后出现的第一帧。
 
+**[只补中间一镜](../examples/comparisons/retake.md#zh)** · 原来写 4 秒和 8 秒，实际切在 6.50 秒和 9.50 秒。
+
 **有授权参考片，想交一张能改的镜表。** 先记源片时间基准、镜号、入点和下一镜首帧。画面可见的事实、声音、推测和待查项分栏。只交镜表就可以结束。
+
+**想读一份报告？** [拉片接口](https://minih3.dev/api-docs/zh/tool_breakdown_v1)用 `audio_language` 标注片中说的语言。另要中文或英文报告，分别设 `report_language` 为 `zh` 或 `en`。需要其他语言时，取回报告后请助手翻译，保留原镜号和时间码。
 
 **选一种片源。** `task_id`、`video_url`、`upload_id` 三选一。`seconds` 填文件实际秒数，保留小数。使用 `async: true`，私下保存返回的拉片作业编号。
 
 提交前先[核帧数和尺寸](workflow.md#video-limits)。还在等，或看到 `409 breakdown_in_progress`，直接[查原单](workflow.md#resume-analysis)。首次成功领取可能扣费。
+
+用 Grok 拉片收到终态 `breakdown_failed`，先核对本次未扣费。要换[默认分析方式](https://minih3.dev/api-docs/zh/guides/agents#v38)，重新报价，征得同意再提交。仅仅等得久或断线，先查原单。
 
 已经领过？优先[读本机文件](../examples/minih3/README.md#resume)，原单过期也能看自己保存的镜表。
 

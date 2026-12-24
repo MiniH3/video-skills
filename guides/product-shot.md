@@ -10,11 +10,13 @@
 
 [Check Plus access](../START.md#check-plus). Only estimating? Skip the key and use the [price check](../START.md#terminal).
 
+**[Remove a stray prop](../examples/comparisons/tripod.md#en)** · Look beside the arch as the rug rolls out.
+
 ### Try one square shot
 
 Use a photo you have permission to upload. Put `product.jpg` in the current folder and [set your key privately](../START.md#key). The command below uses the official English video pack. **Running it uploads the photo and submits one paid job.** At the [22 Dec 2026 list price](https://minih3.dev/api/pricing), Plus at 480p is US$0.012 × 5 seconds = **US$0.060**. Two paid takes cost US$0.120 before other work. Account rates can differ.
 
-With Video 37 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
+With Video 40 the optional `MINIH3_SOURCE=…` line sends this example’s source and version on the video submission. To opt out, remove that line and run `export MINIH3_NO_SOURCE=1` in this terminal. We tested both settings before sending. Video 34 ignores the labels. Never resubmit to add them.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
@@ -25,7 +27,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --wait --out ./output
 ```
 
-Open the original in `./output`. Keep its job ID. If the terminal closes, [look up the job, check the charge and download](../START.md#recover) before ordering another take. A new invocation can create another charge. If the job says `completed` but the file is missing, [look for an existing copy](updates.md#file).
+Open the file printed by the command in `./output`. Keep its job ID. Back up partial files before retrying a download. If the terminal closes, [look up the job, check the charge and download](../START.md#recover) before ordering another take. A new invocation can create another charge. If the job says `completed` but the file is missing, [look for an existing copy](updates.md#file).
 
 ### A five-second mug demo
 
@@ -62,6 +64,7 @@ For a twist lid, plan three views. First show the closed lid with the guide mark
 | What you have | What to try |
 | --- | --- |
 | A product photo | Try the shot above. [ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills/blob/1425a534f0fba7a880de9fc2e27ea9a233f16467/README.md#L15-L17) also covers product-page visuals. |
+| A shot list, product photos and a prompt for every shot | [Start with the batch](https://minih3.dev/api-docs/en/guides/product-line). You can skip breakdown and adaptation. Quote the shots and finishing steps separately. |
 | A photo and a brief for an ad | See [ClipForge](https://github.com/xixihhhh/clipforge/blob/dd3b0193060a6c5e7db3d9daaff20a0ca7c5c602/README.md#L9-L13) for a sales video or [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills/blob/9c5363ea354c720d88762832763d94554c2afece/README.md#L4-L6) for scripting and editing steps. |
 | A product video cleared for adaptation | [Use its demonstration timing with your own product](product-swap.md). |
 | Your own shot list, prompts and product images | The [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz) in the [official guide](https://minih3.dev/api-docs/zh/guides/ecommerce-tiktok) supports batch work without a reference clip. |
@@ -74,13 +77,15 @@ These are separate projects and resources. For clients that send a local image, 
 
 **第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
+**[去掉多余道具](../examples/comparisons/tripod.md#zh)** · 地毯展开时，看拱窗左边。
+
 [免费核对 Plus 权限](../START.zh-CN.md#check-plus)。只想查价格？用[免密钥估价](../START.zh-CN.md#terminal)。
 
 ### 用自己的商品图试一条方形镜头
 
 把有权上传的图片命名为 `product.jpg`，在图片所在目录[安全设置密钥](../START.zh-CN.md#key)。下方使用中文视频包。**这一步会上传并提交一笔付费任务。** 按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)，Plus 480p 每秒 0.012 美元，5 秒一次约 **0.060 美元**。付费做两次就是 0.120 美元，其他工序另计，账号费率可能不同。
 
-视频包 37 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
+视频包 40 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
@@ -91,7 +96,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --wait --out ./output
 ```
 
-打开 `./output` 里的原片，保留任务号。终端中断就[查原单、看实扣、补下载](../START.zh-CN.md#recover)。重新运行生成命令可能再扣一次钱。显示 `completed` 但没拿到文件，先[找原片和已有副本](updates.md#file-zh)。
+按命令打印的路径打开 `./output` 里的成片，保留任务号。断线重取前先备份临时文件。终端中断就[查原单、看实扣、补下载](../START.zh-CN.md#recover)。重新运行生成命令可能再扣一次钱。显示 `completed` 但没拿到文件，先[找原片和已有副本](updates.md#file-zh)。
 
 ### 杯子怎么拍
 
@@ -128,6 +133,7 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
 | 手里的素材 | 从这里开始 |
 | --- | --- |
 | 一张图，只需要一个镜头 | 参考上面的镜头。做主图和详情页也可看 [ecommerce-skills](https://github.com/dlazy-ai/ecommerce-skills/blob/1425a534f0fba7a880de9fc2e27ea9a233f16467/README.md#L15-L17)。 |
+| 有镜头表、每镜的描述和商品图 | 直接按[官方成片流程](https://minih3.dev/api-docs/zh/guides/product-line)批量出片，可以省去拉片和改编。先分开报生成与后期费用。 |
 | 商品照和广告需求 | 想做一条带货片看 [ClipForge](https://github.com/xixihhhh/clipforge/blob/dd3b0193060a6c5e7db3d9daaff20a0ca7c5c602/README.md#L9-L13)，想分步做脚本、配音、字幕看 [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills/blob/9c5363ea354c720d88762832763d94554c2afece/README.md#L4-L6)。 |
 | 有权改编的带货片和自家商品图 | [沿用演示节奏，换成自己的商品](product-swap.md#中文)。 |
 | 已有镜头清单、逐镜提示词和商品图 | 用[官方教程](https://minih3.dev/api-docs/zh/guides/ecommerce-tiktok)列出的[中文电商技能包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)批量生成，这条路径无需参考片。 |

@@ -32,6 +32,10 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 
 ## 1. Submit once · 只提交一次
 
+**Upgrading from an older curl example?** [Find your first submission](updates.md#retry) before trying again. For the same request within 24 hours preserve the original key, account, image URL and body. Using a new key can start another paid job.
+
+**以前照旧版 curl 交过？** 重试前[先查原单](updates.md#retry-zh)。同一请求在 24 小时内保留原请求键、账号、图片地址和正文。换键可能新开付费单。
+
 The two `X-MiniH3-Source` headers identify this GitHub example and its release for usage and billing reports. To opt out, delete both lines before submitting. Keep `Idempotency-Key`.
 
 两行以 `X-MiniH3-Source` 开头的请求头标记此 GitHub 示例及版本，供汇总调用与扣费。要关闭，提交前删掉这两行即可。保留 `Idempotency-Key`，便于断线后查原单。

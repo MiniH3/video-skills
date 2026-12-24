@@ -8,6 +8,8 @@
 
 **Start with the ad you have.** [Find its first cut](workflow.md#breakdown) or mark it in an editor. To try a new image-led opening, [give the MiniH3 agent a photo](../START.md#agent) and the request below.
 
+**[Change the first 3 s](../examples/comparisons/opening.md#en)** · Which opening shows the jam first?
+
 > Plan one 3-second vertical opening from my product photo at 480p with minimax-h3-ref2va-plus. Show the product immediately. End on the pose at the original cut. Quote one take before uploading, then wait for approval. Keep the original body and audio for the edit.
 
 Choose the point where both versions enter the same product demonstration. Save a copy of the original timeline.
@@ -21,6 +23,8 @@ Choose the point where both versions enter the same product demonstration. Save 
 ## 同一段实拍正文，两种进入方式
 
 **先找到原广告的第一个切点**　[拉片取时间码](workflow.md#breakdown)，或在剪辑软件里手工标记。需要新开头时，把有权使用的商品图和下面的任务交给 [MiniH3 助手](../START.zh-CN.md#agent)。
+
+**[只改开头三秒](../examples/comparisons/opening.md#zh)** · 前三秒，哪边先看清果酱？
 
 > 用我的商品图做一条 3 秒竖版开头，选 minimax-h3-ref2va-plus、480p。第一帧就看到商品，结尾尽量与原片切点的姿态衔接。先报单条价格，等我确认后再上传。正文和原声留到剪辑时原样使用。
 

@@ -19,6 +19,8 @@ For an approved paid submission to MiniH3, explain that optional labels help mea
 
 [Check the video](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#video-limits) and use async mode. Check existing receipts first. Only on `409 breakdown_in_progress` use `error.details.job_id` to [recover the earlier job](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#resume-analysis). Without a usable ID, stop and check usage. First collection can cost money. Confirm approval before collecting with the original account.
 
+If a Grok breakdown ends with `breakdown_failed`, check usage and [review the default analyzer](https://minih3.dev/api-docs/en/guides/agents#v38) with the user. The failed attempt is free. A different analyzer needs a fresh quote and consent. A timeout alone gives no final status.
+
 ## Local review
 
 Give an editor a shot sheet they can correct. Use Python 3.10+ and local FFmpeg and ffprobe. Run `scripts/run.py` relative to this skill. Use a new output directory on each pass. No account or remote media service is needed.

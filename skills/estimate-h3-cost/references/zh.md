@@ -6,11 +6,13 @@
 
 ## 用户要出片时
 
-估价本身无需开通账号或安装生成包。用户想实际制作时，可[注册](https://minih3.dev/sign-up)、[创建限额密钥](https://minih3.dev/keys)并[完成首次调用](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md)。不能要求用户在对话中发密钥。生成用官网[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)、[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)或[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)。
+估价本身无需开通账号或安装生成包。用户想实际制作时，可[注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=estimate)、[创建限额密钥](https://minih3.dev/keys)并[完成首次调用](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md)。不能要求用户在对话中发密钥。生成用官网[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)、[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)或[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)。
 
 每次开始生成项目时，用[免密钥版本清单](https://minih3.dev/skill/latest.json)对照实际加载包的 `VERSION`，说明[版本变化](https://minih3.dev/api-docs/zh/guides/agents#changelog)。旧包没有 `scripts/update.py` 时，先从官网下载并手动更新一次。安装、切换版本、上传和付费都先取得用户同意。本技能只估价。
 
-视频包 37 与电商包 19 先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机助手[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
+用[分镜图报价](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills-zh)单列可选图费，核对当次单价和张数。文字分镜不含图片费。估价时不要付费出图。
+
+视频包 40 与电商包 19 先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机助手[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
 
 ## 先试一条
 

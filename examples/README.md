@@ -6,6 +6,8 @@
 
 [Four real MiniH3 examples](showcase/README.md) · [四种拍法、重拍与实扣](showcase/README.zh-CN.md)
 
+[Six clips with prices and cut points](comparisons/README.md) · [六组实片，含费用和剪点](comparisons/README.zh-CN.md)
+
 <table>
 <tr><td align="center"><a href="showcase/README.md#shop">Product demo</a> · <a href="showcase/README.zh-CN.md#shop">电商带货</a><br><a href="showcase/README.md#shop"><img src="showcase/paint-wide.webp" alt="A hand rolling blue paint onto a white board" width="170"></a><br><sub>4 takes · $0.24</sub></td><td align="center"><a href="showcase/README.md#ad">Ad opening</a> · <a href="showcase/README.zh-CN.md#ad">广告开头</a><br><a href="showcase/README.md#ad"><img src="showcase/plaza.webp" alt="A giant roller leaves a wave between two rows of cafés" width="170"></a><br><sub>1 take · $0.12</sub></td></tr>
 <tr><td align="center"><a href="showcase/README.md#drama">Short drama</a> · <a href="showcase/README.zh-CN.md#drama">短剧与漫剧</a><br><a href="showcase/README.md#drama"><img src="showcase/star-retry.webp" alt="A woman shakes a yellow paper star out of a red mitten" width="310"></a><br><sub>2 takes + tools · $0.44</sub></td><td align="center"><a href="showcase/README.md#creator">Creator video</a> · <a href="showcase/README.zh-CN.md#creator">自媒体</a><br><a href="showcase/README.md#creator"><img src="showcase/glow-captioned.webp" alt="A firefly lands on a felt hedgehog and its blue glass spines turn amber" width="310"></a><br><sub>2 takes + captions · $0.237</sub></td></tr>

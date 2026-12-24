@@ -2,21 +2,37 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
-**23 Dec · Can this key make the shot?** [Check Plus before uploading](../START.md#check-plus). Video 37 can do this for free. Include `--model minimax-h3-ref2va-plus` because the default check asks about a different model. With an older client, check the API directly. Each Plus segment needs a picture and a choice of 480p or 768p.
+**Dec 24 · [Video 40](versions.md#v40)**　[Keep your original](#single-file) · [Check another filename](#fetch-batch)
+
+**Dec 24 · [Video 39](versions.md#v39)**　[Price storyboard images](storyboard.md#stills) · [Hand off a clip and subtitles](finish.md#handoff) · [Resume a download](#single-file)
+
+**23 Dec · Only have Plus?** The default check in [Video 38](versions.md#v38) can pass. [Verify Plus directly](../START.md#check-plus) before trying the product example. Give each segment a photo and select 480p or 768p. Older clients can use the API check.
 
 **23 Dec 2026 · Help before you have a key.** Sign in to [MiniH3 support](https://minih3.dev/support) without a key, an agent or a positive balance. Check the same page for replies. If your agent already has an API key, the [ticket tool](https://minih3.dev/api-docs/en/tool_ticket) is still available. Never paste the key into a ticket.
 
-**Checked 23 Dec 2026 · Video pack 37 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 24 Dec 2026 · Video pack 40 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
 [Download a batch](#fetch-batch) · [Find a finished clip](#file) · [Check a batch](#batch) · [Choose a variant](#shopping) · [Get my product result](#collect) · [Check my video order](#retry) · [Country charts](#country)
 
+<a name="single-file"></a>
+
+### Dec 24 · The job finished. Where is the file?
+
+`completed` means rendering finished. [Fetch the original job](../START.md#recover) and note the expiry time and file path. On slow transfers, Video 40 reports progress after about 20 seconds, then about once a minute while bytes arrive. Keep `.part` and `.part.json` together.
+
+**Before retrying**, copy the existing video and both temporary files to a safe place. Even a complete clip can still have a `.part` name. If you lack FFmpeg and the original expires, a retry can leave you without that temporary copy. Keep the backup. Resume in the original directory with the same job ID.
+
+- **A filename is already in use.** Read the path printed by Video 40. A different clip can be saved beside the earlier one. A zero-byte placeholder can be replaced. Play the first and last seconds and listen through once.
+- **A file ends in `.unchecked`.** It still needs review. FFmpeg lets the pack try to decode the whole video. Without it, the pack checks length and structure only. Check the video yourself before delivering it.
+- **A single fetch exits with code 3.** The pack could not confirm a complete download. Check the expiry and try `fetch` again later. Use the original job ID. If it still fails, [contact support](https://minih3.dev/support). A new submission can cost money.
+
 <a name="fetch-batch"></a>
 
 ### Dec 23 · I need the finished clips from a batch
 
-Use **Video 37** and the account that submitted the batch. [Set up the CLI and key](../START.md#terminal). Paste the original batch name as input. Choose a different empty output folder for each batch. This only retrieves existing videos. It does not start generation.
+Use **Video 40** and the account that submitted the batch. [Set up the CLI and key](../START.md#terminal). Copy the whole block into your terminal. At the prompt, enter the original batch name. Choose a different empty output folder for each batch. Back up partial files before a retry. This only retrieves existing videos. It does not start generation.
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video-en/scripts/h3.py"
@@ -26,11 +42,11 @@ read -r batch_name && test -n "$batch_name" &&
 ```
 
 - **Some clips are still running.** Keep the folder and repeat the same download later. Each clip expires 24 hours after it finishes. Check the attempts against [the original list](#batch).
-- **Exit code 5.** Read the filenames in the warning. Version 37 leaves a questionable file intact. If the correct clip is available and a spare name is free, it can save another copy. Open that file first. Keep the originals and `.h3-films.json` private. If a file has no record and the original has expired, inspect it yourself. Move aside only files you know are wrong. Repeat `fetch` for missing clips. Do not run `submit` or `batch` for a download.
+- **Exit code 5.** Read the filenames in the warning. For batches, versions 37 through 40 leave a questionable file intact. If the correct clip is available and a spare name is free, it can save another copy. Open that file first. Keep the originals and `.h3-films.json` private. If a file has no record and the original has expired, inspect it yourself. Move aside only files you know are wrong. Repeat `fetch` for missing clips. Do not run `submit` or `batch` for a download.
 - **Still on Video 36?** That version skips nonempty files with matching names. Use a new empty folder for each batch and verify the contents yourself.
-- **One download stopped.** Keep its temporary files. Retry [the same job](../START.md#recover) with the same destination. If it has expired, [look for a copy](#file).
+- **One download stopped.** Back up the temporary files. Retry [the same job](../START.md#recover) with the same destination. If it has expired, [look for a copy](#file).
 
-We recovered two existing paid clips after a dropped transfer and a restart. Both matched the original files byte for byte. In controlled batch tests with real footage, Video 37 flagged both a five-byte placeholder and a changed file of the same size. [What changed](versions.md#v37)
+Using Video 37, we recovered two existing paid clips after a dropped transfer and a restart. Both matched the original files byte for byte. In controlled batch tests with real footage, Video 37 flagged both a five-byte placeholder and a changed file of the same size. [What changed](versions.md#v37)
 
 <a name="tool-status"></a>
 
@@ -46,6 +62,8 @@ This service update also keeps spaces in highlighted captions. Check the spacing
 
 **Keep the original job.** If the same [breakdown](https://minih3.dev/api-docs/en/tool_breakdown_v1) is running or waiting for collection, a duplicate submission returns `409 breakdown_in_progress` at no charge. With an async job, use `error.details.job_id` to [check the earlier analysis](workflow.md#resume-analysis). First collection can still charge for the work delivered. If you already have the ID, go straight to that step.
 
+**Grok breakdown ended with `breakdown_failed`.** Check the [official failure rule](https://minih3.dev/api-docs/en/guides/agents#v38) and your usage. The failed attempt is free. Avoid repeating the request. To try the default analyzer, remove `"model": "grok"`, quote the new attempt and get approval. For a timeout or a pending job, look up the original first.
+
 For a synchronous call that disconnected before the result was returned, [the result is lost and the call is free](https://minih3.dev/api-docs/en/guides/remake-flow). Wait for it to end and check usage. Use [async mode](workflow.md#breakdown) for your next approved analysis. Check [file limits](workflow.md#video-limits) first.
 
 These are service changes. The breakdown changes were independent of the pack release. Listed prices stayed the same. To get the new receipt checks, use [the current example](../examples/minih3/README.md#resume) in the same private folder.
@@ -56,11 +74,9 @@ These are service changes. The breakdown changes were independent of the pack re
 
 **Keep the job ID.** Check the [original job and charge](../START.md#recover) in the account you used. A missing download can still be a paid, completed video.
 
-| What you see | What to do next |
-| --- | --- |
-| `completed` and still within `expires_at` | Check your output folder for the same ID. If the file is missing, [download that job](api.md#download). The original is kept for 24 hours after completion. |
-| HTTP 409 with `artifact_not_ready` on download | Wait for `Retry-After` only if the wait ends before expiry. Retry the download only. If you cannot check the expiry, check the job first. |
-| HTTP 410 or the original has expired | Stop retrying. The original charge stands. Look for an existing copy below. |
+- **`completed` and still within `expires_at`.** Check your output folder for the same ID. If the file is missing, [download that job](api.md#download). The original is kept for 24 hours after completion.
+- **HTTP 409 with `artifact_not_ready` on download.** Wait for `Retry-After` only if the wait ends before expiry. Retry the download only. If you cannot check the expiry, check the job first.
+- **HTTP 410 or the original has expired.** Stop retrying. The original charge stands. Look for an existing copy below.
 
 **Already requested a transfer?** Find the same video in [your exports](https://minih3.dev/api-docs/en/exports_list), then [check its `export_id`](https://minih3.dev/api-docs/en/export_get) and open the destination file. For an earlier `store-v1` copy, [list saved assets](https://minih3.dev/api-docs/en/assets_list) and [get a fresh link](https://minih3.dev/api-docs/en/asset_get) for an active asset. Check other local project folders too. Keep private links out of shared logs. A new generation needs a new spending decision.
 
@@ -78,7 +94,7 @@ We checked both official clients with controlled download and batch responses, w
 
 **Start with one product page.** A [product card](https://minih3.dev/api-docs/en/tool_product_card_v1#from-a-link) can tell you which colors have a photo and which prices are missing. If you already have verified facts and your own photo, [make the shot](product-shot.md) without buying product data.
 
-1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 19 and Video 37, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
+1. [Create a limited key](../START.md#account) with access to the selected tool. Keep it on your machine. [Load the Chinese commerce pack with either video pack](../START.md#agent). Check that the agent actually sees Commerce 19 and Video 40, or review [what has changed since](https://minih3.dev/skill/latest.json). Ask before updating a working project.
 2. [Check the price for your site](cost.md#listing). Use a full, public product page for one item. Remove tracking and private information. Short links, search results and store pages do not qualify. The link goes to an outside data service.
 3. Give your agent the request below. Send the cleaned link only after deciding it may leave your device. If you prefer writing code, follow the [API example](https://minih3.dev/api-docs/en/tool_product_card_v1). Pick one route.
 
@@ -104,11 +120,13 @@ We checked both official clients with controlled download and batch responses, w
 - `unknown tool` means stop and check availability. Ask the seller for the exact variant, a cleared photo, verified claims and price conditions. Enter only facts they can confirm.
 - No ID after a timeout? Check the original request and usage. Do not submit again automatically.
 
-We checked the official docs and prices and tested pairing Commerce 19 with each Video 37 pack in a temporary project. The examples here do not claim a live order on every site.
+We checked the official docs and prices and tested pairing Commerce 19 with each Video 40 pack in a temporary project. The examples here do not claim a live order on every site.
 
 <a name="retry"></a>
 
 ### Did my submission go through?
+
+**No reply to a curl video submission?** The Video 40 example includes `Idempotency-Key`. It applies for 24 hours with the same account, key and unchanged request, including the image URL. Look for the original job first. If the old example omitted the key or you lost the record, check the job list and usage. A new key can start a new paid job.
 
 For `h3.py submit` keep `.h3-submits.json` in the original working directory. [Find the original job](../START.md#recover) before a retry. `list --idempotency-key` takes the original request key, never your API key. Keep command arguments private. With `unresolved`, wait. `not_found` can mean an expired key.
 
@@ -167,21 +185,37 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 
-**12 月 23 日 · 这把密钥能拍这一镜吗？** 上传前[免费检查 Plus](../START.zh-CN.md#check-plus)。在 37 版加上 `--model minimax-h3-ref2va-plus`，省略时检查的是另一个型号。旧包可直接查 API。只有 Plus 时，每一段都配图，选 480p 或 768p。
+**12 月 24 日 · [视频包 40](versions.zh-CN.md#v40)**　[按原单取回成片](#single-file-zh) · [核对另存文件](#fetch-batch-zh)
+
+**12 月 24 日 · [视频包 39](versions.zh-CN.md#v39)**　[先问分镜图多少钱](storyboard.md#stills-zh) · [把成片和字幕交给剪辑师](finish.md#handoff-zh) · [下载中断后续取](#single-file-zh)
+
+**12 月 23 日 · 只开了 Plus？** [视频包 38](versions.zh-CN.md#v38) 的默认检查可以通过。拍示例前仍要[免费确认 Plus](../START.zh-CN.md#check-plus)。每段准备一张图，选 480p 或 768p。旧包无法检查时可直接查 API。
 
 **12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需助手或账户余额。请回到同一页看回复。已配置密钥的助手仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
 
-**2026 年 12 月 23 日核对 · 视频包第 37 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 24 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
 [找已完成的片子](#file-zh) · [核对批量回执](#batch-zh) · [看款式](#shopping-zh) · [取商品结果](#collect-zh) · [查视频原单](#retry-zh) · [地区榜单](#country-zh)
 
+<a name="single-file-zh"></a>
+
+### 12 月 24 日 · 已完成，文件怎么还没到？
+
+`completed` 表示生成结束。用[原编号取片](../START.zh-CN.md#recover)，记录有效期和文件路径。传输较慢且持续收到数据时，40 版约在第 20 秒报进度，随后约每分钟更新。把 `.part` 和 `.part.json` 留在一起。
+
+**重取前先备份。** 把已有视频和两个临时文件复制到别处。下载完的片子可能仍叫 `.part`。如果电脑没有 FFmpeg，原片又过了有效期，重取可能丢失这份暂存片。保留备份，在原目录按原任务号续取。
+
+- **已经有同名文件。** 看视频包 40 打印的路径。不同的成片可能另存到了旁边。零字节占位文件可能被替换。打开正确副本，核对开头和结尾，再听一遍声音。
+- **文件名带 `.unchecked`。** 这份文件仍待核验。有 FFmpeg 时会尝试解码整条片子。没有时只核长度和结构。交付前请亲自播放检查。
+- **单条取片退出码为 3。** 还没确认取到完整视频。核对有效期，稍后按原任务号再运行 `fetch`。仍失败就[联系支持](https://minih3.dev/support)。重新提交可能再收费。
+
 <a name="fetch-batch-zh"></a>
 
 ### 12 月 23 日 · 怎么把整批做好的片子取回来？
 
-用**视频包 37** 和提交时的账号。[准备命令行和密钥](../START.zh-CN.md#terminal)，在提示后输入原批次名。每批第一次下载都单独选个空目录。这条命令只取已有结果，不会重新生成。
+用**视频包 40** 和提交时的账号。[准备命令行和密钥](../START.zh-CN.md#terminal)，把整段命令复制到终端，看到提示后输入原批次名。每批第一次下载都单独选个空目录。再次取片前先备份临时文件。这条命令只取已有结果，不会重新生成。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
@@ -191,11 +225,11 @@ read -r batch_name && test -n "$batch_name" &&
 ```
 
 - **还有几条没做完。** 保留目录，过会儿重跑同一条下载命令。每条片子从完成起各保留 24 小时。用[原清单和回执](#batch-zh)逐项核对重做次数和结果。
-- **退出码 5。** 先看提示里的文件名和另存路径。37 版会保留可疑文件。确认同名文件不对时，如果原片仍在且备用文件名可用，还会另存正确版本。先打开另存的那份。保留原件和 `.h3-films.json`，不要公开。旧文件没有记录、原片也过期时，需要自己验片。确定不对才移走。缺片只重跑 `fetch`，别重交 `submit` 或 `batch`。
+- **退出码 5。** 先看提示里的文件名和另存路径。批量取片时，37 至 40 版会保留可疑文件。确认同名文件不对时，如果原片仍在且备用文件名可用，还会另存正确版本。先打开另存的那份。保留原件和 `.h3-films.json`，不要公开。旧文件没有记录、原片也过期时，需要自己验片。确定不对才移走。缺片只重跑 `fetch`，别重交 `submit` 或 `batch`。
 - **仍用 36 版？** 同名非空文件会被跳过。每个批次先选空目录，再逐条核实内容。
-- **单条下载中断。** 保留临时文件，在同一目录按[原任务号](../START.zh-CN.md#recover)续取。过期则[找已有副本](#file-zh)。
+- **单条下载中断。** 先备份临时文件，在同一目录按[原任务号](../START.zh-CN.md#recover)续取。过期则[找已有副本](#file-zh)。
 
-我们用两笔已付费原单实测，中文包断线后续取，英文包退出重开后续取，均与原片逐字节相同。整批测试使用受控回包和真实影片，37 版标出了 5 字节占位文件，也识别出同样大小、内容已改的样本。[37 版变化](versions.zh-CN.md#v37)
+此前用视频包 37 和两笔已付费原单实测，中文包断线后续取，英文包退出重开后续取，均与原片逐字节相同。整批测试使用受控回包和真实影片，37 版标出了 5 字节占位文件，也识别出同样大小、内容已改的样本。[37 版变化](versions.zh-CN.md#v37)
 
 <a name="tool-status-zh"></a>
 
@@ -210,6 +244,8 @@ read -r batch_name && test -n "$batch_name" &&
 ### 12 月 23 日 · 拉片还没拿到，需要再交一次吗？
 
 **先找原任务。** 同一份[拉片](https://minih3.dev/api-docs/zh/tool_breakdown_v1)还在做，或做好了还没领，重复提交会收到 `409 breakdown_in_progress`，本次重复请求不收费。原来是异步任务时，用 `error.details.job_id` [取回原拉片](workflow.md#resume-analysis)。首次成功领取仍可能按交付内容收费。手里已有任务号就直接查。
+
+**Grok 拉片明确失败。** 如果终态是 `breakdown_failed`，按[官方说明](https://minih3.dev/api-docs/zh/guides/agents#v38)核对本次未扣费。不要重发原请求。先取得同意，再去掉 `"model": "grok"`，为默认分析方式另报一次价。超时、断网或仍在处理时先查原单。
 
 同步调用在返回结果前断线，[这次不收费，结果也取不到](https://minih3.dev/api-docs/zh/guides/remake-flow)。等原调用结束并核对用量。下次获准拉片先看[片源限制](workflow.md#video-limits)，选[异步提交](workflow.md#breakdown)。
 
@@ -243,7 +279,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 **先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
 
-1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 19、视频 37。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 19、视频 40。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
 2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
 3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
 
@@ -269,11 +305,13 @@ read -r batch_name && test -n "$batch_name" &&
 
 - 超时没拿到编号，先追原请求和用量，别自动重发。
 
-我们核对了正式文档、公开价和两个视频包 37 分别搭配电商包 19 的临时目录，还跑了两份首镜估价。尚未逐站验证实际交付。
+我们核对了正式文档、公开价和两个视频包 40 分别搭配电商包 19 的临时目录，还跑了两份首镜估价。尚未逐站验证实际交付。
 
 <a name="retry-zh"></a>
 
 ### 提交超时，原单受理了吗？
+
+**用 curl 交过视频，连接断了。** 视频包 40 的提交示例带 `Idempotency-Key`。同一账号、同一份请求、同一个键，24 小时内适用。图片链接也要原样保留。先查原单。旧命令没带键，或者记录丢了，先核任务列表和用量。补一个新键重新提交可能再扣费。
 
 用 `h3.py submit` 时保留原运行目录里的 `.h3-submits.json`。重试前先[找原单](../START.zh-CN.md#recover)。`list --idempotency-key` 填原请求键，切勿填 API 密钥。不要公开进程参数。`unresolved` 先等。`not_found` 也可能是请求键过期。
 

@@ -8,6 +8,8 @@ Choose a starting point. The [skills](../skills/README.md), [tools](../tools/REA
 
 Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the numbered requests and add a detail it must preserve, such as “the lid twists open.” Use cleared material. Ask what will be uploaded and what it will cost before approving each step. Keep keys out of chat.
 
+**Have a clip you can use?** [Read the shots](https://minih3.dev/handbook/read-a-video) · [Make your own version](https://minih3.dev/handbook/remake-your-version) · [Reuse one breakdown for several cuts](https://minih3.dev/handbook/one-breakdown-many-versions)
+
 <a name="commerce"></a>
 
 ## Commerce
@@ -19,9 +21,15 @@ Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the 
 <tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="Open the original reference" width="148"></a></td><td align="center"><a href="../examples/showcase/README.md#shop"><img src="../examples/showcase/paint-wide.webp" alt="A hand rolling blue paint onto a white board" width="148"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/product.md#en"><img src="../examples/comparisons/product.jpg" alt="An orange runner and a teal shoe splash down on separate reflective trays" width="280"></a>
+
+**[Swap the product photo](../examples/comparisons/product.md#en)** · Check the heel and strap before you compare the water. · [Remove a stray prop](../examples/comparisons/tripod.md#en)
+
 Muted preview. AI media for display only.
 
 A listing and no photo yet? [Pick the variant](../guides/updates.md#shopping) · [Price the lookup](../guides/cost.md#listing)
+
+**Follow a guide** · [Start with one photo](https://minih3.dev/handbook/photo-to-clip) · [Start with a product link](https://minih3.dev/handbook/link-to-clip)
 
 | I have | My next step |
 | --- | --- |
@@ -62,6 +70,10 @@ AI illustrations [for display only](../RIGHTS.md).
 <tr><td align="center"><a href="../examples/showcase/mitten.png"><img src="../examples/showcase/mitten-input.jpg" alt="Open the original reference" width="310"></a></td><td align="center"><a href="../examples/showcase/README.md#drama"><img src="../examples/showcase/star-retry.webp" alt="A woman shakes a yellow paper star out of a red mitten" width="310"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/retake.md#en"><img src="../examples/comparisons/retake.jpg" alt="The same projection booth above and below. A folded butterfly takes off differently in the two edits" width="280"></a>
+
+**[Retake one shot](../examples/comparisons/retake.md#en)** · The colored interval marks the 72 frames we replaced. · [A two-shot teaser](../examples/comparisons/trailer.md#en)
+
 Muted preview. AI media for display only.
 
 | I have | My next step |
@@ -74,7 +86,7 @@ AI illustrations [for display only](../RIGHTS.md).
 
 **Check the replacement locally**　[`plan-shot`](../tools/README.md#edit) → [`preview`](../tools/README.md#edit) → [`compare`](../tools/README.md#edit). Inspect the frames and sound on both sides of the replacement.
 
-[Try the four-shot script](../examples/mitten/README.md) · [Back to my material](../README.md#from-episode)
+[Try the four-shot script](../examples/mitten/README.md) · [Back to my material](../README.md#from-episode) · [Shoot the first scene of a story](https://minih3.dev/handbook/story-to-first-scene)
 
 1. **[Turn a story or script into a first scene](../guides/workflow.md#text).** Start from my authorized passage. Quote an outline only. After approval, check inferred speakers and [plan the shots](../guides/workflow.md#shots).
 2. **[Track characters across episodes](../guides/remake.md#series).** Break down the episodes in order. Show uncertain identity matches before merging the cast list.
@@ -93,6 +105,10 @@ AI illustrations [for display only](../RIGHTS.md).
 <tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="Open the original reference" width="148"></a></td><td align="center"><a href="../examples/showcase/README.md#ad"><img src="../examples/showcase/plaza.webp" alt="A giant roller leaves a wave between two rows of cafés" width="148"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/opening.md#en"><img src="../examples/comparisons/opening.jpg" alt="A full pastry enters on a plate beside a close-up of raspberry jam" width="280"></a>
+
+**[Change the first 3 s](../examples/comparisons/opening.md#en)** · Which opening shows the jam first?
+
 Muted preview. AI media for display only.
 
 | I have | My next step |
@@ -102,7 +118,7 @@ Muted preview. AI media for display only.
 
 **Use a local clip**　[`inspect`](../tools/README.md#inspect) → [`frames`](../tools/README.md#inspect). Check the file and extract the frames on either side of the cut. [Trace the lantern clip](../examples/field-test/README.md#trace).
 
-[Community ad projects](ads.md) · [Back to my material](../README.md#from-hook)
+[Community ad projects](ads.md) · [Back to my material](../README.md#from-hook) · [Compare ad openings](https://minih3.dev/handbook/ad-openings)
 
 1. **[Build a brand ad from a reference](../guides/workflow.md#breakdown).** Mark the opening, proof and call to action. Replace each with a cleared brand asset. Use [real app screens](../guides/launch.md) or [captured gameplay](../guides/game.md) where viewers need to see the product work.
 2. **[Test two openings](../guides/hook.md).** Use the same cut point, body and offer. Compare the transition before running a campaign. [Join approved shots](../guides/finish.md#join) if the files qualify.
@@ -118,9 +134,13 @@ Muted preview. AI media for display only.
 <tr><td align="center"><a href="../examples/showcase/hedgehog.png"><img src="../examples/showcase/hedgehog-input.jpg" alt="Open the original reference" width="310"></a></td><td align="center"><a href="../examples/showcase/README.md#creator"><img src="../examples/showcase/glow-captioned.webp" alt="A firefly lands on a felt hedgehog and its blue glass spines turn amber" width="310"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/timing.md#en"><img src="../examples/comparisons/timing.jpg" alt="Two takes of the same fictional adult model. A already shows the yellow jacket while B still shows a white T-shirt" width="280"></a>
+
+**[Retest the cut point](../examples/comparisons/timing.md#en)** · At 2.25 s, only one person has the jacket on.
+
 Muted preview. AI media for display only.
 
-**Several finished shots** → [Join clips, add music and captions, then check the cut](../guides/finish.md)
+**Several finished shots** → [Join clips, add music and captions, then check the cut](../guides/finish.md) · [Voiceover, music and subtitle guide](https://minih3.dev/handbook/voice-music-subtitles)
 
 [Join](../guides/finish.md#join) → [Voice](../guides/finish.md#voice) → [Music](../guides/finish.md#music) → [Captions](../guides/finish.md#captions) → [Check](../guides/finish.md#checks) → [Download](../guides/finish.md#download)
 
@@ -184,6 +204,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 用 [MiniH3 官方技能包](../START.zh-CN.md#agent)时，可把下方一条编号要求交给助手，加上不能拍错的细节，例如「瓶盖是旋开的」。只交有权使用的素材。每一步先确认上传清单和费用，密钥不要放进对话。
 
+**手里有授权参考片？** [先拆成镜头](https://minih3.dev/handbook/read-a-video?lang=zh) · [拍自己的版本](https://minih3.dev/handbook/remake-your-version?lang=zh) · [用同一份拆解做多版](https://minih3.dev/handbook/one-breakdown-many-versions?lang=zh)
+
 <a name="commerce-zh"></a>
 
 ### 电商带货
@@ -195,9 +217,15 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="打开原参考图" width="148"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#shop"><img src="../examples/showcase/paint-wide.webp" alt="手握橙柄滚筒在白色样板上滚出一道蓝漆" width="148"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/product.md#zh"><img src="../examples/comparisons/product.jpg" alt="橙鞋和青鞋先后落进浅水，左边看鞋跟，右边看搭扣" width="280"></a>
+
+**[同拍法换一款](../examples/comparisons/product.md#zh)** · 先对鞋跟和搭扣，再看水花。 · [去掉多余道具](../examples/comparisons/tripod.md#zh)
+
 去声预览。AI 素材仅作展示。
 
 只有商品页，还没准备好图片？[先选款](../guides/updates.md#shopping-zh) · [查每步费用](../guides/cost.md#listing-zh)
+
+**跟着手册做**　[从一张图开始](https://minih3.dev/handbook/photo-to-clip?lang=zh) · [从商品链接开始](https://minih3.dev/handbook/link-to-clip?lang=zh)
 
 | 手里有什么 | 从哪一步开始 |
 | --- | --- |
@@ -238,6 +266,10 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <tr><td align="center"><a href="../examples/showcase/mitten.png"><img src="../examples/showcase/mitten-input.jpg" alt="打开原参考图" width="310"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#drama"><img src="../examples/showcase/star-retry.webp" alt="洗衣店里，一颗黄色纸星星从红手套中掉出来" width="310"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/retake.md#zh"><img src="../examples/comparisons/retake.jpg" alt="放映室上下两版，红色纸蝴蝶从同一台放映机上以不同姿态起飞" width="280"></a>
+
+**[只补中间一镜](../examples/comparisons/retake.md#zh)** · 亮色时间段标出换掉的 72 帧。 · [两镜剪出预告](../examples/comparisons/trailer.md#zh)
+
 去声预览。AI 素材仅作展示。
 
 | 手里有什么 | 从哪一步开始 |
@@ -250,7 +282,7 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 **在本机检查补镜**　[`plan-shot`](../tools/README.md#edit) → [`preview`](../tools/README.md#edit) → [`compare`](../tools/README.md#edit)。查替换区间两侧的画面和声音。
 
-[跟做原创四镜戏](../examples/mitten/README.md#中文) · [回首页按素材选](../README.zh-CN.md#from-episode)
+[跟做原创四镜戏](../examples/mitten/README.md#中文) · [回首页按素材选](../README.zh-CN.md#from-episode) · [把故事拍成第一场](https://minih3.dev/handbook/story-to-first-scene?lang=zh)
 
 1. **[从小说或剧本做第一场戏](../guides/workflow.md#text)**　用我有权改编的片段，先报大纲费用。确认后核对推断的说话人和新增情节，再[分步做剧本和分镜](../guides/workflow.md#shots)。
 2. **[拆解整部剧，理清人物和剧情](../guides/remake.md#series-zh)**　按集序拆解。合并人物名单前，先给我看可能是同一人的角色和依据。
@@ -269,6 +301,10 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <tr><td align="center"><a href="../examples/showcase/roller.png"><img src="../examples/showcase/roller-input.jpg" alt="打开原参考图" width="148"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#ad"><img src="../examples/showcase/plaza.webp" alt="放大的滚筒在广场两排咖啡桌之间刷出一条水面，浪花涌起" width="148"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/opening.md#zh"><img src="../examples/comparisons/opening.jpg" alt="左边把整块酥卷送到桌上，右边从覆盆子果酱特写开始" width="280"></a>
+
+**[只改开头三秒](../examples/comparisons/opening.md#zh)** · 前三秒，哪边先看清果酱？
+
 去声预览。AI 素材仅作展示。
 
 | 手里有什么 | 从哪一步开始 |
@@ -278,7 +314,7 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 **用本地片源**　[`inspect`](../tools/README.md#inspect) → [`frames`](../tools/README.md#inspect)。先读规格，再取切点两边的帧。[用露营灯实片跟做](../examples/field-test/README.zh-CN.md#trace)。
 
-[社区广告项目](ads.md) · [回首页按素材选](../README.zh-CN.md#from-hook)
+[社区广告项目](ads.md) · [回首页按素材选](../README.zh-CN.md#from-hook) · [对比不同开场](https://minih3.dev/handbook/ad-openings?lang=zh)
 
 1. **[按参考广告的结构做品牌短片](../guides/workflow.md#breakdown)**　拆出开头、证明和结尾动作，逐项换成有权使用的品牌素材。需要证明功能时，用[真实 App 录屏](../guides/launch.md#最重要的是点击前后)或[游戏实机画面](../guides/game.md#让没玩过的人复述一遍)。
 2. **[同一条广告，试几个开头](../guides/hook.md#同一段实拍正文两种进入方式)**　接点、正文、优惠不动。先比较两个开头接回正文是否顺畅，投放效果另测。符合来源要求时可[拼接已确认的镜头](../guides/finish.md#join)。
@@ -294,9 +330,13 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <tr><td align="center"><a href="../examples/showcase/hedgehog.png"><img src="../examples/showcase/hedgehog-input.jpg" alt="打开原参考图" width="310"></a></td><td align="center"><a href="../examples/showcase/README.zh-CN.md#creator"><img src="../examples/showcase/glow-captioned.webp" alt="萤火虫落在小刺猬鼻尖上，蓝色玻璃刺一排排发出金光" width="310"></a></td></tr>
 </table>
 
+<a href="../examples/comparisons/timing.md#zh"><img src="../examples/comparisons/timing.jpg" alt="同一位虚构成年模特，左侧已穿上黄夹克，右侧还穿着白上衣" width="280"></a>
+
+**[试拍后核剪点](../examples/comparisons/timing.md#zh)** · 2.25 秒时，只有一边已穿上夹克。
+
 去声预览。AI 素材仅作展示。
 
-**几段已做好的镜头** → [剪拼、加人声配乐、上字幕、查成片](../guides/finish.md#中文)
+**几段已做好的镜头** → [剪拼、加人声配乐、上字幕、查成片](../guides/finish.md#中文) · [配音、音乐和字幕手册](https://minih3.dev/handbook/voice-music-subtitles?lang=zh)
 
 [拼接](../guides/finish.md#join) → [人声](../guides/finish.md#voice) → [配乐](../guides/finish.md#music) → [字幕](../guides/finish.md#captions) → [验片](../guides/finish.md#checks) → [下载](../guides/finish.md#download)
 

@@ -46,6 +46,10 @@ save_local("attached.json", attached)
 print(attached.get("needs"), attached.get("next"))
 ```
 
+**Check the slot first.** If `needs` only lists a setting, keep your product photo local. Check the chosen item, its state and the approved adaptation version. A setting reference describes the scene. Wait for a matching prop reference before uploading. In one two-shot test, `plan` returned `409 recast_name_left`. If you see it, check each shot for old names. If you cannot locate one, keep the version and error code for support. Stop before budget approval.
+
+**先看图要交给谁。** 若 `needs` 只有场景，暂缓上传商品图。核对刚才选中的商品、状态和确认过的改编版本。场景图用于描述环境，拿到匹配的道具引用后再交商品图。一次两镜试验中，`plan` 返回 `409 recast_name_left`。遇到它先逐镜查旧名。查不到就留存版本和错误码求助，暂停预算确认。
+
 **Upload.** Look up the right `ref` in the returned needs. For an item with a closed and an open state, check which state starts the segment. Enter the matching code, such as the actual prop-state reference in this run. Use the genuine item photo. The upload sends the local file when you approve it.
 
 **上传**　按返回的素材要求找实际 `ref`。杯盖开合状态不同，要看本段从哪种状态开始。输入当前流程里匹配的道具或状态引用，选择自家商品图。确认上传后会发送本机文件。
@@ -71,6 +75,10 @@ print(plan.get("quote"))
 Stop if required assets are missing, the brief was shortened in a material way, the wrong object survived or a segment lacks a reference. Check `quote.h3_total`, long shots and planned versus billed seconds. Additional images, voices and earlier analysis are separate. Re-plan from the newest response after corrections. This example only continues when the plan is complete.
 
 缺必需素材、关键描述被省略、旧商品仍在或某段没有参考图，都应先停。核 `quote.h3_total`、被拆长镜头和计划秒数与计费秒数。出图、语音和前置分析另算。修订后从最新响应重新排计划。只有确认完整才继续。
+
+**Blocked before the first take?** Check the [account and key](../START.md#check-plus) separately. A 403 `model_not_for_account` is about account access. `token_model_not_allowed` points to the key's model list. A 503 `video_line_paused` at `plan`, `approve_budget` or `submit_body` means save the latest run and return to that step after recovery. [Check the original request](#recover) first if a video might already have been sent. [Official guidance](https://minih3.dev/api-docs/en/guides/remake-flow#remake-warnings).
+
+**第一段开拍前被拦？** 分开[核账号和密钥](../START.zh-CN.md#check-plus)。403 `model_not_for_account` 要查账号能用哪些型号，`token_model_not_allowed` 要查密钥的型号清单。`plan`、`approve_budget` 或 `submit_body` 遇到 503 `video_line_paused`，保留最新进度，等恢复后回到原步骤。若可能发过视频请求，先[查原单](#recover)。[官方说明](https://minih3.dev/api-docs/zh/guides/remake-flow#remake-warnings)。
 
 <a name="approve"></a>
 

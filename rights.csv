@@ -49,6 +49,28 @@ catalog/tooling.md,CC-BY-4.0,original instructional text only
 catalog/trailers.md,CC-BY-4.0,original instructional text only
 catalog/workflows.csv,CC-BY-4.0,original worksheet or example text
 examples/README.md,CC-BY-4.0,original instructional text only
+examples/comparisons/README.md,CC-BY-4.0,original instructional text only
+examples/comparisons/README.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/comparisons/costs.csv,Reference,source or measurement records
+examples/comparisons/edits.csv,Reference,source or measurement records
+examples/comparisons/opening.jpg,Exhibit,display only
+examples/comparisons/opening.md,CC-BY-4.0,original instructional text only
+examples/comparisons/opening.mp4,Exhibit,display only
+examples/comparisons/product.jpg,Exhibit,display only
+examples/comparisons/product.md,CC-BY-4.0,original instructional text only
+examples/comparisons/product.mp4,Exhibit,display only
+examples/comparisons/retake.jpg,Exhibit,display only
+examples/comparisons/retake.md,CC-BY-4.0,original instructional text only
+examples/comparisons/retake.mp4,Exhibit,display only
+examples/comparisons/timing.jpg,Exhibit,display only
+examples/comparisons/timing.md,CC-BY-4.0,original instructional text only
+examples/comparisons/timing.mp4,Exhibit,display only
+examples/comparisons/trailer.jpg,Exhibit,display only
+examples/comparisons/trailer.md,CC-BY-4.0,original instructional text only
+examples/comparisons/trailer.mp4,Exhibit,display only
+examples/comparisons/tripod.jpg,Exhibit,display only
+examples/comparisons/tripod.md,CC-BY-4.0,original instructional text only
+examples/comparisons/tripod.mp4,Exhibit,display only
 examples/field-test/README.md,CC-BY-4.0,original instructional text only
 examples/field-test/README.zh-CN.md,CC-BY-4.0,original instructional text only
 examples/field-test/checks.csv,CC-BY-4.0,original worksheet or example text

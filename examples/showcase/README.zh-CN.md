@@ -4,6 +4,8 @@
 
 [English](README.md) · [注册和建密钥](../../START.zh-CN.md#account) · [用自己的图试拍](#choose) · [逐笔实扣](takes.csv) · [版本更新](../../guides/updates.md#中文)
 
+[下一辑 · 两种开头、换一款鞋和只补一镜](../comparisons/README.zh-CN.md)
+
 点动图打开去声 MP4。若浏览器直接下载，保存后播放。每组实扣包含重拍和工具，另制的 AI 参考图不计入。
 
 | 目标 | 播放 | 合计 |
@@ -150,6 +152,8 @@
 </table>
 
 **两次共 0.237 美元。** 第一条 0.105。第二条 0.12，加字幕 0.012，这个版本合计 0.132。没有另调配音或垫乐接口。
+
+[第 5 秒切一刀](../../guides/finish.md#handoff-zh)。用下面第二条去声视频和单独的 SRT，保留可编辑字幕。
 
 [首次试拍 · 7 秒](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow.mp4) · [实发要求](glow.txt) · [第二次 · 8 秒](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4) · [实发要求](glow-voice.txt) · [SRT](glow.zh.srt) · [VTT](glow.zh.vtt)
 

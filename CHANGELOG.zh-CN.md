@@ -2,6 +2,18 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+## 12 月 24 日 · 取回原片，保住已有文件
+
+[视频包 40](guides/versions.zh-CN.md#v40) 先检查下载的内容。新增[按原单取片](guides/updates.md#single-file-zh)的说明，告诉你同名时打开哪份文件、断线后先备份什么，以及怎样核对整批成片。
+
+## 12 月 24 日 · 先看一镜要花多少钱，再把成片交给剪辑师
+
+新增[两张分镜图的报价练习](guides/storyboard.md#stills-zh)、[八秒刺猬的剪辑交接](guides/finish.md#handoff-zh)和[取回原片的检查步骤](guides/updates.md#single-file-zh)。这些步骤使用单独安装的[官方视频包 39](guides/versions.zh-CN.md#v39)。
+
+## 12 月 23 日 · 只有 Plus 的密钥也能先查能拍什么
+
+[视频包 38](guides/versions.zh-CN.md#v38) 会列出可用型号、输入要求和 5 秒参考价。[第一条商品片](START.zh-CN.md#check-plus)仍单独确认 Plus。更新了[拉片失败后的处理](guides/workflow.md#resume-analysis)和[成片来源检查](guides/finish.md#中文)。电商包仍为 19，仓库客户端仍为 0.2.1。
+
 ## 12 月 23 日 · 提交前核对型号，下载时核对同名文件
 
 [视频包 37、电商包 19](guides/versions.zh-CN.md#v37)更新了第一次使用的步骤。先[查看这把密钥能否使用 Plus](START.zh-CN.md#check-plus)。如果整批取片遇到同名文件，[先看另存路径和退出码](guides/updates.md#fetch-batch-zh)。需要账号或账单帮助时，登录[客服](https://minih3.dev/support)即可，无需把信息贴在公开 Issue。旧单沿用原编号。GitHub 客户端仍为 0.2.1，已有接口的公开单价不变。

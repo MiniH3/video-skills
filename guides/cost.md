@@ -10,6 +10,8 @@
 
 [MiniH3 prices](https://minih3.dev/prices?lang=en) · [What we actually paid for six attempts](../examples/field-test/README.md) · [Price the swap in stages](product-swap.md#budget)
 
+**[Retest the cut point](../examples/comparisons/timing.md#en)** · $0.072 for the draft plus $0.090 for a second take. The edit point moved.
+
 **One five-second Plus shot at 480p costs about US$0.060.** [Open an account](../START.md#account) · [Make one with a photo](product-shot.md) · [Check the actual charge](../START.md#recover).
 
 If you make two billed attempts at that rate and keep one, the generation cost of that keeper is US$0.120. You decide whether a clip is usable. These are calculations using [public list prices](https://minih3.dev/api/pricing) checked on **22 December 2026**, with no account adjustment. Estimates alone never start a job.
@@ -29,17 +31,19 @@ Rates apply to the specified generation step. Check your account and the [model 
 
 ## Is the product lookup included in a shot?
 
-**Each step has its own price.** If you already have the exact product facts and an authorized photo, [go straight to one shot](product-shot.md). Otherwise, [ask for a card first](updates.md#shopping). These are [public prices](https://minih3.dev/api/pricing) in USD checked on 22 Dec 2026. Verify your account rate. A dash means the site has no separate fill listed. Add the data fees manually to your video estimate.
+**Each step has its own price.** If you already have the exact product facts and an authorized photo, [go straight to one shot](product-shot.md). Otherwise, [ask for a card first](updates.md#shopping). These are [public prices](https://minih3.dev/api/pricing) in USD checked on 22 Dec 2026. Verify your account rate. Add the data fees manually to your video estimate.
 
-| Site | [Card](https://minih3.dev/api-docs/en/tool_product_card_v1) | [Search page](https://minih3.dev/api-docs/en/tool_product_search_v1) | [Fill](https://minih3.dev/api-docs/en/tool_product_variants_v1) |
-| --- | ---: | ---: | ---: |
-| `1688` | 0.006 | 0.020 | — |
-| `aliexpress` | 0.004 | 0.004 | 0.004 |
-| `jd` | 0.006 | 0.006 | — |
-| `pinduoduo` | 0.013 | 0.013 | — |
-| `shopee` | 0.005 | 0.015 | — |
-| `taobao` | 0.011 | 0.032 | 0.011 |
-| `temu` | 0.006 | 0.004 | — |
+| Site | [Card](https://minih3.dev/api-docs/en/tool_product_card_v1) | [Search page](https://minih3.dev/api-docs/en/tool_product_search_v1) |
+| --- | ---: | ---: |
+| `1688` | 0.006 | 0.020 |
+| `aliexpress` | 0.004 | 0.004 |
+| `jd` | 0.006 | 0.006 |
+| `pinduoduo` | 0.013 | 0.013 |
+| `shopee` | 0.005 | 0.015 |
+| `taobao` | 0.011 | 0.032 |
+| `temu` | 0.006 | 0.004 |
+
+A separate [variant fill](https://minih3.dev/api-docs/en/tool_product_variants_v1) is listed for `aliexpress` (US$0.004) and `taobao` (US$0.011) only.
 
 - **I have a 1688 link.** One delivered card costs US$0.006. With one five-second Plus 480p generation, the estimate is **US$0.066**. The card alone does not start a video.
 - **I have keywords.** One nonempty 1688 page plus one selected card totals US$0.026. Including the same shot, **US$0.086**. A second nonempty page adds US$0.020. An empty page costs zero.
@@ -81,19 +85,23 @@ For an agent, keep the complete [estimate-h3-cost](../skills/estimate-h3-cost/SK
 2. If a submission times out, check the original request using its idempotency key. When its status is `unresolved`, wait and check again. A new request could create a second billable job.
 3. Sum the final charges for **all** attempts, including discarded takes. Divide by the number of shots you kept. If none passed, report what you spent and zero usable shots. Keep analysis, additional assets and editing separate.
 
+### Does a shot list include pictures?
+
+[Quote two storyboard images](storyboard.md#stills). On Dec 24 the read-only quote was 2 × US$0.0274 = **US$0.0548** for images alone. Skip this step if your existing pictures work. Confirm a fresh quote before generating. Budget separately for adaptation and video. [Exporting a timeline](finish.md#handoff) from existing files adds no MiniH3 charge.
+
 ## Budget a remake one decision at a time
 
 **Stop at a storyboard.** For a reference up to one minute long, the first complete shot, story and asset breakdown costs US$0.250 at the default rate. If the [adaptation checklist](adapt.md) shows that only the shot list will call a model, add US$0.020. That comes to **US$0.270 before video generation**. Estimate this second step with `adapt --stages shots`. If you already have a usable breakdown, count its cost once.
 
 Suppose you own a 12-second reference, already have the required media, and your actual plan allocates two billable segments of 5 and 7 seconds. The following example assumes the default analysis model, first complete delivery and one standalone adaptation. Every listed stage uses a model.
 
-| Decision | Calculation | Subtotal |
-| --- | --- | ---: |
-| [Analyze](https://minih3.dev/api-docs/en/tool_breakdown_v1) the reference for adaptation | One started minute of shots, story and assets | US$0.250 |
-| [Adapt](https://minih3.dev/api-docs/en/tool_adapt_v1) through storyboards | Three stages × US$0.020 | US$0.060 |
-| [Generate](https://minih3.dev/api-docs/en/tool_remake_v1) both planned segments at 480p | (5 + 7) × US$0.012 | US$0.144 |
-| **Total for these items** | One pass | **US$0.454** |
-| Repeat just segment 2 | Add 7 × US$0.012 | **US$0.538 including the repeat** |
+| Step and calculation | Subtotal |
+| --- | ---: |
+| [Analyze](https://minih3.dev/api-docs/en/tool_breakdown_v1) the reference for adaptation<br>One started minute of shots, story and assets | US$0.250 |
+| [Adapt](https://minih3.dev/api-docs/en/tool_adapt_v1) through storyboards<br>Three stages × US$0.020 | US$0.060 |
+| [Generate](https://minih3.dev/api-docs/en/tool_remake_v1) both planned segments at 480p<br>(5 + 7) × US$0.012 | US$0.144 |
+| **Total for these items**<br>One pass | **US$0.454** |
+| Repeat just segment 2<br>Add 7 × US$0.012 | **US$0.538 including the repeat** |
 
 ```sh
 python3 tools/h3_cost.py breakdown --seconds 12 --contents shot,story,asset
@@ -139,6 +147,8 @@ Treat the lines as separate examples. One command applies the same duration to e
 
 **一张商品图，先试 5 秒。** [快速开通](../START.zh-CN.md#account) · [提交一条](product-shot.md#中文) · [查实扣](../START.zh-CN.md#recover)。
 
+**[试拍后核剪点](../examples/comparisons/timing.md#zh)** · 先花 $0.072 试拍，再花 $0.090 重拍，换装点也变了。
+
 选 H3 `minimax-h3-ref2va-plus` 的 480p 档，按 2026 年 12 月 22 日[公开目录](https://minih3.dev/api/pricing)，一次生成约 **0.060 美元**。同价付费两次只采用一条，生成费就是每条 0.120 美元。估价操作本身不会下单。账号价格与真实扣退要看账单。
 
 | 想交付什么 | 单次生成估价和条件 |
@@ -163,17 +173,19 @@ python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p -
 
 ### 查商品资料算在出片费里吗？
 
-**分开算。** 已有准确资料和授权图，直接[试拍单图](product-shot.md#中文)。只有商品页时，先[让助手报一张卡的价格](updates.md#shopping-zh)。下表为 2026 年 12 月 22 日核对的[美元公开价](https://minih3.dev/api/pricing)，以账号实际费率为准。横线表示该站未列单独补款式的工具。把查资料的费用手动加到视频估价上。
+**分开算。** 已有准确资料和授权图，直接[试拍单图](product-shot.md#中文)。只有商品页时，先[让助手报一张卡的价格](updates.md#shopping-zh)。下表为 2026 年 12 月 22 日核对的[美元公开价](https://minih3.dev/api/pricing)，以账号实际费率为准。把查资料的费用手动加到视频估价上。
 
-| 站点 | [商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1) | [搜索一页](https://minih3.dev/api-docs/zh/tool_product_search_v1) | [补款式](https://minih3.dev/api-docs/zh/tool_product_variants_v1) |
-| --- | ---: | ---: | ---: |
-| `1688` | 0.006 | 0.020 | — |
-| 速卖通 | 0.004 | 0.004 | 0.004 |
-| 京东 | 0.006 | 0.006 | — |
-| 拼多多 | 0.013 | 0.013 | — |
-| Shopee | 0.005 | 0.015 | — |
-| 淘宝 | 0.011 | 0.032 | 0.011 |
-| Temu | 0.006 | 0.004 | — |
+| 站点 | [商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1) | [搜索一页](https://minih3.dev/api-docs/zh/tool_product_search_v1) |
+| --- | ---: | ---: |
+| `1688` | 0.006 | 0.020 |
+| 速卖通 | 0.004 | 0.004 |
+| 京东 | 0.006 | 0.006 |
+| 拼多多 | 0.013 | 0.013 |
+| Shopee | 0.005 | 0.015 |
+| 淘宝 | 0.011 | 0.032 |
+| Temu | 0.006 | 0.004 |
+
+[补款式](https://minih3.dev/api-docs/zh/tool_product_variants_v1)另计。速卖通 0.004 美元，淘宝 0.011 美元。其余站点未列单独补款式价格。
 
 - **有 1688 链接。** 交付一张卡 0.006 美元，另做一次 Plus 480p 5 秒，共约 **0.066 美元**。取卡不会开始出片。
 - **只有关键词。** 搜 1688 一页有结果再选一件取卡，共 0.026 美元。加同样一镜共约 **0.086 美元**。每多一页有结果，再加 0.020 美元。空页免费。
@@ -226,6 +238,10 @@ python3 tools/h3_cost.py finish --frames 1 --kuaishou 1 --lang zh
 | `product-check`、`text-check` | 商品、文字各自加在主档上，视频最长 120 秒。15 秒基础检查加这两项合计约 0.048 美元。提交前先看[哪些素材会交给模型](finish.md#checks)。 |
 | `store-7d`、`store-30d`、`store-90d` | [付费存储](https://minih3.dev/api-docs/zh/tool_store_v1)一次选一个期限，整段期限一次计费。 |
 | `--frames`、`--kuaishou` | 按截帧张数和[快手单条成功取片数](workflow.md#kuaishou)计算。截一张、取一条合计 0.0022 美元。 |
+
+### 分镜图和分镜文字分开算
+
+[给两镜询价](storyboard.md#stills-zh)。12 月 24 日只读报价是 2 × 0.0274 = **0.0548 美元**。这是两张图片的钱。已有可用参考图可以跳过。确认新报价再出图，另算改编和视频。用本机已有的片子和字幕[导出时间线](finish.md#handoff-zh)没有新增 MiniH3 费用。
 
 ### 只交分镜
 

@@ -11,11 +11,13 @@ Give a price for a clearly defined step. Use the user's language. For Chinese in
 
 ## If the user wants to make a clip
 
-Keep estimation read-only. When asked how to proceed, point to [account setup](https://minih3.dev/sign-up), [limited key creation](https://minih3.dev/keys) and the [first clip](https://github.com/MiniH3/video-skills/blob/main/START.md). Never request a key in chat. Use the official [English](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese](https://minih3.dev/skill/minih3-video.tar.gz) video pack for generation. For batch product work see the [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz).
+Keep estimation read-only. When asked how to proceed, point to [account setup](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=estimate), [limited key creation](https://minih3.dev/keys) and the [first clip](https://github.com/MiniH3/video-skills/blob/main/START.md). Never request a key in chat. Use the official [English](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese](https://minih3.dev/skill/minih3-video.tar.gz) video pack for generation. For batch product work see the [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz).
 
 Before a new generation project, compare the active pack’s `VERSION` with the [keyless version list](https://minih3.dev/skill/latest.json). Report available changes from the [changelog](https://minih3.dev/api-docs/en/guides/agents#changelog). Ask before installing, switching packs, uploading or submitting. If `scripts/update.py` is missing in an old generation pack, explain the one-time manual upgrade from the official download. A price check needs no generation pack or installation.
 
-For Video 37 and Commerce 19, quote one total and show each step. A public estimate needs no key. For a specific account, ask the user's agent to [verify Plus](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus) privately before picking a model. Never ask to see a key. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
+Count [optional storyboard images](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills) separately. A written shot list contains no image budget. Use the current image quote and the number of approved shots. Do not run paid generation from an estimate.
+
+For Video 40 and Commerce 19, quote one total and show each step. A public estimate needs no key. For a specific account, ask the user's agent to [verify Plus](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus) privately before picking a model. Never ask to see a key. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
 
 ## Choose the right estimate
 

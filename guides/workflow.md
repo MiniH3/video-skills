@@ -345,6 +345,9 @@ job = analyze()
 - **已有 `bk_` 编号**　跳过 `analyze()`。用原账号[加载函数](#setup)，执行 `job = input("作业编号 ").strip()`。用[项目示例](../examples/minih3/README.md#resume)时读原目录的回执。
 - **收到 `409 breakdown_in_progress`**　这次重复请求免费。如果服务返回原异步任务号，示例会把它留在 `job` 里。其他客户端读 `error.details.job_id`。原调用为同步时没有异步编号。拿不到可用的编号就等前次调用结束，核对用量。其他 409 另查原因。
 
+- If a Grok breakdown ends with `breakdown_failed`, check usage and [review the default analyzer](https://minih3.dev/api-docs/en/guides/agents#v38) with the user. The failed attempt is free. A different analyzer needs a fresh quote and consent. A timeout alone gives no final status.
+- 用 Grok 拉片收到终态 `breakdown_failed`，先核对本次未扣费。要换[默认分析方式](https://minih3.dev/api-docs/zh/guides/agents#v38)，重新报价，征得同意再提交。仅仅等得久或断线，先查原单。
+
 **Collect only if approved.** The first successful collection can cost money. Wait at least ten seconds, or longer if `Retry-After` says so. / **确认费用后再领。** 首次成功领取可能扣费。至少等十秒，`Retry-After` 更长就按它等。
 
 Save the ID privately before collecting. / 领取前在本机私下保存编号。

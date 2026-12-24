@@ -11,6 +11,8 @@ description: "Create timed storyboard panels, a separate shot list and a silent 
 
 [Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#shots) · [Example](https://github.com/MiniH3/video-skills/blob/main/research/drama.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
 
+If the user needs rendered frames, [price storyboard images using Video 40](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills). Convert the approved beats into the documented shot format. Stop at the quote unless the user approves the inputs and the separate image charge. Label local layouts, generated images and video results separately.
+
 Start with a scene or a timed rewrite. A multi-panel board can help with blocking but may appear in the output. For a single shot, select one approved reference, map the actual picture order and check visible people separately from speakers. Never upload the whole board by default.
 
 Run the local reviewer from this skill directory. For a service request, use a trusted client separately. Confirm upload rights, selected files, public estimate and the user's spending limit before any upload or paid step. Use a secret manager. Keep credentials and job records out of chat. Recover an uncertain request before retrying. Distinguish local work, API results and remaining manual checks.

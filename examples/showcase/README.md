@@ -4,6 +4,8 @@
 
 [中文](README.zh-CN.md) · [Sign up and get a key](../../START.md#account) · [Use your own image](#choose) · [Itemized charges](takes.csv) · [Updates](../../guides/updates.md)
 
+[Next set · Compare two openings, change a product and replace one shot](../comparisons/README.md)
+
 Open any moving image for the muted MP4. If it downloads, play the saved file. Each MiniH3 total includes retakes and paid tools. We made the AI reference images separately.
 
 | Goal | Play | Total |
@@ -150,6 +152,8 @@ The line means “Turns out you can’t hide a crush.” The voice and music cam
 </table>
 
 **US$0.237 for both tests.** Take 1 cost US$0.105. Take 2 cost US$0.12, plus US$0.012 for captions, or US$0.132 for that version. The soundtrack was part of generation. No separate voice or music service was used.
+
+[Cut at 5 seconds](../../guides/finish.md#handoff) with the muted clip and separate SRT below.
 
 [First test · 7s](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow.mp4) · [Brief](glow.txt) · [Second test · 8s](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4) · [Brief](glow-voice.txt) · [SRT](glow.zh.srt) · [VTT](glow.zh.vtt)
 

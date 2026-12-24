@@ -6,13 +6,13 @@
 
 [中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
-[One 5s product demo](guides/product-shot.md) cost **US$0.06** via the MiniH3 API. [Four takes cost US$0.24](examples/showcase/README.md#shop). [Plus 480p pricing](guides/cost.md).
+[5s product shot](guides/product-shot.md) **US$0.06** · [4 takes US$0.24](examples/showcase/README.md#shop)
 
-[Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar) · [Check Plus](START.md#check-plus) · [Get help without a key](https://minih3.dev/support)
+[Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [Help](#help)
 
-**[Updates](guides/updates.md)** · [Video 37 · Commerce 19](guides/versions.md#v37) · [Check batch files](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+**[Updates](guides/updates.md)** · [Video 40 · Recover a clip](guides/versions.md#v40) · [Image cost](guides/storyboard.md#stills) · [Timeline](guides/finish.md#handoff)
 
-[Find a workflow by input](#materials) · [Explore 287 projects](catalog/README.md)
+[6 edits](examples/comparisons/README.md) · [By material](#materials) · [8 guides](https://minih3.dev/handbook) · [287 projects](catalog/README.md)
 
 ## What do you want to make?
 
@@ -33,9 +33,20 @@ Open a clip to see the input, the brief and what we paid in USD, including retak
 </tr>
 </table>
 
-**[All four examples](examples/showcase/README.md)** · [Make one with your own image](examples/showcase/README.md#choose) · [Every charge](examples/showcase/takes.csv)
+**[First four examples](examples/showcase/README.md)** · [Make one with your own image](examples/showcase/README.md#choose) · [Every charge](examples/showcase/takes.csv)
 
 Muted MiniH3 previews. AI inputs and outputs for display only. Input image costs excluded.
+
+**Change one thing.** Open a still for the steps, or play the MP4.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="examples/comparisons/product.md#en"><strong>Swap the product photo</strong></a><br><a href="examples/comparisons/product.md#en"><img src="examples/comparisons/product.jpg" alt="An orange runner and a teal shoe splash down on separate reflective trays" width="278"></a><br><sub><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4">Play MP4</a> · $0.180</sub></td>
+<td width="50%" valign="top"><a href="examples/comparisons/opening.md#en"><strong>Change the first 3 s</strong></a><br><a href="examples/comparisons/opening.md#en"><img src="examples/comparisons/opening.jpg" alt="A full pastry enters on a plate beside a close-up of raspberry jam" width="278"></a><br><sub><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/opening.mp4">Play MP4</a> · $0.210</sub></td>
+</tr>
+</table>
+
+[Retake one shot](examples/comparisons/retake.md#en) · [Remove a stray prop](examples/comparisons/tripod.md#en) · [Retest the cut point](examples/comparisons/timing.md#en) · [A two-shot teaser](examples/comparisons/trailer.md#en) · [Costs and cuts](examples/comparisons/README.md)
 
 <a name="materials"></a>
 
@@ -51,24 +62,24 @@ Muted MiniH3 previews. AI inputs and outputs for display only. Input image costs
 <td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a></sub></td>
+<td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a> · <a href="examples/comparisons/product.md#en">Two products, two takes</a></sub></td>
 </tr>
 <tr>
 <td rowspan="3" align="center"><a href="catalog/scenes.md#drama"><img src="assets/scenes/drama.webp" width="166" alt="Drama · A woman looks back under a red umbrella"></a><br><strong><a href="catalog/scenes.md#drama">Drama</a></strong></td>
 <td><a name="from-episode"></a><strong>Drama footage I can adapt</strong> → <a href="guides/remake.md#episode">Remake one episode</a> · <a href="guides/remake.md#series">Keep the same cast across episodes</a><br><sub><a href="guides/workflow.md#breakdown">Break down footage</a> · <a href="research/drama.md">Five dramas tested</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a> · <a href="examples/showcase/README.md#drama">Compare both cuts</a></sub></td>
+<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a> · <a href="examples/showcase/README.md#drama">Compare both cuts</a> · <a href="examples/comparisons/trailer.md#en">Two-shot concept</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-retake"></a><strong>Two approved shots</strong> → <a href="guides/retake.md">Replace only the shot in between</a><br><sub><a href="skills/shot-retake/SKILL.md">Retake skill</a> · <a href="tools/README.md#edit">Check the cuts</a></sub></td>
+<td><a name="from-retake"></a><strong>Two approved shots</strong> → <a href="guides/retake.md">Replace only the shot in between</a><br><sub><a href="skills/shot-retake/SKILL.md">Retake skill</a> · <a href="tools/README.md#edit">Check the cuts</a> · <a href="examples/comparisons/retake.md#en">Watch a three-second insert</a></sub></td>
 </tr>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="166" alt="Ads · A sneaker and two detail shots"></a><br><strong><a href="catalog/scenes.md#ads">Ads</a></strong></td>
-<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a> · <a href="examples/showcase/README.md#ad">One generated opener</a></sub></td>
+<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a> · <a href="examples/showcase/README.md#ad">One generated opener</a> · <a href="examples/comparisons/opening.md#en">Match the final 157 frames</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a></sub></td>
+<td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a> · <a href="examples/comparisons/retake.md#en">Check the real cut points</a></sub></td>
 </tr>
 <tr>
 <td rowspan="1" align="center"><a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="166" alt="Creators · A creator recording at a microphone"></a><br><strong><a href="catalog/scenes.md#creators">Creators</a></strong></td>
@@ -94,6 +105,14 @@ AI illustrations [for display only](RIGHTS.md).
 [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [Prices](https://minih3.dev/prices?lang=en) · [All guides](guides/README.md) · [API session](examples/minih3/README.md#open) · [First segment](guides/first-segment.md)
 
 [Review a clip offline](workflows/review.html) · [Download and run locally](examples/README.md#local) · [More examples](examples/README.md) · **[Fix a bad take](guides/problems.md)**
+
+<a name="help"></a>
+
+## Need help or updating a pack?
+
+- **Before paying**　[Plus 480p pricing](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar) · [Check Plus](START.md#check-plus) · [Get help without a key](https://minih3.dev/support)
+- **Recover work**　[Check batch files](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status)
+- **Versions**　[Commerce 19](guides/versions.md#commerce19) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 ## What changed between takes?
 

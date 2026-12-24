@@ -2,19 +2,23 @@
 
 [English](START.md) · [首页](README.zh-CN.md) · [注册与建密钥](#account) · [助手](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover) · [求助](#help)
 
-**先准备一张你有权上传的商品照片。** 我们用 Plus 做一条 5 秒、480p 的方形视频。按 [2026 年 12 月 22 日公开价](https://minih3.dev/api/pricing)估算，一次约 **0.06 美元**，第二次再算一笔。只想看价格，直接跳到[免登录估价](#terminal)。
-
-也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
-
-[先看四类 MiniH3 实片](examples/showcase/README.zh-CN.md) · [用仓库里的命令行](tools/README.md#photo-zh)
+**用一张有权上传的商品图，拍 5 秒方形视频。** Plus 480p [单次约 0.06 美元](https://minih3.dev/api/pricing)。新账号有 [0.50 美元试用额度](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，够拍第一条。再拍另计。[只查价](#terminal)
 
 <a name="account"></a>
 
 ## 开通 MiniH3
 
-1. [注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start)并验证邮箱，或使用 Google 登录。按 [12 月 23 日开通说明](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，新账号的试用额度为 0.50 美元。按公开价，只做 5 秒视频，够试 8 次 480p 或 6 次 768p。其他工具费用另计。先查可用余额，够用就跳过充值。
-2. [创建 API 密钥](https://minih3.dev/keys)，建议为试拍设消费上限。确保允许 `minimax-h3-ref2va-plus` 且剩余额度足够。把密钥放进运行环境的密钥管理器，变量名为 `MINIH3_API_KEY`。不要发到对话、截图、代码或 Issue。
-3. 任选下面一种方式。同一条片只提交一次。生成请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原任务](#recover)。
+**[注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start) → [创建限额密钥](https://minih3.dev/keys) → [试拍一镜](#first-ask)**
+
+1. 邮箱注册时，10 分钟内把邮件里的 6 位验证码填回原页。可含字母和数字。没收到先查垃圾邮件，重发后只用最新一封。用 Google 登录可跳过验证邮件这一步。
+2. 给密钥设好试拍上限，允许 `minimax-h3-ref2va-plus` 并检查剩余额度。在运行环境的密钥管理器里设置 `MINIH3_API_KEY`，别发到聊天、截图、代码或 Issue。
+3. 选[助手](#agent)、[终端](#terminal)或 [API](guides/api.md#中文) 试拍。同一条片只提交一次。请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原单](#recover)。
+
+**先查余额，够用就跳过充值。** 按 12 月 24 日公开价，0.50 美元单做 5 秒视频够试 8 次 480p 或 6 次 768p。其他工具另计。
+
+也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
+
+[六组实片对照](examples/comparisons/README.zh-CN.md) · [四类上手案例](examples/showcase/README.zh-CN.md) · [用仓库里的命令行](tools/README.md#photo-zh)
 
 [只读密钥](https://minih3.dev/api-docs/zh/guides/start-and-billing#read-only-key)可以查看这个账号的所有视频和上传文件，同样需要保密。出片需要开通相应模型并有可用额度。[按其他场景开始](catalog/scenes.md#中文) · [查看更新](guides/updates.md#中文)
 
@@ -26,13 +30,15 @@
 
 ## 让助手做
 
+需要[能在电脑上运行命令、保存文件的助手](https://minih3.dev/api-docs/zh/guides/agents#need)。只有手机时，可先看[实片对照](examples/comparisons/README.zh-CN.md)。
+
 装过技能包？[核对当前版本](#refresh)后，把[试拍要求](#first-ask)交给助手。
 
-助手读不到刚配置的密钥时，先重启助手。桌面应用可完全退出后从已配置密钥的终端重新打开。新对话里请重发[试拍要求](#first-ask)，不要粘贴密钥。
+**助手找不到密钥？** 如果在终端里设置，完全退出助手，再从设置密钥的同一个窗口打开。只重发[试拍要求](#first-ask)。仍然失败就[逐项检查](https://minih3.dev/api-docs/zh/guides/agents#key-not-found)，不要向助手粘贴密钥。
 
-在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
+[查安装目录与 Windows 步骤](https://minih3.dev/api-docs/zh/guides/agents#install)。在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
 
-**手里只有商品链接？** 用中文电商包 19 搭配一个视频包 37。[先核对助手用的是哪一份](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
+**手里只有商品链接？** 用中文电商包 19 搭配一个视频包 40。[先核对助手用的是哪一份](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
 
 <a name="refresh"></a>
 
@@ -56,9 +62,11 @@
 
 ### 交给助手的第一项任务
 
+还没安装视频包？[先装好并重新加载](#agent)，也可[直接调 API](guides/api.md#中文)。
+
 把图片放在技能包之外、助手能读取的工作目录，文件名用 `product.jpg`。可复制下面两段。第二段是可选的来源标记，删掉也能试拍。
 
-> 读出当前加载的 MiniH3 视频包版本。37 版请用 `h3.py check --model minimax-h3-ref2va-plus` 免费核对，旧版可用 `GET /v1/models`。查不到就停下，不要切换型号。用本地 product.jpg 规划一条 5 秒方形商品镜头，模型 minimax-h3-ref2va-plus，480p。让镜头略微推近，保留原色、形状和标记，最后一秒停稳，不要配乐。先报一次的价格，等我同意再上传和提交一条。记下任务号，下载到 output，告诉我实际扣费和文件位置。超时查原任务，不重发。
+> 读出当前加载的 MiniH3 视频包版本。37 至 40 版请用 `h3.py check --model minimax-h3-ref2va-plus` 免费核对，旧版可用 `GET /v1/models`。查不到就停下，不要切换型号。用本地 product.jpg 规划一条 5 秒方形商品镜头，模型 minimax-h3-ref2va-plus，480p。让镜头略微推近，保留原色、形状和标记，最后一秒停稳，不要配乐。先报一次的价格，等我同意再上传和提交一条。记下任务号，下载到 output，告诉我实际扣费和文件位置。超时查原任务，不重发。
 >
 > 如支持，向我说明用途后，仅为本次提交设置 `MINIH3_SOURCE=github-video-skills` 和 `MINIH3_SOURCE_VERSION=0.2.1`。如我已关闭标记就省略。
 
@@ -67,6 +75,8 @@
 ### 如何关闭来源标记
 
 提交付费任务时，可随请求带上 `X-MiniH3-Source: github-video-skills` 和 `X-MiniH3-Source-Version: 0.2.1`，供 MiniH3 按版本汇总用量和扣费。这两个值人人相同，不另发请求。
+
+此次核对的是视频包 40 的单条和批量视频请求。其他工具可能单独构造请求。来源统计只覆盖实际带标的提交，无法用来计算全部使用人数。
 
 - **助手**　告诉助手省略来源标记。
 - **下方官方命令**　把 `MINIH3_SOURCE=…` 那一行替换为 `MINIH3_NO_SOURCE=1` 并保留行末的反斜杠。环境里已有标记时也能关掉。
@@ -111,14 +121,14 @@ read -rs MINIH3_API_KEY && export MINIH3_API_KEY
 
 先在本机[配置密钥](#key)。只想[估价](#terminal)可以跳过这步。以下两种检查任选一种，都不会上传图片或扣费。
 
-已装[视频包 37](#terminal)时，请明确指定 Plus。省略型号会检查另一个模型。
+[视频包 40](#terminal) 的 `python3 "$H3" check` 会列出密钥可用的视频型号、所需素材和 5 秒参考价。只有 Plus 也能通过。下面的商品例子指定使用 Plus，请用这条命令单独确认。37 版也可以用。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
 python3 "$H3" check --model minimax-h3-ref2va-plus
 ```
 
-确认提示中显示这把密钥可以使用 `minimax-h3-ref2va-plus`。出现可选清单不代表当前型号已通过。显示错误就停下，先核对模型名、密钥和账户权限。还要确认密钥允许提交、可用额度足够。
+确认 `minimax-h3-ref2va-plus` 通过，再核对提交权限和可用额度。指定型号不可用时，检查会以退出码 1 停下。若提交返回 `permission_denied`，先查可用型号、所需素材和费用。换型号前要征得同意。
 
 <details>
 <summary>沿用旧包或只用 GitHub 工具，直接查 API</summary>
@@ -162,9 +172,9 @@ PY
 
 ### 生成并保存一条视频
 
-把 `product.jpg` 放到技能包之外的项目文件夹，再从该文件夹执行。37 版会阻止在技能包内提交，避免升级时移动工作记录。**这一步会上传图片，受理后会扣费。** 只在同意本次费用时运行一次。脚本会提交、等待并把原片保存到 `./output`。
+把 `product.jpg` 放到技能包之外的项目文件夹，再从该文件夹执行。40 版会阻止在技能包内提交，避免升级时移动工作记录。**这一步会上传图片，受理后会扣费。** 只在同意本次费用时运行一次。脚本会提交、等待并把原片保存到 `./output`。
 
-视频包 37 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
+视频包 40 会按可选的 `MINIH3_SOURCE=…` 那一行，在提交视频时附上示例来源和版本。要关闭，删掉这行并在本终端运行 `export MINIH3_NO_SOURCE=1`。我们在发出请求前核过开关。视频包 34 忽略标记，不要为了补标重交。
 
 ```sh
 H3="$HOME/.local/share/minih3/minih3-video/scripts/h3.py"
@@ -175,13 +185,13 @@ python3 "$H3" submit --model minimax-h3-ref2va-plus \
   --wait --out ./output
 ```
 
-**5 秒是请求的片长。** [排队和生成](https://minih3.dev/api-docs/zh/get_video#wait-time)可能需要数分钟或更久。看到任务号就记下。37 版等待时约每两分钟提示一次进度。保留终端，最后按打印的文件路径打开原片。完成后 24 小时内取片，以 `expires_at` 为准。实际时长可能略有不同。打开原片，核对首帧、中间和最后一帧的形状、颜色与文字，再听一遍声音。提示词不能保证无音乐。先看[商品镜头的验收方法](guides/product-shot.md#中文)，再决定是否花钱重做。
+**5 秒是请求的片长。** [排队和生成](https://minih3.dev/api-docs/zh/get_video#wait-time)可能需要数分钟或更久。看到任务号就记下。40 版生成时约每两分钟提示一次进度。视频做好后，如果传输较慢且持续收到数据，约 20 秒开始显示已下载量，之后约每分钟一次。保留终端，最后按打印的文件路径打开原片。完成后 24 小时内取片，以 `expires_at` 为准。实际时长可能略有不同。打开原片，核对首帧、中间和最后一帧的形状、颜色与文字，再听一遍声音。提示词不能保证无音乐。先看[商品镜头的验收方法](guides/product-shot.md#中文)，再决定是否花钱重做。
 
 <a name="recover"></a>
 
 ## 查实扣、找回任务与下载
 
-**先分清是哪一笔。** 用视频包 33 至 37 提交过，保留原目录和 `.h3-submits.json`，[先查是否受理](guides/updates.md#retry-zh)。换目录或加 `--new` 可能另开付费单。查商品收到 `pd_` 任务号，按[原编号领取商品结果](guides/updates.md#collect-zh)。第一次领取可能扣费。
+**先分清是哪一笔。** 用视频包 33 至 40 提交过，保留原目录和 `.h3-submits.json`，[先查是否受理](guides/updates.md#retry-zh)。换目录或加 `--new` 可能另开付费单。查商品收到 `pd_` 任务号，按[原编号领取商品结果](guides/updates.md#collect-zh)。第一次领取可能扣费。
 
 看最近 5 条的任务号、状态和扣费。按你的任务号核对**单条**金额，也可查看[用量记录](https://minih3.dev/usage-logs)。提交超时或终端关闭后，先在新终端[恢复密钥](#key)再查询。没查到先核对时间与账号，别重新生成。
 
@@ -202,13 +212,15 @@ read -r TASK
 python3 "$H3" status "$TASK"
 ```
 
-只有 `completed` 且仍在有效期内，才在需要补下载时执行。原片已在本地就不用再取。
+确认原单状态为 `completed`，核对有效期 `expires_at`，先找本地副本。**重试前，把已有成片、`.part` 与 `.part.json` 另备一份。** 第一次下载用空目录。续取时保留原目录和文件名。
 
 ```sh
 python3 "$H3" fetch "$TASK" --out ./output
 ```
 
-**下载中断？** 用视频包 37，保留临时文件和输出目录，按原任务号只重跑上面的 `fetch`。多条片子可[按原批次名取回](guides/updates.md#fetch-batch-zh)。
+按视频包 40 打印的路径打开文件。同名时新片可能另存到了旁边。带 `.unchecked` 的文件仍待检查。播放到片尾，听一遍声音。文件为空或播不了，保留回执，[按原单排查](guides/updates.md#single-file-zh)。片子和字幕齐了，可以[交给剪辑师](guides/finish.md#handoff-zh)。
+
+**下载中断？** 保留临时文件和输出目录，按原任务号只重跑上面的 `fetch`。多条片子可[按原批次名取回](guides/updates.md#fetch-batch-zh)。
 
 **已完成却没下载到？** [先看有效期，再找已有副本](guides/updates.md#file-zh)。批量提交遇到退出码 4，先[逐行查受理情况](guides/updates.md#batch-zh)，避免重复付费。
 

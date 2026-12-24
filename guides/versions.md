@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 23 Dec 2026 against Video 37 and Commerce 19.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked 24 Dec 2026 against Video 40 and Commerce 19.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,45 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[37 Check access and files](#v37) · [Commerce 19 Prepare photos](#commerce19) · [36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[40 Recover a clip](#v40) · [39 Stills and timelines](#v39) · [38 Plus-only keys](#v38) · [37 Check access and files](#v37) · [Commerce 19 Prepare photos](#commerce19) · [36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
 These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v40"></a>
+
+## Video 40 · Which file should I open?
+
+[Fetch the original job](updates.md#single-file) while it is still available. Read the path the tool prints. An existing nonempty file stays in place. A different video can be saved alongside it. A zero-byte placeholder can be replaced.
+
+Video 40 checks each download before saving it. If it receives an empty or incomplete video, it tries to download it once more for free. That does not generate a new clip. Prices stayed the same in this update.
+
+- **Before you resume**, back up partial files. Back up any `.unchecked` copy and open it before you use or delete it. With FFmpeg the pack tries to decode the whole video. Without it the checks cover length and structure only.
+- **For several shots**, [check the batch](updates.md#fetch-batch) and match the filenames to your list. If it exits with code 5, a second copy may already be there.
+- **For storyboard images**, a short download is retried. [Check the original image order](storyboard.md#stills) before starting a new one.
+
+We retrieved two earlier orders. One landed beside a different file of the same name. We interrupted the other after 128 KiB, then retrieved only the remaining bytes. Both matched the originals byte for byte.
+
+[Official Video 40 notes](https://minih3.dev/api-docs/en/guides/agents#v40) · [Check the active pack](../START.md#refresh)
+
+<a name="v39"></a>
+
+## Video 39 · Can I check the framing before paying for a clip?
+
+- [Price one image per shot](storyboard.md#stills) with `stills.py`. A two-shot plan quoted US$0.0548 on Dec 24. Images cost extra. This check stopped at the quote. To open with two people, try a first reference that already shows both, then inspect frame zero.
+- [Try the hedgehog edit](finish.md#handoff) with `draft.py`. It writes a timeline, a media folder, a list and a separate SRT when supplied. Keep them together. We checked the files and timing, without testing import into a particular editor.
+- [Recover a finished clip](updates.md#single-file). Slow downloads show progress while data arrives. The sample curl submission now includes `Idempotency-Key`. A lost response still calls for [checking the original job](updates.md#retry). Existing jobs do not need to be resubmitted.
+
+[Official Video 39 notes](https://minih3.dev/api-docs/en/guides/agents#v39) · [Check the active pack](../START.md#refresh)
+
+<a name="v38"></a>
+
+## Video 38 · Why did my Plus-only key fail its first check?
+
+In Video 37, omitting the model name checked the standard model. That could stop a key that only had Plus. In Video 38, `h3.py check` lists available models and the cost of five seconds. A Plus-only key can pass. To follow the product example, [check Plus directly](../START.md#check-plus). Naming an unavailable model still gives exit code 1. The check is free and keeps your photo local.
+
+If a submission returns `permission_denied`, ask the agent to list available models, inputs and prices. Approve a change before it switches. For a Grok breakdown, [distinguish a pending job from a confirmed failure](workflow.md#resume-analysis). [Official notes](https://minih3.dev/api-docs/en/guides/agents#v38)
+
+We retrieved the model list and public prices from the live APIs and replayed them offline with the English and Chinese Video 38 clients. The default check and explicit Plus check passed. Asking for the unavailable standard model stopped. We submitted no video for this check.
 
 <a name="v37"></a>
 
@@ -33,7 +69,7 @@ Pair the Chinese commerce pack with either Video 37 pack or a newer one. Approve
 
 ## Video 36 · Download the shots that are ready
 
-[Fetch an existing batch](updates.md#fetch-batch) within 24 hours of each clip finishing. Use one folder per batch. Keep the original task IDs and check the files before delivery. If an individual download stops, repeat `fetch` with the same output path. We verified two previously paid clips against their original bytes after interruption.
+[Fetch an existing batch](updates.md#fetch-batch) within 24 hours of each clip finishing. Use one folder per batch. Keep the original task IDs and check the files before delivery. If an individual download stops, back up partial files and repeat `fetch` with the same output path. We verified two previously paid clips against their original bytes after interruption.
 
 Ask for a total before work starts and approve each extra take. [Save your progress before a break](remake.md#pause). Request [VTT with the first subtitle order](finish.md#captions) if you need it. The [official notes](https://minih3.dev/api-docs/en/guides/agents#v36) also cover Windows key setup and preserving remake progress. Listed prices for existing endpoints stayed the same.
 

@@ -10,6 +10,8 @@
 
 [先核片源](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#video-limits)，提交选异步。已有回执先查原单。仅遇到 `409 breakdown_in_progress` 才从 `error.details.job_id` 找回原异步编号。没拿到编号先停下核对。首次成功领取可能扣费，确认授权后用原账号按[查单步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#resume-analysis)办理。
 
+用 Grok 拉片收到终态 `breakdown_failed`，先核对本次未扣费。要换[默认分析方式](https://minih3.dev/api-docs/zh/guides/agents#v38)，重新报价，征得同意再提交。仅仅等得久或断线，先查原单。
+
 只处理有权查看的本地视频。需要 Python 3.10+、FFmpeg 和 ffprobe。以下命令均在本技能目录执行，输出目录每次换新。
 
 ```sh

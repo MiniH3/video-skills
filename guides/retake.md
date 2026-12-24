@@ -6,6 +6,8 @@
 
 **Start with the missing second.** [Test a replacement locally](../examples/one-shot/README.md). For a planned MiniH3 remake, [recover the approved version](workflow.md#recover) and check the saved run before paying for a redo. [Give your agent](../START.md#agent) the following request.
 
+**[Retake one shot](../examples/comparisons/retake.md#en)** · The colored interval marks the 72 frames we replaced.
+
 > Check existing takes first. Show the old shot, the replacement boundaries and the cost of changing only this segment. Wait for my approval. Preserve the original audio, subtitles and both neighbors.
 
 A cup is in the actor's left hand, switches hands in the middle shot and returns to the left. You want to preserve the approved cut on either side.
@@ -21,6 +23,8 @@ An interrupted job can be different from a failed job. The project's [adapter co
 ## 先看有没有可用备选
 
 **先确定哪几帧能换**　[本地复现一次越界检查](../examples/one-shot/README.md)。已有 MiniH3 复刻项目，先[找回确认稿](workflow.md#recover-zh)，再查现有流程的分段计划，确认重做范围和费用。可把以下任务交给[已配置的助手](../START.zh-CN.md#agent)。
+
+**[只补中间一镜](../examples/comparisons/retake.md#zh)** · 亮色时间段标出换掉的 72 帧。
 
 > 先查可用备选。列出旧镜头、替换起止帧和只重做这一段的费用。等我确认再做，保留原声、字幕和前后两镜。
 

@@ -8,6 +8,8 @@ Have a listing but no confirmed variant? [Compare the options](updates.md#shoppi
 
 **In MiniH3** · [Get set up](../START.md#account) → [Analyze the demo](workflow.md#breakdown) → [Change the product](workflow.md#adapt) → [Review the first segment](workflow.md#remake). [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [Check its version](../START.md#refresh).
 
+**[Swap the product photo](../examples/comparisons/product.md#en)** · Two new takes. The automatic remake stopped before rendering.
+
 **Worked edit / 跟做**　[Swap / 换品](../workflows/09-swap.md) · [See the answer format / 清单怎么填](../examples/minih3/README.md#answers) · [Order just one segment / 只提交首段](first-segment.md)
 
 **Only a product photo?** [Make one 5-second shot](product-shot.md) for about US$0.06 in generation fees at 480p Plus. **Have a TikTok link?** [See the budget through the first 10 seconds](#budget).
@@ -16,13 +18,13 @@ Have a listing but no confirmed variant? [Compare the options](updates.md#shoppi
 
 For a local file, [check the cost](cost.md) and confirm you can [upload the video for analysis](workflow.md#local). Request `shot`, `story` and `asset` together for adaptation. Add `script` if you need a transcript with speakers.
 
+**Can you select the product?** After the paid breakdown, open the [free adaptation intake](workflow.md#adapt) before ordering an outline. Look for your item among the replaceable props. If only a setting appears, stop and check the breakdown. A shoe mentioned in the description can still be missing from the prop list. If a new shot is enough, [use your photo](product-shot.md) and expect different motion.
+
 A reference clip shows a cup with a push-button lid. Your cup twists open. Keep the timing of the reveal, then shoot or verify the twist using your product. A push-button opening could misrepresent how it works.
 
-| Keep | Replace | Verify before another take |
-| --- | --- | --- |
-| Close-up at the start | Original branding and product | Correct model, lid, color and proportions |
-| Moment the viewer sees the result | Push with a twist | Grip, direction and actual mechanism |
-| Time for the closing message | Claim and offer | Current supporting evidence and destination |
+- **Opening close-up.** Use your product and branding. Check the model, lid, color and proportions.
+- **The reveal.** Keep the timing. Show a twist in place of a push. Check the grip, direction and actual mechanism.
+- **Closing message.** Keep its place in the edit. Verify the new claim, offer and destination against current evidence.
 
 1. [Break down](breakdown.md) the rights-cleared reference. Record what viewers see at each point.
 2. [Adapt](adapt.md) the demonstration and [plan](storyboard.md) the new shots. Mark functions that need real footage. See [daihuo-fanpai](https://github.com/wangcanyu/daihuo-fanpai/blob/3de5fbcbab6092e2f23b24056767235b95d0a55b/README.md#L30-L34) for how a separate project distinguishes migration from starting without a reference.
@@ -70,6 +72,8 @@ For a remake, [confirm the new lines and timing](workflow.md#adapt) and quote th
 
 [打开换品场景](https://minih3.dev/catalog/swap-product?lang=zh) · [只有商品图](https://minih3.dev/catalog/product-photo?lang=zh) · [一次真实分镜退回](../examples/field-test/review.md#中文) · [价格](https://minih3.dev/prices?lang=zh)
 
+**[同拍法换一款](../examples/comparisons/product.md#zh)** · 两次独立拍摄。自动换品试验在生成前停下。
+
 有商品链接，还没定款？先[逐款核对](updates.md#shopping-zh)，确认能用哪张照片再换品。[查询费](cost.md#listing-zh)在视频预算之外。
 
 **使用 MiniH3**　[快速开通](../START.zh-CN.md#account) → [拆参考片](workflow.md#breakdown) → [清单里换商品](workflow.md#adapt) → [验第一段](workflow.md#remake)。[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz) · [开工前核版本](../START.zh-CN.md#refresh)。
@@ -79,6 +83,8 @@ For a remake, [confirm the new lines and timing](workflow.md#adapt) and quote th
 > 保留卖点揭晓时间，把按键动作换成有实拍证据的旋盖动作。逐镜核对道具、手势、声音和口播。先交修改后的分镜，再报生成费。
 
 有本地参考片，先[看各步费用](cost.md#中文)并确认授权，再[上传给拉片工具](workflow.md#local)。改编要同时选镜头、剧情和资产。需要逐句核对说话人时，再加台词本。
+
+**清单里能选到商品吗？** 付费拉片后，先开[免费改编清单](workflow.md#adapt)，找到要替换的商品再考虑下单做大纲。画面报告写到了鞋，道具清单里仍可能没这双鞋。若只列了场景，先停下来检查拉片结果。只想拍一条新的商品镜头，可以[直接用自家照片](product-shot.md#中文)，动作时点可能变化。
 
 参考片用按键开盖，你的杯子需要旋开。可以借用「先给特写，再见开盖结果」的节奏。真实动作要换成自己商品的握法、旋转方向和开盖方式。
 

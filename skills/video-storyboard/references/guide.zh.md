@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#shots) · [案例](https://github.com/MiniH3/video-skills/blob/main/research/drama.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
 
+用户要看生成的分镜图时，先把确认过的节拍转成镜头表，用[视频包 40 询价](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills-zh)。图片另收费，未同意内容与费用就停在报价。本地布局、生成图和视频分开标明。
+
 从单场剧本或已定时的改编稿开始。多格图有助于讨论站位，也可能被画进成片。拍一镜先选定一张参考，核实图片顺序。出镜人和说话人分开验，不默认上传整板。
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。
