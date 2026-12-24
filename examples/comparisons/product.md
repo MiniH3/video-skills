@@ -32,7 +32,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ## 换一款鞋，还能沿用这场水花吗？
 
-[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让助手做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
+[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
 **[播放去声对照](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4)** · 6.54 秒 · 1.2 MB · [分项用量](costs.csv)
 
@@ -46,9 +46,9 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 > 我有两张商品图。用 Plus、768p 竖屏，各拍 6 秒。单只鞋落进浅水，侧面停稳。两次都沿用同一份要求和种子，每次只用对应的一张图。先列出两笔总价，等我同意上传和付费。
 
-把上面这段交给[已配置的助手](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
+把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
-打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两张图各估一次，参数用 `--seconds 6 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让助手按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
+打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两张图各估一次，参数用 `--seconds 6 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
 
 拿两张原图分别对鞋。搭扣变了就退回这条。若必须保留原广告的运镜，先在复刻清单里确认能选中商品。水花只作创意展示，不能说明鞋防水。
 

@@ -196,13 +196,13 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ## 中文
 
-[开通 MiniH3 和设限额](../START.zh-CN.md#account) · [让助手做](../START.zh-CN.md#agent) · [查费用](../guides/cost.md#中文) · [版本更新](../guides/updates.md#中文)
+[开通 MiniH3 和设限额](../START.zh-CN.md#account) · [让 AI 智能体做](../START.zh-CN.md#agent) · [查费用](../guides/cost.md#中文) · [版本更新](../guides/updates.md#中文)
 
 [电商带货](#commerce-zh) · [短剧与漫剧](#drama-zh) · [广告](#ads-zh) · [自媒体](#creators-zh) · [App](#app-zh) · [游戏](#game-zh) · [全部 24 个任务](tasks.md) · [照着做](../workflows/README.md) · [按任务选开源项目](../research/selection.md)
 
 先按手里的素材选。这里的[技能](../skills/README.md#中文)、[命令行工具](../tools/README.md#中文)和[练习](../workflows/README.md)由我们编写。[社区项目](README.md)由各自的作者维护。
 
-用 [MiniH3 官方技能包](../START.zh-CN.md#agent)时，可把下方一条编号要求交给助手，加上不能拍错的细节，例如「瓶盖是旋开的」。只交有权使用的素材。每一步先确认上传清单和费用，密钥不要放进对话。
+用 [MiniH3 官方技能包](../START.zh-CN.md#agent)时，可从下方选一项任务交给智能体，加上不能拍错的细节，例如「瓶盖是旋开的」。只交有权使用的素材。每一步先确认上传清单和费用，密钥不要放进对话。
 
 **手里有授权参考片？** [先拆成镜头](https://minih3.dev/handbook/read-a-video?lang=zh) · [拍自己的版本](https://minih3.dev/handbook/remake-your-version?lang=zh) · [用同一份拆解做多版](https://minih3.dev/handbook/one-breakdown-many-versions?lang=zh)
 
@@ -358,7 +358,7 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 试一段五秒录音
 
-[让助手加载视频包](../START.zh-CN.md#agent)。先确认人物肖像和录音可用于这条片。准备一张头像和恰好五秒的录音，可以这样交代。
+[让 AI 智能体加载视频包](../START.zh-CN.md#agent)。先确认人物肖像和录音可用于这条片。准备一张头像和恰好五秒的录音，可以这样交代。
 
 > 先看密钥是否允许 `minimax-h3-lipsync`。用 `portrait.jpg` 和 `voice.wav`，只估一条 480p 竖片，明确填 5 秒。列出要上传的文件，等我确认后再上传、付费。只提交一次，记下任务号并下载成片，等我看片。
 

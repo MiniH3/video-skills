@@ -35,6 +35,6 @@
   普通房源照转 15 秒房产短片。[Source · 依据](https://github.com/themadprompterdev/mad-prompters-real-estate-studio/blob/18c58f62156885e5dd2795685c6f19c0c7f946c3/README.md#L12)
 - [TryReelEstate/reel-estate-mcp](https://github.com/TryReelEstate/reel-estate-mcp) · Plugin · New footage<br>
   Provide a set of property photos to an assistant for a tour video.<br>
-  向助手提供房源照片来制作看房视频。[Source · 依据](https://github.com/TryReelEstate/reel-estate-mcp/blob/0ae5763914359e326bf571916ece633bfea4e44b/README.md#L3-L8)
+  把房源照片交给 AI 智能体，制作看房视频。[Source · 依据](https://github.com/TryReelEstate/reel-estate-mcp/blob/0ae5763914359e326bf571916ece633bfea4e44b/README.md#L3-L8)
 
 [Back to index](README.md) · [Suggest a correction](../CONTRIBUTING.md)

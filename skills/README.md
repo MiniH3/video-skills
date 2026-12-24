@@ -59,7 +59,7 @@ Repeat `--skill` for more, or run `python3 -ISB tools/export_skills.py --all --o
 | 短剧里只有一镜不对 | [补拍一镜](shot-retake/references/guide.zh.md) | 核对两个接点和未改范围 | [补中间一段](../guides/retake.md#先看有没有可用备选) |
 | 正文想保留的广告 | [换开头](ad-hook-swap/references/guide.zh.md) | 多版开头，核对正文和原声 | [估算并生成一个开头](../guides/hook.md#同一段实拍正文两种进入方式) |
 
-另有[估价助手](estimate-h3-cost/references/zh.md)和[九个基础工具](../tools/README.md#中文)。真正的付费提交有独立步骤。[官方视频包和电商包](../START.zh-CN.md#agent)各自维护、单独核版本。
+另有[估价技能](estimate-h3-cost/references/zh.md)和[九个基础工具](../tools/README.md#中文)。真正的付费提交有独立步骤。[官方视频包和电商包](../START.zh-CN.md#agent)各自维护、单独核版本。
 
 ### 本地试一遍
 
@@ -74,7 +74,7 @@ python3 -ISB examples/mitten/build.py --language zh --out work/手套
 
 ### 单独使用
 
-先读所选技能的说明。在完整仓库可以直接运行。助手需要单独目录时，在根目录导出技能及配套程序。导出只写新目录，不装软件、不动助手设置，也不复制用户项目。
+先读所选技能的说明。在完整仓库可以直接运行。如果 AI 智能体需要单独的技能目录，在根目录导出技能及配套程序。导出只写新目录，不装软件、不改智能体的设置，也不复制用户项目。
 
 ```sh
 python3 -ISB skills/video-breakdown/scripts/run.py --help
@@ -82,6 +82,6 @@ python3 -ISB tools/export_skills.py --skill video-breakdown --out work/选中
 python3 -ISB work/选中/video-breakdown/scripts/run.py --check --language zh
 ```
 
-多选时重复 `--skill`。要全部导出就执行 `python3 -ISB tools/export_skills.py --all --out work/七个技能`。把**导出的完整技能目录**放到助手支持的位置，重载后核当前路径。仅复制仓库里的 `SKILL.md` 会缺运行程序。升级时另导出一个目录，确认能用再换。[使用许可](../RIGHTS.md#中文)
+多选时重复 `--skill`。要全部导出就执行 `python3 -ISB tools/export_skills.py --all --out work/七个技能`。把**导出的完整技能目录**放到智能体能读取的位置，重载后核当前路径。仅复制仓库里的 `SKILL.md` 会缺运行程序。升级时另导出一个目录，确认能用再换。[使用许可](../RIGHTS.md#中文)
 
 > 用 $video-breakdown 看本地视频，给我可改镜表。先展示第一处不确定剪点的两侧，分清所见和推测。任何上传前停下来。

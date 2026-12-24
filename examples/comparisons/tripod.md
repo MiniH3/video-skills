@@ -32,7 +32,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ## 想把镜头固定，屋里却多了个三脚架
 
-[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让助手做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
+[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
 **[播放去声对照](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/tripod.mp4)** · 7.29 秒 · 1.0 MB · [分项用量](costs.csv)
 
@@ -46,9 +46,9 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 > 用我的空房图。先报 Plus、768p、7 秒竖片一条的价格。画面保持静止，开始能看全地板。地毯先铺开，再出现小圆桌和两把蓝椅。窗框别动。等我同意再传图和扣费。
 
-把上面这段交给[已配置的助手](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
+把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
-打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两版分别估价，参数用 `--seconds 7 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让助手按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
+打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两版分别估价，参数用 `--seconds 7 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
 
 先对照首尾两帧的窗角，再盯着地毯展开时的地面。改写机位要求在这组有帮助，每次仍要重新检查。
 

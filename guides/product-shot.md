@@ -75,7 +75,7 @@ These are separate projects and resources. For clients that send a local image, 
 
 [MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [一张滚筒图试拍四次](../examples/showcase/README.zh-CN.md#shop) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh) · [只有链接？先选款](updates.md#shopping-zh) · [查询费](cost.md#listing-zh)
 
-**第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给助手](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
+**第一次用 MiniH3**　[快速注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [创建限额密钥](https://minih3.dev/keys) → [装客户端并查单价](../START.zh-CN.md#terminal)。也可以[交给 AI 智能体](../START.zh-CN.md#agent)或[直接调单图 API](api.md#中文)。同一条片选一种方式。
 
 **[去掉多余道具](../examples/comparisons/tripod.md#zh)** · 地毯展开时，看拱窗左边。
 

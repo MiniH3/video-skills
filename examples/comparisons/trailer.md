@@ -32,7 +32,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ## 什么时候揭晓这辆车其实在桌上？
 
-[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让助手做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
+[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
 **[播放预告](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/trailer.mp4)** · 10 秒 · 3.0 MB · [分项用量](costs.csv)
 
@@ -46,7 +46,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 > 我有一张模型车图。先给两条 7 秒、768p 的 Plus 横片报价。第一镜贴地跟车越坡，第二镜拉高揭晓桌面赛道。两镜保留红色车身和琥珀色座舱。等我同意再上传和扣费。交两条原片和 10 秒剪辑。
 
-把上面这段交给[已配置的助手](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
+把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
 打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两镜分别估价，参数用 `--seconds 7 --tier 768p --orientation landscape`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。
 

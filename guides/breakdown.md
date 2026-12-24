@@ -44,7 +44,7 @@ Already collected? [Read the local file](../examples/minih3/README.md#resume) ev
 
 **有授权参考片，想交一张能改的镜表。** 先记源片时间基准、镜号、入点和下一镜首帧。画面可见的事实、声音、推测和待查项分栏。只交镜表就可以结束。
 
-**想读一份报告？** [拉片接口](https://minih3.dev/api-docs/zh/tool_breakdown_v1)用 `audio_language` 标注片中说的语言。另要中文或英文报告，分别设 `report_language` 为 `zh` 或 `en`。需要其他语言时，取回报告后请助手翻译，保留原镜号和时间码。
+**想读一份报告？** [拉片接口](https://minih3.dev/api-docs/zh/tool_breakdown_v1)用 `audio_language` 标注片中说的语言。另要中文或英文报告，分别设 `report_language` 为 `zh` 或 `en`。需要其他语言时，取回报告后请 AI 智能体翻译，保留原镜号和时间码。
 
 **选一种片源。** `task_id`、`video_url`、`upload_id` 三选一。`seconds` 填文件实际秒数，保留小数。使用 `async: true`，私下保存返回的拉片作业编号。
 

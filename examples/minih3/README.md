@@ -151,7 +151,7 @@ save_local("read-through.md", report_for(source, "zh"))
 
 To edit rows, retrieve the **shot record ID** rather than the async job ID. Pick the list containing actual shots by its path, count and columns. The helper reads the returned field names. If it finds no table, use the report or inspect the saved JSON privately. Never guess which list contains shots.
 
-想改表格时取**镜头记录号**。先看列表位置、行数和列名，确认哪一组是镜头行，再输入编号。助手按实际返回识别列。找不到时看报告，或在本机检查保存的 JSON。别把异步任务号填在这里。
+想改表格时取**镜头记录号**。先看列表位置、行数和列名，确认哪一组是镜头行，再输入编号。示例脚本会读取接口实际返回的列名。找不到时看报告，或在本机检查保存的 JSON。别把异步任务号填在这里。
 
 ```python
 record = report["contents"]["shot"]["record_id"]

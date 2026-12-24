@@ -66,7 +66,7 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 
 [直接开始分段](workflow.md#remake) · [计划前先核对模型](../START.zh-CN.md#check-plus) · [快速开通 MiniH3](../START.zh-CN.md#account)
 
-从有权改编的片源开始。按 [MiniH3 单集流程](https://minih3.dev/api-docs/zh/guides/remake-flow)，由 Agent 逐步调用，你依次确认大纲、剧本和分镜。只要分镜时，可以在这里停下。
+从有权改编的片源开始。按 [MiniH3 单集流程](https://minih3.dev/api-docs/zh/guides/remake-flow)，让 AI 智能体逐步调用接口，你依次确认大纲、剧本和分镜。只要分镜时，可以在这里停下。
 
 1. 先看[拉片](breakdown.md#中文)中的人物、剧情和镜头，再做[改编](adapt.md#中文)并核对[分镜](storyboard.md#中文)。做带货片换品，直接看[换品指南](product-swap.md#中文)。
 2. 看 [MiniH3 复刻计划](https://minih3.dev/api-docs/zh/tool_remake_v1)，核实选中的参考、还缺的图片和声音、模型、段数和费用。保留最新进度。没确认前不发付费任务。

@@ -22,7 +22,7 @@ Choose the point where both versions enter the same product demonstration. Save 
 
 ## 同一段实拍正文，两种进入方式
 
-**先找到原广告的第一个切点**　[拉片取时间码](workflow.md#breakdown)，或在剪辑软件里手工标记。需要新开头时，把有权使用的商品图和下面的任务交给 [MiniH3 助手](../START.zh-CN.md#agent)。
+**先找到原广告的第一个切点**　[拉片取时间码](workflow.md#breakdown)，或在剪辑软件里手工标记。需要新开头时，把有权使用的商品图和下面的任务交给[已接入 MiniH3 的 AI 智能体](../START.zh-CN.md#agent)。
 
 **[只改开头三秒](../examples/comparisons/opening.md#zh)** · 前三秒，哪边先看清果酱？
 

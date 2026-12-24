@@ -32,7 +32,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ## 第一眼看整块酥卷，还是看果酱？
 
-[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让助手做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
+[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
 **[播放去声对照](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/opening.mp4)** · 9.54 秒 · 2.3 MB · [分项用量](costs.csv)
 
@@ -46,7 +46,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 > 我的广告正文已经定了。用我给的酥卷图，先报 Plus、768p 两条 4 秒竖版开头的总价。A 让盘子滑入全景，B 先看果酱特写。等我同意后上传、提交。两个开头各用 3 秒，共用原正文，交两版剪辑和原片。
 
-把上面这段交给[已配置的助手](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
+把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
 打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两个开头各拍一条，参数用 `--seconds 4 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。缺正文时另报一条 `--seconds 6`。
 

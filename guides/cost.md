@@ -173,7 +173,7 @@ python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p -
 
 ### 查商品资料算在出片费里吗？
 
-**分开算。** 已有准确资料和授权图，直接[试拍单图](product-shot.md#中文)。只有商品页时，先[让助手报一张卡的价格](updates.md#shopping-zh)。下表为 2026 年 12 月 22 日核对的[美元公开价](https://minih3.dev/api/pricing)，以账号实际费率为准。把查资料的费用手动加到视频估价上。
+**分开算。** 已有准确资料和授权图，直接[试拍单图](product-shot.md#中文)。只有商品页时，先[让 AI 智能体报一张商品卡的费用](updates.md#shopping-zh)。下表为 2026 年 12 月 22 日核对的[美元公开价](https://minih3.dev/api/pricing)，以账号实际费率为准。把查资料的费用手动加到视频估价上。
 
 | 站点 | [商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1) | [搜索一页](https://minih3.dev/api-docs/zh/tool_product_search_v1) |
 | --- | ---: | ---: |
@@ -204,7 +204,7 @@ python3 tools/h3_cost.py video --model minimax-h3-r2v-1080p --resolution 1080p -
 python3 tools/h3_cost.py photo --budget-usd 1 --lang zh
 ```
 
-给 Agent 时保留完整的[估价技能目录](../skills/estimate-h3-cost/SKILL.md)，包含脚本和数据。`photo` 与[首次出片](../START.zh-CN.md#run)的模型和档位一致。旧的 `product` 仍估算 r2v-1080p 的 480p 无声片。[单图直传例子](api.md#中文)选 768p，五秒约 0.075 美元。
+让 AI 智能体估价时，保留完整的[估价技能目录](../skills/estimate-h3-cost/SKILL.md)，包含脚本和数据。`photo` 与[首次出片](../START.zh-CN.md#run)的模型和档位一致。旧的 `product` 仍估算 r2v-1080p 的 480p 无声片。[单图直传例子](api.md#中文)选 768p，五秒约 0.075 美元。
 
 <a name="check-charge-zh"></a>
 

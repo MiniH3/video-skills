@@ -20,7 +20,7 @@
 
 **Using an agent?** [Load the current video pack](../START.md#agent) and give it the request in the row you need below. Work with your own or licensed material. Explain where the material will go and quote each billable step before proceeding. Save job IDs and approved versions privately.
 
-**用助手**　[加载当前视频包](../START.zh-CN.md#agent)后，直接选下方对应任务的委托语。只用自有或授权素材。每一步先说清要上传什么、预计花多少，再决定是否继续。任务号、批准的版本和返回内容都要私下保存。
+**用 AI 智能体**　[加载当前视频包](../START.zh-CN.md#agent)后，直接选下方对应任务的委托语。只用自有或授权素材。每一步先说清要上传什么、预计花多少，再决定是否继续。任务号、批准的版本和返回内容都要私下保存。
 
 <a name="setup"></a>
 

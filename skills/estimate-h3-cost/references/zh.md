@@ -12,7 +12,7 @@
 
 用[分镜图报价](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills-zh)单列可选图费，核对当次单价和张数。文字分镜不含图片费。估价时不要付费出图。
 
-视频包 40 与电商包 19 先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机助手[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
+视频包 40 与电商包 19 先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机的 AI 智能体[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
 
 ## 先试一条
 

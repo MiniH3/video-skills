@@ -42,7 +42,7 @@
 
 ## 12 月 22 日 · 任务完成了，片子在哪？
 
-本地没看到文件，先按任务号[找原片和已有副本](guides/updates.md#file-zh)，避免重付一笔。批量提交的数字对不上时，[先查哪些行已受理](guides/updates.md#batch-zh)。[视频包 34 和电商包 16](guides/versions.zh-CN.md#v34)还让助手先核对实际加载的包。这次更新的接口和单价都没变。
+本地没看到文件，先按任务号[找原片和已有副本](guides/updates.md#file-zh)，避免重付一笔。批量提交的数字对不上时，[先查哪些行已受理](guides/updates.md#batch-zh)。[视频包 34 和电商包 16](guides/versions.zh-CN.md#v34)还会让 AI 智能体先核对实际加载的包。这次更新的接口和单价都没变。
 
 ## 12 月 22 日 · 只有商品链接，要花多少才能试拍？
 
@@ -52,7 +52,7 @@
 
 ## 12 月 20 日 · 我装的版本要不要换？
 
-这次汇总把仓库历史和 [MiniH3 各版变化](guides/versions.zh-CN.md)放在一起。仓库标签 `notes-2026-12-20.2` 标记这份资料的版本。要查助手实际用的技能包，请[读它加载的 `VERSION`](START.zh-CN.md#refresh)。如果手里已经有任务号，先[找到原任务](START.zh-CN.md#recover)。
+这次汇总把仓库历史和 [MiniH3 各版变化](guides/versions.zh-CN.md)放在一起。仓库标签 `notes-2026-12-20.2` 标记这份资料的版本。要查 AI 智能体实际用的技能包，请[读它加载的 `VERSION`](START.zh-CN.md#refresh)。如果手里已经有任务号，先[找到原任务](START.zh-CN.md#recover)。
 
 下面按公开提交倒序回看。时间为 2026 年，UTC+8。旧版链接留作对照，今天动手请用[当前指南](guides/README.md)。
 
@@ -66,7 +66,7 @@
 
 ## 12 月 20 日 09:42 · 命令在哪儿？
 
-从搜索直接进到商品图指南的人，已经选好了任务。我们把[实际提交命令](https://github.com/MiniH3/video-skills/blob/91dedec02cc361a69a7e81a3d89454cee4821584/guides/product-shot.md)写在这一步，旁边给出开通、限额、估价、下载和断线后查原单的入口。今天可以选[让助手做](START.zh-CN.md#agent)、[终端调用](START.zh-CN.md#terminal)或[直接调 API](guides/api.md#中文)。
+从搜索直接进到商品图指南的人，已经选好了任务。我们把[实际提交命令](https://github.com/MiniH3/video-skills/blob/91dedec02cc361a69a7e81a3d89454cee4821584/guides/product-shot.md)写在这一步，旁边给出开通、限额、估价、下载和断线后查原单的入口。今天可以选[让 AI 智能体做](START.zh-CN.md#agent)、[终端调用](START.zh-CN.md#terminal)或[直接调 API](guides/api.md#中文)。
 
 [查看这次提交](https://github.com/MiniH3/video-skills/commit/91dedec02cc361a69a7e81a3d89454cee4821584) · [当时的发布说明](https://github.com/MiniH3/video-skills/releases/tag/notes-2026-12-20)
 

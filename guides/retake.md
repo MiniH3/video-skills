@@ -22,7 +22,7 @@ An interrupted job can be different from a failed job. The project's [adapter co
 
 ## 先看有没有可用备选
 
-**先确定哪几帧能换**　[本地复现一次越界检查](../examples/one-shot/README.md)。已有 MiniH3 复刻项目，先[找回确认稿](workflow.md#recover-zh)，再查现有流程的分段计划，确认重做范围和费用。可把以下任务交给[已配置的助手](../START.zh-CN.md#agent)。
+**先确定哪几帧能换**　[本地复现一次越界检查](../examples/one-shot/README.md)。已有 MiniH3 复刻项目，先[找回确认稿](workflow.md#recover-zh)，再查现有流程的分段计划，确认重做范围和费用。可把以下任务交给[已配置的 AI 智能体](../START.zh-CN.md#agent)。
 
 **[只补中间一镜](../examples/comparisons/retake.md#zh)** · 亮色时间段标出换掉的 72 帧。
 

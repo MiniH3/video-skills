@@ -35,7 +35,7 @@
   本地创作短片、图像与音乐影像。[Source · 依据](https://github.com/animede/h3-creator-studio/blob/cdfbb0d8f7916c9cc90fa11b44d0ff1de4b2ae8c/README.md#L55-L63)
 - [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) · Plugin · Multiple paths<br>
   Use an agent to edit existing footage or generate inserts on an editable timeline.<br>
-  在助手里改已有素材或生成补片，交付能继续编辑的时间线。[Source · 依据](https://github.com/ChatCut-Inc/agent-plugin/blob/6cb05fdb159523450769eba4f6509782c0fd29c1/README.md#L15)
+  让 AI 智能体剪已有素材或生成补片，保留可编辑的时间线。[Source · 依据](https://github.com/ChatCut-Inc/agent-plugin/blob/6cb05fdb159523450769eba4f6509782c0fd29c1/README.md#L15)
 - [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw) · App · Multiple paths<br>
   Take short dramas, ads and product videos from scripts to final cuts.<br>
   短剧、广告和商品片共用脚本到成片工作台。[Source · 依据](https://github.com/dramaclaw/dramaclaw/blob/04511be79eb39e6b7305c20cd2ac9ffe4bfe19e1/README.md#L87)
@@ -65,7 +65,7 @@
   连续镜头编排产品演示和其他动效影片。[Source · 依据](https://github.com/feitangyuan/onetake/blob/10ca725efa17697e31fd48394df0921b18509d97/README.md#L12-L13)
 - [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) · Skill · Edit or render<br>
   Use a coding assistant to make motion graphics, animation and video.<br>
-  用编程助手生成动效、动画与视频。[Source · 依据](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/README.md#L52)
+  用能编写代码的 AI 智能体制作动效、动画和视频。[Source · 依据](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/README.md#L52)
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · Skill · Edit or render<br>
   Browse style notes and editable video examples.<br>
   风格说明和可编辑视频样例库。[Source · 依据](https://github.com/lemomo-ai/lemo-opuscar/blob/439b98af08b04400f8fd8a8dd19cd773c0c96532/README.md#L7)

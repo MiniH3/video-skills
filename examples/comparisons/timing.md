@@ -32,7 +32,7 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ## 试拍定好的换装点，重拍后还能用吗？
 
-[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让助手做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
+[English](#en) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
 **[播放去声对照](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/timing.mp4)** · 6.54 秒 · 1.0 MB · [分项用量](costs.csv)
 
@@ -46,9 +46,9 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 > 第一张是已授权的成年模特图，第二张是夹克图。先报一条 480p、6 秒竖版 Plus 试拍的价格，轻跳一下换上夹克。上传扣费前询问。试拍后先停。若我再批准 768p，保留拍法与种子，交两条换装发生的帧号。
 
-把上面这段交给[已配置的助手](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
+把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
-两张获授权的图要分别[上传](https://minih3.dev/api-docs/zh/upload)。[视频请求](https://minih3.dev/api-docs/zh/create_video#materials)里的 `images` 先放人像再放夹克，提交前再核一次顺序。两次使用相同种子。临时链接只在请求里使用。固定种子或用两张图，请让助手按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
+两张获授权的图要分别[上传](https://minih3.dev/api-docs/zh/upload)。[视频请求](https://minih3.dev/api-docs/zh/create_video#materials)里的 `images` 先放人像再放夹克，提交前再核一次顺序。两次使用相同种子。临时链接只在请求里使用。固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
 
 先检查头顶、双脚和口袋，再按新片动作调整字幕和音乐。AI 换装展示无法判断顾客真实穿着是否合身。
 

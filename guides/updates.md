@@ -191,7 +191,7 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 **12 月 23 日 · 只开了 Plus？** [视频包 38](versions.zh-CN.md#v38) 的默认检查可以通过。拍示例前仍要[免费确认 Plus](../START.zh-CN.md#check-plus)。每段准备一张图，选 480p 或 768p。旧包无法检查时可直接查 API。
 
-**12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需助手或账户余额。请回到同一页看回复。已配置密钥的助手仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
+**12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需 AI 智能体，余额为零也可以。请回到同一页看回复。已配置密钥的智能体仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
 
 **2026 年 12 月 24 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
@@ -269,7 +269,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 ### 批量提交退出码为 4
 
-视频包 34 发现某行缺少 `attempt`、缺少 `accepted` 或 `refused`，或计数与明细对不上，会提示回执有问题。**部分行可能已经扣费。** 保留原清单和所有 `.tasks*.json` 回执。请助手用[原批次名](https://minih3.dev/api-docs/zh/create_video_batch)替换省略号，只查 `GET /v1/videos?batch=…`，[翻完所有页](https://minih3.dev/api-docs/zh/list_videos)。逐行核对尝试次数、任务号和实扣。对不上就留作待核，别重交整批。
+视频包 34 发现某行缺少 `attempt`、缺少 `accepted` 或 `refused`，或计数与明细对不上，会提示回执有问题。**部分行可能已经扣费。** 保留原清单和所有 `.tasks*.json` 回执。请 AI 智能体用[原批次名](https://minih3.dev/api-docs/zh/create_video_batch)替换省略号，只查 `GET /v1/videos?batch=…`，[翻完所有页](https://minih3.dev/api-docs/zh/list_videos)。逐行核对尝试次数、任务号和实扣。对不上就留作待核，别重交整批。
 
 我们用受控的下载和批量回包复核了中英文正式客户端，没有提交付费任务。[视频包 34 官方说明](https://minih3.dev/api-docs/zh/guides/agents#v34)
 
@@ -279,9 +279,9 @@ read -r batch_name && test -n "$batch_name" &&
 
 **先查一张[商品卡](https://minih3.dev/api-docs/zh/tool_product_card_v1#from-a-link)。** 看哪款有图，哪款缺价。已有可靠资料和自家授权图，直接[试拍一镜](product-shot.md#中文)，可以省掉这笔查询费。
 
-1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让助手读实际加载的版本。这里核的是电商 19、视频 40。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
+1. [创建限额密钥](../START.zh-CN.md#account)，只开所需工具的权限，密钥留在本机。[中文电商包搭配一个视频包](../START.zh-CN.md#agent)，让 AI 智能体核对实际加载的版本。这里核的是电商 19、视频 40。版本不同时先[查变化](https://minih3.dev/skill/latest.json)，旧项目升级前先征求同意。
 2. [按站点看单价](cost.md#listing-zh)。只取一件商品的公开详情页，移除跟踪参数及个人信息。短链、搜索页、店铺页都不行。商品链接会发给外部数据服务。
-3. 把下方要求交给助手。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
+3. 把下方要求交给智能体。确认链接可以外发后再提供。自己写代码可直接看[接口调用示例](https://minih3.dev/api-docs/zh/tool_product_card_v1)，两条路选一条。
 
 > 先报查一张商品卡的费用，等我批准再发。批准后只异步请求这张卡，私下留好任务号，查同一笔结果。列出实际市场、币种、读取时间和起订量。逐款告诉我有没有自己的图片、属于哪种价格、缺哪些值。到这里停下，让我挑款。先不搜索、不补查、不下载或上传图片、不出片。
 
@@ -327,7 +327,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 ### 视频包 30 和电商包 11 · 让 MiniH3 接着复刻，或把成片送到自己的存储
 
-**已有复刻计划**　先让助手报价。可以直接说「用我确认过的计划，列出剩下几段、总价以及每段在哪儿等我验片。给我方案后停下。」只有商品图就[先试一镜](product-shot.md#中文)。
+**已有复刻计划**　先让 AI 智能体报价。可以直接说「用我确认过的计划，列出剩下几段、总价以及每段在哪儿等我验片。给我方案后停下。」只有商品图就[先试一镜](product-shot.md#中文)。
 
 1. 用 `remake-v1` 做到 `plan` 返回的 `run`，给定费用上限 `limit_usd`，省略 `confirm`，[只取方案不收费](https://minih3.dev/api-docs/zh/guides/hosted-remake#offer)。`quote.usd` 是剩余段落的预计费用，已经花过的钱另计。只获准试一段时就停在报价处。
 2. **挑选验片时机。** 商品、人物或台词不能错就用 `approve_each`，每段都先看。默认 `approve_first` 在首段通过后可以连续做完其余各段。明确选 `auto` 连首段也不会等你看，遇到技术问题还可能自动付费重做一次。[比较三种方式](https://minih3.dev/api-docs/zh/guides/hosted-remake#modes)
@@ -352,7 +352,7 @@ read -r batch_name && test -n "$batch_name" &&
 
 ### 新项目先查版本
 
-视频包第 27 版及以下、电商包第 8 版及以下，需要[先手动更新一次](../START.zh-CN.md#refresh)。从[视频包 28 和电商包 9](https://minih3.dev/api-docs/zh/guides/agents#v28)开始，助手在每个会话首次使用前检查新版，经你同意才更新，并在本地保留旧包。也可用[免密钥版本清单](https://minih3.dev/skill/latest.json)核对实际使用的 `VERSION`。此次更新没有改变 API 单价。手里有进行中的任务，保留原编号[查状态或取片](../START.zh-CN.md#recover)，升级技能包无需重做视频。
+视频包第 27 版及以下、电商包第 8 版及以下，需要[先手动更新一次](../START.zh-CN.md#refresh)。从[视频包 28 和电商包 9](https://minih3.dev/api-docs/zh/guides/agents#v28)开始，AI 智能体在每次会话首次使用技能前检查新版，经你同意才更新，并在本地保留旧包。也可用[免密钥版本清单](https://minih3.dev/skill/latest.json)核对实际使用的 `VERSION`。此次更新没有改变 API 单价。手里有进行中的任务，保留原编号[查状态或取片](../START.zh-CN.md#recover)，升级技能包无需重做视频。
 
 <a name="features-zh"></a>
 

@@ -20,7 +20,7 @@
 
 ## 中文
 
-[快速开通和设置限额](../START.zh-CN.md#account) · [免密钥估价](cost.md#finish-zh) · [让助手做](../START.zh-CN.md#agent) · [版本变化](updates.md#中文)
+[快速开通和设置限额](../START.zh-CN.md#account) · [免密钥估价](cost.md#finish-zh) · [让 AI 智能体做](../START.zh-CN.md#agent) · [版本变化](updates.md#中文)
 
 **已有两段满意的镜头，先试一次[拼接](#join)。** 十秒成片只拼一次约 0.002 美元。再加入自己的配乐、字幕和基础检查，四步合计约 **0.024 美元**。按 [2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)估算，另加人声、生成视频和重做各自计费。只需要哪一步就做哪一步。
 

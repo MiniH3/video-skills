@@ -1,6 +1,6 @@
 # 从一张照片到第一条 MiniH3 视频
 
-[English](START.md) · [首页](README.zh-CN.md) · [注册与建密钥](#account) · [助手](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover) · [求助](#help)
+[English](START.md) · [首页](README.zh-CN.md) · [注册与建密钥](#account) · [AI 智能体](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover) · [求助](#help)
 
 **用一张有权上传的商品图，拍 5 秒方形视频。** Plus 480p [单次约 0.06 美元](https://minih3.dev/api/pricing)。新账号有 [0.50 美元试用额度](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，够拍第一条。再拍另计。[只查价](#terminal)
 
@@ -12,7 +12,7 @@
 
 1. 邮箱注册时，10 分钟内把邮件里的 6 位验证码填回原页。可含字母和数字。没收到先查垃圾邮件，重发后只用最新一封。用 Google 登录可跳过验证邮件这一步。
 2. 给密钥设好试拍上限，允许 `minimax-h3-ref2va-plus` 并检查剩余额度。在运行环境的密钥管理器里设置 `MINIH3_API_KEY`，别发到聊天、截图、代码或 Issue。
-3. 选[助手](#agent)、[终端](#terminal)或 [API](guides/api.md#中文) 试拍。同一条片只提交一次。请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原单](#recover)。
+3. 选[AI 智能体](#agent)、[终端](#terminal)或 [API](guides/api.md#中文) 试拍。同一条片只提交一次。请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原单](#recover)。
 
 **先查余额，够用就跳过充值。** 按 12 月 24 日公开价，0.50 美元单做 5 秒视频够试 8 次 480p 或 6 次 768p。其他工具另计。
 
@@ -28,23 +28,23 @@
 
 <a name="agent"></a>
 
-## 让助手做
+## 让 AI 智能体做
 
-需要[能在电脑上运行命令、保存文件的助手](https://minih3.dev/api-docs/zh/guides/agents#need)。只有手机时，可先看[实片对照](examples/comparisons/README.zh-CN.md)。
+选一个[能在电脑上运行命令、保存文件的 AI 智能体](https://minih3.dev/api-docs/zh/guides/agents#need)，例如 Codex 或 Claude Code。只有手机时，可先看[实片对照](examples/comparisons/README.zh-CN.md)。
 
-装过技能包？[核对当前版本](#refresh)后，把[试拍要求](#first-ask)交给助手。
+装过技能包？[核对当前版本](#refresh)后，把[试拍要求](#first-ask)交给智能体。
 
-**助手找不到密钥？** 如果在终端里设置，完全退出助手，再从设置密钥的同一个窗口打开。只重发[试拍要求](#first-ask)。仍然失败就[逐项检查](https://minih3.dev/api-docs/zh/guides/agents#key-not-found)，不要向助手粘贴密钥。
+**智能体找不到密钥？** 如果在终端设置了密钥，先完全退出智能体，再从同一个终端窗口启动它。只重发[试拍要求](#first-ask)。仍然失败就[逐项检查](https://minih3.dev/api-docs/zh/guides/agents#key-not-found)，不要把密钥粘贴到对话里。
 
-[查安装目录与 Windows 步骤](https://minih3.dev/api-docs/zh/guides/agents#install)。在可信的本地助手中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到助手读取技能的目录，重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
+[查安装目录与 Windows 步骤](https://minih3.dev/api-docs/zh/guides/agents#install)。在你信任的本地 AI 智能体中，选择[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)或[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)。按包内 `INSTALL.md` 安装到智能体读取技能的目录，再重新加载。希望按商品清单批量处理，可另看[电商包（中文）](https://minih3.dev/skill/minih3-ecommerce.tar.gz)和[换品步骤](guides/product-swap.md#中文)。本仓库的[估价技能](skills/estimate-h3-cost/references/zh.md)只算费用。
 
-**手里只有商品链接？** 用中文电商包 19 搭配一个视频包 40。[先核对助手用的是哪一份](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
+**手里只有商品链接？** 用中文电商包 19 搭配一个视频包 40。[先核对智能体实际加载的版本](#refresh)。先[按站点估价](guides/cost.md#listing-zh)，再[查一张卡、选一款](guides/updates.md#shopping-zh)。账单按步骤分开。已有可靠资料和授权图，直接用下方的试拍要求。
 
 <a name="refresh"></a>
 
 ### 保持技能包最新
 
-**先核对正在用的那一份。** 不用密钥或商品链接，先让助手做这件事。
+**先核对正在用的那一份。** 不用密钥或商品链接，请 AI 智能体先做这件事。
 
 > 只在本机检查。列出本次实际加载的 MiniH3 各包 `SKILL.md` 所在的项目相对目录，逐个对照同目录 `VERSION`，确认视频包里有 `scripts/h3.py`。有缺件或同名多份就停下。先别安装、提交或上传。
 
@@ -52,19 +52,19 @@
 
 **再查更新。** [官网当前版本](https://minih3.dev/skill/latest.json)无需密钥。视频包和电商包分开核对。[这次改了什么](guides/updates.md#中文) · [按版本查变化](guides/versions.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog)
 
-- **视频包 27 及以下，或电商包 8 及以下**　先手动升级一次。可以告诉助手「请从 minih3.dev 重新下载我用的 MiniH3 技能包，保留旧包，更新并重新加载，告诉我实际使用的目录和版本号。」如果仍是旧版，检查是否装了两份。
-- **从视频包 28、电商包 9 开始**　技能要求助手每次会话首次使用前检查。发现新版会给出版本号和更新说明入口，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
+- **视频包 27 及以下，或电商包 8 及以下**　先手动升级一次。可以告诉智能体「请从 minih3.dev 重新下载我用的 MiniH3 技能包，保留旧包，更新并重新加载，告诉我实际使用的目录和版本号。」如果仍是旧版，检查是否装了两份。
+- **从视频包 28、电商包 9 开始**　智能体会在每次会话首次使用技能前检查版本。发现新版会给出版本号和更新说明入口，得到你同意后才安装。开始新项目时可以主动让它报告版本。正在做的项目先保持原版本。
 - **视频包 30 和电商包 11**　[先看托管报价，或先转存一条](guides/updates.md#hosted-zh)。视频包新增 `references/hosted.md` 和 `references/export.md`。交出计划前先确认费用。
-- **视频包 29 和电商包 10**　手上有多个镜头，可以请助手读 `references/finish.md`。视频包另外在 `references/sources.md` 讲[本地文件怎么用](guides/workflow.md#local)。
-- **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让助手重读 `SKILL.md` 并核对 `VERSION`。
+- **视频包 29 和电商包 10**　手上有多个镜头，可以请智能体读 `references/finish.md`。视频包另外在 `references/sources.md` 讲[本地文件怎么用](guides/workflow.md#local)。
+- **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让智能体重读 `SKILL.md` 并核对 `VERSION`。
 
 <a name="first-ask"></a>
 
-### 交给助手的第一项任务
+### 交给 AI 智能体的第一项任务
 
 还没安装视频包？[先装好并重新加载](#agent)，也可[直接调 API](guides/api.md#中文)。
 
-把图片放在技能包之外、助手能读取的工作目录，文件名用 `product.jpg`。可复制下面两段。第二段是可选的来源标记，删掉也能试拍。
+把图片放在技能包之外、智能体能读取的工作目录，文件名用 `product.jpg`。可复制下面两段。第二段是可选的来源标记，删掉也能试拍。
 
 > 读出当前加载的 MiniH3 视频包版本。37 至 40 版请用 `h3.py check --model minimax-h3-ref2va-plus` 免费核对，旧版可用 `GET /v1/models`。查不到就停下，不要切换型号。用本地 product.jpg 规划一条 5 秒方形商品镜头，模型 minimax-h3-ref2va-plus，480p。让镜头略微推近，保留原色、形状和标记，最后一秒停稳，不要配乐。先报一次的价格，等我同意再上传和提交一条。记下任务号，下载到 output，告诉我实际扣费和文件位置。超时查原任务，不重发。
 >
@@ -78,7 +78,7 @@
 
 此次核对的是视频包 40 的单条和批量视频请求。其他工具可能单独构造请求。来源统计只覆盖实际带标的提交，无法用来计算全部使用人数。
 
-- **助手**　告诉助手省略来源标记。
+- **AI 智能体**　直接告诉它「这次请省略来源标记」。
 - **下方官方命令**　把 `MINIH3_SOURCE=…` 那一行替换为 `MINIH3_NO_SOURCE=1` 并保留行末的反斜杠。环境里已有标记时也能关掉。
 - **仓库的 Python 客户端**　运行前执行 `export MINIH3_NO_SOURCE=1`。
 
@@ -88,7 +88,7 @@
 
 ## 用终端先估价，再生成
 
-macOS 或 Linux，使用 Bash 或 Zsh、Python 3.9+、curl 和 tar。无需克隆仓库。以下命令在同一终端执行，下载到用户目录，和助手插件目录分开。只用官方默认服务地址。首次安装时运行这段，确认显示的版本号。已有旧包请先[核对版本并备份](#refresh)。下载失败就停下检查。
+macOS 或 Linux，使用 Bash 或 Zsh、Python 3.9+、curl 和 tar。无需克隆仓库。以下命令在同一终端执行，下载到用户目录，与智能体的插件目录分开。只用官方默认服务地址。首次安装时运行这段，确认显示的版本号。已有旧包请先[核对版本并备份](#refresh)。下载失败就停下检查。
 
 ```sh
 pack_dir="$HOME/.local/share/minih3"

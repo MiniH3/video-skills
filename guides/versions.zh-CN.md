@@ -2,11 +2,11 @@
 
 [English](versions.md) · [中文首页](../README.zh-CN.md) · [第一次使用](../START.zh-CN.md) · [最近变化](updates.md#中文) · [仓库历史](../CHANGELOG.zh-CN.md)
 
-**核对到 2026 年 12 月 24 日，视频包 40，电商包 19。** 先让助手读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
+**核对到 2026 年 12 月 24 日，视频包 40，电商包 19。** 先让 AI 智能体读出实际加载目录的 `VERSION`，再与[官方版本清单](https://minih3.dev/skill/latest.json)对照。中英文视频包用同一套版号，中文电商包单独编号。这里的版号只指技能包，和 MiniMax H3 模型、GitHub 仓库标签分开。
 
 ## 我现在该做什么？
 
-- **视频包 27 及以下，或电商包 8 及以下**　[备份并手动升级一次](../START.zh-CN.md#refresh)，重新加载后核对版本。视频包 28 和电商包 9 起，助手在会话首次使用前检查更新，安装前先征求同意。
+- **视频包 27 及以下，或电商包 8 及以下**　[备份并手动升级一次](../START.zh-CN.md#refresh)，重新加载后核对版本。视频包 28 和电商包 9 起，智能体在每次会话首次使用技能前检查更新，安装前先征求同意。
 - **沿用旧声音样本**　2026 年 12 月 20 日以前上传的 MP3、M4A 请从原文件重新上传。WAV 和图片不受影响。[查看第 27 版](#v27)
 - **已有任务在跑**　保留原编号[查进度和取片](../START.zh-CN.md#recover)。升级技能包无需重新提交。新请求可能再扣费。
 - **已有几段好镜头**　从[剪拼与配乐](finish.md#中文)开始，先核对可接收的素材和每一步费用。只想先看效果，可[下载六条去声试片](../examples/field-test/README.zh-CN.md)。
@@ -29,7 +29,7 @@
 
 我们用两笔旧单验过。一条在同名文件旁另存，另一条在下载到 128 KiB 时中断，续取只传剩余部分。两条都和原片逐字节一致。
 
-[官方第 40 版说明](https://minih3.dev/api-docs/zh/guides/agents#v40) · [核对助手实际加载的包](../START.zh-CN.md#refresh)
+[官方第 40 版说明](https://minih3.dev/api-docs/zh/guides/agents#v40) · [核对智能体实际加载的包](../START.zh-CN.md#refresh)
 
 <a name="v39"></a>
 
@@ -39,7 +39,7 @@
 - 用 `draft.py` [拿刺猬片段试交接](finish.md#handoff-zh)。时间线、素材与清单一起交。传入 SRT 时，字幕是单独的文件。我们核了文件与时间点，尚未在具体剪辑软件里导入。
 - [找回做好的视频](updates.md#single-file-zh)。取回较慢且持续收到数据时能看到进度。新版 curl 提交示例加了 `Idempotency-Key`，断线后仍应[先查原单](updates.md#retry-zh)。升级无需重交旧任务。
 
-[官方第 39 版说明](https://minih3.dev/api-docs/zh/guides/agents#v39) · [核对助手实际加载的包](../START.zh-CN.md#refresh)
+[官方第 39 版说明](https://minih3.dev/api-docs/zh/guides/agents#v39) · [核对智能体实际加载的包](../START.zh-CN.md#refresh)
 
 <a name="v38"></a>
 
@@ -47,7 +47,7 @@
 
 37 版省略型号时会查标准版。只开了 Plus 的密钥可能因此停下。38 版的 `h3.py check` 会列出可用型号和 5 秒参考价，只有 Plus 也可以通过。要拍商品示例，请[单独核对 Plus](../START.zh-CN.md#check-plus)。指定型号未开通，仍返回退出码 1。检查免费，不上传图片。
 
-提交返回 `permission_denied` 时，让助手列出可用型号、输入要求和价格，等你同意再换。若已用 Grok 拉片，先[区分处理中和明确失败](workflow.md#resume-analysis)。[官方变更](https://minih3.dev/api-docs/zh/guides/agents#v38)
+提交返回 `permission_denied` 时，让 AI 智能体列出可用型号、输入要求和价格，等你同意再换。若已用 Grok 拉片，先[区分处理中和明确失败](workflow.md#resume-analysis)。[官方变更](https://minih3.dev/api-docs/zh/guides/agents#v38)
 
 我们用真实只读接口取得可用型号和公开价，再让两种语言的 38 版客户端在断网环境读取这些结果。默认检查、指定 Plus 都通过，指定未开通的标准版会停下。没有为此提交新片。
 
@@ -55,7 +55,7 @@
 
 ## 视频包 37 · 开拍前能用哪种模型？
 
-让助手先[免费查 Plus](../START.zh-CN.md#check-plus)。在技能包外单独建工作目录。只有 Plus 时，每段都要图，选 480p 或 768p。价格目录包含多款模型，实际可用范围看本机密钥。卡在配置时可直接登录[客服](https://minih3.dev/support)提问，别附密钥。
+让 AI 智能体先[免费查 Plus](../START.zh-CN.md#check-plus)。在技能包外单独建工作目录。只有 Plus 时，每段都要图，选 480p 或 768p。价格目录包含多款模型，实际可用范围看本机密钥。卡在配置时可直接登录[客服](https://minih3.dev/support)提问，别附密钥。
 
 [批量下载](updates.md#fetch-batch-zh)会在成片目录保留 `.h3-films.json`。如果出现退出码 5，先看脚本指出的文件及另存路径，保留原件。只有确定有误才把文件移走。旧任务继续用原编号，取片不用另付生成费。[官方说明](https://minih3.dev/api-docs/zh/guides/agents#v37)
 
@@ -77,7 +77,7 @@
 
 ## 电商包 18 · 视频里商品画错了
 
-[先对照原图和结果](product-shot.md#product-fix-zh)，请助手分别报各个改法的费用。重新查商品、再拍一条、付费质检是不同订单。中文电商包搭配任一语言的视频包 36。[本次说明](https://minih3.dev/api-docs/zh/guides/agents#v36)
+[先对照原图和结果](product-shot.md#product-fix-zh)，请 AI 智能体分别报出每种改法的费用。重新查商品、再拍一条、付费质检是不同订单。中文电商包搭配任一语言的视频包 36。[本次说明](https://minih3.dev/api-docs/zh/guides/agents#v36)
 
 <a name="v35"></a>
 <a name="commerce17"></a>
@@ -94,9 +94,9 @@
 
 <a name="commerce16"></a>
 
-## 电商包 16 · 看助手在用哪份包
+## 电商包 16 · 看 AI 智能体在用哪份包
 
-配合视频包 34，助手先[在本机核对实际目录](../START.zh-CN.md#refresh)。原来的任务回原目录查，回执留在原处。另建项目只做新任务。[同次更新的视频包](#v34)
+配合视频包 34，智能体先[在本机核对实际目录](../START.zh-CN.md#refresh)。原来的任务回原目录查，回执留在原处。另建项目只做新任务。[同次更新的视频包](#v34)
 
 <a name="commerce15"></a>
 
@@ -130,7 +130,7 @@
 
 ## 视频包 31 · 按国家找参考
 
-电商包同步到第 12 版。[请助手查一份地区榜单](updates.md#country-zh)，先分辨返回的是哪种。研究当地的热门视频可以看周榜。找选题可以看热门标签，其中的示例片可能来自任何国家。手上已经有授权片，可以[从换品开始](product-swap.md#中文)。
+电商包同步到第 12 版。[请 AI 智能体查一份地区榜单](updates.md#country-zh)，先分辨返回的是哪种。研究当地的热门视频可以看周榜。找选题可以看热门标签，其中的示例片可能来自任何国家。手上已经有授权片，可以[从换品开始](product-swap.md#中文)。
 
 查询免费。[抓取一条 TikTok 视频](https://minih3.dev/api-docs/zh/tool_fetch_tiktok_v1)单独收费。本版没有调单价。
 
@@ -158,9 +158,9 @@
 
 <a name="v28"></a>
 
-## 视频包 28 · 让助手先查版本
+## 视频包 28 · 让 AI 智能体先查版本
 
-电商包 9 同步加入版本检查。每个会话第一次使用前，助手先查新版，经你同意才安装，旧包保存在本机。若仍在用视频包 27 或电商包 8 及更早的版本，先[手动更新一次](../START.zh-CN.md#refresh)。
+电商包 9 同步加入版本检查。每个会话第一次使用前，智能体先查新版，经你同意才安装，旧包保存在本机。若仍在用视频包 27 或电商包 8 及更早的版本，先[手动更新一次](../START.zh-CN.md#refresh)。
 
 [官方第 28 版说明](https://minih3.dev/api-docs/zh/guides/agents#v28)
 
@@ -274,7 +274,7 @@ Plus 增加排队和生成开始前取消任务的功能。用原任务号看 `m
 
 ## 视频包 14 · 先查文档，无需密钥
 
-知识库内容并入公开 API 文档。助手通过 MCP 的 `search` 和 `read_article` 查文档无需密钥。运行生成或其他需要授权的操作前，另行核对权限和价格。
+知识库内容并入公开 API 文档。AI 智能体通过 MCP 的 `search` 和 `read_article` 查文档无需密钥。运行生成或其他需要授权的操作前，另行核对权限和价格。
 
 [官方第 14 版说明](https://minih3.dev/api-docs/zh/guides/agents#v14)
 

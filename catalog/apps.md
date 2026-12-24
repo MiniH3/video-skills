@@ -98,7 +98,7 @@
   把录屏做成聚焦操作的演示，项目已标注暂停开发。[Source · 依据](https://github.com/syi0808/screenize/blob/027be96bbf2d855698bc67f1536ac8cef48cc3e4/README.md#L8-L9)
 - [tandryukha/aidemo](https://github.com/tandryukha/aidemo) · App · Edit or render<br>
   Create a product demo through a coding assistant.<br>
-  由编码助手直接制作产品演示。[Source · 依据](https://github.com/tandryukha/aidemo/blob/b67235a8148d7ee0730c7e287a0e5b29b195f1dd/README.md#L5-L10)
+  让能编写代码的 AI 智能体直接制作产品演示。[Source · 依据](https://github.com/tandryukha/aidemo/blob/b67235a8148d7ee0730c7e287a0e5b29b195f1dd/README.md#L5-L10)
 - [vincentsch/explainroo](https://github.com/vincentsch/explainroo) · App · Multiple paths<br>
   Make screen and code demos with optional paid generated clips.<br>
   录屏和代码演示，也可按预算另购生成片段。[Source · 依据](https://github.com/vincentsch/explainroo/blob/5dbd3af80c278d3646afd0da0a4e524032cf52d8/README.md#L12-L13)
