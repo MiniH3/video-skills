@@ -8,7 +8,7 @@
 
 [5s product shot](guides/product-shot.md) **US$0.06** · [4 takes US$0.24](examples/showcase/README.md#shop)
 
-[Agent](START.md#agent) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [Help](#help)
+[Agent](START.md#agent) · [Check a GitHub skill](skills/README.md#installed) · [Terminal](START.md#terminal) · [API](guides/api.md) · [Estimate](guides/cost.md) · [Help](#help)
 
 **[Updates](guides/updates.md)** · [Video 40 · Recover a clip](guides/versions.md#v40) · [Image cost](guides/storyboard.md#stills) · [Timeline](guides/finish.md#handoff)
 

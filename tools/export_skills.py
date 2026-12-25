@@ -9,11 +9,20 @@ sys.path.insert(0, str(HERE))
 from vkit.cli import SKILLS
 from vkit.core import Problem, ensure, package
 
-MODULES = """
-__init__ adapt board board_import cli compare_page core cuts doctor edit exchange
-framing handoff hook_page hooks landmarks mark_ui media neighbors new_cut one_panel
-pickup plan product read_ui rehearsal remake review rhythm_io roles scenes shots
-""".split()
+# Keep each local skill usable when copied on its own. No paid client or downloader.
+COMMON = "__init__ cli core cuts doctor exchange media review shots".split()
+EDIT = "compare_page edit plan".split()
+STORY = "adapt plan read_ui rehearsal roles".split()
+SWAP = EDIT + ["pickup", "scenes"]
+MODULES = {
+    "video-breakdown": ["handoff", "neighbors"],
+    "video-remake": EDIT + "landmarks mark_ui new_cut remake rhythm_io".split(),
+    "video-adaptation": STORY,
+    "video-storyboard": STORY + ["board", "board_import", "one_panel"],
+    "product-shot": EDIT + ["framing", "product"],
+    "shot-retake": SWAP,
+    "ad-hook-swap": SWAP + ["hook_page", "hooks"],
+}
 BASICS = ("SKILL.md", "agents/openai.yaml", "references/guide.zh.md", "scripts/run.py")
 HOME = "https://github.com/MiniH3/video-skills"
 
@@ -38,7 +47,7 @@ def export(target, names):
             if name not in ("product-shot", "shot-retake"):
                 copy(src / "references/format.md", folder / "references/format.md")
             runtime = folder / "scripts/runtime/vkit"
-            for mod in MODULES:
+            for mod in COMMON + MODULES[name]:
                 copy(HERE / "vkit" / (mod + ".py"), runtime / (mod + ".py"))
             copy(ROOT / "LICENSE", folder / "LICENSE")
             (folder / "NOTICE.txt").write_text(

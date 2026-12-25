@@ -1,6 +1,6 @@
 # Seven production skills for video · 七个视频技能
 
-[中文](#中文) · [Get a limited MiniH3 key](../START.md#account) · [Make a real H3 clip](../guides/product-shot.md) · [Check official versions](../guides/updates.md) · [Community projects](../catalog/skills.md)
+[中文](#中文) · [Check an installation](#installed) · [Get a limited MiniH3 key](../START.md#account) · [Make a real H3 clip](../guides/product-shot.md) · [Check official versions](../guides/updates.md) · [Community projects](../catalog/skills.md)
 
 **Already have a video?** Run the local reviewer first. **Need a new shot?** Choose a MiniH3 route in the last column. A skill can plan an action, hand a request to an agent and check a download. Its local script never spends money.
 
@@ -15,6 +15,30 @@
 | An ad with a working body | [ad-hook-swap](ad-hook-swap/SKILL.md) | Opening variations with a protected body | [Price and make one opening](../guides/hook.md) |
 
 [estimate-h3-cost](estimate-h3-cost/SKILL.md) is a separate price helper. It can use public rates without an account. [Nine command-line tools](../tools/README.md) include a separate paid submission path. The [official video and commerce packs](../START.md#agent) are distributed by MiniH3 and follow their own version schedule.
+
+<a name="installed"></a>
+
+## Installed a GitHub skill?
+
+**Want a new H3 clip?** [Set up the MiniH3 video pack](../START.md#agent) and [try one shot](../START.md#first-ask). You need an account, a key with model access and credit. Check the quote before approving an upload or a paid request. Already submitted? [Find the existing job](../START.md#recover).
+
+**Just checking the installation?** Try this request.
+
+> Show me which skill you loaded and its folder. Run only its local check. Tell me what works and what is missing. Do not install software, upload files or spend credit.
+
+For any of the seven production skills, run this in the active skill folder. Check `complete` and any `missing` items. You need Python 3.10+ and, for video, FFmpeg and ffprobe.
+
+```sh
+python3 -ISB scripts/run.py --check
+```
+
+For the cost helper, check that this prints its commands.
+
+```sh
+python3 -ISB scripts/h3_cost.py --help
+```
+
+**Still asked for a full checkout?** Check for `scripts/runtime/vkit/cli.py` in the production skill. If it is missing, keep your work and job receipts. [Download the full repository](../examples/README.md#local), [export to a new folder](#install), then reload and check the path again. This needs no API key.
 
 ## See what you get
 
@@ -60,6 +84,30 @@ Repeat `--skill` for more, or run `python3 -ISB tools/export_skills.py --all --o
 | 正文想保留的广告 | [换开头](ad-hook-swap/references/guide.zh.md) | 多版开头，核对正文和原声 | [估算并生成一个开头](../guides/hook.md#同一段实拍正文两种进入方式) |
 
 另有[估价技能](estimate-h3-cost/references/zh.md)和[九个基础工具](../tools/README.md#中文)。真正的付费提交有独立步骤。[官方视频包和电商包](../START.zh-CN.md#agent)各自维护、单独核版本。
+
+<a name="installed-zh"></a>
+
+### 装好 GitHub 技能后怎么用？
+
+**想生成新镜头？** [开通并安装 MiniH3 视频包](../START.zh-CN.md#agent)，再[试拍第一镜](../START.zh-CN.md#first-ask)。需要账号、能用所选模型的密钥和可用额度。先核价，再决定是否上传和付费。提交过就先[查原单](../START.zh-CN.md#recover)。
+
+**只想检查安装？** 把这句话发给 AI 智能体。
+
+> 告诉我加载了哪个技能，在哪个目录。只做本地检查，列出哪些能用、缺什么。不要安装软件、上传文件或花钱。
+
+七个制作技能都在各自目录里运行下面这条命令。看 `complete` 是否为真，缺项见 `missing`。需要 Python 3.10 以上版本，处理视频还需 FFmpeg 和 ffprobe。
+
+```sh
+python3 -ISB scripts/run.py --check
+```
+
+估价技能用这一条，能列出可用命令就说明程序可以启动。
+
+```sh
+python3 -ISB scripts/h3_cost.py --help
+```
+
+**仍提示需要完整仓库？** 检查制作技能目录里有没有 `scripts/runtime/vkit/cli.py`。缺文件时，保留原工程和任务回执。[下载完整仓库](../examples/README.md#local-zh)并[导出到新目录](#单独使用)，重新加载后核对路径。修复缺文件不用换密钥。
 
 ### 本地试一遍
 

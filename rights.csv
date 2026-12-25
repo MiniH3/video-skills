@@ -194,44 +194,161 @@ research/sources.csv,Reference,source or measurement records
 research/survey.md,CC-BY-4.0,original instructional text only
 rights.csv,Reference,licensing records
 skills/README.md,CC-BY-4.0,original instructional text only
+skills/ad-hook-swap/LICENSE,Reference,licensing records
+skills/ad-hook-swap/NOTICE.txt,Reference,licensing records
 skills/ad-hook-swap/SKILL.md,CC-BY-4.0,original instructional text only
 skills/ad-hook-swap/agents/openai.yaml,MIT,original source or configuration
 skills/ad-hook-swap/references/format.md,CC-BY-4.0,original instructional text only
 skills/ad-hook-swap/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/ad-hook-swap/scripts/run.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/compare_page.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/edit.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/hook_page.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/hooks.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/pickup.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/scenes.py,MIT,original source or configuration
+skills/ad-hook-swap/scripts/runtime/vkit/shots.py,MIT,original source or configuration
 skills/estimate-h3-cost/SKILL.md,CC-BY-4.0,original instructional text only
 skills/estimate-h3-cost/agents/openai.yaml,MIT,original source or configuration
 skills/estimate-h3-cost/references/zh.md,CC-BY-4.0,original instructional text only
 skills/estimate-h3-cost/scripts/h3-rates.json,Reference,source or measurement records
 skills/estimate-h3-cost/scripts/h3_cost.py,MIT,original source or configuration
+skills/product-shot/LICENSE,Reference,licensing records
+skills/product-shot/NOTICE.txt,Reference,licensing records
 skills/product-shot/SKILL.md,CC-BY-4.0,original instructional text only
 skills/product-shot/agents/openai.yaml,MIT,original source or configuration
 skills/product-shot/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/product-shot/scripts/run.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/compare_page.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/edit.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/framing.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/product.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/product-shot/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/shot-retake/LICENSE,Reference,licensing records
+skills/shot-retake/NOTICE.txt,Reference,licensing records
 skills/shot-retake/SKILL.md,CC-BY-4.0,original instructional text only
 skills/shot-retake/agents/openai.yaml,MIT,original source or configuration
 skills/shot-retake/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/shot-retake/scripts/run.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/compare_page.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/edit.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/pickup.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/scenes.py,MIT,original source or configuration
+skills/shot-retake/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/video-adaptation/LICENSE,Reference,licensing records
+skills/video-adaptation/NOTICE.txt,Reference,licensing records
 skills/video-adaptation/SKILL.md,CC-BY-4.0,original instructional text only
 skills/video-adaptation/agents/openai.yaml,MIT,original source or configuration
 skills/video-adaptation/references/format.md,CC-BY-4.0,original instructional text only
 skills/video-adaptation/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/video-adaptation/scripts/run.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/adapt.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/read_ui.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/rehearsal.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/roles.py,MIT,original source or configuration
+skills/video-adaptation/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/video-breakdown/LICENSE,Reference,licensing records
+skills/video-breakdown/NOTICE.txt,Reference,licensing records
 skills/video-breakdown/SKILL.md,CC-BY-4.0,original instructional text only
 skills/video-breakdown/agents/openai.yaml,MIT,original source or configuration
 skills/video-breakdown/references/format.md,CC-BY-4.0,original instructional text only
 skills/video-breakdown/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/video-breakdown/scripts/run.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/handoff.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/neighbors.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/video-breakdown/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/video-remake/LICENSE,Reference,licensing records
+skills/video-remake/NOTICE.txt,Reference,licensing records
 skills/video-remake/SKILL.md,CC-BY-4.0,original instructional text only
 skills/video-remake/agents/openai.yaml,MIT,original source or configuration
 skills/video-remake/references/format.md,CC-BY-4.0,original instructional text only
 skills/video-remake/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/video-remake/scripts/run.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/compare_page.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/edit.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/landmarks.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/mark_ui.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/new_cut.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/remake.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/rhythm_io.py,MIT,original source or configuration
+skills/video-remake/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/video-storyboard/LICENSE,Reference,licensing records
+skills/video-storyboard/NOTICE.txt,Reference,licensing records
 skills/video-storyboard/SKILL.md,CC-BY-4.0,original instructional text only
 skills/video-storyboard/agents/openai.yaml,MIT,original source or configuration
 skills/video-storyboard/references/format.md,CC-BY-4.0,original instructional text only
 skills/video-storyboard/references/guide.zh.md,CC-BY-4.0,original instructional text only
 skills/video-storyboard/scripts/run.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/adapt.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/board.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/board_import.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/cli.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/doctor.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/exchange.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/one_panel.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/read_ui.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/rehearsal.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/roles.py,MIT,original source or configuration
+skills/video-storyboard/scripts/runtime/vkit/shots.py,MIT,original source or configuration
 tests/README.md,CC-BY-4.0,original instructional text only
 tests/boundaries.py,MIT,original source or configuration
 tests/fixtures.py,MIT,original source or configuration

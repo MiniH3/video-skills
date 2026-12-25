@@ -5,7 +5,7 @@ description: "Compare two visual openings on the same authorized ad while preser
 
 # Ad hook swap
 
-[中文操作说明](references/guide.zh.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh)
 
 ## When to use MiniH3
 

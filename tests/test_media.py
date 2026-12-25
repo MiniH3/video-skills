@@ -31,9 +31,14 @@ class Decode(MediaCase):
         self.assertEqual(sound_check(self.source,rec)["samples_per_channel"],144000)
 
     def test_frame_addressing_from_seconds_and_indices(self):
-        self.cli("frames",self.source,"--indices","0,24,48,24","--seconds","1,2,2.999",
-                 "--width","160")
-        report=read_doc(self.folder/"result/frames/frames.json")
+        args=(self.source,"--indices","0,24,48,24","--seconds","1,2,2.999","--width","160")
+        receipt=self.cli("frames",*args)
+        other=self.cli("video-breakdown","frames",*args,output="other")
+        self.assertEqual(receipt,other)
+        self.assertEqual(receipt["files"],["frames/frames.json"])
+        report=read_doc(self.folder/"result"/receipt["files"][0])
+        self.assertEqual(report,read_doc(self.folder/"other"/other["files"][0]))
+        self.assertEqual(report["digest"],receipt["digest"])
         verify(report,"vs/frames-1")
         self.assertEqual([i["frame"] for i in report["items"]],[0,24,48,71])
         for info in report["items"]:

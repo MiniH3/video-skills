@@ -12,7 +12,7 @@ if (directory.parent.name != "video-storyboard" or (source != standalone and dir
         or not marker.is_file() or marker.stat().st_size > 2048
         or (source != standalone and not (source / "video.py").is_file()) or not (marker.parent / "cli.py").is_file()
         or b'__package_id__ = "minih3-video-skills"' not in marker.read_bytes()):
-    raise SystemExit("Use the full checkout or export a standalone skill with tools/export_skills.py.")
+    raise SystemExit("Use the full checkout or export a standalone skill with tools/export_skills.py. See https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed")
 sys.path.insert(0, str(source))
 from vkit.cli import launch
 

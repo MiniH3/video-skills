@@ -5,7 +5,7 @@ description: "Translate an authorized reference rhythm into a shot-by-shot remak
 
 # Video remake
 
-[中文操作说明](references/guide.zh.md) · [Slot formats and decisions](references/format.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh) · [Slot formats and decisions](references/format.md)
 
 ## When to use MiniH3
 

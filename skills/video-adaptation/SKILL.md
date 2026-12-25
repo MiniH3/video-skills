@@ -5,7 +5,7 @@ description: "Turn a user-owned story, a licensed scene, a reviewed shot sheet o
 
 # Video adaptation
 
-[中文操作说明](references/guide.zh.md) · [Beat contract and example](references/format.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh) · [Beat contract and example](references/format.md)
 
 ## When to use MiniH3
 

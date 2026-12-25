@@ -8,7 +8,7 @@
 
 [5 秒商品片](guides/product-shot.md#中文) 实扣 **0.06 美元** · [4 次共 0.24 美元](examples/showcase/README.zh-CN.md#shop)
 
-[让 AI 智能体做](START.zh-CN.md#agent) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [遇到问题](#help)
+[让 AI 智能体做](START.zh-CN.md#agent) · [检查 GitHub 技能](skills/README.md#installed-zh) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [遇到问题](#help)
 
 **[MiniH3 更新](guides/updates.md#中文)** · [视频包 40 · 取回原片](guides/versions.zh-CN.md#v40) · [出图报价](guides/storyboard.md#stills-zh) · [剪辑交接](guides/finish.md#handoff-zh)
 

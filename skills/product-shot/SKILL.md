@@ -5,7 +5,7 @@ description: "Plan one MiniH3 shot, check label and color in a downloaded take o
 
 # Product shot
 
-[中文操作说明](references/guide.zh.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh)
 
 ## When to use MiniH3
 

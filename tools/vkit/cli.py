@@ -336,6 +336,9 @@ def launch(skill=None):
         with package(args.out) as tmp:
             result = _do(args, tmp)
             heads = sorted(p.name for p in tmp.iterdir() if p.is_file())
+            if args.key == "frames" and result["schema"] == "vs/frames-1":
+                # The frame list can be large. Its manifest names every PNG relative to itself.
+                heads.append("frames/frames.json")
         if args.key == "inspect":
             print(dumps(result), end="")
         else:

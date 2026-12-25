@@ -5,7 +5,7 @@ description: "Plan or replace one interior shot in an authorized cut and check p
 
 # Shot retake
 
-[中文操作说明](references/guide.zh.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh)
 
 ## When to use MiniH3
 

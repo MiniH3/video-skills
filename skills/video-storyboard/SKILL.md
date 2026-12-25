@@ -5,7 +5,7 @@ description: "Create timed storyboard panels, a separate shot list and a silent 
 
 # Video storyboard
 
-[中文操作说明](references/guide.zh.md) · [Scene and panel example](references/format.md)
+[中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh) · [Scene and panel example](references/format.md)
 
 ## When to use MiniH3
 

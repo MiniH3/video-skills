@@ -45,6 +45,12 @@ Use the [live pack list](https://minih3.dev/skill/latest.json), [official change
 2. 从首页和单篇直达分别验证手机版操作，检查开通、估价、付费边界、结果和断线恢复。标清哪些步骤亲自跑过。第三方应用需要单独验证。
 3. 在干净目录运行上方两项离线检查，核对双语链接和锚点。文档贡献无需为此付费或上传私人素材。
 
+## Keep the seven standalone skills in sync · 核对七个独立技能
+
+The editable Python modules live in `tools/vkit/`. A project installer can take just one skill directory, so each production skill includes the public Python sources it needs, LICENSE and NOTICE.txt. To update them, use `python3 -ISB tools/export_skills.py --all --out work/export-next` in a fresh directory. Copy only the matching generated runtime files and notices back into their skill folders. Run the export test and review the changes. Keep credentials and the paid job client out of each skill.
+
+共享程序在 `tools/vkit/` 维护。单装时只会拿到用户选中的目录，每个制作技能随附所需的公开源码与许可文件。先用上方命令另行导出，只把对应的运行文件和许可说明放回各技能目录，运行导出测试并核对差异。独立技能不打包密钥或付费提交客户端。
+
 ## Check a change · 复查提交
 
 [Shot template / 一镜模板](.github/ISSUE_TEMPLATE/shot.md) · [Project template / 推荐模板](.github/ISSUE_TEMPLATE/project.md) · [Test coverage and optional readers / 测试范围和可选读回](tests/README.md)
