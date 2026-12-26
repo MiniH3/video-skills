@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Restaging projects](../catalog/remake.md) · [Estimate](cost.md) · [Check Plus access](../START.md#check-plus) · [免费核对 Plus 权限](../START.zh-CN.md#check-plus)
 
+**Ask your agent for a quote**　[A rover crests a dune $0.072](../examples/make.md#race) This starts from a photo. Follow the steps below to work from footage.
+
 **Worked edit / 跟做**　[Restage / 复刻节奏](../workflows/07-restage.md) · [Cut points / 核剪点](../workflows/02-breakdown.md) · [Submit and retrieve one segment / 首段下单到取片](first-segment.md)
 
 [One episode](#episode) · [Multiple episodes](#series) · [One replacement shot](retake.md) · [中文](#中文)
@@ -53,6 +55,8 @@ Suppose the courier is called “the rider” in episode 1 and “Sam” in epis
 3. If Sam’s jacket changes, review the flagged episodes. Changing a shared detail does not start a paid rerun. Check each new quote before requesting one. Series pricing differs from the one-episode example.
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[纸板车冲上沙丘 $0.072](../examples/make.zh-CN.md#race) 此处用照片重新设计一个动作。要从原片复刻，按下文操作。
 
 **从授权片源开始**　[开通 MiniH3](../START.zh-CN.md#account) → [拉出镜头、剧情和资产](workflow.md#breakdown) → [准备第一段复刻](workflow.md#remake)。
 

@@ -2,6 +2,12 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+<a name="cases"></a>
+
+## Dec 26 · Review the full cost of a shot before you make it
+
+[16 cases](examples/make.md) now have a request you can give to an agent. The [GitHub case skill 0.3.0](skills/README.md#case) reads public prices, waits for approval, submits to MiniH3 Plus, retrieves footage and checks charges. See [four new videos and receipts](examples/first-takes/README.md) and [official API price comparisons](guides/price-check.md). The seven local skills and estimator still work independently. Use your original version to recover existing orders. Official packs have [separate version numbers](guides/versions.md).
+
 ## Dec 24 · Keep the copy you already have
 
 [Video 40](guides/versions.md#v40) checks a download before saving it. Learn [which file to open](guides/updates.md#single-file), how to resume after a disconnect and how to check a batch before you spend again.

@@ -1,0 +1,400 @@
+{
+  "paint": {
+    "zh": "让商品一直留在画里",
+    "en": "Keep the product in frame",
+    "inputs_zh": "商品图",
+    "inputs_en": "Product photo",
+    "review_zh": "末帧能否同时看全主体、手柄和使用痕迹？",
+    "review_en": "Check the last frame for the whole tool, handle and mark.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "480p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "An overhead demonstration of the exact tool in <Picture 1>. Leave clear space on every side. A hand makes one short pass across a sample board, stopping at its center. Hold a clear view of the entire tool and mark for a beat. No added text."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "ocean": {
+    "zh": "把广场刷成海",
+    "en": "Paint the plaza into a sea",
+    "inputs_zh": "滚筒或画笔图",
+    "inputs_en": "Roller or brush photo",
+    "review_zh": "检查变形是否只发生在工具划过的地方。",
+    "review_en": "Does the transformation follow the stroke?",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 8,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "A low view across a stone plaza. The giant painting tool from <Picture 1> rolls past the camera in one smooth stroke. Only the paving behind it becomes shallow blue ocean with sunlit ripples. Keep the cafe tables still, with both textures visible. No labels."
+      }
+    ],
+    "skill": "ad-hook-swap",
+    "category": "ad"
+  },
+  "star": {
+    "zh": "手套里藏着什么？",
+    "en": "Hide a reveal in a mitten",
+    "inputs_zh": "人物和手套同框图",
+    "inputs_en": "Character with a mitten",
+    "review_zh": "黄星露早了吗？检查每一镜的人物和道具。",
+    "review_en": "Watch for an early reveal and changing props.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 12,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "Keep the adult and the red mitten from <Picture 1>. A dryer stops. The woman lifts the mitten by its tip. Cut to a closed curtain as a voice asks in Mandarin “找到了吗？” Cut back to the cuff facing down over a metal counter. Only now a tiny folded yellow paper star falls out. End on its reflection. No titles."
+      }
+    ],
+    "skill": "video-adaptation",
+    "category": "story"
+  },
+  "glow": {
+    "zh": "让刺猬的背一排排亮起来",
+    "en": "Light up a tiny hedgehog",
+    "inputs_zh": "角色图",
+    "inputs_en": "Character image",
+    "review_zh": "光从接触时才亮吗？片中旁白须另听，字幕另计。",
+    "review_en": "Check contact before the glow. Listen to the voice. Captions are extra.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 8,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "A close shot of the felt creature from <Picture 1> at night. A firefly lands on its nose. After contact the blue glass quills warm to gold row by row. The creature blinks. A single quiet Mandarin voice says “原来，喜欢是藏不住的。” Keep its face and silhouette stable. No captions."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "story"
+  },
+  "splash": {
+    "zh": "两款鞋拍同一种水花",
+    "en": "Compare two shoes in one setup",
+    "inputs_zh": "两张商品图，每款一张",
+    "inputs_en": "One photo per shoe",
+    "review_zh": "先看鞋跟和搭扣。两款独立拍摄，水花会变。",
+    "review_en": "Inspect the heel and fastener. Separate shoots can change the splash.",
+    "mode": "pair",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 527192,
+        "brief": "One shoe from <Picture 1> drops heel first into a shallow pool in slow motion. Keep the entire shoe, closure and sole in frame. Low side angle. A small arc of water rises, then settles. No second shoe, hands or text."
+      },
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          2
+        ],
+        "seed": 527192,
+        "brief": "One shoe from <Picture 1> drops heel first into a shallow pool in slow motion. Keep the entire shoe, closure and sole in frame. Low side angle. A small arc of water rises, then settles. No second shoe, hands or text."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "opening": {
+    "zh": "只换广告前三秒",
+    "en": "Change just the first three seconds",
+    "inputs_zh": "商品图和原广告，原片留本机",
+    "inputs_en": "Product photo and local ad",
+    "review_zh": "第 3 秒回到原片，听原声，逐帧核对正文。",
+    "review_en": "At 3 s check the cut, the original audio and every later frame.",
+    "mode": "hook",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 4,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 22351,
+        "brief": "Open tight on the most appealing detail of the product in <Picture 1>. Begin in motion: a glossy highlight travels across its surface. Pull back just enough to identify it within three seconds. Match the reference colors and silhouette. No text."
+      }
+    ],
+    "skill": "ad-hook-swap",
+    "category": "ad"
+  },
+  "retake": {
+    "zh": "只补中间一镜",
+    "en": "Replace a middle shot",
+    "inputs_zh": "参考图、原片和替换区间，原片留本机",
+    "inputs_en": "Photo, local cut and frame range",
+    "review_zh": "检验两侧接点、未改区间和原声。",
+    "review_en": "Check both joins, protected frames and the original audio.",
+    "mode": "retake",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 846302,
+        "brief": "A close insert in the setting of <Picture 1>. The small folded paper butterfly opens its wings once in the beam of light. Hold the camera still. Keep a clean lead-in and exit for the adjacent shots. No cut or additional characters."
+      }
+    ],
+    "skill": "shot-retake",
+    "category": "story"
+  },
+  "room": {
+    "zh": "空房里铺开一张地毯",
+    "en": "Furnish an empty room",
+    "inputs_zh": "空房图",
+    "inputs_en": "Empty room photo",
+    "review_zh": "看窗框有没有动、地面是否出现设备。",
+    "review_en": "Watch the window frame and look for stray equipment.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 781112,
+        "brief": "The empty room in <Picture 1> fills the frame. The view does not move. Show the floor clearly at first. A woven rug unrolls. A small round table and two blue chairs appear in place. Keep the window, walls and scale unchanged. No text."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "space"
+  },
+  "outfit": {
+    "zh": "换装时哪一帧要重剪？",
+    "en": "Check when the outfit changes",
+    "inputs_zh": "获准的成年模特照、夹克图，顺序固定",
+    "inputs_en": "Authorized adult portrait, then jacket",
+    "review_zh": "分别找换装帧。检查领口和衣袋，别直接照搬剪点。",
+    "review_en": "Find each change frame. Inspect the collar and pockets separately.",
+    "mode": "pair",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "480p",
+        "images": [
+          1,
+          2
+        ],
+        "seed": 162803,
+        "brief": "In <Picture 1> the adult stands facing the camera, full length. At a small jump the jacket from <Picture 2> appears on the same person. Land once in the same spot. Match the collar, pockets and shoes. Fixed view. No overlay text."
+      },
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          1,
+          2
+        ],
+        "seed": 162803,
+        "brief": "In <Picture 1> the adult stands facing the camera, full length. At a small jump the jacket from <Picture 2> appears on the same person. Land once in the same spot. Match the collar, pockets and shoes. Fixed view. No overlay text."
+      }
+    ],
+    "skill": "video-breakdown",
+    "category": "shop"
+  },
+  "trailer": {
+    "zh": "两个镜头剪一条预告",
+    "en": "Cut two shots into a teaser",
+    "inputs_zh": "模型车或主角图",
+    "inputs_en": "Model car or hero photo",
+    "review_zh": "第二镜能否交代真实尺寸？概念片不能当实机画面。",
+    "review_en": "Does shot two establish scale? This is concept footage.",
+    "mode": "join",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 303911,
+        "brief": "Track alongside the miniature vehicle in <Picture 1> as it races across a rocky landscape from left to right. It clears a small ridge and lands. Keep the vehicle shape unchanged. One low tracking shot."
+      },
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 303912,
+        "brief": "Start beside the vehicle in <Picture 1>, pull back to reveal a tabletop landscape and a full-size pencil beside the track. Let the vehicle stop just shy of the pencil. Hold the wide view."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "motion"
+  },
+  "label": {
+    "zh": "推近后还能读清标签吗？",
+    "en": "Keep a label legible",
+    "inputs_zh": "带标签的商品图",
+    "inputs_en": "Labeled product photo",
+    "review_zh": "把末帧和原图的字、颜色、开关逐个核对。",
+    "review_en": "Compare the lettering, color and switch against the photo.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "480p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "One centered close shot of the product in <Picture 1>, lit by soft daylight. A subtle push-in ends early. Hold the final second still with the label facing the viewer. Keep every marking, slider and color unchanged."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "frame": {
+    "zh": "方画幅里别裁掉挂钩",
+    "en": "Protect a square crop",
+    "inputs_zh": "单品图",
+    "inputs_en": "Product photo",
+    "review_zh": "检查四个边角，别把小零件挤出画。",
+    "review_en": "Check the four edges and every small part.",
+    "mode": "single",
+    "orientation": "1:1",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "480p",
+        "images": [
+          1
+        ],
+        "seed": 343111,
+        "brief": "Use <Picture 1>. A single product on a plain tabletop with broad negative space. A soft moving shadow tells time. Keep the subject still, centered and completely within the square. No extra parts."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "pour": {
+    "zh": "覆盆子酥卷的第一滴糖霜",
+    "en": "Catch the first drop of icing",
+    "inputs_zh": "甜点图",
+    "inputs_en": "Dessert photo",
+    "review_zh": "糖霜落在哪里？数清覆盆子，再核对酥皮纹理。",
+    "review_en": "Where does the icing land? Count the berries and check the layers.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "480p",
+        "images": [
+          1
+        ],
+        "seed": 58217,
+        "brief": "A real-time bakery macro. Keep the raspberry pastry in <Picture 1> and the same berries and flaky layers. A thin ivory thread of icing enters from above, touches the top beside one berry, and curls into a single glossy loop. The thread breaks. Hold on the finished pastry. Soft morning light, one still camera, no text."
+      }
+    ],
+    "skill": "ad-hook-swap",
+    "category": "ad"
+  },
+  "detail": {
+    "zh": "从鞋扣拉到整只鞋",
+    "en": "Pull back from buckle to shoe",
+    "inputs_zh": "带搭扣的鞋图",
+    "inputs_en": "Shoe with a fastener",
+    "review_zh": "开头识别小部件，结尾核对整鞋轮廓和双侧留白。",
+    "review_en": "Find the fastener, then check the silhouette and side margins.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 58219,
+        "brief": "Open on the yellow fastening detail of the single teal shoe in <Picture 1>. Sunlight slides along the textured strap. The camera glides gently back until the entire shoe is visible on warm grey stone with clear margins on both sides. Keep the same sole, color and geometry. Hold for one second. No lettering."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "race": {
+    "zh": "纸板月球车冲过沙丘",
+    "en": "Follow a cardboard rover",
+    "inputs_zh": "模型车图",
+    "inputs_en": "Model rover photo",
+    "review_zh": "检查轮子、着地与纸板材质。只做概念预告。",
+    "review_en": "Check the wheels, landing and paper texture in this concept shot.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "480p",
+        "images": [
+          1
+        ],
+        "seed": 58221,
+        "brief": "A tiny paper rover from <Picture 1> charges over a dune of red sand on a handmade miniature set. One low handheld tracking shot. The wheels kick up a small plume of fine dust, crest the ridge and settle firmly. Keep visible cardboard edges and the wheel count. No interface or lettering."
+      }
+    ],
+    "skill": "video-remake",
+    "category": "motion"
+  },
+  "dialogue": {
+    "zh": "让两个人从第一帧就同框",
+    "en": "Start with two people in frame",
+    "inputs_zh": "双人场景图、右侧成年角色图",
+    "inputs_en": "Scene with two adults, then right-side character",
+    "review_zh": "首帧两人是否到齐？听谁在问、谁在回答。公开预览去声。",
+    "review_en": "Check both faces at frame zero, then listen for the correct speakers. The public preview is muted.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 10,
+        "tier": "768p",
+        "images": [
+          1,
+          2
+        ],
+        "seed": 58223,
+        "brief": "Start with both adults already visible in the projection room of <Picture 1>. Retain the silver-haired projectionist on the left. On the right use the adult visitor in <Picture 2>. Between them lies a folded red paper butterfly. The visitor on the right asks in Mandarin “电影结束了吗？” The projectionist on the left answers “还有一位观众。” Both look down as the paper wings gently open. Hold one medium two-shot. No other speech, titles or music."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "story"
+  }
+}

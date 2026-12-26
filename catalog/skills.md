@@ -2,6 +2,8 @@
 
 [All projects](README.md) · [24 tasks](tasks.md) · [Method](../research/survey.md)
 
+**[New clip, full quote first](../examples/make.md) · [按案例报价和交付](../examples/make.zh-CN.md)**　[minih3-case](../skills/minih3-case/SKILL.md) · [Compare API prices / 三家比价](../guides/price-check.zh-CN.md)
+
 **[Our seven production skills / 七个自研制作技能](../skills/README.md)** · [Export one / 导出一个](../skills/README.md#install) · [Compare projects / 按任务挑开源项目](../research/selection.md)
 
 **MiniH3**　[Install and check versions](../START.md#agent) · [开通、安装和核对版本](../START.zh-CN.md#agent) · [Updates / 更新](../guides/updates.md)

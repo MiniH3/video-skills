@@ -14,11 +14,25 @@
 
 ### Try it with your own material
 
+**[Use my material](../../examples/make.md#room)**　Estimated $0.105. Review before upload or payment.
+
+```text
+Turn my empty room photo into a 7s locked
+shot of a rug unrolling and check the
+windows and floor with room, show the
+MiniH3 total and uploads first, then wait
+for my approval before making the clip
+and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+Or follow the manual steps below. For an existing request, look up that order only.
+
 > Use my empty-room photo. Quote one 7 s vertical Plus take at 768p. Hold the view still with the floor visible. Unroll a rug, then bring in a small table and two blue chairs. Keep the window frame in place. Ask before sending the photo or spending.
 
 Give the brief to your [configured agent](../../START.md#agent). We used `minimax-h3-ref2va-plus`. Only use media you have permission to upload. [Set the key privately](../../START.md#key) and inspect the files and metadata first. Accepted video requests incur a charge. On interruption, [look up the original](../../START.md#recover) using the saved receipt before any retry.
 
-[Quote one photo](../../tools/README.md#photo). Write your own line for `<Picture 1>`. For each version, use `--seconds 7 --tier 768p --orientation portrait`. Keep a new private folder for every new take. [Submit once](../../tools/README.md#submit) with the amount in your own quote. Replace the guide’s $0.060 example. [Check and download](../../tools/README.md#status). Ask your agent to use the [official generation API](https://minih3.dev/api-docs/en/create_video) for a fixed seed or two inputs. The single-photo command here does not set a seed.
+[Quote one photo](../../tools/README.md#photo). Write your own line for `<Picture 1>`. For each version, use `--seconds 7 --tier 768p --orientation portrait`. Keep a new private folder for every new take. [Submit once](../../tools/README.md#submit) with the amount in your own quote. Replace the guide’s $0.060 example. [Check and download](../../tools/README.md#status). Ask your agent to use the [official generation API](https://minih3.dev/api-docs/en/create_video) for a fixed seed or two inputs. The older single-photo command has no seed setting. The [case skill](../../skills/minih3-case/SKILL.md) handles the seed and ordered photos.
 
 Compare the window corners in the first and last frames. Check the floor while the rug moves. Changing the camera wording helped in these takes. Inspect each new take separately.
 
@@ -44,11 +58,23 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ### 用你的素材试一次
 
+**[用我的素材做](../../examples/make.zh-CN.md#room)**　预计 $0.105，上传和生成前先确认。
+
+```text
+用我的空房图拍 7 秒固定机位，
+铺开地毯，检查窗框和地面，
+按 room 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+下方也可分步办理。已提交的任务只查原单。
+
 > 用我的空房图。先报 Plus、768p、7 秒竖片一条的价格。画面保持静止，开始能看全地板。地毯先铺开，再出现小圆桌和两把蓝椅。窗框别动。等我同意再传图和扣费。
 
 把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
-打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两版分别估价，参数用 `--seconds 7 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
+打开[单图估价](../../tools/README.md#photo-zh)，围绕 `<Picture 1>` 写自己的镜头要求。两版分别估价，参数用 `--seconds 7 --tier 768p --orientation portrait`。每条新片用一个新建的私密目录。[提交一次](../../tools/README.md#submit-zh)时把示例的 $0.060 换成本次实际报价，再[查进度和取片](../../tools/README.md#status-zh)。 固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。旧的单图命令不能指定种子。[案例技能](../../skills/minih3-case/SKILL.md)可以按案例设置种子和图片顺序。
 
 先对照首尾两帧的窗角，再盯着地毯展开时的地面。改写机位要求在这组有帮助，每次仍要重新检查。
 

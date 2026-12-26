@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/12.csv) · [Plan the glance](../skills/video-storyboard/SKILL.md) · [Review the screen demo](../guides/launch.md)
 
+**[Related shoot · A tiny animal lights up](../examples/make.md#glow)** · **[实拍参考 · 刺猬的背亮起来](../examples/make.zh-CN.md#glow)** · $0.120 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 6 s · 24 fps**
 
 Put an original reaction before a real recording. The glance motivates the cut. It must not impersonate a customer or assert a result the app cannot produce. Use a consenting performer and remove any private account details from the capture.

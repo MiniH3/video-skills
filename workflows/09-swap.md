@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/09.csv) · [Review the failed board](../examples/field-test/review.md) · [Item photo and reference](../guides/product-swap.md)
 
+**[Related shoot · Two products, one setup](../examples/make.md#splash)** · **[实拍参考 · 两款鞋，同一拍法](../examples/make.zh-CN.md#splash)** · $0.180 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。 This uses separate photos. 这是两次独立试拍。
+
 **Worked plan · 10 s · 24 fps**
 
 Gather the authorized reference, a photo of your actual item and proof of how the lid opens. If you have no item photo, pause before inventing details. If you have only the photo, start a single product shot. This worksheet is for a twist cap. A reference with a button is useful for timing only.

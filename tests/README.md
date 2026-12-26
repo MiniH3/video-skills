@@ -2,6 +2,10 @@
 
 [Skills / 技能](../skills/README.md) · [Tools / 工具](../tools/README.md) · [Real clips / 实片](../examples/field-test/README.md) · [Contribute / 贡献](../CONTRIBUTING.md)
 
+The [case skill](../skills/minih3-case/SKILL.md) has its own offline checks. `tests/cases.py` blocks the network and tests approvals, rate changes and interrupted receipts. [Live case results](../examples/first-takes/README.md#receipts) are separate.
+
+案例技能的 `tests/cases.py` 断网验证确认金额、变价和原单恢复。[正式 API 实测](../examples/first-takes/README.zh-CN.md#receipts)单独列账。
+
 Run from the [repository root](../examples/README.md#local) with Python 3.10+, FFmpeg and ffprobe on your path. Use a new output directory for each run. No MiniH3 key, upload, generation or third-party service is needed.
 
 从[仓库根目录](../examples/README.md#local-zh)运行。需要 Python 3.10 以上版本，系统路径里有 FFmpeg 和 ffprobe。每次换新输出目录。无需 MiniH3 密钥，不上传，不调用生成或第三方服务。
@@ -9,6 +13,7 @@ Run from the [repository root](../examples/README.md#local) with Python 3.10+, F
 ```sh
 python3 -ISB tests/run.py work/checks
 python3 -ISB tools/test_h3_cost.py
+python3 -ISB tests/cases.py
 python3 -ISB examples/field-test/verify.py
 python3 -ISB research/choose.py --check
 ```

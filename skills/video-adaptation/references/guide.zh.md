@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#text) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/mitten/README.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
 
+**把这一句交给 AI 智能体，先看总价**　[藏好手套里的星星 $0.180](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#star)。只在需要新拍时，另行确认使用[案例技能](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case)。原技能不新增付费调用。
+
 先把一个节拍对应到来源。要模型辅助时按文字或视频分别进入。分阶段确认费用。名字改了、动作或说话人仍错时先停，保存接口读回的最新版再继续。
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。

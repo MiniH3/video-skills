@@ -2,6 +2,8 @@
 
 [中文直接调用](#中文) · [Home](../README.md) · [Product projects](../catalog/product.md) · [What changed](updates.md)
 
+**Ask your agent for a quote**　[Keep the tool in view $0.060](../examples/make.md#paint) · [Buckle to full shoe $0.075](../examples/make.md#detail) · [Can you read the label? $0.060](../examples/make.md#label) · [Keep every part in view $0.060](../examples/make.md#frame)
+
 **New to MiniH3?** [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
 
 [One-photo workflow on MiniH3](https://minih3.dev/catalog/product-photo?lang=en) · [Four passes with one roller photo](../examples/showcase/README.md#shop) · [Run the product skill](../skills/product-shot/SKILL.md) · [Have a demo too?](https://minih3.dev/catalog/swap-product?lang=en) · [Link only? Pick a variant](updates.md#shopping) · [Lookup fees](cost.md#listing)
@@ -72,6 +74,8 @@ For a twist lid, plan three views. First show the closed lid with the guide mark
 These are separate projects and resources. For clients that send a local image, [check the supported request format](api.md#send) before submitting.
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[最后一帧留住商品 $0.060](../examples/make.zh-CN.md#paint) · [从鞋扣拉到全鞋 $0.075](../examples/make.zh-CN.md#detail) · [标签还能读吗？ $0.060](../examples/make.zh-CN.md#label) · [方图别裁掉零件 $0.060](../examples/make.zh-CN.md#frame)
 
 [MiniH3 单图场景](https://minih3.dev/catalog/product-photo?lang=zh) · [一张滚筒图试拍四次](../examples/showcase/README.zh-CN.md#shop) · [商品技能](../skills/product-shot/references/guide.zh.md) · [还有参考片？](https://minih3.dev/catalog/swap-product?lang=zh) · [只有链接？先选款](updates.md#shopping-zh) · [查询费](cost.md#listing-zh)
 

@@ -2,6 +2,8 @@
 
 [English](START.md) · [首页](README.zh-CN.md) · [注册与建密钥](#account) · [AI 智能体](#agent) · [终端](#terminal) · [API](guides/api.md#中文) · [找回结果](#recover) · [求助](#help)
 
+**把这一句交给 AI 智能体，先看总价**　[糖霜落下的瞬间 $0.060](examples/make.zh-CN.md#pour) · [只换前三秒 $0.060](examples/make.zh-CN.md#opening) · [开场两人同框 $0.150](examples/make.zh-CN.md#dialogue)
+
 **用一张有权上传的商品图，拍 5 秒方形视频。** Plus 480p [单次约 0.06 美元](https://minih3.dev/api/pricing)。新账号有 [0.50 美元试用额度](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，够拍第一条。再拍另计。[只查价](#terminal)
 
 <a name="account"></a>
@@ -58,6 +60,8 @@
 - **视频包 29 和电商包 10**　手上有多个镜头，可以请智能体读 `references/finish.md`。视频包另外在 `references/sources.md` 讲[本地文件怎么用](guides/workflow.md#local)。
 - **自己在终端检查**　在对应的技能包目录执行 `python3 scripts/update.py`，只读。决定更新后才加 `--install`。它会处理同一父目录下可更新的 MiniH3 包，并在 `~/.minih3/old-packs` 保留旧版。更新后让智能体重读 `SKILL.md` 并核对 `VERSION`。
 
+**已经看中某条样片？** 打开[选片页](examples/make.zh-CN.md)，复制对应的一句话。只问价不传图。安装 [GitHub 案例技能](skills/README.md#case-zh) 需要另行同意，它和官方视频包分开更新。
+
 <a name="first-ask"></a>
 
 ### 交给 AI 智能体的第一项任务
@@ -73,6 +77,8 @@
 <a name="source"></a>
 
 ### 如何关闭来源标记
+
+**案例技能另算版本。** [minih3-case](skills/README.md#case-zh) 只在提交视频时带 `github-video-skills` 和 `0.3.0`。想关闭请先设置 `MINIH3_NO_SOURCE=1`。下方 `0.2.1` 属于原有的文档和旧客户端示例，不要改写历史订单。
 
 提交付费任务时，可随请求带上 `X-MiniH3-Source: github-video-skills` 和 `X-MiniH3-Source-Version: 0.2.1`，供 MiniH3 按版本汇总用量和扣费。这两个值人人相同，不另发请求。
 

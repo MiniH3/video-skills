@@ -19,6 +19,18 @@ Open any moving image for the muted MP4. If it downloads, play the saved file. E
 
 ## Product demo · Keep the product in the last frame
 
+**[Use my material](../../examples/make.md#paint)**　Estimated $0.060. Review before upload or payment.
+
+```text
+Make a 5s vertical demo of my tool and
+keep the grip and the mark visible at the
+end with paint, show the MiniH3 total and
+uploads first, then wait for my approval
+before making the clip and verifying the
+bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [Try it with your own picture](#try-shop) · [Get a key](../../START.md#account) · [More in this category](../../catalog/scenes.md#commerce)
 
 One [product picture](roller.png), four five-second vertical takes. We wanted a single upward pass, with the blue roller, orange grip and stripe visible together at the end. Each MiniH3 request cost **US$0.06**, so the four takes cost **US$0.24**.
@@ -63,6 +75,18 @@ Times run from [creation to completion / request to download](#time).
 
 ## Ad opening · Paint a sea across a plaza
 
+**[Use my material](../../examples/make.md#ocean)**　Estimated $0.120. Review before upload or payment.
+
+```text
+Make an 8s vertical ad where a giant
+version of my roller paints the plaza
+into a sea with ocean, show the MiniH3
+total and uploads first, then wait for my
+approval before making the clip and
+verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [Try it with your own picture](#try-ad) · [Get a key](../../START.md#account) · [More in this category](../../catalog/scenes.md#ads)
 
 Same [roller photo](roller.png) as the [demo](#shop). This time we asked for one impossible opening. As the roller moves across a plaza, grey paving becomes water. **One 8s take cost US$0.12.**
@@ -97,6 +121,18 @@ Times run from [creation to completion / request to download](#time).
 
 ## Short drama · When should the star appear?
 
+**[Use my material](../../examples/make.md#star)**　Estimated $0.180. Review before upload or payment.
+
+```text
+Make one 12s landscape take from my
+character and mitten photo, keeping the
+yellow star hidden until the reveal with
+star, show the MiniH3 total and uploads
+first, then wait for my approval before
+making the clip and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [Try it with your own picture](#try-drama) · [Get a key](../../START.md#account) · [More in this category](../../catalog/scenes.md#drama)
 
 The [three-line script](scene.txt) calls for a man behind a curtain to ask “Found it?” The woman in the [reference](mitten.png) says nothing. We asked MiniH3 for an outline, a script and a shot list, reviewing each step. Then we wrote a shooting brief and generated one 12s take per attempt.
@@ -130,6 +166,18 @@ Times run from [creation to completion / request to download](#time).
 <a name="creator"></a>
 
 ## Creator video · A firefly gives the game away
+
+**[Use my material](../../examples/make.md#glow)**　Estimated $0.120. Review before upload or payment.
+
+```text
+Make one 8s reaction shot from my
+character photo, check the voice and
+leave captions out with glow, show the
+MiniH3 total and uploads first, then wait
+for my approval before making the clip
+and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
 
 [Try it with your own picture](#try-creator) · [Get a key](../../START.md#account) · [More in this category](../../catalog/scenes.md#creators)
 

@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/03.csv) · [Protect the body](../skills/ad-hook-swap/SKILL.md) · [Try two openings](../guides/hook.md)
 
+**[Related shoot · Change the first 3s](../examples/make.md#opening)** · **[实拍参考 · 只换前三秒](../examples/make.zh-CN.md#opening)** · $0.060 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 11 s · 24 fps**
 
 Compare two three-second openings for the same bag demonstration. A starts on a zipper that won't close. B starts on the folded pouch. Use two pieces of cleared footage with identical duration. The demonstration and final offer are fixed.

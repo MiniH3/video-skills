@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
+[New in this repository · Case skill 0.3.0](../CHANGELOG.md#cases) · [仓库新增案例技能，官方包另计](../CHANGELOG.zh-CN.md#cases)
+
 **Dec 24 · [Video 40](versions.md#v40)**　[Keep your original](#single-file) · [Check another filename](#fetch-batch)
 
 **Dec 24 · [Video 39](versions.md#v39)**　[Price storyboard images](storyboard.md#stills) · [Hand off a clip and subtitles](finish.md#handoff) · [Resume a download](#single-file)

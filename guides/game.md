@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Game trailers](../catalog/trailers.md)
 
+**Ask your agent for a quote**　[A rover crests a dune $0.072](../examples/make.md#race) · [Two shots, one teaser $0.210](../examples/make.md#trailer) Concepts only. Use cleared gameplay for a gameplay trailer.
+
 **Worked edit / 跟做**　[Trailer / 实机预告](../workflows/16-game-trailer.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Highlight / 对局高光](../workflows/18-highlight.md) · [Compare projects / 预告项目怎么选](../research/selection.md#task-16)
 
 [MiniH3 setup](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [Analyze a local file / 用本地文件拉片](workflow.md#local) · [Updates / 更新](updates.md)
@@ -15,6 +17,8 @@
 Show the cut to someone who has never played. Ask what they think the player did and what happened as a result. If their answer describes a feature that does not exist, revisit the cut.
 
 ## 让没玩过的人复述一遍
+
+**把这一句交给 AI 智能体，先看总价**　[纸板车冲上沙丘 $0.072](../examples/make.zh-CN.md#race) · [两镜剪一条预告 $0.210](../examples/make.zh-CN.md#trailer) 仅作概念演示。实机预告请用已授权的实录。
 
 **先剪真实反馈**　把自有实机录屏中的一次操作和结果放在一起，保留原时间码。长视频可按需[用 MiniH3 找切点](workflow.md#breakdown)。
 

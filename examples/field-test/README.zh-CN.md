@@ -2,6 +2,16 @@
 
 [English](README.md) · [六条试片明细](takes.csv) · [换自己的图片试一镜](../../guides/product-shot.md#中文) · [开通与限额](../../START.zh-CN.md#account) · [版本更新](../../guides/updates.md#中文)
 
+**[用我的素材做](../../examples/make.zh-CN.md#label)**　预计 $0.060，上传和生成前先确认。
+
+```text
+用我的带标签商品图拍 5 秒竖片，
+推近后停稳，帮我核对字样，
+按 label 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 型号保住了，外壳却从橙色变成了深红。两次都用[同一张自制道具图](lantern.png)，每次请求 5 秒、480p。**最后留下右边的画面。两次生成共花 0.12 美元。**
 
 [![左侧第一次外壳偏暗，右侧返工后更接近原图的橙色](compare.webp)](lantern.png)
@@ -35,6 +45,16 @@
 <a name="hooks"></a>
 
 ## 多花 1.5 美分能让镜头停稳吗？
+
+**[用我的素材做](../../examples/make.zh-CN.md#frame)**　预计 $0.060，上传和生成前先确认。
+
+```text
+用我的商品图拍 5 秒方片，
+检查边缘的小零件有没有出画，
+按 frame 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
 
 [挂钩原图](hook.jpg) · [480p，0.060 美元](hook-480.mp4) · [768p，0.075 美元](hook-768.mp4)
 

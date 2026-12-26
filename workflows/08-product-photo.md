@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/08.csv) · [Compare the two attempts](../examples/field-test/README.md) · [Use your own photo in MiniH3](../guides/product-shot.md)
 
+**[Related shoot · Can you read the label?](../examples/make.md#label)** · **[实拍参考 · 标签还能读吗？](../examples/make.zh-CN.md#label)** · $0.060 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Delivery plan for a real take · 5 s · 24 fps**
 
 Decide the rejection criteria while looking at the photo. For our lamp we needed an orange shell, five characters and a slider at the right. Request a small camera move, keep the product still and leave enough room for the handle.

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Drama projects](../catalog/drama.md)
 
+**Ask your agent for a quote**　[Replace one shot $0.075](../examples/make.md#retake)
+
 **Worked edit / 跟做**　[Retake / 补一镜](../workflows/01-retake.md) · [Voice gap / 补口播画面](../workflows/04-voice-gap.md) · [Check both joins / 核接点](../tools/README.md#edit)
 
 **Start with the missing second.** [Test a replacement locally](../examples/one-shot/README.md). For a planned MiniH3 remake, [recover the approved version](workflow.md#recover) and check the saved run before paying for a redo. [Give your agent](../START.md#agent) the following request.
@@ -21,6 +23,8 @@ A cup is in the actor's left hand, switches hands in the middle shot and returns
 An interrupted job can be different from a failed job. The project's [adapter contract](https://github.com/zenstory-ai/drama-skills/blob/main/skills/short-drama-produce/references/adapter-contract.md) separates retrieving a previous result from making a new request. Check the selected service's recovery behavior before retrying.
 
 ## 先看有没有可用备选
+
+**把这一句交给 AI 智能体，先看总价**　[只补中间一镜 $0.075](../examples/make.zh-CN.md#retake)
 
 **先确定哪几帧能换**　[本地复现一次越界检查](../examples/one-shot/README.md)。已有 MiniH3 复刻项目，先[找回确认稿](workflow.md#recover-zh)，再查现有流程的分段计划，确认重做范围和费用。可把以下任务交给[已配置的 AI 智能体](../START.zh-CN.md#agent)。
 

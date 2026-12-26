@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make a MiniH3 example"
+  short_description: "Quote a real MiniH3 example, then deliver the approved cut"
+  default_prompt: "Use $minih3-case with my photo and the example I chose, show the full price before uploading, and wait for my approval."

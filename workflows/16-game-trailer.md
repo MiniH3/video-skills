@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/16.csv) · [Plan a gameplay trailer](../guides/game.md) · [Connect the clips](../guides/finish.md#join)
 
+**[Related shoot · Two shots, one teaser](../examples/make.md#trailer)** · **[实拍参考 · 两镜剪一条预告](../examples/make.zh-CN.md#trailer)** · $0.210 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。 Generated concept only. 生成概念片不能替代实机录屏。
+
 **Worked plan · 15 s · 24 fps**
 
 Pick a real encounter from a build you have permission to show. The gate closes, the player takes a route, the token counter changes. Keep enough interface to connect the action to the reward. Play at normal speed and verify the advertised platform can do the same thing.

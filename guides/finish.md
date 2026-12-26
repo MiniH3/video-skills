@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Get a limited key](../START.md#account) · [Estimate first](cost.md#finish) · [Use an agent](../START.md#agent) · [Updates](updates.md)
 
+**Ask your agent for a quote**　[Two shots, one teaser $0.210](../examples/make.md#trailer) With both clips in hand, edit directly. This example prices two new takes.
+
 [MiniH3 · Watch the hedgehog short](../examples/showcase/README.md#creator) · [看刺猬片段](../examples/showcase/README.zh-CN.md#creator)
 
 [Try one cut with the clip and SRT](#handoff) · [用去声片段和字幕试交接](#handoff-zh)
@@ -19,6 +21,8 @@
 [Prepare a Python session](workflow.md#setup) → [join](#join) or [trim](#trim) → [add voice](#voice) → [mix music](#music) → [caption](#captions) → [check](#checks) → [download](#download)
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[两镜剪一条预告 $0.210](../examples/make.zh-CN.md#trailer) 素材已齐就直接剪。示例价格含新拍两镜。
 
 [快速开通和设置限额](../START.zh-CN.md#account) · [免密钥估价](cost.md#finish-zh) · [让 AI 智能体做](../START.zh-CN.md#agent) · [版本变化](updates.md#中文)
 

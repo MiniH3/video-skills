@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/01.csv) · [Replay a seam test](../examples/one-shot/README.md) · [Plan a replacement](../guides/retake.md)
 
+**[Related shoot · Replace one shot](../examples/make.md#retake)** · **[实拍参考 · 只补中间一镜](../examples/make.zh-CN.md#retake)** · $0.075 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 3 s · 24 fps**
 
 Bring the original cut and an authorized replacement. A hand changes sides for a second, but the look before it and the voice after it are good. Write down the first bad frame and the first good one after it. These two boundaries protect the rest of the film.

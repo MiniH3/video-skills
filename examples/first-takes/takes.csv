@@ -1,0 +1,5 @@
+case,model,requested_seconds,tier,estimate_usd,charged_usd,width,height,fps,frames,duration,audio,sha256
+pour,minimax-h3-ref2va-plus,5,480p,0.060,0.06,864,480,24/1,124,5.166667,removed,b0365dec24cb10f7d20001e45f573cd131dc6975565950783162587f73ba7891
+detail,minimax-h3-ref2va-plus,5,768p,0.075,0.075,1344,768,24/1,124,5.166667,removed,0681c781c0c7acd1c084eb743cdaabaa08a6810e5c2dc69b6c37eeb9b97f6d95
+race,minimax-h3-ref2va-plus,6,480p,0.072,0.072,480,864,24/1,157,6.541667,removed,65d8e65c3e143b68c446e78844dcc689ec34af1d4cdba041262efeb5e96af892
+dialogue,minimax-h3-ref2va-plus,10,768p,0.150,0.15,1344,768,24/1,243,10.125000,removed,fd5e85d29d1ef3d884e1935284ff03dbe5b984ef00fa5e06dca55d48f7ca1663

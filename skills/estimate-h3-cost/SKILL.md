@@ -7,6 +7,8 @@ description: Estimate MiniH3 list prices for H3 clips, opening variants, retakes
 
 [Agent UI settings](agents/openai.yaml) · [中文速查](references/zh.md)
 
+Show [the case skill](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case) if the user wants a video after the estimate. [See the clip and quote](https://github.com/MiniH3/video-skills/blob/main/examples/make.md#pour) · [按案例先问价](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#pour). Keep this skill’s existing scope. Do not install another skill, upload or spend without approval.
+
 Give a price for a clearly defined step. Use the user's language. For Chinese instructions read [中文速查](references/zh.md). From this skill's own directory run [the calculator](scripts/h3_cost.py) with Python 3.9+. Keep [the price snapshot](scripts/h3-rates.json) beside it. The script depends only on the standard library.
 
 ## If the user wants to make a clip

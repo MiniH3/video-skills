@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Commerce projects](../catalog/product.md) · [Estimate](cost.md)
 
+**Ask your agent for a quote**　[Two products, one setup $0.180](../examples/make.md#splash) The example uses two independent shoots. For a replacement in the original video, check the target below.
+
 [Open product swap](https://minih3.dev/catalog/swap-product?lang=en) · [Start with only a photo](https://minih3.dev/catalog/product-photo?lang=en) · [Real storyboard failure](../examples/field-test/review.md) · [Prices](https://minih3.dev/prices?lang=en)
 
 Have a listing but no confirmed variant? [Compare the options](updates.md#shopping) and confirm the photo rights before changing the demo. [Product data fees](cost.md#listing) are separate from the video budget.
@@ -69,6 +71,8 @@ Check one item all the way through. For the next color, confirm the label, model
 For a remake, [confirm the new lines and timing](workflow.md#adapt) and quote the affected segments. For an unchanged picture, [mix an approved recording and add captions](finish.md#voice) only if the source qualifies. Mixing cannot retime an existing speaker’s mouth. Keep the original dialogue separate or it may play underneath.
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[两款鞋，同一拍法 $0.180](../examples/make.zh-CN.md#splash) 这里用两款图独立拍摄。要替换原视频里的商品，继续按下文核对替换位置。
 
 [打开换品场景](https://minih3.dev/catalog/swap-product?lang=zh) · [只有商品图](https://minih3.dev/catalog/product-photo?lang=zh) · [一次真实分镜退回](../examples/field-test/review.md#中文) · [价格](https://minih3.dev/prices?lang=zh)
 

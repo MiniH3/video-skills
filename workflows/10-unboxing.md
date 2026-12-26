@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/10.csv) · [Find the source frames](../guides/breakdown.md) · [Trim an interval](../guides/finish.md#trim)
 
+**[Related shoot · Buckle to full shoe](../examples/make.md#detail)** · **[实拍参考 · 从鞋扣拉到全鞋](../examples/make.zh-CN.md#detail)** · $0.075 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 10 s · 24 fps**
 
 Start with a single continuous overhead recording at 24 fps. In this worked edit the three source ranges are [48,120), [312,408) and [624,696). Confirm box contents, assembly and actual size each make sense when played independently.

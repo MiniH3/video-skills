@@ -2,6 +2,8 @@
 
 [English](README.md) · [开通并建密钥](../../START.zh-CN.md#account) · [查 Plus 权限](../../START.zh-CN.md#check-plus) · [让 AI 智能体做](../../START.zh-CN.md#agent) · [查单和核账](../../START.zh-CN.md#recover) · [更新](../../guides/updates.md#中文)
 
+**把这一句交给 AI 智能体，先看总价**　[两款鞋，同一拍法 $0.180](../../examples/make.zh-CN.md#splash) · [只换前三秒 $0.060](../../examples/make.zh-CN.md#opening) · [只补中间一镜 $0.075](../../examples/make.zh-CN.md#retake) · [空房铺地毯 $0.105](../../examples/make.zh-CN.md#room) · [两档换装，找剪点 $0.162](../../examples/make.zh-CN.md#outfit) · [两镜剪一条预告 $0.210](../../examples/make.zh-CN.md#trailer)
+
 点图看做法，点 MP4 看去声实片。下载后也能播放。自己动手时请用有权上传的素材。
 
 <table>

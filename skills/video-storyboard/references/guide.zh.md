@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#shots) · [案例](https://github.com/MiniH3/video-skills/blob/main/research/drama.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文)
 
+**把这一句交给 AI 智能体，先看总价**　[开场两人同框 $0.150](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#dialogue) · [空房铺地毯 $0.105](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#room) · [两镜剪一条预告 $0.210](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#trailer) · [刺猬的背亮起来 $0.120](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#glow)。只在需要新拍时，另行确认使用[案例技能](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case)。原技能不新增付费调用。
+
 用户要看生成的分镜图时，先把确认过的节拍转成镜头表，用[视频包 40 询价](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills-zh)。图片另收费，未同意内容与费用就停在报价。本地布局、生成图和视频分开标明。
 
 从单场剧本或已定时的改编稿开始。多格图有助于讨论站位，也可能被画进成片。拍一镜先选定一张参考，核实图片顺序。出镜人和说话人分开验，不默认上传整板。

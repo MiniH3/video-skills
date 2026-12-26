@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/05.csv) · [Build the scene](../examples/mitten/README.md) · [Start with your own story](../guides/workflow.md#text)
 
+**[Related shoot · Delay the reveal](../examples/make.md#star)** · **[实拍参考 · 藏好手套里的星星](../examples/make.zh-CN.md#star)** · $0.180 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 12 s · 24 fps**
 
 Use the original three-paragraph scene. Nell is searching, Ivo asks one question and a star falls out. Cut a line that names the star early. Keep the question because it makes the viewer share the search.

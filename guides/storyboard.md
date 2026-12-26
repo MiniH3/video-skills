@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
 
+**Ask your agent for a quote**　[Two people from frame one $0.150](../examples/make.md#dialogue) · [A tiny animal lights up $0.120](../examples/make.md#glow) · [Dress an empty room $0.105](../examples/make.md#room)
+
 [MiniH3 · Five planned shots and the finished film](../examples/showcase/README.md#drama) · [五镜计划与成片](../examples/showcase/README.zh-CN.md#drama)
 
 **Worked edit / 跟做**　[Storyboard / 分镜](../workflows/06-storyboard.md) · [Check episode failures / 看整集穿帮](../research/drama.md)
@@ -53,6 +55,8 @@ The Dec 24 quote was **US$0.0548** for two images at US$0.0274 each. Adaptation,
 Keep `board-check/stills.json`. Video 40 retries a short image download. If the image is missing, check the original record before ordering again. After generation, open `board-check/stills.html`. Look for both people in the first frame and the butterfly lifting off in the next. If a reply is missing, check the record and usage. For video, select one suitable image and [price a separate shot](../START.md#terminal).
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[开场两人同框 $0.150](../examples/make.zh-CN.md#dialogue) · [刺猬的背亮起来 $0.120](../examples/make.zh-CN.md#glow) · [空房铺地毯 $0.105](../examples/make.zh-CN.md#room)
 
 **剧本已确认**　[用已确认版本调用分镜阶段](workflow.md#shots)，或下载[可编辑镜表](../examples/mitten/shots.csv)自己填。[开通 MiniH3](../START.zh-CN.md#account) · [找回改稿](workflow.md#recover-zh)。
 

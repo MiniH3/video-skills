@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/24.csv) · [Compare the stills](../catalog/property.md) · [Inspect the final frames](../tools/README.md#inspect)
 
+**[Related shoot · Dress an empty room](../examples/make.md#room)** · **[实拍参考 · 空房铺地毯](../examples/make.zh-CN.md#room)** · $0.105 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 8 s · 24 fps**
 
 Use two authorized views of the same room and a cropped detail from the first. Remove addresses, faces and reflections that disclose occupants. Mark two fixed landmarks visible from both angles. Disclose the capture date and any staging that matters to the viewer.

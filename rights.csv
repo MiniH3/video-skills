@@ -91,6 +91,34 @@ examples/field-test/sha256.json,Reference,source or measurement records
 examples/field-test/takes.csv,Reference,source or measurement records
 examples/field-test/trace.py,MIT,original source or configuration
 examples/field-test/verify.py,MIT,original source or configuration
+examples/first-takes/README.md,CC-BY-4.0,original instructional text only
+examples/first-takes/README.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/first-takes/compare-usd.csv,Reference,source or measurement records
+examples/first-takes/detail.mp4,Exhibit,display only
+examples/first-takes/detail.webp,Exhibit,display only
+examples/first-takes/dialogue.mp4,Exhibit,display only
+examples/first-takes/dialogue.webp,Exhibit,display only
+examples/first-takes/frame.mp4,Exhibit,display only
+examples/first-takes/glow.mp4,Exhibit,display only
+examples/first-takes/label.mp4,Exhibit,display only
+examples/first-takes/ocean.mp4,Exhibit,display only
+examples/first-takes/opening.mp4,Exhibit,display only
+examples/first-takes/outfit.mp4,Exhibit,display only
+examples/first-takes/paint.mp4,Exhibit,display only
+examples/first-takes/pour.mp4,Exhibit,display only
+examples/first-takes/pour.webp,Exhibit,display only
+examples/first-takes/previews.csv,Reference,source or measurement records
+examples/first-takes/race.mp4,Exhibit,display only
+examples/first-takes/race.webp,Exhibit,display only
+examples/first-takes/receipts.csv,Reference,source or measurement records
+examples/first-takes/retake.mp4,Exhibit,display only
+examples/first-takes/room.mp4,Exhibit,display only
+examples/first-takes/splash.mp4,Exhibit,display only
+examples/first-takes/star.mp4,Exhibit,display only
+examples/first-takes/takes.csv,Reference,source or measurement records
+examples/first-takes/trailer.mp4,Exhibit,display only
+examples/make.md,CC-BY-4.0,original instructional text only
+examples/make.zh-CN.md,CC-BY-4.0,original instructional text only
 examples/minih3/README.md,CC-BY-4.0,original instructional text only
 examples/minih3/session.py,MIT,original source or configuration
 examples/mitten/README.md,CC-BY-4.0,original instructional text only
@@ -100,6 +128,7 @@ examples/one-shot/README.md,CC-BY-4.0,original instructional text only
 examples/one-shot/cuts-en.svg,Exhibit,display only
 examples/one-shot/cuts-zh.svg,Exhibit,display only
 examples/one-shot/verify.py,MIT,original source or configuration
+examples/pick.html,Mixed,"MIT for original software, CC-BY-4.0 for original instructions, Reference for facts and Exhibit for linked media"
 examples/showcase/README.md,CC-BY-4.0,original instructional text only
 examples/showcase/README.zh-CN.md,CC-BY-4.0,original instructional text only
 examples/showcase/curtain.jpg,Exhibit,display only
@@ -171,6 +200,8 @@ guides/first-segment.md,CC-BY-4.0,original instructional text only
 guides/game.md,CC-BY-4.0,original instructional text only
 guides/hook.md,CC-BY-4.0,original instructional text only
 guides/launch.md,CC-BY-4.0,original instructional text only
+guides/price-check.md,CC-BY-4.0,original instructional text only
+guides/price-check.zh-CN.md,CC-BY-4.0,original instructional text only
 guides/problems.md,CC-BY-4.0,original instructional text only
 guides/product-shot.md,CC-BY-4.0,original instructional text only
 guides/product-swap.md,CC-BY-4.0,original instructional text only
@@ -222,6 +253,27 @@ skills/estimate-h3-cost/agents/openai.yaml,MIT,original source or configuration
 skills/estimate-h3-cost/references/zh.md,CC-BY-4.0,original instructional text only
 skills/estimate-h3-cost/scripts/h3-rates.json,Reference,source or measurement records
 skills/estimate-h3-cost/scripts/h3_cost.py,MIT,original source or configuration
+skills/minih3-case/LICENSE,Reference,licensing records
+skills/minih3-case/NOTICE.txt,Reference,licensing records
+skills/minih3-case/SKILL.md,CC-BY-4.0,original instructional text only
+skills/minih3-case/agents/openai.yaml,MIT,original source or configuration
+skills/minih3-case/references/recipes.md,CC-BY-4.0,original instructional text only
+skills/minih3-case/scripts/case.py,MIT,original source or configuration
+skills/minih3-case/scripts/cases.json,Mixed,MIT for original configuration and CC-BY-4.0 for original example directions
+skills/minih3-case/scripts/finish.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/h3-rates.json,Reference,source or measurement records
+skills/minih3-case/scripts/runtime/h3_cost.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/h3_job.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/__init__.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/compare_page.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/core.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/cuts.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/edit.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/media.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/plan.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/review.py,MIT,original source or configuration
+skills/minih3-case/scripts/runtime/vkit/shots.py,MIT,original source or configuration
+skills/minih3-case/scripts/service.py,MIT,original source or configuration
 skills/product-shot/LICENSE,Reference,licensing records
 skills/product-shot/NOTICE.txt,Reference,licensing records
 skills/product-shot/SKILL.md,CC-BY-4.0,original instructional text only
@@ -351,6 +403,7 @@ skills/video-storyboard/scripts/runtime/vkit/roles.py,MIT,original source or con
 skills/video-storyboard/scripts/runtime/vkit/shots.py,MIT,original source or configuration
 tests/README.md,CC-BY-4.0,original instructional text only
 tests/boundaries.py,MIT,original source or configuration
+tests/cases.py,MIT,original source or configuration
 tests/fixtures.py,MIT,original source or configuration
 tests/run.py,MIT,original source or configuration
 tests/support.py,MIT,original source or configuration

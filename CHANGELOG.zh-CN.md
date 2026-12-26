@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+<a name="cases"></a>
+
+## 12 月 26 日 · 看中案例，先把每一笔算清楚
+
+[16 个案例](examples/make.zh-CN.md)都有一句可以交给 AI 智能体的请求。[GitHub 案例技能 0.3.0](skills/README.md#case-zh)先查公开价，得到同意后提交 MiniH3 Plus，保留原单、取片并核对实扣。新增[四条实片和逐单对账](examples/first-takes/README.zh-CN.md)、[官方 API 价格对照](guides/price-check.zh-CN.md)。已有的七个本地技能和估价工具可继续单独使用，已有任务仍用原版本取片。视频包和电商包的版本另看[产品说明](guides/versions.zh-CN.md)。
+
 ## 12 月 24 日 · 取回原片，保住已有文件
 
 [视频包 40](guides/versions.zh-CN.md#v40) 先检查下载的内容。新增[按原单取片](guides/updates.md#single-file-zh)的说明，告诉你同名时打开哪份文件、断线后先备份什么，以及怎样核对整批成片。

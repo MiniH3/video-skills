@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/product-shot.md#中文) · [案例](https://github.com/MiniH3/video-skills/blob/main/examples/field-test/README.zh-CN.md) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
+**把这一句交给 AI 智能体，先看总价**　[从鞋扣拉到全鞋 $0.075](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#detail) · [最后一帧留住商品 $0.060](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#paint) · [两款鞋，同一拍法 $0.180](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#splash) · [标签还能读吗？ $0.060](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#label) · [方图别裁掉零件 $0.060](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#frame)。只在需要新拍时，另行确认使用[案例技能](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case)。原技能不新增付费调用。
+
 需要 H3 生成时先定构图、标签、颜色和末秒要求，获准后用下方 MiniH3 命令提交自有图片。取回后用 `--existing` 对照。静图推近属于剪辑，不能作为 H3 生成结果交付。
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。

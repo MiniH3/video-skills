@@ -14,11 +14,25 @@
 
 ### Try it with your own material
 
+**[Use my material](../../examples/make.md#outfit)**　Estimated $0.162. Review before upload or payment.
+
+```text
+Use my authorized adult portrait and
+jacket together for two 6s takes, then
+compare the change at 480p and 768p with
+outfit, show the MiniH3 total and uploads
+first, then wait for my approval before
+making the clip and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+For the first take alone, copy this instead. Estimated $0.072.
+
 > Use my authorized adult model photo first and my jacket image second. Quote one vertical 6 s Plus draft at 480p with a small jump into the jacket. Ask before uploading or charging. Stop after the draft. If I approve another take at 768p, keep the same brief and seed, then show both change frames.
 
 Give the brief to your [configured agent](../../START.md#agent). We used `minimax-h3-ref2va-plus`. Only use media you have permission to upload. [Set the key privately](../../START.md#key) and inspect the files and metadata first. Accepted video requests incur a charge. On interruption, [look up the original](../../START.md#recover) using the saved receipt before any retry.
 
-Use [image upload](https://minih3.dev/api-docs/en/upload) for each authorized input. Put the model first and jacket second in `images` on the [video request](https://minih3.dev/api-docs/en/create_video#materials). Confirm the order before submitting. Use the same seed for both takes. Keep temporary links out of chat and Git. Ask your agent to use the [official generation API](https://minih3.dev/api-docs/en/create_video) for a fixed seed or two inputs. The single-photo command here does not set a seed.
+Use [image upload](https://minih3.dev/api-docs/en/upload) for each authorized input. Put the model first and jacket second in `images` on the [video request](https://minih3.dev/api-docs/en/create_video#materials). Confirm the order before submitting. Use the same seed for both takes. Keep temporary links out of chat and Git. Ask your agent to use the [official generation API](https://minih3.dev/api-docs/en/create_video) for a fixed seed or two inputs. The older single-photo command has no seed setting. The [case skill](../../skills/minih3-case/SKILL.md) handles the seed and ordered photos.
 
 Keep both feet and the top of the head in frame. Recheck the cut before timing captions or music. This is an AI styling example. It cannot establish how a garment fits a real customer.
 
@@ -44,11 +58,23 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 
 ### 用你的素材试一次
 
+**[用我的素材做](../../examples/make.zh-CN.md#outfit)**　预计 $0.162，上传和生成前先确认。
+
+```text
+用已授权的成年模特照和夹克图一起做两条 6 秒换装，
+比较 480p 和 768p 的换装时刻，
+按 outfit 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+只想先做一条时，复制下面这句，第一条估 $0.072。
+
 > 第一张是已授权的成年模特图，第二张是夹克图。先报一条 480p、6 秒竖版 Plus 试拍的价格，轻跳一下换上夹克。上传扣费前询问。试拍后先停。若我再批准 768p，保留拍法与种子，交两条换装发生的帧号。
 
 把上面这段交给[已配置的 AI 智能体](../../START.zh-CN.md#agent)。视频都用 `minimax-h3-ref2va-plus`。只交有权上传的素材。先[在本地设置密钥](../../START.zh-CN.md#key)，上传前检查文件及元数据。视频受理后扣费。超时先[查原单](../../START.zh-CN.md#recover)，保留原回执，别换键重发。
 
-两张获授权的图要分别[上传](https://minih3.dev/api-docs/zh/upload)。[视频请求](https://minih3.dev/api-docs/zh/create_video#materials)里的 `images` 先放人像再放夹克，提交前再核一次顺序。两次使用相同种子。临时链接只在请求里使用。固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。仓库里的单图命令没有设置种子的选项。
+两张获授权的图要分别[上传](https://minih3.dev/api-docs/zh/upload)。[视频请求](https://minih3.dev/api-docs/zh/create_video#materials)里的 `images` 先放人像再放夹克，提交前再核一次顺序。两次使用相同种子。临时链接只在请求里使用。固定种子或用两张图，请让智能体按[官方生成接口](https://minih3.dev/api-docs/zh/create_video)办理。旧的单图命令不能指定种子。[案例技能](../../skills/minih3-case/SKILL.md)可以按案例设置种子和图片顺序。
 
 先检查头顶、双脚和口袋，再按新片动作调整字幕和音乐。AI 换装展示无法判断顾客真实穿着是否合身。
 

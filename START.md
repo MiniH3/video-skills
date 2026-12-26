@@ -2,6 +2,8 @@
 
 [中文](START.zh-CN.md) · [Home](README.md) · [Account and key](#account) · [Agent](#agent) · [Terminal](#terminal) · [Direct API](guides/api.md) · [Find a result](#recover) · [Help](#help)
 
+**Ask your agent for a quote**　[The first drop $0.060](examples/make.md#pour) · [Change the first 3s $0.060](examples/make.md#opening) · [Two people from frame one $0.150](examples/make.md#dialogue)
+
 **Make a five-second square clip from a product photo you have permission to upload.** Plus at 480p costs [about US$0.06 per take](https://minih3.dev/api/pricing). New accounts get [US$0.50 in credit](https://minih3.dev/api-docs/en/guides/start-and-billing#get-started). Each retake costs another US$0.06 at this rate. [Check the price](#terminal)
 
 <a name="account"></a>
@@ -58,6 +60,8 @@ If two copies are active or the paths disagree, [check old jobs in their origina
 - **Video 29 and Commerce 10.** For a project with several shots, ask the agent to open `references/finish.md`. The video pack also covers [local files](guides/workflow.md#local) in `references/sources.md`.
 - **Prefer a terminal?** In the pack directory, run `python3 scripts/update.py` for a read-only check. Add `--install` only when you decide to update. It updates eligible MiniH3 packs in the same parent directory and keeps backups in `~/.minih3/old-packs`. Reload `SKILL.md` and verify `VERSION` afterwards.
 
+**Already picked a demo?** Copy its request from [the gallery](examples/make.md). Pricing alone needs no upload. The [GitHub case skill](skills/README.md#case) needs separate installation consent and updates independently of the official pack.
+
 <a name="first-ask"></a>
 
 ### Your first request
@@ -73,6 +77,8 @@ Put `product.jpg` in the agent’s project folder outside the pack. Copy both pa
 <a name="source"></a>
 
 ### How to omit the source labels
+
+**The case skill has its own version.** [minih3-case](skills/README.md#case) labels video submissions with `github-video-skills` and `0.3.0` unless you set `MINIH3_NO_SOURCE=1` before running it. The `0.2.1` examples below belong to the earlier client and guides. Keep original receipts unchanged.
 
 To help measure usage and charges by release, a paid submission can include `X-MiniH3-Source: github-video-skills` and `X-MiniH3-Source-Version: 0.2.1`. Both labels are the same for everyone. They add no separate request.
 

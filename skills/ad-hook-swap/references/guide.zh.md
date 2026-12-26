@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/hook.md#同一段实拍正文两种进入方式) · [案例](https://github.com/MiniH3/video-skills/blob/main/guides/cost.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
+**把这一句交给 AI 智能体，先看总价**　[只换前三秒 $0.060](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#opening) · [糖霜落下的瞬间 $0.060](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#pour) · [把广场刷成海 $0.120](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#ocean)。只在需要新拍时，另行确认使用[案例技能](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case)。原技能不新增付费调用。
+
 锁定共同正文的第一帧，只估缺的开头。生成份数以批准为限。回放接缝、比对保护段和原声。技术匹配不能推断转化提升。
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。

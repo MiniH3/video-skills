@@ -2,6 +2,18 @@
 
 [中文](README.zh-CN.md) · [All six takes](takes.csv) · [Try your own photo](../../guides/product-shot.md) · [Create a limited key](../../START.md#account) · [What changed](../../guides/updates.md)
 
+**[Use my material](../../examples/make.md#label)**　Estimated $0.060. Review before upload or payment.
+
+```text
+Make a 5s vertical push-in from my
+product photo and compare the label
+against the original with label, show the
+MiniH3 total and uploads first, then wait
+for my approval before making the clip
+and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 The lettering survived. The color didn't. Both takes used the [same fictional product](lantern.png), one 5-second request and the same 480p tier per take. **We kept the picture on the right. It took $0.120 in generation charges to get there.**
 
 [![On the left the housing turned dark red. On the right the orange is much closer to the input.](compare.webp)](lantern.png)
@@ -35,6 +47,17 @@ First check the color, then freeze on the printed characters, then watch the las
 <a name="hooks"></a>
 
 ## Would more pixels stop a moving camera?
+
+**[Use my material](../../examples/make.md#frame)**　Estimated $0.060. Review before upload or payment.
+
+```text
+Make a 5s square clip from my photo and
+check the small parts at the edges with
+frame, show the MiniH3 total and uploads
+first, then wait for my approval before
+making the clip and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
 
 [Original hook](hook.jpg) · [480p · $0.060](hook-480.mp4) · [768p · $0.075](hook-768.mp4)
 

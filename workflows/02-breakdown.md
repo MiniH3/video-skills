@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/02.csv) · [Inspect the real source](../examples/field-test/README.md) · [Analyze a local file](../guides/workflow.md#local)
 
+**[Related shoot · Time a wardrobe change](../examples/make.md#outfit)** · **[实拍参考 · 两档换装，找剪点](../examples/make.zh-CN.md#outfit)** · $0.162 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Recorded take, human annotations · 124 f · 24 fps**
 
 Use the supplied silent lantern take. The label stops growing around frame 72. That is a change in motion within one shot. The rows below mark phases of the move and the extra tail. The cut list for editorial purposes still contains one shot.

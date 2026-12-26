@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Adaptation projects](../catalog/adaptation.md) · [Estimate](cost.md)
 
+**Ask your agent for a quote**　[Delay the reveal $0.180](../examples/make.md#star) For one visual take. Adaptation and analysis are separate.
+
 [MiniH3 · From three lines to a filmed scene](../examples/showcase/README.md#drama) · [三行剧本拍成一场戏](../examples/showcase/README.zh-CN.md#drama)
 
 **Worked edit / 跟做**　[Adapt / 改编](../workflows/05-adapt.md) · [Four-shot example / 试改四镜](../examples/mitten/README.md)
@@ -29,6 +31,8 @@ Keep a short record of what you kept, removed and added. If you change a beat, m
 **If the story stays the same**, check `billable_stages` after completing the video checklist. When only `shots` has `calls: true`, estimate US$0.020 for adaptation. Check `billed` and `not_billed` on delivery. For a finished standalone shot, an edit to the action can replace its timed events. Include the whole action you want to keep. Compare the result with the product card before generating a video.
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[藏好手套里的星星 $0.180](../examples/make.zh-CN.md#star) 只计一条新画面，改编和拉片另算。
 
 **从已有进度接着做**　[开通 MiniH3](../START.zh-CN.md#account) · [有文字，出大纲](workflow.md#text) · [有拉片，选改动](workflow.md#adapt) · [改完没收到，找回最新版](workflow.md#recover-zh)。
 

@@ -2,6 +2,8 @@
 
 [Choose a workflow](../README.md) · [中文首页](../README.zh-CN.md) · [中文说明](#中文) · [Calculator](../tools/h3_cost.py) · [Product data](#listing) · [商品查询费](#listing-zh) · [Editing and checks](#finish) · [后期与检查](#finish-zh) · [Updates / 更新](updates.md)
 
+**Ask your agent for a quote**　[The first drop $0.060](../examples/make.md#pour) · [Two products, one setup $0.180](../examples/make.md#splash) · [Change the first 3s $0.060](../examples/make.md#opening) · [Compare MiniH3, MiniMax and Seedance](price-check.md)
+
 **Unexpected charge?** Check [your usage](https://minih3.dev/usage-logs) and ask [MiniH3 support](https://minih3.dev/support).
 
 **扣费和预计不同？** 先看[用量记录](https://minih3.dev/usage-logs)，还有疑问可登录 [MiniH3 客服](https://minih3.dev/support) 提问。
@@ -142,6 +144,8 @@ Treat the lines as separate examples. One command applies the same duration to e
 | `--frames`, `--kuaishou` | Count still images and successful [single video retrievals](workflow.md#kuaishou). A still and one retrieval together cost US$0.0022. |
 
 ## 中文
+
+**把这一句交给 AI 智能体，先看总价**　[糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [两款鞋，同一拍法 $0.180](../examples/make.zh-CN.md#splash) · [只换前三秒 $0.060](../examples/make.zh-CN.md#opening) · [MiniH3、MiniMax 和 Seedance 对比](price-check.zh-CN.md)
 
 [MiniH3 价格](https://minih3.dev/prices?lang=zh) · [六次试拍实扣](../examples/field-test/README.zh-CN.md) · [换品各阶段累计](product-swap.md#budget-zh)
 

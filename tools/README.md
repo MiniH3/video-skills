@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Skills](../skills/README.md) · [Tests](../tests/README.md) · [Sign up and cap a key](../START.md#account) · [Live prices](https://minih3.dev/prices?lang=en) · [Updates](../guides/updates.md)
 
+**[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[Replace one shot $0.075](../examples/make.md#retake) / [只补中间一镜 $0.075](../examples/make.zh-CN.md#retake)
+
 **No account needed to start.** [Get the files](../examples/README.md#local). From the repository root with Python 3.10+, FFmpeg and ffprobe on your path, run `python3 -ISB tools/video.py --check`. Use a fresh output directory each time. All nine operations use the same [entry point](video.py). Run `python3 -ISB tools/video.py NAME --help` for options.
 
 | Local work | MiniH3 API | Local review |
@@ -104,7 +106,7 @@ Open `work/review/index.html`. Inspect frames 23/24 and 47/48. Use `comparison.j
 
 ## 中文
 
-[开通和限额](../START.zh-CN.md#account) · [九项命令的源码](video.py) · [价格](https://minih3.dev/prices?lang=zh) · [版本](../guides/updates.md#中文) · [七个技能](../skills/README.md#中文)
+[开通和限额](../START.zh-CN.md#account) · [九项命令的源码](video.py) · [价格](https://minih3.dev/prices?lang=zh) · [版本](../guides/updates.md#中文) · [七个本地技能](../skills/README.md#中文)
 
 [下载并打开完整仓库](../examples/README.md#local-zh)，准备 Python 3.10+、FFmpeg 和 ffprobe，在仓库根目录先执行 `python3 -ISB tools/video.py --check`。每次输出用新目录。
 

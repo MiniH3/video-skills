@@ -2,6 +2,8 @@
 
 [MiniH3 account](../../START.md#account) · [快速开通](../../START.zh-CN.md#account) · [Prices / 估价](../../guides/cost.md) · [Updates / 更新](../../guides/updates.md) · [Source / 代码](session.py)
 
+[Want to make one of the examples?](../make.md) · [按案例试拍](../make.zh-CN.md) · [New case skill 0.3.0](../../skills/minih3-case/SKILL.md). This page documents the separate single-photo client. 此页继续讲原有单图客户端，保留原单取片路径。
+
 **MiniH3** · [Inspect the timed shot list from our completed film](../showcase/cuts.md) · [看完成后用原单拉出的五个镜头](../showcase/cuts.zh-CN.md)
 
 **Only need cut points?** [Try the local breakdown first](../field-test/README.md#trace). For a MiniH3 report, follow the steps below. [Only have a script?](../../guides/workflow.md#text) Skip video analysis. [Already have a board?](../../guides/first-segment.md) Go straight to the segment plan.

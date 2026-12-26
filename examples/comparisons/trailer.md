@@ -14,6 +14,20 @@
 
 ### Try it with your own material
 
+**[Use my material](../../examples/make.md#trailer)**　Estimated $0.210. Review before upload or payment.
+
+```text
+Shoot two 7s landscape takes from my
+model car photo and deliver the originals
+and a 10s teaser cut with trailer, show
+the MiniH3 total and uploads first, then
+wait for my approval before making the
+clip and verifying the bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+The earlier manual steps below are an alternative. Skip them if you used the case skill.
+
 > From my model car image, quote two 7 s landscape Plus shots at 768p. First follow the car over the ramp at wheel height. Then pull up to reveal a tabletop track. Keep the red body and amber dome. Ask before uploading and spending. Return both originals and a 10 s edit.
 
 Give the brief to your [configured agent](../../START.md#agent). We used `minimax-h3-ref2va-plus`. Only use media you have permission to upload. [Set the key privately](../../START.md#key) and inspect the files and metadata first. Accepted video requests incur a charge. On interruption, [look up the original](../../START.md#recover) using the saved receipt before any retry.
@@ -43,6 +57,18 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 **画面所用的 MiniH3 服务共 $0.210。** 两次各订 7 秒横片，每次 $0.105。参考同一张原创小车图，给两个镜头分别写运镜要求。本机剪成 10 秒，剩下的帧留作修改。
 
 ### 用你的素材试一次
+
+**[用我的素材做](../../examples/make.zh-CN.md#trailer)**　预计 $0.210，上传和生成前先确认。
+
+```text
+用我的模型车图拍两条 7 秒横片，
+交原片和一条 10 秒预告粗剪，
+按 trailer 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+下面是分开办理的旧方法，已按上面整组提交就不用再做。
 
 > 我有一张模型车图。先给两条 7 秒、768p 的 Plus 横片报价。第一镜贴地跟车越坡，第二镜拉高揭晓桌面赛道。两镜保留红色车身和琥珀色座舱。等我同意再上传和扣费。交两条原片和 10 秒剪辑。
 

@@ -2,6 +2,8 @@
 
 [中文](README.zh-CN.md) · [Set up MiniH3](../../START.md#account) · [Check Plus](../../START.md#check-plus) · [Agent](../../START.md#agent) · [Lookup and billing](../../START.md#recover) · [Updates](../../guides/updates.md)
 
+**Ask your agent for a quote**　[Two products, one setup $0.180](../../examples/make.md#splash) · [Change the first 3s $0.060](../../examples/make.md#opening) · [Replace one shot $0.075](../../examples/make.md#retake) · [Dress an empty room $0.105](../../examples/make.md#room) · [Time a wardrobe change $0.162](../../examples/make.md#outfit) · [Two shots, one teaser $0.210](../../examples/make.md#trailer)
+
 Choose a problem. Each example opens with a muted clip, what changed and how to try it. Use your own authorized images. If GitHub downloads an MP4, play the saved file.
 
 <table>

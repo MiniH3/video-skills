@@ -1,0 +1,17 @@
+file,case,video,audio,width,height,fps,frames,seconds,sha256
+paint.mp4,paint,single take (viewing copy),removed,480,864,24/1,124,5.166667,f995ee0398796bcd578fd11d83a28ac828171774e2accd819cab3a42e9d80e0d
+ocean.mp4,ocean,single take (viewing copy),removed,494,864,24/1,192,8.000000,1a84fde74d7c13dbdbbebe476d94ccf9e338aabd17cbc3f62f34cb2c47e88d01
+star.mp4,star,single take (viewing copy),removed,864,494,24/1,294,12.250000,47c37c35396c22d0b7cd80a7fe7517afb6362f941697915739928e4a555ec997
+glow.mp4,glow,single take (viewing copy),removed,864,494,24/1,192,8.000000,2bec9b4926e159d5efe439ec287f1bdf1073efc3733e22bd4fcb3d59bf0bfdc0
+splash.mp4,splash,two generated takes (viewing copy),removed,864,768,24/1,157,6.541667,afb7531a2d6d35165b56c8949dd08fce1758735c022639949077d33b514351ad
+opening.mp4,opening,before left and after right (viewing copy),removed,784,686,24/1,157,6.541667,572ad2644c63d61369aa597c8e95e71292395e63401d2cf64511063da1a996ac
+retake.mp4,retake,before above and after below (viewing copy),removed,784,896,24/1,294,12.250000,78064cb65a8a9477a27912a33b92a2e7017e47e9b657f53d702bd4f20b704c92
+room.mp4,room,single take (viewing copy),removed,494,864,24/1,175,7.291667,bde8252c3a3e5915284f6d011f8673d4408977ccf11b89f4c075b05c5269ac23
+outfit.mp4,outfit,two generated takes (viewing copy),removed,864,768,24/1,157,6.541667,57f9d477bc92907c23ff7532a366ad740ebe57069045049f883c94d5626698da
+trailer.mp4,trailer,two takes cut to ten seconds (viewing copy),removed,864,486,24/1,240,10.000000,bb01ca3b27e70e08a4a981a954828bda9ccd0df583667615329afb5e7f48309a
+label.mp4,label,single take (viewing copy),removed,480,864,24/1,124,5.166667,9795b5ab60d151713fa07bc78e72506e7871352aa9edaa08a92be3b27070fe30
+frame.mp4,frame,single take (viewing copy),removed,480,480,24/1,124,5.166667,4ef1f4bcbe84f4a89c16082596601f9592add3318d9b021afcb753313a7eaa5e
+pour.mp4,pour,original video stream,removed,864,480,24/1,124,5.166667,b0365dec24cb10f7d20001e45f573cd131dc6975565950783162587f73ba7891
+detail.mp4,detail,original video stream,removed,1344,768,24/1,124,5.166667,0681c781c0c7acd1c084eb743cdaabaa08a6810e5c2dc69b6c37eeb9b97f6d95
+race.mp4,race,original video stream,removed,480,864,24/1,157,6.541667,65d8e65c3e143b68c446e78844dcc689ec34af1d4cdba041262efeb5e96af892
+dialogue.mp4,dialogue,original video stream,removed,1344,768,24/1,243,10.125000,fd5e85d29d1ef3d884e1935284ff03dbe5b984ef00fa5e06dca55d48f7ca1663

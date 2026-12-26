@@ -2,6 +2,10 @@
 
 [Try MiniH3](../START.md) · [快速开通](../START.zh-CN.md#account) · [API examples / 接口用法](../guides/README.md) · [Updates / 更新](../guides/updates.md) · [24 tasks / 按任务做](../workflows/README.md)
 
+[19 charges / 19 笔实扣](first-takes/README.md#receipts) · [中文验片笔记](first-takes/README.zh-CN.md) · [Full comparison / 三家比价](../guides/price-check.zh-CN.md) · [Offline picker / 离线选片](pick.html) after extracting the repository ZIP. 在 GitHub 直接使用下方的案例链接。
+
+**[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[The first drop $0.060](../examples/make.md#pour) / [糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [Change the first 3s $0.060](../examples/make.md#opening) / [只换前三秒 $0.060](../examples/make.zh-CN.md#opening)
+
 [Get the files and run a first check](#local) · [下载与第一次运行](#local-zh) · [Download ZIP / 整包下载](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip)
 
 [Four real MiniH3 examples](showcase/README.md) · [四种拍法、重拍与实扣](showcase/README.zh-CN.md)

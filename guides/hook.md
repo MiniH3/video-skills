@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Ad projects](../catalog/ads.md)
 
+**Ask your agent for a quote**　[Change the first 3s $0.060](../examples/make.md#opening) · [The first drop $0.060](../examples/make.md#pour) · [Paint a sea $0.120](../examples/make.md#ocean)
+
 [MiniH3 · Watch a single opening built from a product photo](../examples/showcase/README.md#ad) · [实看一张商品图做一个开头](../examples/showcase/README.zh-CN.md#ad)
 
 **Worked edit / 跟做**　[Hook test / 换广告开头](../workflows/03-ad-opening.md) · [Game hooks / 游戏开头](../workflows/17-game-openings.md) · [Test with a local cut / 本地试剪](../skills/ad-hook-swap/SKILL.md)
@@ -21,6 +23,8 @@ Choose the point where both versions enter the same product demonstration. Save 
 - Align both cuts at the join. Compare the body, audio and subtitle timing. Separate the edit check from any later test of audience response.
 
 ## 同一段实拍正文，两种进入方式
+
+**把这一句交给 AI 智能体，先看总价**　[只换前三秒 $0.060](../examples/make.zh-CN.md#opening) · [糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [把广场刷成海 $0.120](../examples/make.zh-CN.md#ocean)
 
 **先找到原广告的第一个切点**　[拉片取时间码](workflow.md#breakdown)，或在剪辑软件里手工标记。需要新开头时，把有权使用的商品图和下面的任务交给[已接入 MiniH3 的 AI 智能体](../START.zh-CN.md#agent)。
 

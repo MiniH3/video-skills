@@ -2,6 +2,8 @@
 
 [English home](../README.md) · [中文首页](../README.zh-CN.md) · [Choose a scene / 按场景找](scenes.md) · [24 tasks](tasks.md) · [Data](projects.csv) · [Method](../research/survey.md)
 
+**[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[The first drop $0.060](../examples/make.md#pour) / [糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour)
+
 **MiniH3**　[Quick start](../START.md) · [快速开通](../START.zh-CN.md#account) · [Make one clip](../START.md#run) · [试一条](../START.zh-CN.md#run) · [Updates / 更新](../guides/updates.md)
 
 Choose the result you want. Each of the 287 public repositories appears once under a representative task. Follow the project name to the author or open the pinned source to check its documentation. Entries are organized by task and repository name.

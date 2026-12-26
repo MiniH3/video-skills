@@ -14,6 +14,21 @@
 
 ### Try it with your own material
 
+**[Use my material](../../examples/make.md#retake)**　Estimated $0.075. Review before upload or payment.
+
+```text
+Confirm the frame range of my local cut
+and shoot a 5s insert from my reference,
+preserving both sides and original audio
+with retake, show the MiniH3 total and
+uploads first, then wait for my approval
+before making the clip and verifying the
+bill.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+Or follow the manual steps below. For an existing request, look up that order only.
+
 > I have an approved first and last shot. Quote a shot list, then show me the cut points before requesting any video. I want a red paper butterfly to open its wings and fly right. Quote one 5 s landscape Plus take at 768p using my reference image. Keep the original duration. Ask separately before each upload or charge.
 
 Give the brief to your [configured agent](../../START.md#agent). We used `minimax-h3-ref2va-plus`. Only use media you have permission to upload. [Set the key privately](../../START.md#key) and inspect the files and metadata first. Accepted video requests incur a charge. On interruption, [look up the original](../../START.md#recover) using the saved receipt before any retry.
@@ -43,6 +58,19 @@ Charges on 23 December 2026 exclude the reference artwork and local editing. Min
 **画面所用的 MiniH3 服务共 $0.275。** 第一次订 12 秒，实扣 $0.180。镜头表 $0.020，补拍 5 秒 $0.075。已有这条原片时，后两项合计 $0.095。取段和拼接在本地完成。
 
 ### 用你的素材试一次
+
+**[用我的素材做](../../examples/make.zh-CN.md#retake)**　预计 $0.075，上传和生成前先确认。
+
+```text
+先和我核准原片要替换的帧段，
+再用参考图补拍 5 秒，
+保留两侧画面和原声，
+按 retake 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+下方也可分步办理。已提交的任务只查原单。
 
 > 首尾两镜已经通过。先报镜头表费用，确认后拉片，把切点给我看。我只想补红纸蝴蝶展翅向右飞的一镜。用我给的图，再报一条 5 秒、768p 的 Plus 横片。保留原片总长。每次上传和扣费前分别确认。
 

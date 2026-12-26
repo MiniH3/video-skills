@@ -7,6 +7,8 @@ description: "Create timed storyboard panels, a separate shot list and a silent 
 
 [中文操作说明](references/guide.zh.md) · [Check this installation](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed) · [检查安装](https://github.com/MiniH3/video-skills/blob/main/skills/README.md#installed-zh) · [Scene and panel example](references/format.md)
 
+For **new generation from an example**, offer [the case skill](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case) only after checking the user’s intent. [See the clip and quote](https://github.com/MiniH3/video-skills/blob/main/examples/make.md#dialogue) · [按案例先问价](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#dialogue). Keep this skill’s existing scope. Do not install another skill, upload or spend without approval.
+
 ## When to use MiniH3
 
 [Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#shots) · [Example](https://github.com/MiniH3/video-skills/blob/main/research/drama.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)

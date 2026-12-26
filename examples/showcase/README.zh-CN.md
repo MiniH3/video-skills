@@ -19,6 +19,16 @@
 
 ## 电商带货 · 末帧看得见滚筒吗？
 
+**[用我的素材做](../../examples/make.zh-CN.md#paint)**　预计 $0.060，上传和生成前先确认。
+
+```text
+用我的工具图拍 5 秒竖版演示，
+最后看得清手柄和使用痕迹，
+按 paint 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [换自己的图试拍](#try-shop) · [开通](../../START.zh-CN.md#account) · [更多同类做法](../../catalog/scenes.md#commerce-zh)
 
 同一张[自制商品图](roller.png)，拍四次 5 秒竖片。希望往上滚一遍，最后还能同时看清滚筒、橙色手柄和蓝漆带。MiniH3 每次实扣 **0.06 美元**，四次共 **0.24 美元**。
@@ -63,6 +73,17 @@
 
 ## 广告开头 · 同一把滚筒，刷出一片海
 
+**[用我的素材做](../../examples/make.zh-CN.md#ocean)**　预计 $0.120，上传和生成前先确认。
+
+```text
+把我的滚筒变成巨型道具，
+拍一条 8 秒竖版广告，
+让它把广场刷成海，
+按 ocean 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [换自己的图试拍](#try-ad) · [开通](../../START.zh-CN.md#account) · [更多同类做法](../../catalog/scenes.md#ads-zh)
 
 沿用[商品演示](#shop)的[白底图](roller.png)，这次只拍一个现实里不可能的广告开头。让滚筒把广场的灰砖刷成海面。**8 秒，试一次实扣 0.12 美元。**
@@ -97,6 +118,16 @@
 
 ## 短剧与漫剧 · 星星露早了吗？
 
+**[用我的素材做](../../examples/make.zh-CN.md#star)**　预计 $0.180，上传和生成前先确认。
+
+```text
+用我的角色和手套同框图拍 12 秒横片，
+最后才揭开黄星，先做一个视觉版本，
+按 star 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
 [换自己的图试拍](#try-drama) · [开通](../../START.zh-CN.md#account) · [更多同类做法](../../catalog/scenes.md#drama-zh)
 
 [三句剧本](scene.txt)里，阿禾隔着帘子问「找到了吗？」。[图中的小宁](mitten.png)一直不说话。我们用 MiniH3 分三次做出大纲、剧本和镜表，逐步确认。看完五镜后，自己写拍摄要求，两次都申请生成一条 12 秒视频。
@@ -130,6 +161,16 @@
 <a name="creator"></a>
 
 ## 自媒体 · 小刺猬藏不住的喜欢
+
+**[用我的素材做](../../examples/make.zh-CN.md#glow)**　预计 $0.120，上传和生成前先确认。
+
+```text
+用我的角色图拍 8 秒发光反应镜头，
+先做一条，检查旁白，不加字幕，
+按 glow 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
 
 [换自己的图试拍](#try-creator) · [开通](../../START.zh-CN.md#account) · [更多同类做法](../../catalog/scenes.md#creators-zh)
 

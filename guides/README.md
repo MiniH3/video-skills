@@ -2,6 +2,8 @@
 
 **MiniH3**　[Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=guides) → [Create a limited key](../START.md#account) → [Make one shot](../START.md#run) · [开通](../START.zh-CN.md#account) → [试拍](../START.zh-CN.md#run) · [Updates / 更新](updates.md)
 
+**[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[Buckle to full shoe $0.075](../examples/make.md#detail) / [从鞋扣拉到全鞋 $0.075](../examples/make.zh-CN.md#detail) · [Two people from frame one $0.150](../examples/make.md#dialogue) / [开场两人同框 $0.150](../examples/make.zh-CN.md#dialogue)
+
 **MiniH3** · [Watch all four examples](../examples/showcase/README.md) · [四个案例，九次试拍](../examples/showcase/README.zh-CN.md)
 
 [MiniH3 pack versions](versions.md) · [技能包版本说明](versions.zh-CN.md) · [Repository history](../CHANGELOG.md) · [仓库历史](../CHANGELOG.zh-CN.md)

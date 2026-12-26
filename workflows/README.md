@@ -2,6 +2,8 @@
 
 **[Download the offline reviewer / 下载审片页](review.html)** · [Get the files / 下载](../examples/README.md#local) · [Use your own timing](#edit) · [换成自己的时间](#edit-zh) · [Choose by input / 按手头素材选](../catalog/tasks.md)
 
+**[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[Two products, one setup $0.180](../examples/make.md#splash) / [两款鞋，同一拍法 $0.180](../examples/make.zh-CN.md#splash) · [Two shots, one teaser $0.210](../examples/make.md#trailer) / [两镜剪一条预告 $0.210](../examples/make.zh-CN.md#trailer)
+
 **MiniH3**　[Get started](../START.md#account) · [快速开通](../START.zh-CN.md#account) · [First API call / 第一次调用](../guides/api.md) · [Price / 估价](../guides/cost.md) · [Updates / 更新](../guides/updates.md)
 
 On GitHub, open [review.html](review.html), choose **Download raw file** and open it in your browser. Pick a task. Click a cue, try a local edit and save your decisions. No installation or account. To stay in GitHub, open a title below. Each includes a filled example, an editable sheet, local commands and a way to check the result.

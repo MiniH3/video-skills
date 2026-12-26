@@ -2,6 +2,8 @@
 
 [开通与限额](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#account) · [本任务的 MiniH3 调用步骤](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#remake) · [案例](https://github.com/MiniH3/video-skills/blob/main/guides/product-swap.md#中文) · [版本更新](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md#中文) · [上传前免费核对 Plus 权限](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)
 
+**把这一句交给 AI 智能体，先看总价**　[纸板车冲上沙丘 $0.072](https://github.com/MiniH3/video-skills/blob/main/examples/make.zh-CN.md#race)。只在需要新拍时，另行确认使用[案例技能](https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case)。原技能不新增付费调用。
+
 先列可保留的时序和必须重拍的内容。本地用已确认的镜表。走 MiniH3 时先拿到拉片的三项结果，检查改编动作和第一段费用，等批准再提交。生成分段计划后，视频仍未拍。
 
 以下命令只在本机处理。确需使用服务时，另外通过可信客户端操作。先确认素材权限、上传清单、报价和限额。凭据放在密钥管理器，任务记录私下保存。提交失联先查原单。交付时分清本地工作、API 返回和还需人工核对的事项。

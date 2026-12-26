@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/06.csv) · [Separate picture and voice](../examples/mitten/README.md) · [Check individual shots](../guides/storyboard.md)
 
+**[Related shoot · Two people from frame one](../examples/make.md#dialogue)** · **[实拍参考 · 开场两人同框](../examples/make.zh-CN.md#dialogue)** · $0.150 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。
+
 **Worked plan · 12 s · 24 fps**
 
 Start from a script or four images you may use. Number them in reading order and give each a duration. Label the offscreen speaker independently. For a grid, identify the single intended panel before supplying an image as a reference.

@@ -6,47 +6,59 @@
 
 [EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
 
-[5 秒商品片](guides/product-shot.md#中文) 实扣 **0.06 美元** · [4 次共 0.24 美元](examples/showcase/README.zh-CN.md#shop)
+**[16 个案例](examples/make.zh-CN.md)** · [5 秒实扣 $0.060](examples/make.zh-CN.md#pour) · [官方比价](guides/price-check.zh-CN.md)
 
-[让 AI 智能体做](START.zh-CN.md#agent) · [检查 GitHub 技能](skills/README.md#installed-zh) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [遇到问题](#help)
+**[更新](guides/updates.md#中文)** · [案例技能 0.3.0](CHANGELOG.zh-CN.md#cases) · [视频 40 取片](guides/versions.zh-CN.md#v40)
 
-**[MiniH3 更新](guides/updates.md#中文)** · [视频包 40 · 取回原片](guides/versions.zh-CN.md#v40) · [出图报价](guides/storyboard.md#stills-zh) · [剪辑交接](guides/finish.md#handoff-zh)
-
-[6 组实片](examples/comparisons/README.zh-CN.md) · [按素材选](#materials) · [8 篇手册](https://minih3.dev/handbook?lang=zh) · [287 个项目](catalog/README.md)
+<a name="watch"></a>
 
 ## 你想做哪一种？
 
-点案例看原图、拍法和实扣。美元总价含重拍。
+点图选拍法，复制一句给 AI 智能体。**先报总价，等你确认**才上传素材、调用 MiniH3。
+
+[商品](examples/make.zh-CN.md#sell) · [广告](examples/make.zh-CN.md#edit) · [短剧](examples/make.zh-CN.md#tell) · [预告](examples/make.zh-CN.md#move) · [按素材选](#materials)
 
 <table>
 <tr>
-<td valign="middle" align="center"><strong><a href="examples/showcase/README.zh-CN.md#shop">电商带货</a></strong><br><a href="examples/showcase/README.zh-CN.md#shop"><img src="examples/showcase/paint-wide.webp" alt="手握橙柄滚筒在白色样板上滚出一道蓝漆" width="240"></a><br><a href="examples/showcase/README.zh-CN.md#shop">滚筒别出画</a><br><sub>4 次共 $0.24</sub></td>
-<td valign="middle" align="center"><a href="examples/showcase/roller.png">原图</a><br><a href="examples/showcase/roller.png"><img src="examples/showcase/roller-input.jpg" alt="同一张商品图，蓝色滚筒和橙色手柄" width="155"></a></td>
-<td valign="middle" align="center"><strong><a href="examples/showcase/README.zh-CN.md#ad">广告开头</a></strong><br><a href="examples/showcase/README.zh-CN.md#ad"><img src="examples/showcase/plaza.webp" alt="放大的滚筒在广场两排咖啡桌之间刷出一条水面，浪花涌起" width="246"></a><br><a href="examples/showcase/README.zh-CN.md#ad">把广场刷成海</a><br><sub>1 次 $0.12</sub></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#pour"><img width="355" src="examples/first-takes/pour.webp" alt="糖霜落在覆盆子酥卷上"></a><br><strong><a href="examples/make.zh-CN.md#pour">糖霜落下的瞬间</a></strong><br><sub>5 秒 · $0.060</sub><br><a href="examples/make.zh-CN.md#pour">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/pour.mp4">看片</a></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#glow"><img width="355" src="examples/showcase/glow-voice.webp" alt="萤火虫落在鼻尖，刺猬背上的刺逐渐发亮"></a><br><strong><a href="examples/make.zh-CN.md#glow">刺猬的背亮起来</a></strong><br><sub>8 秒 · $0.120</sub><br><a href="examples/make.zh-CN.md#glow">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4">看片</a></td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td valign="middle" align="center"><strong><a href="examples/showcase/README.zh-CN.md#drama">短剧与漫剧</a></strong><br><a href="examples/showcase/README.zh-CN.md#drama"><img src="examples/showcase/star-retry.webp" alt="洗衣店里，一颗黄色纸星星从红手套中掉出来" width="335"></a><br><a href="examples/showcase/README.zh-CN.md#drama">把星星藏进手套</a><br><sub>2 次含工具 $0.44</sub></td>
-<td valign="middle" align="center"><strong><a href="examples/showcase/README.zh-CN.md#creator">自媒体</a></strong><br><a href="examples/showcase/README.zh-CN.md#creator"><img src="examples/showcase/glow-captioned.webp" alt="萤火虫落在小刺猬鼻尖上，蓝色玻璃刺一排排发出金光" width="335"></a><br><a href="examples/showcase/README.zh-CN.md#creator">让刺猬亮起来</a><br><sub>2 次含字幕 $0.237</sub></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#splash"><img width="355" src="examples/comparisons/product.jpg" alt="两款鞋分别落进水中"></a><br><strong><a href="examples/make.zh-CN.md#splash">两款鞋，同一拍法</a></strong><br><sub>2 条 × 6 秒 · $0.180</sub><br><a href="examples/make.zh-CN.md#splash">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4">看片</a></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#opening"><img width="355" src="examples/comparisons/opening.jpg" alt="甜点广告的两版开头"></a><br><strong><a href="examples/make.zh-CN.md#opening">只换前三秒</a></strong><br><sub>新拍 4 秒 · $0.060</sub><br><a href="examples/make.zh-CN.md#opening">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/opening.mp4">看片</a></td>
 </tr>
-</table>
-
-**[第一辑四例](examples/showcase/README.zh-CN.md)** · [换自己的图试拍](examples/showcase/README.zh-CN.md#choose) · [逐笔费用](examples/showcase/takes.csv)
-
-MiniH3 实测，预览去声。AI 输入图和成片仅供展示。费用不含另制参考图。
-
-**只改一处，画面会怎么变？** 点图看做法，点 MP4 直接播。
-
-<table>
 <tr>
-<td width="50%" valign="top"><a href="examples/comparisons/product.md#zh"><strong>同拍法换一款</strong></a><br><a href="examples/comparisons/product.md#zh"><img src="examples/comparisons/product.jpg" alt="橙鞋和青鞋先后落进浅水，左边看鞋跟，右边看搭扣" width="278"></a><br><sub><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4">播放 MP4</a> · $0.180</sub></td>
-<td width="50%" valign="top"><a href="examples/comparisons/opening.md#zh"><strong>只改开头三秒</strong></a><br><a href="examples/comparisons/opening.md#zh"><img src="examples/comparisons/opening.jpg" alt="左边把整块酥卷送到桌上，右边从覆盆子果酱特写开始" width="278"></a><br><sub><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/opening.mp4">播放 MP4</a> · $0.210</sub></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#race"><img width="208" src="examples/first-takes/race.webp" alt="红色沙丘上的纸板车"></a><br><strong><a href="examples/make.zh-CN.md#race">纸板车冲上沙丘</a></strong><br><sub>6 秒 · $0.072</sub><br><a href="examples/make.zh-CN.md#race">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/race.mp4">看片</a></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#ocean"><img width="208" src="examples/showcase/plaza.webp" alt="滚筒刷出一片海"></a><br><strong><a href="examples/make.zh-CN.md#ocean">把广场刷成海</a></strong><br><sub>8 秒 · $0.120</sub><br><a href="examples/make.zh-CN.md#ocean">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/plaza.mp4">看片</a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#dialogue"><img width="355" src="examples/first-takes/dialogue.webp" alt="放映室里的两位成年人"></a><br><strong><a href="examples/make.zh-CN.md#dialogue">开场两人同框</a></strong><br><sub>10 秒 · $0.150</sub><br><a href="examples/make.zh-CN.md#dialogue">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/dialogue.mp4">看片</a></td>
+<td align="center" valign="top"><a href="examples/make.zh-CN.md#star"><img width="355" src="examples/showcase/star-retry.webp" alt="手套里藏着一颗星"></a><br><strong><a href="examples/make.zh-CN.md#star">藏好手套里的星星</a></strong><br><sub>12 秒 · $0.180</sub><br><a href="examples/make.zh-CN.md#star">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/star-retry.mp4">看片</a></td>
 </tr>
 </table>
 
-[只补中间一镜](examples/comparisons/retake.md#zh) · [去掉多余道具](examples/comparisons/tripod.md#zh) · [试拍后核剪点](examples/comparisons/timing.md#zh) · [两镜剪出预告](examples/comparisons/trailer.md#zh) · [费用和取段](examples/comparisons/README.zh-CN.md)
+[看全部 16 个案例](examples/make.zh-CN.md) · [搭扣拉远](examples/make.zh-CN.md#detail) · [补中间一镜](examples/make.zh-CN.md#retake) · [对比换装](examples/make.zh-CN.md#outfit) · [空房铺地毯](examples/make.zh-CN.md#room) · [两镜剪预告](examples/make.zh-CN.md#trailer)
+
+[看本轮实测](examples/first-takes/README.zh-CN.md#receipts) · 16 个案例，19 笔实扣共 **$1.749**，含并排对照和两镜预告。
+
+### 试一条，先问价
+
+```text
+用我的甜点图拍 5 秒横版糖霜近景，
+按 pour 先报 MiniH3 总价和上传内容，
+等我确认再做，交片并核对实扣。
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+[案例技能](skills/minih3-case/SKILL.md)会先查公开单价，无需密钥。生成前[配置限额密钥](START.zh-CN.md#key)，不要把它粘进聊天。断线后[找回原单](skills/minih3-case/references/recipes.md#recover)。
+
+上表是 2026-12-26 MiniH3 Plus 生成估价，美元，不含重拍、额外工具和素材制作。[4 次实拍花了 $0.240](examples/showcase/README.zh-CN.md#shop)。点开案例看以前花了多少、哪里还要改。演示去声，仅供查看。
+
+[让 AI 智能体做](START.zh-CN.md#agent) · [检查 GitHub 技能](skills/README.md#installed-zh) · [终端调用](START.zh-CN.md#terminal) · [API](guides/api.md#中文) · [估价](guides/cost.md#中文) · [遇到问题](#help)
+
+[6 组对照](examples/comparisons/README.zh-CN.md) · [按素材选](#materials) · [8 篇手册](https://minih3.dev/handbook?lang=zh) · [287 个项目](catalog/README.md)
+
+[出图报价](guides/storyboard.md#stills-zh) · [剪辑交接](guides/finish.md#handoff-zh)
 
 <a name="materials"></a>
 
@@ -59,24 +71,24 @@ MiniH3 实测，预览去声。AI 输入图和成片仅供展示。费用不含�
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="166" alt="电商带货 · 购物袋和一只绿色随行杯"></a><br><strong><a href="catalog/scenes.md#commerce-zh">电商</a></strong></td>
-<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/showcase/README.zh-CN.md#shop">四次试拍对照</a> · <a href="guides/cost.md#listing-zh">查商品另计</a></sub></td>
+<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/showcase/README.zh-CN.md#shop">四次试拍对照</a> · <a href="guides/cost.md#listing-zh">查商品另计</a> · <a href="examples/make.zh-CN.md#paint">看案例先问价</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-swap"></a><strong>一条授权带货片</strong> → <a href="guides/product-swap.md#中文">换成我的商品</a> · <a href="guides/product-swap.md#budget-zh">算首段 10 秒的费用</a> · <a href="catalog/scenes.md#products-zh">逐款做片</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=zh">MiniH3 换品</a> · <a href="workflows/09-swap.md#中文">旋盖杯练习</a> · <a href="examples/comparisons/product.md#zh">两款各拍一次</a></sub></td>
+<td><a name="from-swap"></a><strong>一条授权带货片</strong> → <a href="guides/product-swap.md#中文">换成我的商品</a> · <a href="guides/product-swap.md#budget-zh">算首段 10 秒的费用</a> · <a href="catalog/scenes.md#products-zh">逐款做片</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=zh">MiniH3 换品</a> · <a href="workflows/09-swap.md#中文">旋盖杯练习</a> · <a href="examples/comparisons/product.md#zh">两款各拍一次</a> · <a href="examples/make.zh-CN.md#splash">看案例先问价</a></sub></td>
 </tr>
 <tr>
 <td rowspan="3" align="center"><a href="catalog/scenes.md#drama-zh"><img src="assets/scenes/drama.webp" width="166" alt="短剧与漫剧 · 红伞下回头的女子"></a><br><strong><a href="catalog/scenes.md#drama-zh">短剧</a></strong></td>
 <td><a name="from-episode"></a><strong>有权改编的短剧</strong> → <a href="guides/remake.md#episode-zh">改编一集</a> · <a href="guides/remake.md#series-zh">跨集统一角色</a><br><sub><a href="guides/workflow.md#breakdown">按集拉片</a> · <a href="research/drama.md#中文">五部剧实测</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-script"></a><strong>原文或剧本</strong> → <a href="guides/adapt.md#中文">改编一场戏</a> · <a href="guides/storyboard.md#中文">逐镜做分镜</a><br><sub><a href="skills/video-adaptation/references/guide.zh.md">改编技能</a> · <a href="skills/video-storyboard/references/guide.zh.md">分镜技能</a> · <a href="examples/showcase/README.zh-CN.md#drama">对照两版实片</a> · <a href="examples/comparisons/trailer.md#zh">两镜概念片</a></sub></td>
+<td><a name="from-script"></a><strong>原文或剧本</strong> → <a href="guides/adapt.md#中文">改编一场戏</a> · <a href="guides/storyboard.md#中文">逐镜做分镜</a><br><sub><a href="skills/video-adaptation/references/guide.zh.md">改编技能</a> · <a href="skills/video-storyboard/references/guide.zh.md">分镜技能</a> · <a href="examples/showcase/README.zh-CN.md#drama">对照两版实片</a> · <a href="examples/comparisons/trailer.md#zh">两镜概念片</a> · <a href="examples/make.zh-CN.md#dialogue">看案例先问价</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-retake"></a><strong>已确认的前后两镜</strong> → <a href="guides/retake.md#先看有没有可用备选">只补中间一镜，保留原声</a><br><sub><a href="skills/shot-retake/references/guide.zh.md">补镜技能</a> · <a href="tools/README.md#只换中间一秒">查两处接点</a> · <a href="examples/comparisons/retake.md#zh">看三秒补拍</a></sub></td>
+<td><a name="from-retake"></a><strong>已确认的前后两镜</strong> → <a href="guides/retake.md#先看有没有可用备选">只补中间一镜，保留原声</a><br><sub><a href="skills/shot-retake/references/guide.zh.md">补镜技能</a> · <a href="tools/README.md#只换中间一秒">查两处接点</a> · <a href="examples/comparisons/retake.md#zh">看三秒补拍</a> · <a href="examples/make.zh-CN.md#retake">看案例先问价</a></sub></td>
 </tr>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#ads-zh"><img src="assets/scenes/ads.webp" width="166" alt="广告 · 运动鞋与两张细节图"></a><br><strong><a href="catalog/scenes.md#ads-zh">广告</a></strong></td>
-<td><a name="from-hook"></a><strong>一条实拍广告</strong> → <a href="guides/hook.md#同一段实拍正文两种进入方式">只换开头三秒</a><br><sub><a href="skills/ad-hook-swap/references/guide.zh.md">换开头技能</a> · <a href="workflows/03-ad-opening.md#中文">对照练习</a> · <a href="examples/showcase/README.zh-CN.md#ad">看开头实片</a> · <a href="examples/comparisons/opening.md#zh">对齐后 157 帧</a></sub></td>
+<td><a name="from-hook"></a><strong>一条实拍广告</strong> → <a href="guides/hook.md#同一段实拍正文两种进入方式">只换开头三秒</a><br><sub><a href="skills/ad-hook-swap/references/guide.zh.md">换开头技能</a> · <a href="workflows/03-ad-opening.md#中文">对照练习</a> · <a href="examples/showcase/README.zh-CN.md#ad">看开头实片</a> · <a href="examples/comparisons/opening.md#zh">对齐后 157 帧</a> · <a href="examples/make.zh-CN.md#opening">看案例先问价</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-reference"></a><strong>一段参考片</strong> → <a href="guides/breakdown.md#中文">拉成可改的镜表</a> · <a href="guides/remake.md#中文">复刻一个动作</a><br><sub><a href="skills/video-breakdown/references/guide.zh.md">拉片技能</a> · <a href="skills/video-remake/references/guide.zh.md">复刻技能</a> · <a href="examples/comparisons/retake.md#zh">核原片剪点</a></sub></td>
@@ -91,14 +103,14 @@ MiniH3 实测，预览去声。AI 输入图和成片仅供展示。费用不含�
 </tr>
 <tr>
 <td rowspan="1" align="center"><strong><a href="catalog/scenes.md#game-zh">游戏</a></strong></td>
-<td><a name="from-game"></a><strong>游戏实机画面</strong> → <a href="guides/game.md#让没玩过的人复述一遍">剪第一条预告</a><br><sub><a href="workflows/16-game-trailer.md#中文">15 秒预告表</a> · <a href="workflows/17-game-openings.md#中文">同一局换开头</a></sub></td>
+<td><a name="from-game"></a><strong>游戏实机画面</strong> → <a href="guides/game.md#让没玩过的人复述一遍">剪第一条预告</a><br><sub><a href="workflows/16-game-trailer.md#中文">15 秒预告表</a> · <a href="workflows/17-game-openings.md#中文">同一局换开头</a> · <a href="examples/make.zh-CN.md#race">看案例先问价</a></sub></td>
 </tr>
 </tbody>
 </table>
 
 AI 场景示意，[仅作展示](RIGHTS.md#中文)。
 
-**我们自建**　[7 个技能](skills/README.md#中文) · [9 个工具](tools/README.md#中文) · [24 个练习](workflows/README.md)
+**我们自建**　[案例实拍](skills/README.md#case-zh) · [估价](skills/estimate-h3-cost/SKILL.md) · [7 个本地技能](skills/README.md#中文) · [9 个工具](tools/README.md#中文) · [24 个练习](workflows/README.md)
 
 **社区项目**　[287 个项目](catalog/README.md) · [按任务选项目](catalog/tasks.md)
 

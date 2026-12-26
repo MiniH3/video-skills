@@ -1,6 +1,8 @@
-# Seven production skills for video · 七个视频技能
+# Make a clip or review one · 试拍和验片
 
 [中文](#中文) · [Check an installation](#installed) · [Get a limited MiniH3 key](../START.md#account) · [Make a real H3 clip](../guides/product-shot.md) · [Check official versions](../guides/updates.md) · [Community projects](../catalog/skills.md)
+
+**[Make a new clip](#case) · [按案例实拍](#case-zh)**　[16 requests](../examples/make.md) · [16 个案例和价格](../examples/make.zh-CN.md)
 
 **Already have a video?** Run the local reviewer first. **Need a new shot?** Choose a MiniH3 route in the last column. A skill can plan an action, hand a request to an agent and check a download. Its local script never spends money.
 
@@ -15,6 +17,22 @@
 | An ad with a working body | [ad-hook-swap](ad-hook-swap/SKILL.md) | Opening variations with a protected body | [Price and make one opening](../guides/hook.md) |
 
 [estimate-h3-cost](estimate-h3-cost/SKILL.md) is a separate price helper. It can use public rates without an account. [Nine command-line tools](../tools/README.md) include a separate paid submission path. The [official video and commerce packs](../START.md#agent) are distributed by MiniH3 and follow their own version schedule.
+
+<a name="case"></a>
+
+## Shoot from an example
+
+Choose [a real example](../examples/make.md). Point your agent at [minih3-case](minih3-case/SKILL.md). **This skill can call the paid API after approval.** The seven skills above plan or review a shot. The estimator is separate. You can use the case skill alone.
+
+Inspect the [repository ZIP](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip) and extract to a new folder. Open `skills/minih3-case`. Keep the entire folder. Pricing needs Python 3.10+. Files require FFmpeg and ffprobe. Check the active folder and version before reading prices.
+
+```sh
+python3 -ISB scripts/case.py --version
+python3 -ISB scripts/case.py list
+python3 -ISB scripts/case.py cost pour
+```
+
+Expect `0.3.0`, 16 entries and `estimated_usd`. A price check needs no key or upload. Replace `pour` with your chosen ID. [Check Plus](../START.md#check-plus) and use the [quote and retrieval steps](minih3-case/SKILL.md) with a private folder outside the checkout. Review uploads and cost before confirming. [Resume existing orders](minih3-case/references/recipes.md#recover). Submissions carry `github-video-skills` and `0.3.0` unless you set `MINIH3_NO_SOURCE=1` in advance. `export_skills.py --all` exports only the seven local skills.
 
 <a name="installed"></a>
 
@@ -84,6 +102,22 @@ Repeat `--skill` for more, or run `python3 -ISB tools/export_skills.py --all --o
 | 正文想保留的广告 | [换开头](ad-hook-swap/references/guide.zh.md) | 多版开头，核对正文和原声 | [估算并生成一个开头](../guides/hook.md#同一段实拍正文两种进入方式) |
 
 另有[估价技能](estimate-h3-cost/references/zh.md)和[九个基础工具](../tools/README.md#中文)。真正的付费提交有独立步骤。[官方视频包和电商包](../START.zh-CN.md#agent)各自维护、单独核版本。
+
+<a name="case-zh"></a>
+
+### 选案例，让智能体生成
+
+选一条[实片](../examples/make.zh-CN.md)，让智能体读取 [minih3-case](minih3-case/SKILL.md)。这是**一个会在确认后调用付费 API 的技能**。上面七个技能用于准备和检查，还有单独的估价工具。无需全装。
+
+从 GitHub 下载并检查[仓库 ZIP](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip)，解压到新目录。进入 `skills/minih3-case`，保留整个目录。只需问价，用 Python 3.10+ 即可。要处理素材，还要 FFmpeg 和 ffprobe。先核正在使用的路径和版本，再运行只读报价。
+
+```sh
+python3 -ISB scripts/case.py --version
+python3 -ISB scripts/case.py list
+python3 -ISB scripts/case.py cost pour
+```
+
+应看到 `0.3.0`、16 条目以及 `estimated_usd`。问价不读密钥、不传图。换成你选的编号。按[提交与取片说明](minih3-case/SKILL.md)在仓库外建立私密目录，[检查 Plus 权限](../START.zh-CN.md#check-plus)。先看费用和将上传哪些文件，确认后才提交。中断就[按原单取片](minih3-case/references/recipes.md#recover)。此技能提交时带固定来源和版本 `github-video-skills` / `0.3.0`，提前设 `MINIH3_NO_SOURCE=1` 可关闭。`export_skills.py --all` 只导出七个本地技能。
 
 <a name="installed-zh"></a>
 

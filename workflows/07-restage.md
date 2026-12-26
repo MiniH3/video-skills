@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Edit the timing sheet](sheets/07.csv) · [Plan with timing alone](../skills/video-remake/SKILL.md) · [From one clip to an episode](../guides/remake.md)
 
+**[Related shoot · A rover crests a dune](../examples/make.md#race)** · **[实拍参考 · 纸板车冲上沙丘](../examples/make.zh-CN.md#race)** · $0.072 for this optional generation only. 只计链接里的新拍内容，已有片子可直接做下方练习。 Generated concept only. 生成概念片不能替代实机录屏。
+
 **Worked plan · 5 s · 24 fps**
 
 Describe the reference as timing alone. For this original restaging, the beat is setup, release, reveal. A closed notebook and a leaf replace the reference objects. Use new images, action and sound. Treat the three rows as separate slots.

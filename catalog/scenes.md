@@ -14,6 +14,8 @@ Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the 
 
 ## Commerce
 
+**Ask your agent for a quote**　[Buckle to full shoe $0.075](../examples/make.md#detail) · [Two products, one setup $0.180](../examples/make.md#splash) · [Keep the tool in view $0.060](../examples/make.md#paint) · [Dress an empty room $0.105](../examples/make.md#room) · [Keep every part in view $0.060](../examples/make.md#frame) · [Can you read the label? $0.060](../examples/make.md#label)
+
 **[Keep the roller in frame](../examples/showcase/README.md#shop)** · 4 takes · $0.24 · [Try it with your own material](../examples/showcase/README.md#try-shop)
 
 <table>
@@ -63,6 +65,8 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Drama and comics
 
+**Ask your agent for a quote**　[Two people from frame one $0.150](../examples/make.md#dialogue) · [Delay the reveal $0.180](../examples/make.md#star) · [Replace one shot $0.075](../examples/make.md#retake)
+
 **[Hide a star in a mitten](../examples/showcase/README.md#drama)** · 2 takes + tools · $0.44 · [Try it with your own material](../examples/showcase/README.md#try-drama)
 
 <table>
@@ -98,6 +102,8 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Advertising
 
+**Ask your agent for a quote**　[The first drop $0.060](../examples/make.md#pour) · [Change the first 3s $0.060](../examples/make.md#opening) · [Paint a sea $0.120](../examples/make.md#ocean)
+
 **[Paint a sea across a plaza](../examples/showcase/README.md#ad)** · 1 take · $0.12 · [Try it with your own material](../examples/showcase/README.md#try-ad)
 
 <table>
@@ -126,6 +132,8 @@ Muted preview. AI media for display only.
 <a name="creators"></a>
 
 ## Creators
+
+**Ask your agent for a quote**　[Time a wardrobe change $0.162](../examples/make.md#outfit) · [A tiny animal lights up $0.120](../examples/make.md#glow)
 
 **[Light up a hedgehog](../examples/showcase/README.md#creator)** · 2 takes + captions · $0.237 · [Try it with your own material](../examples/showcase/README.md#try-creator)
 
@@ -186,6 +194,10 @@ Record one real tap and the resulting screen. Hide personal details. Keep the be
 
 ## Games
 
+**Ask your agent for a quote**　[A rover crests a dune $0.072](../examples/make.md#race) · [Two shots, one teaser $0.210](../examples/make.md#trailer)
+
+These are generated concepts. Use real captures for gameplay.
+
 **Gameplay footage** → [Cut a trailer](../guides/game.md)
 
 Keep the input, the action and the result from the same play. Can a new viewer explain what the player did?
@@ -209,6 +221,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="commerce-zh"></a>
 
 ### 电商带货
+
+**把这一句交给 AI 智能体，先看总价**　[从鞋扣拉到全鞋 $0.075](../examples/make.zh-CN.md#detail) · [两款鞋，同一拍法 $0.180](../examples/make.zh-CN.md#splash) · [最后一帧留住商品 $0.060](../examples/make.zh-CN.md#paint) · [空房铺地毯 $0.105](../examples/make.zh-CN.md#room) · [方图别裁掉零件 $0.060](../examples/make.zh-CN.md#frame) · [标签还能读吗？ $0.060](../examples/make.zh-CN.md#label)
 
 **[滚筒别出画](../examples/showcase/README.zh-CN.md#shop)** · 4 次共 $0.24 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-shop)
 
@@ -259,6 +273,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 短剧与漫剧
 
+**把这一句交给 AI 智能体，先看总价**　[开场两人同框 $0.150](../examples/make.zh-CN.md#dialogue) · [藏好手套里的星星 $0.180](../examples/make.zh-CN.md#star) · [只补中间一镜 $0.075](../examples/make.zh-CN.md#retake)
+
 **[把星星藏进手套](../examples/showcase/README.zh-CN.md#drama)** · 2 次含工具 $0.44 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-drama)
 
 <table>
@@ -294,6 +310,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 广告
 
+**把这一句交给 AI 智能体，先看总价**　[糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [只换前三秒 $0.060](../examples/make.zh-CN.md#opening) · [把广场刷成海 $0.120](../examples/make.zh-CN.md#ocean)
+
 **[把广场刷成海](../examples/showcase/README.zh-CN.md#ad)** · 1 次 $0.12 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-ad)
 
 <table>
@@ -322,6 +340,8 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="creators-zh"></a>
 
 ### 自媒体
+
+**把这一句交给 AI 智能体，先看总价**　[两档换装，找剪点 $0.162](../examples/make.zh-CN.md#outfit) · [刺猬的背亮起来 $0.120](../examples/make.zh-CN.md#glow)
 
 **[让刺猬亮起来](../examples/showcase/README.zh-CN.md#creator)** · 2 次含字幕 $0.237 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-creator)
 
@@ -381,6 +401,10 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="game-zh"></a>
 
 ### 游戏实机
+
+**把这一句交给 AI 智能体，先看总价**　[纸板车冲上沙丘 $0.072](../examples/make.zh-CN.md#race) · [两镜剪一条预告 $0.210](../examples/make.zh-CN.md#trailer)
+
+这两条是生成的概念片。实机演示请用原始录屏。
 
 **游戏实机画面** → [剪第一条预告](../guides/game.md#让没玩过的人复述一遍)
 

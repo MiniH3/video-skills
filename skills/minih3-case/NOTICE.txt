@@ -1,0 +1,4 @@
+MiniH3 video-skills contributors. https://github.com/MiniH3/video-skills
+Original code and configuration under MIT, see LICENSE.
+Original instructions under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+External materials and brands are excluded. https://github.com/MiniH3/video-skills/blob/main/RIGHTS.md
