@@ -1,39 +1,80 @@
 <a name="video-skills-by-minih3"></a>
 
-# MiniMax H3 Video Skills
+# Remake viral videos with MiniH3
+
+[中文](README.zh-CN.md) · **[Join](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[Key](https://minih3.dev/keys)** → **[First shot](START.md)** · [Updates](guides/updates.md)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 on GitHub"></a> **MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
 
-[中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
+**[MiniH3 trends](https://minih3.dev/?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=trending)** · [Find a clip](guides/find-a-video.md#find) · [Use my link](guides/find-a-video.md#link)
 
-**[52.5s demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/table.mp4)** · [17 tutorials](examples/remixes/lessons/README.md) · **[26 new clips](examples/remixes/README.md#menu)**
+Pick a trending video on MiniH3. Give your agent a link you have permission to adapt. [Swap in your product](guides/find-a-video.md#shop) or [rewrite the scene](guides/find-a-video.md#drama). Get a quote first.
 
-[One photo, 3 shots](examples/remixes/README.md#one-photo) · [5s for $0.060](examples/make.md#pour) · [Case skill](skills/README.md#case)
-
-**[Updates](guides/updates.md)** · [50 IDs](CHANGELOG.md#studies) · [Video pack 40](guides/versions.md#v40) · [Prices](guides/price-check.md)
+[Ads](#watch) · [Drama](#story-reels) · [More charts](guides/find-a-video.md#more) · [Costs](#two-prices) · [Tutorials](examples/remixes/lessons/README.md)
 
 <a name="watch"></a>
 
-## What can one photo do?
+## 15 product hooks
 
-[$0.060 for a reflection](examples/remixes/README.md#tide-studio) or [$0.090 for a sailboat crossing the bottle](examples/remixes/README.md#tide-port). Tap a preview. Copy the request to your agent. **Check the total before you approve uploads or charges.**
+Pick a move to try. Each price covers one real MiniH3 take.
 
-[Style](examples/remixes/README.md#wear) · [Beauty](examples/remixes/README.md#beauty) · [Home](examples/remixes/README.md#home) · [Food](examples/remixes/README.md#taste) · [Toys & art](examples/remixes/README.md#play) · [Stories](examples/remixes/README.md#story)
+<table align="center"><tr><td width="738" align="center">
+<a href="guides/shot-ideas.md#tide-port" title="Use my reference"><img width="130" alt="01 · A sailboat passes a towering perfume bottle · $0.090" src="examples/remixes/watch/tide-port.webp"></a> <a href="guides/shot-ideas.md#case-click" title="Use my reference"><img width="130" alt="02 · Launch the earbuds through a crown of water · $0.075" src="examples/remixes/watch/case-click.webp"></a> <a href="guides/shot-ideas.md#ink-loop" title="Use my reference"><img width="130" alt="03 · Lift a red stroke off the page · $0.090" src="examples/remixes/watch/ink-loop.webp"></a> <a href="guides/shot-ideas.md#wheel-reveal" title="Use my reference"><img width="130" alt="04 · Jump a canyon, land between pencils · $0.105" src="examples/remixes/watch/wheel-reveal.webp"></a> <a href="guides/shot-ideas.md#lip-bloom" title="Use my reference"><img width="130" alt="05 · A cyclist passes before petals burst · $0.105" src="examples/remixes/watch/lip-bloom.webp"></a> <a href="guides/shot-ideas.md#coffee-cloud" title="Use my reference"><img width="130" alt="06 · Find the eye of a storm in an iced latte · $0.090" src="examples/remixes/watch/coffee-cloud.webp"></a> <a href="guides/shot-ideas.md#pair-glint" title="Use my reference"><img width="130" alt="07 · Make two rings orbit a sun · $0.090" src="examples/remixes/watch/pair-glint.webp"></a> <a href="guides/shot-ideas.md#snap-plate" title="Use my reference"><img width="130" alt="08 · An avalanche rolls over a pastry · $0.075" src="examples/remixes/watch/snap-plate.webp"></a> <a href="guides/shot-ideas.md#frame-fit" title="Use my reference"><img width="130" alt="09 · A Ferris wheel lights up in each lens · $0.090" src="examples/remixes/watch/frame-fit.webp"></a> <a href="guides/shot-ideas.md#sauce-wave" title="Use my reference"><img width="130" alt="10 · Turn a dirty plate into a wall of sauce · $0.090" src="examples/remixes/watch/sauce-wave.webp"></a> <a href="guides/shot-ideas.md#pea-spring" title="Use my reference"><img width="130" alt="11 · Pop a giant plush pea out of its pod · $0.090" src="examples/remixes/watch/pea-spring.webp"></a> <a href="guides/shot-ideas.md#loft-library" title="Use my reference"><img width="130" alt="12 · Slide a reading chair into an empty room · $0.105" src="examples/remixes/watch/loft-library.webp"></a> <a href="guides/shot-ideas.md#stack-bounce" title="Use my reference"><img width="130" alt="13 · Float five burger blocks apart and stack them again · $0.090" src="examples/remixes/watch/stack-bounce.webp"></a> <a href="guides/shot-ideas.md#zip-in" title="Use my reference"><img width="130" alt="14 · Will the wallet fit? · $0.105" src="examples/remixes/watch/zip-in.webp"></a> <a href="guides/shot-ideas.md#bubble-run" title="Use my reference"><img width="130" alt="15 · Press one bubble and launch the whole tray · $0.090" src="examples/remixes/watch/bubble-run.webp"></a>
+</td></tr></table>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#ink-loop"><img width="216" src="examples/remixes/ink-loop.webp" alt="Lift a red stroke off the page"></a><br><strong><a href="examples/remixes/README.md#ink-loop">Lift ink off paper</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#ink-loop">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/ink-loop.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/desk.mp4">Tutorial · 42.7s</a></td>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#tide-port"><img width="216" src="examples/remixes/tide-port.webp" alt="A sailboat passes a towering perfume bottle"></a><br><strong><a href="examples/remixes/README.md#tide-port">Sail past a giant bottle</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#tide-port">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/tide-port.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/perfume.mp4">Tutorial · 41.3s</a></td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#coffee-cloud"><img width="216" src="examples/remixes/coffee-cloud.webp" alt="Find the eye of a storm in an iced latte"></a><br><strong><a href="examples/remixes/README.md#coffee-cloud">Dive into a latte</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#coffee-cloud">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/coffee-cloud.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/kitchen.mp4">Tutorial · 42.7s</a></td>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#wheel-reveal"><img width="216" src="examples/remixes/wheel-reveal.webp" alt="Jump a canyon, land between pencils"></a><br><strong><a href="examples/remixes/README.md#wheel-reveal">Jump a tabletop canyon</a></strong><br><sub>Paid $0.105 · 7s</sub><br><a href="examples/remixes/README.md#wheel-reveal">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/wheel-reveal.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/car.mp4">Tutorial · 37.5s</a></td>
-</tr>
-</table>
+[Rings, earbuds and glasses](examples/remixes/README.md#one-photo) · [Download the 52.5s demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/table.mp4) · [20 product ideas](examples/remixes/README.md#menu)
 
-Loops excerpt the silent MiniH3 takes. Prices are actual charges for a shot on Dec 27, 2026. Input art, editing and retries are extra. View counts belong to the cited works.
+<a name="story-reels"></a>
 
-[20 products and 5 stories](examples/remixes/README.md#menu) · [Seven budget comparisons](examples/budgets/README.md) · [Five view comparisons](research/openings.md) · [Start from your material](#materials)
+## 5 turns for a short drama
+
+Two people open a gift. A crane lands between them. Or the flowers grow until both faces disappear. What would change in your story?
+
+<table align="center"><tr><td width="738" align="center">
+<a href="guides/shot-ideas.md#garden-gift" title="Use my reference"><img width="130" alt="16 · Grow a sunflower bouquet big enough to hide both faces · $0.120" src="examples/remixes/watch/garden-gift.webp"></a> <a href="guides/shot-ideas.md#paper-flight" title="Use my reference"><img width="130" alt="17 · Leave one paper crane between two smiles · $0.135" src="examples/remixes/watch/paper-flight.webp"></a> <a href="guides/shot-ideas.md#rain-share" title="Use my reference"><img width="130" alt="18 · Offer an umbrella and hold for the shared smile · $0.135" src="examples/remixes/watch/rain-share.webp"></a> <a href="guides/shot-ideas.md#film-secret" title="Use my reference"><img width="130" alt="19 · Leave a giant shadow behind a tiny paper butterfly · $0.135" src="examples/remixes/watch/film-secret.webp"></a> <a href="guides/shot-ideas.md#mitten-escape" title="Use my reference"><img width="130" alt="20 · A mitten jumps out and a giant hand appears · $0.135" src="examples/remixes/watch/mitten-escape.webp"></a>
+</td></tr></table>
+
+[Download both endings](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/gift.mp4) · [Remake an episode](guides/remake.md#episode) · [Keep the same cast](guides/remake.md#series)
+
+<sub>These loops come from 20 MiniH3 takes. In 19 and 20, the middle strip plays between two stills. Prices are actual USD generation charges on Dec 27, 2026. Data, input art, editing and retries cost extra.</sub>
+
+<a name="find"></a>
+
+## Find a video worth remaking
+
+> I sell backpacks. What opening would show how much one holds?
+
+Give this to an agent with MiniH3 access. Swap in your own product.
+
+```text
+Use MiniH3 to get the
+top 5 on the latest US TikTok
+video chart. Show the week
+end, links and any reported
+views. Separately, list up to
+5 daily product ad references.
+I sell backpacks. Which titles
+suggest a way to show
+capacity? Flag unknowns. Free
+lists only. No downloads,
+uploads or paid calls. Wait
+for me to choose.
+https://minih3.dev/api-docs/en/tool_trending/md
+```
+
+[Browse by category](guides/find-a-video.md#find) · [Explore a country](guides/find-a-video.md#country) · [Start with a product link](guides/find-a-video.md#shop) · [84 Shorts we checked](research/openings.md)
+
+<a name="two-prices"></a>
+
+### What did an extra $0.018 buy?
+
+[Take A · $0.072](examples/budgets/README.md#jacket) closes the jacket at 2.75s. Look under the sleeves. Two extra forearms are still visible. Cut in at 3.25s. [Take B · $0.090](examples/budgets/README.md#jacket) keeps the hands adjusting the jacket.
+
+[Compare the takes](examples/budgets/README.md#jacket) · [Use my product](guides/product-swap.md) · [Seven side-by-sides](examples/budgets/README.md) · [Compare official prices](guides/price-check.md)
+
+[Style](examples/remixes/README.md#wear) · [Beauty](examples/remixes/README.md#beauty) · [Home](examples/remixes/README.md#home) · [Food](examples/remixes/README.md#taste) · [Toys & art](examples/remixes/README.md#play) · [Stories](examples/remixes/README.md#story) · [Start with your material](#materials)
+
+[50 shot IDs](CHANGELOG.md#studies) · [Install the case skill](skills/README.md#case) · [Video pack 40](guides/versions.md#v40) · [5s for $0.060](examples/make.md#pour)
 
 ### Ask for a quote with your image
 

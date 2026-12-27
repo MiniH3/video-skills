@@ -1,39 +1,78 @@
 <a name="minih3-视频工作流"></a>
 
-# MiniMax H3 视频工作流
+# 用 MiniH3 复刻爆款
+
+[EN](README.md) · **[开通](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[拍一条](START.zh-CN.md)** · [更新](guides/updates.md#中文)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 组织首页"></a> **用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
-[EN](README.md) · **[注册 MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[试拍一镜](START.zh-CN.md)**
+**[去 MiniH3 找爆款](https://minih3.dev/?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=trending)** · [让智能体找片](guides/find-a-video.zh-CN.md#find) · [我有链接](guides/find-a-video.zh-CN.md#link)
 
-**[52.5 秒入门片](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/table.mp4)** · [17 条英中教程](examples/remixes/lessons/README.zh-CN.md) · **[26 条新实片](examples/remixes/README.zh-CN.md#menu)**
+在 MiniH3 首页「寻找参考」选一条视频。把有权改编的链接交给智能体，先问价再[换商品](guides/find-a-video.zh-CN.md#shop)或[改短剧](guides/find-a-video.zh-CN.md#drama)。
 
-[一张图拍三条](examples/remixes/README.zh-CN.md#one-photo) · [5 秒 $0.060](examples/make.zh-CN.md#pour) · [只装案例技能](skills/README.md#case-zh)
-
-**[更新](guides/updates.md#中文)** · [50 个拍法编号](CHANGELOG.zh-CN.md#studies) · [视频包 40 取片](guides/versions.zh-CN.md#v40) · [官方比价](guides/price-check.zh-CN.md)
+[电商](#watch) · [短剧](#story-reels) · [更多榜单](guides/find-a-video.zh-CN.md#more) · [实扣](#two-prices) · [教程](examples/remixes/lessons/README.zh-CN.md)
 
 <a name="watch"></a>
 
-## 用你的照片，拍哪一镜？
+## 电商 · 15 个开场
 
-同一张图，花 [$0.060 拍水面倒影](examples/remixes/README.zh-CN.md#tide-studio)，或花 [$0.090 让帆船从瓶底驶过](examples/remixes/README.zh-CN.md#tide-port)。点动图，复制一句给 AI 智能体。**先报当前总价，你确认后才上传、扣费。**
+点动图，试试你看中的拍法。标价是这条实片的单镜生成费。
 
-[穿搭](examples/remixes/README.zh-CN.md#wear) · [美妆](examples/remixes/README.zh-CN.md#beauty) · [日用](examples/remixes/README.zh-CN.md#home) · [食品](examples/remixes/README.zh-CN.md#taste) · [玩具文具](examples/remixes/README.zh-CN.md#play) · [短剧](examples/remixes/README.zh-CN.md#story)
+<table align="center"><tr><td width="738" align="center">
+<a href="guides/shot-ideas.zh-CN.md#tide-port" title="带我的参考片复刻"><img width="130" alt="01 · 帆船驶过楼高的香水瓶 · $0.090" src="examples/remixes/watch/tide-port.webp"></a> <a href="guides/shot-ideas.zh-CN.md#case-click" title="带我的参考片复刻"><img width="130" alt="02 · 一对耳机弹起，水花围成一圈 · $0.075" src="examples/remixes/watch/case-click.webp"></a> <a href="guides/shot-ideas.zh-CN.md#ink-loop" title="带我的参考片复刻"><img width="130" alt="03 · 让一笔红线从纸上站起来 · $0.090" src="examples/remixes/watch/ink-loop.webp"></a> <a href="guides/shot-ideas.zh-CN.md#wheel-reveal" title="带我的参考片复刻"><img width="130" alt="04 · 峡谷飞车，落到彩铅之间 · $0.105" src="examples/remixes/watch/wheel-reveal.webp"></a> <a href="guides/shot-ideas.zh-CN.md#lip-bloom" title="带我的参考片复刻"><img width="130" alt="05 · 单车经过，拱门里飞出花瓣 · $0.105" src="examples/remixes/watch/lip-bloom.webp"></a> <a href="guides/shot-ideas.zh-CN.md#coffee-cloud" title="带我的参考片复刻"><img width="130" alt="06 · 一杯冰拿铁卷出风暴眼 · $0.090" src="examples/remixes/watch/coffee-cloud.webp"></a> <a href="guides/shot-ideas.zh-CN.md#pair-glint" title="带我的参考片复刻"><img width="130" alt="07 · 让对戒绕着一颗太阳转 · $0.090" src="examples/remixes/watch/pair-glint.webp"></a> <a href="guides/shot-ideas.zh-CN.md#snap-plate" title="带我的参考片复刻"><img width="130" alt="08 · 酥皮上的一场雪崩 · $0.075" src="examples/remixes/watch/snap-plate.webp"></a> <a href="guides/shot-ideas.zh-CN.md#frame-fit" title="带我的参考片复刻"><img width="130" alt="09 · 两块镜片里亮起摩天轮 · $0.090" src="examples/remixes/watch/frame-fit.webp"></a> <a href="guides/shot-ideas.zh-CN.md#sauce-wave" title="带我的参考片复刻"><img width="130" alt="10 · 洗一次碗，掀起一堵番茄酱巨浪 · $0.090" src="examples/remixes/watch/sauce-wave.webp"></a> <a href="guides/shot-ideas.zh-CN.md#pea-spring" title="带我的参考片复刻"><img width="130" alt="11 · 让豆荚里蹦出一个大靠枕 · $0.090" src="examples/remixes/watch/pea-spring.webp"></a> <a href="guides/shot-ideas.zh-CN.md#loft-library" title="带我的参考片复刻"><img width="130" alt="12 · 让家具依次滑进空房 · $0.105" src="examples/remixes/watch/loft-library.webp"></a> <a href="guides/shot-ideas.zh-CN.md#stack-bounce" title="带我的参考片复刻"><img width="130" alt="13 · 让木汉堡拆成五层再合回去 · $0.090" src="examples/remixes/watch/stack-bounce.webp"></a> <a href="guides/shot-ideas.zh-CN.md#zip-in" title="带我的参考片复刻"><img width="130" alt="14 · 小包里能放下这张卡套吗 · $0.105" src="examples/remixes/watch/zip-in.webp"></a> <a href="guides/shot-ideas.zh-CN.md#bubble-run" title="带我的参考片复刻"><img width="130" alt="15 · 按下一格，整盘彩球飞起来 · $0.090" src="examples/remixes/watch/bubble-run.webp"></a>
+</td></tr></table>
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.zh-CN.md#ink-loop"><img width="216" src="examples/remixes/ink-loop.webp" alt="让一笔红线从纸上站起来"></a><br><strong><a href="examples/remixes/README.zh-CN.md#ink-loop">红线从纸上站起</a></strong><br><sub>实扣 $0.090 · 6 秒</sub><br><a href="examples/remixes/README.zh-CN.md#ink-loop">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/ink-loop.mp4">看全片</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/desk.mp4">42.7 秒教程</a></td>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.zh-CN.md#tide-port"><img width="216" src="examples/remixes/tide-port.webp" alt="帆船驶过楼高的香水瓶"></a><br><strong><a href="examples/remixes/README.zh-CN.md#tide-port">帆船驶过巨瓶</a></strong><br><sub>实扣 $0.090 · 6 秒</sub><br><a href="examples/remixes/README.zh-CN.md#tide-port">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/tide-port.mp4">看全片</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/perfume.mp4">41.3 秒教程</a></td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.zh-CN.md#coffee-cloud"><img width="216" src="examples/remixes/coffee-cloud.webp" alt="一杯冰拿铁卷出风暴眼"></a><br><strong><a href="examples/remixes/README.zh-CN.md#coffee-cloud">冲进拿铁旋涡</a></strong><br><sub>实扣 $0.090 · 6 秒</sub><br><a href="examples/remixes/README.zh-CN.md#coffee-cloud">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/coffee-cloud.mp4">看全片</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/kitchen.mp4">42.7 秒教程</a></td>
-<td width="50%" align="center" valign="top"><a href="examples/remixes/README.zh-CN.md#wheel-reveal"><img width="216" src="examples/remixes/wheel-reveal.webp" alt="峡谷飞车，落到彩铅之间"></a><br><strong><a href="examples/remixes/README.zh-CN.md#wheel-reveal">飞车落回桌面</a></strong><br><sub>实扣 $0.105 · 7 秒</sub><br><a href="examples/remixes/README.zh-CN.md#wheel-reveal">复制一句</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/wheel-reveal.mp4">看全片</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/car.mp4">37.5 秒教程</a></td>
-</tr>
-</table>
+[对戒、耳机、墨镜怎么拍](examples/remixes/README.zh-CN.md#one-photo) · [下载 52.5 秒教程](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/table.mp4) · [20 个商品方向](examples/remixes/README.zh-CN.md#menu)
 
-动图截自 MiniH3 去声实片。标价为 2026 年 12 月 27 日这次拍一镜的实扣。参考图、后期和重拍另计。外部播放量只属于参考作品。
+<a name="story-reels"></a>
 
-[20 个商品方向和 5 个剧情](examples/remixes/README.zh-CN.md#menu) · [七组同图预算](examples/budgets/README.zh-CN.md) · [五组高低播放对照](research/openings.zh-CN.md) · [按素材选](#materials)
+## 短剧 · 5 个反转
+
+同一场送礼戏，纸鹤落在两人之间，或让花朵挡住两张脸。把这个节奏用在自己的剧本里。
+
+<table align="center"><tr><td width="738" align="center">
+<a href="guides/shot-ideas.zh-CN.md#garden-gift" title="带我的参考片复刻"><img width="130" alt="16 · 让一小盒向日葵长到挡住两个人 · $0.120" src="examples/remixes/watch/garden-gift.webp"></a> <a href="guides/shot-ideas.zh-CN.md#paper-flight" title="带我的参考片复刻"><img width="130" alt="17 · 让最后一只纸鹤停在两人之间 · $0.135" src="examples/remixes/watch/paper-flight.webp"></a> <a href="guides/shot-ideas.zh-CN.md#rain-share" title="带我的参考片复刻"><img width="130" alt="18 · 把一把伞递出去，等她们一起笑 · $0.135" src="examples/remixes/watch/rain-share.webp"></a> <a href="guides/shot-ideas.zh-CN.md#film-secret" title="带我的参考片复刻"><img width="130" alt="19 · 让纸蝴蝶飞上衣襟，把大影子留在墙上 · $0.135" src="examples/remixes/watch/film-secret.webp"></a> <a href="guides/shot-ideas.zh-CN.md#mitten-escape" title="带我的参考片复刻"><img width="130" alt="20 · 空手套跳出篮子，身后却有一只大手 · $0.135" src="examples/remixes/watch/mitten-escape.webp"></a>
+</td></tr></table>
+
+[下载送礼戏的两版对照](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/gift.mp4) · [改一集](guides/remake.md#episode-zh) · [保持跨集角色一致](guides/remake.md#series-zh)
+
+<sub>20 段均剪自 MiniH3 实片。19、20 号中间播放原片，上下是前后定帧。2026 年 12 月 27 日单镜实扣，美元计，不含查数据、制图、剪辑和重拍。</sub>
+
+<a name="find"></a>
+
+## 从你看中的视频开始
+
+> 想拍一条背包广告，只有商品图。哪种开头能让人看清它能装多少？
+
+把这段交给能调用 MiniH3 的 AI 智能体，换掉商品名即可。
+
+```text
+用 MiniH3 免费查
+ TikTok 美国视频周榜，
+取最新一期前 5 条，
+附原链接、周截止日和有据可查的
+播放量。再按商品广告类别查最多
+ 5 条。把两份结果分开。
+我卖背包，想展示容量。
+仅凭标题初筛，没把握就标待看。
+只列参考，先别取片、上传素材或
+付费。
+https://minih3.dev/api-docs/zh/tool_trending/md
+```
+
+[按品类找片](guides/find-a-video.zh-CN.md#find) · [按国家看](guides/find-a-video.zh-CN.md#country) · [我有商品链接](guides/find-a-video.zh-CN.md#shop) · [84 条 Shorts 样本](research/openings.zh-CN.md)
+
+<a name="two-prices"></a>
+
+### 同一件夹克，多花 $0.018 差在哪？
+
+[A · $0.072](examples/budgets/README.zh-CN.md#jacket) 在 2.75 秒已合上衣襟，袖子下面还多出两截手臂。跳切等到 3.25 秒。[B · $0.090](examples/budgets/README.zh-CN.md#jacket) 留下了双手整理衣襟的过程。
+
+[对照两条实片](examples/budgets/README.zh-CN.md#jacket) · [换成自己的商品](guides/product-swap.md#中文) · [七组实扣](examples/budgets/README.zh-CN.md) · [官方比价](guides/price-check.zh-CN.md)
+
+[穿搭](examples/remixes/README.zh-CN.md#wear) · [美妆](examples/remixes/README.zh-CN.md#beauty) · [日用](examples/remixes/README.zh-CN.md#home) · [食品](examples/remixes/README.zh-CN.md#taste) · [玩具文具](examples/remixes/README.zh-CN.md#play) · [短剧](examples/remixes/README.zh-CN.md#story) · [按素材选](#materials)
+
+[50 个拍法](CHANGELOG.zh-CN.md#studies) · [只装案例技能](skills/README.md#case-zh) · [视频包 40 取片](guides/versions.zh-CN.md#v40) · [5 秒 $0.060](examples/make.zh-CN.md#pour)
 
 ### 用我的图先问价
 

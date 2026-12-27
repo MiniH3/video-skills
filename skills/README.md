@@ -29,7 +29,7 @@ Choose [a new shot](../examples/remixes/README.md#menu) or [one of the 16 starti
 Already use the [skills CLI](https://github.com/vercel-labs/skills)? With permission, run this in a new project and choose your agent. Review the destination before accepting. This selects only `minih3-case`. The official MiniH3 video pack has a separate installer.
 
 ```sh
-npx skills add MiniH3/video-skills --skill minih3-case
+npx skills add https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case --skill minih3-case
 ```
 
 Ask your agent to open the actual installed folder containing `SKILL.md`. To skip the CLI and its usage reporting, inspect the [repository ZIP](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip) and extract to a new folder. Open `skills/minih3-case`. Keep the entire folder. Pricing needs Python 3.10+. Files require FFmpeg and ffprobe. Check the active folder and version before reading prices.
@@ -120,7 +120,7 @@ Repeat `--skill` for more, or run `python3 -ISB tools/export_skills.py --all --o
 已在用 [skills 命令行](https://github.com/vercel-labs/skills)，经同意后可在新项目目录运行下面的命令，选择你的智能体，核对安装位置再确认。只选择 `minih3-case`。官方视频包另有安装入口。
 
 ```sh
-npx skills add MiniH3/video-skills --skill minih3-case
+npx skills add https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case --skill minih3-case
 ```
 
 让智能体进入它实际加载的 `SKILL.md` 所在目录。若想跳过安装器和它的用量统计，可自行下载并检查[仓库 ZIP](https://github.com/MiniH3/video-skills/archive/refs/heads/main.zip)，解压到新目录。进入 `skills/minih3-case`，保留整个目录。只需问价，用 Python 3.10+ 即可。要处理素材，还要 FFmpeg 和 ffprobe。先核正在使用的路径和版本，再运行只读报价。
