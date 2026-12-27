@@ -4,6 +4,8 @@
 
 **Ask your agent for a quote**　[The first drop $0.060](examples/make.md#pour) · [Change the first 3s $0.060](examples/make.md#opening) · [Two people from frame one $0.150](examples/make.md#dialogue)
 
+**Make a version**　[From studio to harbor](examples/remixes/README.md#tide-port) · [20 products and 5 stories](examples/remixes/README.md#menu) · [Quote and approval steps](examples/remixes/README.md#run)
+
 **Make a five-second square clip from a product photo you have permission to upload.** Plus at 480p costs [about US$0.06 per take](https://minih3.dev/api/pricing). New accounts get [US$0.50 in credit](https://minih3.dev/api-docs/en/guides/start-and-billing#get-started). Each retake costs another US$0.06 at this rate. [Check the price](#terminal)
 
 <a name="account"></a>

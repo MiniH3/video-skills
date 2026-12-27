@@ -1,0 +1,16 @@
+example,side,action,take,date_utc8,tier,requested_s,original_frames,charged_usd,option_total_usd_do_not_sum,viewing_copy,view_sha256,view_marker_zero_based_frame,view_marker_s
+jacket,A,outfit --first,1,2026-12-26,480p,6,157,0.072,0.072,outfit.mp4,4f54c7dec63b43ce2ba8ca937e5c9393f2c8a16655f9184a904d4027510aa347,66,2.75
+jacket,B,jacket-768,1,2026-12-26,768p,6,157,0.090,0.090,jacket-768.mp4,4b67a1d2ca8ee63885fa59fe45b7a05af72b7e51cba75f007f25203ad7f45962,66,2.75
+pastry,A,jam-close,1,2026-12-23,768p,4,106,0.060,0.060,jam-close.mp4,12acc69aa4926eb24ee6b7bf59af5375b4eb410adbcdcc365f843c2c3a00f46f,90,3.75
+pastry,B,pastry-pull,1,2026-12-23,768p,6,157,0.090,0.090,pastry-pull.mp4,8794941bb8ad9538ca8398cbcbf1203abe2ea37aa2eec354f4c546eb382662af,90,3.75
+roller,A,paint,1,2026-12-26,480p,5,124,0.060,0.060,../first-takes/paint.mp4,f995ee0398796bcd578fd11d83a28ac828171774e2accd819cab3a42e9d80e0d,108,4.50
+roller,B,ocean,1,2026-12-26,768p,8,192,0.120,0.120,../first-takes/ocean.mp4,1a84fde74d7c13dbdbbebe476d94ccf9e338aabd17cbc3f62f34cb2c47e88d01,108,4.50
+shoe,A,shoe-white,1,2026-12-23,768p,5,124,0.075,0.075,shoe-white.mp4,ba38b2e0b98340255b3076524351502a169bed9de45eafae9c17278bd2d4fd03,64,2.67
+shoe,B,shoe-drop,1,2026-12-23,768p,6,157,0.090,0.090,shoe-drop.mp4,76f90a85e67275228da776030d83cef5abe836ab2f2f541a76c75bb7e069b41e,64,2.67
+firefly,A,glow-touch,1,2026-12-22,768p,7,175,0.105,0.105,../showcase/glow.mp4,c629848d7d003e16f1c1c56d1e9d769de1fd4cd2978fe720307289b99db6d6de,114,4.75
+firefly,B,glow,1,2026-12-26,768p,8,192,0.120,0.120,../first-takes/glow.mp4,2bec9b4926e159d5efe439ec287f1bdf1073efc3733e22bd4fcb3d59bf0bfdc0,114,4.75
+rover,A,race,1,2026-12-26,480p,6,157,0.072,0.072,../first-takes/race.mp4,65d8e65c3e143b68c446e78844dcc689ec34af1d4cdba041262efeb5e96af892,60,2.50
+rover,B,trailer,1,2026-12-26,768p,7,175,0.105,0.210,../first-takes/trailer.mp4,bb01ca3b27e70e08a4a981a954828bda9ccd0df583667615329afb5e7f48309a,211,8.79
+rover,B,trailer,2,2026-12-26,768p,7,175,0.105,0.210,../first-takes/trailer.mp4,bb01ca3b27e70e08a4a981a954828bda9ccd0df583667615329afb5e7f48309a,211,8.79
+booth,A,reel-insert,1,2026-12-23,768p,5,124,0.075,0.075,reel-insert.mp4,b7c338ae7dd04c1bc4764be32fae7b70198b10620f6b8523c088e97a5fdcf441,96,4.00
+booth,B,reel-scene,1,2026-12-23,768p,12,294,0.180,0.180,reel-scene.mp4,136274a5af4dc7e8c843bf3c7aaf10682c1496fe8529b4081ac9fa5cf24de710,263,10.96

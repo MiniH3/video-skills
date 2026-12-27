@@ -6,17 +6,53 @@
 
 [中文](README.zh-CN.md) · **[Join MiniH3](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[API key](https://minih3.dev/keys)** → **[First clip](START.md)**
 
-**[16 examples](examples/make.md)** · [5s cost $0.060](examples/make.md#pour) · [Compare prices](guides/price-check.md)
+**[52.5s demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/table.mp4)** · [17 tutorials](examples/remixes/lessons/README.md) · **[26 new clips](examples/remixes/README.md#menu)**
 
-**[Updates](guides/updates.md)** · [Case skill 0.3.0](CHANGELOG.md#cases) · [Video 40 · Recover](guides/versions.md#v40)
+[One photo, 3 shots](examples/remixes/README.md#one-photo) · [5s for $0.060](examples/make.md#pour) · [Case skill](skills/README.md#case)
+
+**[Updates](guides/updates.md)** · [50 IDs](CHANGELOG.md#studies) · [Video pack 40](guides/versions.md#v40) · [Prices](guides/price-check.md)
 
 <a name="watch"></a>
 
-## What do you want to make?
+## What can one photo do?
 
-Pick a clip and copy one request to your agent. **See the total first.** Uploads and generation wait for your approval.
+[$0.060 for a reflection](examples/remixes/README.md#tide-studio) or [$0.090 for a sailboat crossing the bottle](examples/remixes/README.md#tide-port). Tap a preview. Copy the request to your agent. **Check the total before you approve uploads or charges.**
+
+[Style](examples/remixes/README.md#wear) · [Beauty](examples/remixes/README.md#beauty) · [Home](examples/remixes/README.md#home) · [Food](examples/remixes/README.md#taste) · [Toys & art](examples/remixes/README.md#play) · [Stories](examples/remixes/README.md#story)
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#ink-loop"><img width="216" src="examples/remixes/ink-loop.webp" alt="Lift a red stroke off the page"></a><br><strong><a href="examples/remixes/README.md#ink-loop">Lift ink off paper</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#ink-loop">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/ink-loop.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/desk.mp4">Tutorial · 42.7s</a></td>
+<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#tide-port"><img width="216" src="examples/remixes/tide-port.webp" alt="A sailboat passes a towering perfume bottle"></a><br><strong><a href="examples/remixes/README.md#tide-port">Sail past a giant bottle</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#tide-port">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/tide-port.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/perfume.mp4">Tutorial · 41.3s</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#coffee-cloud"><img width="216" src="examples/remixes/coffee-cloud.webp" alt="Find the eye of a storm in an iced latte"></a><br><strong><a href="examples/remixes/README.md#coffee-cloud">Dive into a latte</a></strong><br><sub>Paid $0.090 · 6s</sub><br><a href="examples/remixes/README.md#coffee-cloud">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/coffee-cloud.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/kitchen.mp4">Tutorial · 42.7s</a></td>
+<td width="50%" align="center" valign="top"><a href="examples/remixes/README.md#wheel-reveal"><img width="216" src="examples/remixes/wheel-reveal.webp" alt="Jump a canyon, land between pencils"></a><br><strong><a href="examples/remixes/README.md#wheel-reveal">Jump a tabletop canyon</a></strong><br><sub>Paid $0.105 · 7s</sub><br><a href="examples/remixes/README.md#wheel-reveal">Get request</a> · <a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/wheel-reveal.mp4">Play</a><br><a href="https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/remixes/lessons/car.mp4">Tutorial · 37.5s</a></td>
+</tr>
+</table>
+
+Loops excerpt the silent MiniH3 takes. Prices are actual charges for a shot on Dec 27, 2026. Input art, editing and retries are extra. View counts belong to the cited works.
+
+[20 products and 5 stories](examples/remixes/README.md#menu) · [Seven budget comparisons](examples/budgets/README.md) · [Five view comparisons](research/openings.md) · [Start from your material](#materials)
+
+### Ask for a quote with your image
+
+```text
+Use tide-port with my bottle photo. Show the
+MiniH3 quote and files first. Wait for approval.
+Retrieve that order, verify the charge and mark
+the moment the sail crosses the bottle.
+https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
+```
+
+Already installed? [Check `list` for `tide-port`](skills/minih3-case/references/recipes.md#studies). [Quotes](examples/remixes/README.md#run) need no key. If interrupted, [resume the order](examples/remixes/README.md#recover).
+
+### [16 starting points](examples/make.md) · [Two prices for a jacket shot](examples/budgets/README.md#jacket)
 
 [Product](examples/make.md#sell) · [Ads](examples/make.md#edit) · [Story](examples/make.md#tell) · [Trailers](examples/make.md#move) · [My input](#materials)
+
+<details>
+<summary>More examples, including product swaps, hooks, replacement shots and dialogue</summary>
 
 <table>
 <tr>
@@ -37,20 +73,11 @@ Pick a clip and copy one request to your agent. **See the total first.** Uploads
 </tr>
 </table>
 
+</details>
+
 [All 16 requests](examples/make.md) · [Shoe pullback](examples/make.md#detail) · [Replace a shot](examples/make.md#retake) · [Time a wardrobe change](examples/make.md#outfit) · [Furnish a room](examples/make.md#room) · [Cut a teaser](examples/make.md#trailer)
 
 [Our case run](examples/first-takes/README.md#receipts) · **$1.749** for 19 generations across 16 examples, including comparisons and a two-shot teaser.
-
-### Try it with a photo
-
-```text
-Make a 5s landscape icing close-up from
-my dessert photo with pour, show the
-MiniH3 total and uploads first, then wait
-for my approval before making the clip
-and verifying the bill.
-https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
-```
 
 The [case skill](skills/minih3-case/SKILL.md) checks public rates without a key. For generation, [set a limited key privately](START.md#key). Keep it out of chat. Interrupted? [Resume the original](skills/minih3-case/references/recipes.md#recover).
 
@@ -73,7 +100,7 @@ USD estimates at MiniH3 Plus rates on Dec 26, 2026, before retries, extra tools 
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="166" alt="Commerce · Shopping bag and a green cup"></a><br><strong><a href="catalog/scenes.md#commerce">Commerce</a></strong></td>
-<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a> · <a href="examples/make.md#paint">Quote this example</a></sub></td>
+<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a> · <a href="examples/remixes/README.md#tide-port">Put a bottle in a harbor</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a> · <a href="examples/make.md#paint">Quote this example</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a> · <a href="examples/comparisons/product.md#en">Two products, two takes</a> · <a href="examples/make.md#splash">Quote this example</a></sub></td>
@@ -83,21 +110,21 @@ USD estimates at MiniH3 Plus rates on Dec 26, 2026, before retries, extra tools 
 <td><a name="from-episode"></a><strong>Drama footage I can adapt</strong> → <a href="guides/remake.md#episode">Remake one episode</a> · <a href="guides/remake.md#series">Keep the same cast across episodes</a><br><sub><a href="guides/workflow.md#breakdown">Break down footage</a> · <a href="research/drama.md">Five dramas tested</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a> · <a href="examples/showcase/README.md#drama">Compare both cuts</a> · <a href="examples/comparisons/trailer.md#en">Two-shot concept</a> · <a href="examples/make.md#dialogue">Quote this example</a></sub></td>
+<td><a name="from-script"></a><strong>A story or a script</strong> → <a href="guides/adapt.md">Adapt one scene</a> · <a href="guides/storyboard.md">Plan each shot</a> · <a href="examples/remixes/README.md#story">Five story beats</a><br><sub><a href="skills/video-adaptation/SKILL.md">Adaptation skill</a> · <a href="skills/video-storyboard/SKILL.md">Storyboard skill</a> · <a href="examples/showcase/README.md#drama">Compare both cuts</a> · <a href="examples/comparisons/trailer.md#en">Two-shot concept</a> · <a href="examples/make.md#dialogue">Quote this example</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-retake"></a><strong>Two approved shots</strong> → <a href="guides/retake.md">Replace only the shot in between</a><br><sub><a href="skills/shot-retake/SKILL.md">Retake skill</a> · <a href="tools/README.md#edit">Check the cuts</a> · <a href="examples/comparisons/retake.md#en">Watch a three-second insert</a> · <a href="examples/make.md#retake">Quote this example</a></sub></td>
 </tr>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#ads"><img src="assets/scenes/ads.webp" width="166" alt="Ads · A sneaker and two detail shots"></a><br><strong><a href="catalog/scenes.md#ads">Ads</a></strong></td>
-<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a> · <a href="examples/showcase/README.md#ad">One generated opener</a> · <a href="examples/comparisons/opening.md#en">Match the final 157 frames</a> · <a href="examples/make.md#opening">Quote this example</a></sub></td>
+<td><a name="from-hook"></a><strong>A finished ad</strong> → <a href="guides/hook.md">Change only the first three seconds</a> · <a href="examples/remixes/README.md#coffee-cloud">Open on a coffee vortex</a><br><sub><a href="skills/ad-hook-swap/SKILL.md">Hook skill</a> · <a href="workflows/03-ad-opening.md">Worked edit</a> · <a href="examples/showcase/README.md#ad">One generated opener</a> · <a href="examples/comparisons/opening.md#en">Match the final 157 frames</a> · <a href="examples/make.md#opening">Quote this example</a></sub></td>
 </tr>
 <tr>
-<td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a> · <a href="examples/comparisons/retake.md#en">Check the real cut points</a></sub></td>
+<td><a name="from-reference"></a><strong>A reference clip</strong> → <a href="guides/breakdown.md">Get an editable shot list</a> · <a href="guides/remake.md">Restage one action</a> · <a href="examples/remixes/README.md#research">Find one move to borrow</a><br><sub><a href="skills/video-breakdown/SKILL.md">Breakdown skill</a> · <a href="skills/video-remake/SKILL.md">Restaging skill</a> · <a href="examples/comparisons/retake.md#en">Check the real cut points</a></sub></td>
 </tr>
 <tr>
 <td rowspan="1" align="center"><a href="catalog/scenes.md#creators"><img src="assets/scenes/creators.webp" width="166" alt="Creators · A creator recording at a microphone"></a><br><strong><a href="catalog/scenes.md#creators">Creators</a></strong></td>
-<td><a name="from-finish"></a><strong>Several finished shots</strong> → <a href="guides/finish.md">Join clips, add music and captions, then check the cut</a><br><sub><a href="tools/README.md#inspect">Inspect a file</a> · <a href="workflows/23-voice-repair.md">Replace one line</a> · <a href="examples/showcase/README.md#creator">Creator example</a></sub></td>
+<td><a name="from-finish"></a><strong>Several finished shots</strong> → <a href="guides/finish.md">Join clips, add music and captions, then check the cut</a> · <a href="examples/remixes/README.md#wheel-reveal">Cut before a second car appears</a><br><sub><a href="tools/README.md#inspect">Inspect a file</a> · <a href="workflows/23-voice-repair.md">Replace one line</a> · <a href="examples/showcase/README.md#creator">Creator example</a></sub></td>
 </tr>
 <tr>
 <td rowspan="1" align="center"><strong><a href="catalog/scenes.md#app">Apps</a></strong></td>

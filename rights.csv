@@ -49,6 +49,32 @@ catalog/tooling.md,CC-BY-4.0,original instructional text only
 catalog/trailers.md,CC-BY-4.0,original instructional text only
 catalog/workflows.csv,CC-BY-4.0,original worksheet or example text
 examples/README.md,CC-BY-4.0,original instructional text only
+examples/budgets/README.md,CC-BY-4.0,original instructional text only
+examples/budgets/README.zh-CN.md,CC-BY-4.0,original instructional text only
+examples/budgets/booth-a.jpg,Exhibit,display only
+examples/budgets/booth-b.jpg,Exhibit,display only
+examples/budgets/firefly-a.jpg,Exhibit,display only
+examples/budgets/firefly-b.jpg,Exhibit,display only
+examples/budgets/index.html,Mixed,"MIT for original software, CC-BY-4.0 for original instructions, Reference for facts and Exhibit for linked media"
+examples/budgets/jacket-768.mp4,Exhibit,display only
+examples/budgets/jacket-a.jpg,Exhibit,display only
+examples/budgets/jacket-b.jpg,Exhibit,display only
+examples/budgets/jam-close.mp4,Exhibit,display only
+examples/budgets/outfit.mp4,Exhibit,display only
+examples/budgets/pastry-a.jpg,Exhibit,display only
+examples/budgets/pastry-b.jpg,Exhibit,display only
+examples/budgets/pastry-pull.mp4,Exhibit,display only
+examples/budgets/receipts.csv,Reference,source or measurement records
+examples/budgets/reel-insert.mp4,Exhibit,display only
+examples/budgets/reel-scene.mp4,Exhibit,display only
+examples/budgets/roller-a.jpg,Exhibit,display only
+examples/budgets/roller-b.jpg,Exhibit,display only
+examples/budgets/rover-a.jpg,Exhibit,display only
+examples/budgets/rover-b.jpg,Exhibit,display only
+examples/budgets/shoe-a.jpg,Exhibit,display only
+examples/budgets/shoe-b.jpg,Exhibit,display only
+examples/budgets/shoe-drop.mp4,Exhibit,display only
+examples/budgets/shoe-white.mp4,Exhibit,display only
 examples/comparisons/README.md,CC-BY-4.0,original instructional text only
 examples/comparisons/README.zh-CN.md,CC-BY-4.0,original instructional text only
 examples/comparisons/costs.csv,Reference,source or measurement records
@@ -129,6 +155,172 @@ examples/one-shot/cuts-en.svg,Exhibit,display only
 examples/one-shot/cuts-zh.svg,Exhibit,display only
 examples/one-shot/verify.py,MIT,original source or configuration
 examples/pick.html,Mixed,"MIT for original software, CC-BY-4.0 for original instructions, Reference for facts and Exhibit for linked media"
+examples/remixes/README.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
+examples/remixes/README.zh-CN.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
+examples/remixes/bubble-run-a.jpg,Exhibit,display only
+examples/remixes/bubble-run-b.jpg,Exhibit,display only
+examples/remixes/bubble-run-c.jpg,Exhibit,display only
+examples/remixes/bubble-run.mp4,Exhibit,display only
+examples/remixes/case-click-a.jpg,Exhibit,display only
+examples/remixes/case-click-b.jpg,Exhibit,display only
+examples/remixes/case-click-c.jpg,Exhibit,display only
+examples/remixes/case-click.mp4,Exhibit,display only
+examples/remixes/coffee-cloud-a.jpg,Exhibit,display only
+examples/remixes/coffee-cloud-b.jpg,Exhibit,display only
+examples/remixes/coffee-cloud-c.jpg,Exhibit,display only
+examples/remixes/coffee-cloud.mp4,Exhibit,display only
+examples/remixes/coffee-cloud.webp,Exhibit,display only
+examples/remixes/film-secret-a.jpg,Exhibit,display only
+examples/remixes/film-secret-b.jpg,Exhibit,display only
+examples/remixes/film-secret-c.jpg,Exhibit,display only
+examples/remixes/film-secret.mp4,Exhibit,display only
+examples/remixes/foam-pass-a.jpg,Exhibit,display only
+examples/remixes/foam-pass-b.jpg,Exhibit,display only
+examples/remixes/foam-pass-c.jpg,Exhibit,display only
+examples/remixes/foam-pass.mp4,Exhibit,display only
+examples/remixes/frame-fit-a.jpg,Exhibit,display only
+examples/remixes/frame-fit-b.jpg,Exhibit,display only
+examples/remixes/frame-fit-c.jpg,Exhibit,display only
+examples/remixes/frame-fit.mp4,Exhibit,display only
+examples/remixes/garden-gift-a.jpg,Exhibit,display only
+examples/remixes/garden-gift-b.jpg,Exhibit,display only
+examples/remixes/garden-gift-c.jpg,Exhibit,display only
+examples/remixes/garden-gift.mp4,Exhibit,display only
+examples/remixes/index.html,Mixed,"MIT for original software, CC-BY-4.0 for original instructions, Reference for facts and Exhibit for linked media"
+examples/remixes/ink-loop-a.jpg,Exhibit,display only
+examples/remixes/ink-loop-b.jpg,Exhibit,display only
+examples/remixes/ink-loop-c.jpg,Exhibit,display only
+examples/remixes/ink-loop.mp4,Exhibit,display only
+examples/remixes/ink-loop.webp,Exhibit,display only
+examples/remixes/inputs/accessories.jpg,Exhibit,display only
+examples/remixes/inputs/adult.jpg,Exhibit,display only
+examples/remixes/inputs/beauty.jpg,Exhibit,display only
+examples/remixes/inputs/bottle.jpg,Exhibit,display only
+examples/remixes/inputs/desk.jpg,Exhibit,display only
+examples/remixes/inputs/dish.jpg,Exhibit,display only
+examples/remixes/inputs/gift.jpg,Exhibit,display only
+examples/remixes/inputs/jacket.jpg,Exhibit,display only
+examples/remixes/inputs/kitchen.jpg,Exhibit,display only
+examples/remixes/inputs/laundry.jpg,Exhibit,display only
+examples/remixes/inputs/pastry.jpg,Exhibit,display only
+examples/remixes/inputs/projector.jpg,Exhibit,display only
+examples/remixes/inputs/rain.jpg,Exhibit,display only
+examples/remixes/inputs/room.jpg,Exhibit,display only
+examples/remixes/inputs/rover.jpg,Exhibit,display only
+examples/remixes/inputs/shoe.jpg,Exhibit,display only
+examples/remixes/inputs/toys.jpg,Exhibit,display only
+examples/remixes/inputs/travel.jpg,Exhibit,display only
+examples/remixes/jump-fit-a.jpg,Exhibit,display only
+examples/remixes/jump-fit-b.jpg,Exhibit,display only
+examples/remixes/jump-fit-c.jpg,Exhibit,display only
+examples/remixes/jump-fit.mp4,Exhibit,display only
+examples/remixes/lessons/README.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
+examples/remixes/lessons/README.zh-CN.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
+examples/remixes/lessons/beauty.mp4,Exhibit,display only
+examples/remixes/lessons/beauty.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/butterfly.mp4,Exhibit,display only
+examples/remixes/lessons/butterfly.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/car.mp4,Exhibit,display only
+examples/remixes/lessons/car.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/desk.mp4,Exhibit,display only
+examples/remixes/lessons/desk.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/gift.mp4,Exhibit,display only
+examples/remixes/lessons/gift.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/kitchen.mp4,Exhibit,display only
+examples/remixes/lessons/kitchen.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/mitten.mp4,Exhibit,display only
+examples/remixes/lessons/mitten.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/pastry.mp4,Exhibit,display only
+examples/remixes/lessons/pastry.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/perfume.mp4,Exhibit,display only
+examples/remixes/lessons/perfume.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/rain.mp4,Exhibit,display only
+examples/remixes/lessons/rain.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/room.mp4,Exhibit,display only
+examples/remixes/lessons/room.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/sauce.mp4,Exhibit,display only
+examples/remixes/lessons/sauce.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/shoe.mp4,Exhibit,display only
+examples/remixes/lessons/shoe.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/sleeves.mp4,Exhibit,display only
+examples/remixes/lessons/sleeves.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/table.mp4,Exhibit,display only
+examples/remixes/lessons/table.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/toys.mp4,Exhibit,display only
+examples/remixes/lessons/toys.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lessons/travel.mp4,Exhibit,display only
+examples/remixes/lessons/travel.srt,CC-BY-4.0,original instructional text only
+examples/remixes/lever-pour-a.jpg,Exhibit,display only
+examples/remixes/lever-pour-b.jpg,Exhibit,display only
+examples/remixes/lever-pour-c.jpg,Exhibit,display only
+examples/remixes/lever-pour.mp4,Exhibit,display only
+examples/remixes/lip-bloom-a.jpg,Exhibit,display only
+examples/remixes/lip-bloom-b.jpg,Exhibit,display only
+examples/remixes/lip-bloom-c.jpg,Exhibit,display only
+examples/remixes/lip-bloom.mp4,Exhibit,display only
+examples/remixes/loft-library-a.jpg,Exhibit,display only
+examples/remixes/loft-library-b.jpg,Exhibit,display only
+examples/remixes/loft-library-c.jpg,Exhibit,display only
+examples/remixes/loft-library.mp4,Exhibit,display only
+examples/remixes/mascara-sweep-a.jpg,Exhibit,display only
+examples/remixes/mascara-sweep-b.jpg,Exhibit,display only
+examples/remixes/mascara-sweep-c.jpg,Exhibit,display only
+examples/remixes/mascara-sweep.mp4,Exhibit,display only
+examples/remixes/mitten-escape-a.jpg,Exhibit,display only
+examples/remixes/mitten-escape-b.jpg,Exhibit,display only
+examples/remixes/mitten-escape-c.jpg,Exhibit,display only
+examples/remixes/mitten-escape.mp4,Exhibit,display only
+examples/remixes/pack-cut-a.jpg,Exhibit,display only
+examples/remixes/pack-cut-b.jpg,Exhibit,display only
+examples/remixes/pack-cut-c.jpg,Exhibit,display only
+examples/remixes/pack-cut.mp4,Exhibit,display only
+examples/remixes/pair-glint-a.jpg,Exhibit,display only
+examples/remixes/pair-glint-b.jpg,Exhibit,display only
+examples/remixes/pair-glint-c.jpg,Exhibit,display only
+examples/remixes/pair-glint.mp4,Exhibit,display only
+examples/remixes/paper-flight-a.jpg,Exhibit,display only
+examples/remixes/paper-flight-b.jpg,Exhibit,display only
+examples/remixes/paper-flight-c.jpg,Exhibit,display only
+examples/remixes/paper-flight.mp4,Exhibit,display only
+examples/remixes/pea-spring-a.jpg,Exhibit,display only
+examples/remixes/pea-spring-b.jpg,Exhibit,display only
+examples/remixes/pea-spring-c.jpg,Exhibit,display only
+examples/remixes/pea-spring.mp4,Exhibit,display only
+examples/remixes/rain-share-a.jpg,Exhibit,display only
+examples/remixes/rain-share-b.jpg,Exhibit,display only
+examples/remixes/rain-share-c.jpg,Exhibit,display only
+examples/remixes/rain-share.mp4,Exhibit,display only
+examples/remixes/receipts.csv,Reference,source or measurement records
+examples/remixes/sauce-wave-a.jpg,Exhibit,display only
+examples/remixes/sauce-wave-b.jpg,Exhibit,display only
+examples/remixes/sauce-wave-c.jpg,Exhibit,display only
+examples/remixes/sauce-wave.mp4,Exhibit,display only
+examples/remixes/snap-plate-a.jpg,Exhibit,display only
+examples/remixes/snap-plate-b.jpg,Exhibit,display only
+examples/remixes/snap-plate-c.jpg,Exhibit,display only
+examples/remixes/snap-plate.mp4,Exhibit,display only
+examples/remixes/stack-bounce-a.jpg,Exhibit,display only
+examples/remixes/stack-bounce-b.jpg,Exhibit,display only
+examples/remixes/stack-bounce-c.jpg,Exhibit,display only
+examples/remixes/stack-bounce.mp4,Exhibit,display only
+examples/remixes/tide-port-a.jpg,Exhibit,display only
+examples/remixes/tide-port-b.jpg,Exhibit,display only
+examples/remixes/tide-port-c.jpg,Exhibit,display only
+examples/remixes/tide-port.mp4,Exhibit,display only
+examples/remixes/tide-port.webp,Exhibit,display only
+examples/remixes/tide-studio-a.jpg,Exhibit,display only
+examples/remixes/tide-studio-b.jpg,Exhibit,display only
+examples/remixes/tide-studio-c.jpg,Exhibit,display only
+examples/remixes/tide-studio.mp4,Exhibit,display only
+examples/remixes/wheel-reveal-a.jpg,Exhibit,display only
+examples/remixes/wheel-reveal-b.jpg,Exhibit,display only
+examples/remixes/wheel-reveal-c.jpg,Exhibit,display only
+examples/remixes/wheel-reveal.mp4,Exhibit,display only
+examples/remixes/wheel-reveal.webp,Exhibit,display only
+examples/remixes/zip-in-a.jpg,Exhibit,display only
+examples/remixes/zip-in-b.jpg,Exhibit,display only
+examples/remixes/zip-in-c.jpg,Exhibit,display only
+examples/remixes/zip-in.mp4,Exhibit,display only
 examples/showcase/README.md,CC-BY-4.0,original instructional text only
 examples/showcase/README.zh-CN.md,CC-BY-4.0,original instructional text only
 examples/showcase/curtain.jpg,Exhibit,display only
@@ -217,6 +409,9 @@ research/choose.py,MIT,original source or configuration
 research/data/product-video.csv,Reference,source or measurement records
 research/drama-check.csv,CC-BY-4.0,original worksheet or example text
 research/drama.md,CC-BY-4.0,original instructional text only
+research/opening-sample.csv,Reference,source or measurement records
+research/openings.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
+research/openings.zh-CN.md,Mixed,"CC-BY-4.0 for original instructions, MIT for original code examples, Reference for facts, Exhibit for linked demonstration media"
 research/product-video.md,CC-BY-4.0,original instructional text only
 research/recount.py,MIT,original source or configuration
 research/selection.csv,Reference,source or measurement records

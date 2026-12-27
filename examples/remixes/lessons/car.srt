@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:02,667
+A canyon or a pencil case?
+这是峡谷，还是铅笔盒？
+
+2
+00:00:02,667 --> 00:00:06,250
+Start with one orange toy car.
+只给一张橙色玩具车的图。
+
+3
+00:00:06,250 --> 00:00:10,667
+Jump the canyon. Land among pencils.
+飞跃峡谷，落到两排彩铅之间。
+
+4
+00:00:10,667 --> 00:00:14,167
+How many cars do you see at the end?
+最后画面里一共有几辆车？
+
+5
+00:00:17,958 --> 00:00:22,792
+Cut at 5 seconds to keep one car.
+截取前 5 秒，避开后来多出的车。
+
+6
+00:00:22,792 --> 00:00:27,792
+Stop as the pencils reveal the scale.
+留到彩铅一出现，才知道车有多小。
+
+7
+00:00:27,792 --> 00:00:32,458
+This clip cost $0.105 to generate.
+这条视频生成费 0.105 美元。
+
+8
+00:00:32,458 --> 00:00:37,458
+Give my toy car a canyon jump.
+用我的玩具车图拍一条峡谷飞车。

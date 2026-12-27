@@ -2,6 +2,8 @@
 
 [English](price-check.md) · [选个案例](../examples/make.zh-CN.md) · [注册和建密钥](../START.zh-CN.md#account) · [首次调用](../START.zh-CN.md#first-ask) · [核实扣费](cost.md#中文) · [产品更新](updates.md#中文) · [19 笔合计](#volume)
 
+**[同图两种预算](../examples/budgets/README.zh-CN.md)** · [换装多花 $0.018 改变了什么](../examples/budgets/README.zh-CN.md#jacket) · [只补一镜还是做整场](../examples/budgets/README.zh-CN.md#booth)
+
 **MiniH3 Plus 实扣**　[甜点近景](../examples/first-takes/README.zh-CN.md#pour) 480p **$0.060**，[鞋扣拉远](../examples/first-takes/README.zh-CN.md#detail) 768p **$0.075**。两笔都与提交前的预估一致。
 
 2026-12-26 国际站美元 API 价。一张图，约 16∶9 横屏，请求 5 秒，不带参考视频和音频。MiniMax 和 Seedance 只查官方价。仅比单次生成费，模型、像素和成片效果有差异。

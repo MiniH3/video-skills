@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Ad projects](../catalog/ads.md)
 
+For a new opening, [start in the middle of a pour](../examples/remixes/README.md#coffee-cloud) or [cut the model car at 5s](../examples/remixes/README.md#wheel-reveal). Those are single generations. Replacing the start of an existing ad also needs an approved body clip.
+
 **Ask your agent for a quote**　[Change the first 3s $0.060](../examples/make.md#opening) · [The first drop $0.060](../examples/make.md#pour) · [Paint a sea $0.120](../examples/make.md#ocean)
 
 [MiniH3 · Watch a single opening built from a product photo](../examples/showcase/README.md#ad) · [实看一张商品图做一个开头](../examples/showcase/README.zh-CN.md#ad)
@@ -23,6 +25,8 @@ Choose the point where both versions enter the same product demonstration. Save 
 - Align both cuts at the join. Compare the body, audio and subtitle timing. Separate the edit check from any later test of audience response.
 
 ## 同一段实拍正文，两种进入方式
+
+想试新开头，可以[从咖啡已经倒下的地方进](../examples/remixes/README.zh-CN.md#coffee-cloud)，或[在第二辆小车入画前切走](../examples/remixes/README.zh-CN.md#wheel-reveal)。这两条只拍一镜。要接回旧广告，还得准备获准使用的正文视频。
 
 **把这一句交给 AI 智能体，先看总价**　[只换前三秒 $0.060](../examples/make.zh-CN.md#opening) · [糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [把广场刷成海 $0.120](../examples/make.zh-CN.md#ocean)
 

@@ -2,6 +2,8 @@
 
 [中文](price-check.zh-CN.md) · [Pick a clip](../examples/make.md) · [Get a key](../START.md#account) · [First call](../START.md#first-ask) · [Check the bill](cost.md) · [Updates](updates.md) · [19 requests](#volume)
 
+**[Compare two budgets with the same input](../examples/budgets/README.md)** · [See what $0.018 changed](../examples/budgets/README.md#jacket) · [One insert or a full scene?](../examples/budgets/README.md#booth)
+
 **MiniH3 Plus receipts**　[Pastry](../examples/first-takes/README.md#pour) at 480p **$0.060** and [shoe](../examples/first-takes/README.md#detail) at 768p **$0.075**. Both matched the quotes.
 
 International API prices in USD on Dec 26, 2026. One photo, landscape near 16∶9, five seconds, no video or audio input. MiniMax and Seedance prices come from published rates. Models, dimensions and results vary.

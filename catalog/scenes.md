@@ -14,6 +14,17 @@ Using the [official MiniH3 pack](../START.md#agent)? Give your agent one of the 
 
 ## Commerce
 
+**Start with a product photo**　[Style](../examples/remixes/README.md#wear) · [Beauty](../examples/remixes/README.md#beauty) · [Home](../examples/remixes/README.md#home) · [Food](../examples/remixes/README.md#taste) · [Toys & art](../examples/remixes/README.md#play)
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.md#tide-port"><img src="../examples/remixes/tide-port-b.jpg" width="146" alt="A sailboat passes a towering perfume bottle"></a><br><a href="../examples/remixes/README.md#tide-port">A sailboat passes a towering perfume bottle</a><br><sub>$0.090 · Use my photo</sub></td>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.md#wheel-reveal"><img src="../examples/remixes/wheel-reveal-b.jpg" width="146" alt="Jump a canyon, land between pencils"></a><br><a href="../examples/remixes/README.md#wheel-reveal">Jump a canyon, land between pencils</a><br><sub>$0.105 · Use my photo</sub></td>
+</tr>
+</table>
+
+Tap a still for playback, a cut point and a request for your agent. [Quote one shot before uploading or paying](../examples/remixes/README.md#run)
+
 **Ask your agent for a quote**　[Buckle to full shoe $0.075](../examples/make.md#detail) · [Two products, one setup $0.180](../examples/make.md#splash) · [Keep the tool in view $0.060](../examples/make.md#paint) · [Dress an empty room $0.105](../examples/make.md#room) · [Keep every part in view $0.060](../examples/make.md#frame) · [Can you read the label? $0.060](../examples/make.md#label)
 
 **[Keep the roller in frame](../examples/showcase/README.md#shop)** · 4 takes · $0.24 · [Try it with your own material](../examples/showcase/README.md#try-shop)
@@ -65,6 +76,17 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Drama and comics
 
+[**Try one of five story situations**](../examples/remixes/README.md#story)　Check who acts first and whether the other person responds. Review audio separately on your own output.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.md#paper-flight"><img src="../examples/remixes/paper-flight-b.jpg" width="146" alt="Leave one paper crane between two smiles"></a><br><a href="../examples/remixes/README.md#paper-flight">Leave one paper crane between two smiles</a><br><sub>$0.135 · Use my photo</sub></td>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.md#garden-gift"><img src="../examples/remixes/garden-gift-b.jpg" width="146" alt="Grow a sunflower bouquet big enough to hide both faces"></a><br><a href="../examples/remixes/README.md#garden-gift">Grow a sunflower bouquet big enough to hide both faces</a><br><sub>$0.120 · Use my photo</sub></td>
+</tr>
+</table>
+
+These shots use original stills and new situations. For a script or a licensed episode, follow the adaptation steps below.
+
 **Ask your agent for a quote**　[Two people from frame one $0.150](../examples/make.md#dialogue) · [Delay the reveal $0.180](../examples/make.md#star) · [Replace one shot $0.075](../examples/make.md#retake)
 
 **[Hide a star in a mitten](../examples/showcase/README.md#drama)** · 2 takes + tools · $0.44 · [Try it with your own material](../examples/showcase/README.md#try-drama)
@@ -102,6 +124,10 @@ AI illustrations [for display only](../RIGHTS.md).
 
 ## Advertising
 
+**Borrow an opening move**　[Find the eye of a storm in an iced latte · $0.090](../examples/remixes/README.md#coffee-cloud) · [An avalanche rolls over a pastry · $0.075](../examples/remixes/README.md#snap-plate)
+
+Choose cut points from the delivered action. Check both the join and original audio when reusing a finished ad.
+
 **Ask your agent for a quote**　[The first drop $0.060](../examples/make.md#pour) · [Change the first 3s $0.060](../examples/make.md#opening) · [Paint a sea $0.120](../examples/make.md#ocean)
 
 **[Paint a sea across a plaza](../examples/showcase/README.md#ad)** · 1 take · $0.12 · [Try it with your own material](../examples/showcase/README.md#try-ad)
@@ -132,6 +158,10 @@ Muted preview. AI media for display only.
 <a name="creators"></a>
 
 ## Creators
+
+**Time the reveal**　[Jump a canyon, land between pencils · $0.105](../examples/remixes/README.md#wheel-reveal) · [Source comparisons](../examples/remixes/README.md#research)
+
+Watch when the wheels leave the road and when the pencils appear. The first five seconds tell the story.
 
 **Ask your agent for a quote**　[Time a wardrobe change $0.162](../examples/make.md#outfit) · [A tiny animal lights up $0.120](../examples/make.md#glow)
 
@@ -222,6 +252,17 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 电商带货
 
+**用自己的商品图**　[穿搭](../examples/remixes/README.zh-CN.md#wear) · [美妆](../examples/remixes/README.zh-CN.md#beauty) · [日用](../examples/remixes/README.zh-CN.md#home) · [食品](../examples/remixes/README.zh-CN.md#taste) · [玩具文具](../examples/remixes/README.zh-CN.md#play)
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.zh-CN.md#tide-port"><img src="../examples/remixes/tide-port-b.jpg" width="146" alt="帆船驶过楼高的香水瓶"></a><br><a href="../examples/remixes/README.zh-CN.md#tide-port">帆船驶过楼高的香水瓶</a><br><sub>$0.090 · 用我的图拍一条</sub></td>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.zh-CN.md#wheel-reveal"><img src="../examples/remixes/wheel-reveal-b.jpg" width="146" alt="峡谷飞车，落到彩铅之间"></a><br><a href="../examples/remixes/README.zh-CN.md#wheel-reveal">峡谷飞车，落到彩铅之间</a><br><sub>$0.105 · 用我的图拍一条</sub></td>
+</tr>
+</table>
+
+点图看片、看建议剪点，复制一句给 AI 智能体。[先看单镜报价，确认后才上传和计费](../examples/remixes/README.zh-CN.md#run)
+
 **把这一句交给 AI 智能体，先看总价**　[从鞋扣拉到全鞋 $0.075](../examples/make.zh-CN.md#detail) · [两款鞋，同一拍法 $0.180](../examples/make.zh-CN.md#splash) · [最后一帧留住商品 $0.060](../examples/make.zh-CN.md#paint) · [空房铺地毯 $0.105](../examples/make.zh-CN.md#room) · [方图别裁掉零件 $0.060](../examples/make.zh-CN.md#frame) · [标签还能读吗？ $0.060](../examples/make.zh-CN.md#label)
 
 **[滚筒别出画](../examples/showcase/README.zh-CN.md#shop)** · 4 次共 $0.24 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-shop)
@@ -273,6 +314,17 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 短剧与漫剧
 
+[**单镜试戏，五种剧情**](../examples/remixes/README.zh-CN.md#story)　先确认谁做了什么，再看另一个人有没有反应。保留声音的版本需另听原声。
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.zh-CN.md#paper-flight"><img src="../examples/remixes/paper-flight-b.jpg" width="146" alt="让最后一只纸鹤停在两人之间"></a><br><a href="../examples/remixes/README.zh-CN.md#paper-flight">让最后一只纸鹤停在两人之间</a><br><sub>$0.135 · 用我的图拍一条</sub></td>
+<td width="50%" valign="top" align="center"><a href="../examples/remixes/README.zh-CN.md#garden-gift"><img src="../examples/remixes/garden-gift-b.jpg" width="146" alt="让一小盒向日葵长到挡住两个人"></a><br><a href="../examples/remixes/README.zh-CN.md#garden-gift">让一小盒向日葵长到挡住两个人</a><br><sub>$0.120 · 用我的图拍一条</sub></td>
+</tr>
+</table>
+
+案例只用自制图片和新故事。用已有剧本或授权短剧改编，继续看下方流程。
+
 **把这一句交给 AI 智能体，先看总价**　[开场两人同框 $0.150](../examples/make.zh-CN.md#dialogue) · [藏好手套里的星星 $0.180](../examples/make.zh-CN.md#star) · [只补中间一镜 $0.075](../examples/make.zh-CN.md#retake)
 
 **[把星星藏进手套](../examples/showcase/README.zh-CN.md#drama)** · 2 次含工具 $0.44 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-drama)
@@ -310,6 +362,10 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 
 ### 广告
 
+**只学开头的动作**　[一杯冰拿铁卷出风暴眼 · $0.090](../examples/remixes/README.zh-CN.md#coffee-cloud) · [酥皮上的一场雪崩 · $0.075](../examples/remixes/README.zh-CN.md#snap-plate)
+
+按实片里发生的动作找剪点。接回已有广告正文时，还要核对接缝和原声。
+
 **把这一句交给 AI 智能体，先看总价**　[糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [只换前三秒 $0.060](../examples/make.zh-CN.md#opening) · [把广场刷成海 $0.120](../examples/make.zh-CN.md#ocean)
 
 **[把广场刷成海](../examples/showcase/README.zh-CN.md#ad)** · 1 次 $0.12 · [换自己的素材](../examples/showcase/README.zh-CN.md#try-ad)
@@ -340,6 +396,10 @@ Keep the input, the action and the result from the same play. Can a new viewer e
 <a name="creators-zh"></a>
 
 ### 自媒体
+
+**做一段让人看懂的揭晓**　[峡谷飞车，落到彩铅之间 · $0.105](../examples/remixes/README.zh-CN.md#wheel-reveal) · [对照原片](../examples/remixes/README.zh-CN.md#research)
+
+先看车轮什么时候离地，再看彩铅什么时候入画。前 5 秒够讲完这件事。
 
 **把这一句交给 AI 智能体，先看总价**　[两档换装，找剪点 $0.162](../examples/make.zh-CN.md#outfit) · [刺猬的背亮起来 $0.120](../examples/make.zh-CN.md#glow)
 

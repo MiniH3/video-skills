@@ -2,6 +2,8 @@
 
 [中文直接调用](#中文) · [Home](../README.md) · [Product projects](../catalog/product.md) · [What changed](updates.md)
 
+One bottle, two choices. [Keep the reflection for $0.060](../examples/remixes/README.md#tide-studio) or [have a sailboat cross it for $0.090](../examples/remixes/README.md#tide-port). Both are actual charges. Verify the shape, cap and label against your photo.
+
 **Ask your agent for a quote**　[Keep the tool in view $0.060](../examples/make.md#paint) · [Buckle to full shoe $0.075](../examples/make.md#detail) · [Can you read the label? $0.060](../examples/make.md#label) · [Keep every part in view $0.060](../examples/make.md#frame)
 
 **New to MiniH3?** [Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=product-shot) → [create a limited key](https://minih3.dev/keys) → [install the CLI and check the price](../START.md#terminal). Prefer [an agent](../START.md#agent) or [a one-file API call](api.md)? Choose one route.
@@ -74,6 +76,8 @@ For a twist lid, plan three views. First show the closed lid with the guide mark
 These are separate projects and resources. For clients that send a local image, [check the supported request format](api.md#send) before submitting.
 
 ## 中文
+
+同一张瓶子照片，[拍水面倒影实扣 $0.060](../examples/remixes/README.zh-CN.md#tide-studio)，[把瓶子搬到港口实扣 $0.090](../examples/remixes/README.zh-CN.md#tide-port)。拍自己的款，要逐项核对轮廓、瓶盖和标签。
 
 **把这一句交给 AI 智能体，先看总价**　[最后一帧留住商品 $0.060](../examples/make.zh-CN.md#paint) · [从鞋扣拉到全鞋 $0.075](../examples/make.zh-CN.md#detail) · [标签还能读吗？ $0.060](../examples/make.zh-CN.md#label) · [方图别裁掉零件 $0.060](../examples/make.zh-CN.md#frame)
 

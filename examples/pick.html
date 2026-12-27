@@ -130,7 +130,7 @@ a:hover{text-decoration:underline}
 <p id="consent"></p>
 </div>
 <details id="request"><summary id="read"></summary><textarea id="prompt" readonly rows="5"></textarea></details>
-<div class="facts"><a id="guide"></a><a href="#compare" id="benchmark"></a><a id="recovery"></a></div>
+<div class="facts"><a id="guide"></a><a id="studyLink"></a><a id="budgetLink"></a><a href="#compare" id="benchmark"></a><a id="recovery"></a></div>
 </div>
 </div>
 <section id="gallery"><div class="sceneTitle"><h2 id="alltitle"></h2><div class="tools" id="filters"></div></div><div class="shelf" id="picks"></div></section>
@@ -1174,6 +1174,10 @@ function quote(){
  put('consent',L('由智能体核价，等你确认才上传、生成。密钥留在本机。','Your agent checks live rates and waits for approval before any upload or payment. This page submits nothing. Keep your key private.'))
  clearTimeout(timeout)
  put('copylabel',L('复制一句，交给 AI 智能体','Copy request for my agent'))
+ const budget={"outfit":"jacket","pour":"pastry","paint":"roller","ocean":"roller","detail":"shoe","splash":"shoe","glow":"firefly","race":"rover","trailer":"rover","retake":"booth","dialogue":"booth"}[c.id]
+ const related={"paint":"loft-library","ocean":"coffee-cloud","star":"mitten-escape","glow":"pea-spring","splash":"foam-pass","opening":"coffee-cloud","retake":"film-secret","room":"loft-library","outfit":"jump-fit","trailer":"wheel-reveal","label":"tide-studio","frame":"tide-port","pour":"snap-plate","detail":"foam-pass","race":"wheel-reveal","dialogue":"rain-share"}[c.id]
+ link('studyLink',L('看相近实片和剪点','Related shot and cut'),'remixes/index.html#'+L('zh','en')+'/'+related)
+ link('budgetLink',budget?L('对比两种预算','Compare two budgets'):L('七组预算对照','7 budget comparisons'),'budgets/index.html#'+(budget||'jacket')+'/'+L('zh','en'))
  link('guide',L('用我的素材做','Make my version'),doc('examples/make','#'+c.id))
 }
 function show(){

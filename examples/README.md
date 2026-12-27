@@ -2,6 +2,10 @@
 
 [Try MiniH3](../START.md) · [快速开通](../START.zh-CN.md#account) · [API examples / 接口用法](../guides/README.md) · [Updates / 更新](../guides/updates.md) · [24 tasks / 按任务做](../workflows/README.md)
 
+**[17 short walkthroughs](remixes/lessons/README.md) · [17 条英中教程](remixes/lessons/README.zh-CN.md)**
+
+**[26 MiniH3 takes](remixes/README.md) · [20 类商品和 5 个剧情](remixes/README.zh-CN.md)**　[Suggested cuts](remixes/README.md#wheel-reveal) · [同图两版](remixes/README.zh-CN.md#tide-port) · [逐笔实扣 / Charges](remixes/receipts.csv)
+
 [19 charges / 19 笔实扣](first-takes/README.md#receipts) · [中文验片笔记](first-takes/README.zh-CN.md) · [Full comparison / 三家比价](../guides/price-check.zh-CN.md) · [Offline picker / 离线选片](pick.html) after extracting the repository ZIP. 在 GitHub 直接使用下方的案例链接。
 
 **[Pick a case](../examples/make.md) · [选例问价](../examples/make.zh-CN.md)**　[The first drop $0.060](../examples/make.md#pour) / [糖霜落下的瞬间 $0.060](../examples/make.zh-CN.md#pour) · [Change the first 3s $0.060](../examples/make.md#opening) / [只换前三秒 $0.060](../examples/make.zh-CN.md#opening)

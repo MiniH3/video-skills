@@ -2,6 +2,22 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+<a name="studies"></a>
+
+## 12 月 27 日 · 看片，选一个动作，再用自己的图问价
+
+[17 条英中教程](examples/remixes/lessons/README.zh-CN.md)把用图、要求、实片和实扣放在一起。保留去声原镜，方便找剪点。
+
+[26 条去声实片](examples/remixes/README.zh-CN.md)覆盖 20 个商品方向和 5 种短剧情境。[逐单视频实扣](examples/remixes/receipts.csv)合计 $2.550，含不合预期的镜头。每个案例有参考出处、关键帧、建议剪点和一句可交给 AI 智能体的要求。[五组播放量对照](research/openings.zh-CN.md)说明哪些东西不能据此下结论。
+
+[案例目录](skills/minih3-case/references/recipes.md#studies)现在有 50 个编号。服务端模型和客户端版本是两回事。客户端仍为 0.3.0。用 `list` 查实际加载的版本里有没有 `tide-port`。没有就先征得同意，更新完整的 `minih3-case` 文件夹，再报价。旧任务保留原目录，仍可按原单号取片。
+
+<a name="budget"></a>
+
+## 12 月 27 日 · 同图两种预算，选一侧就能问价
+
+[七组对照](examples/budgets/README.zh-CN.md)分别列出每一版的实扣与两版合计。[拍法目录](skills/minih3-case/references/recipes.md#budget)当时扩充到 24 项，新增 8 个单镜选择。用 `list` 查本机目录。客户端仍为 0.3.0，原来的 16 项编号和行为保持不变。只要 768p 换装选 `jacket-768`，原 `outfit` 仍会拍两版。
+
 <a name="cases"></a>
 
 ## 12 月 26 日 · 看中案例，先把每一笔算清楚

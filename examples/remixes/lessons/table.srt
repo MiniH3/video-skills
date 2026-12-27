@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:02,917
+I made 3 product videos with MiniH3.
+我用 MiniH3 做了三条商品视频。
+
+2
+00:00:02,917 --> 00:00:04,917
+See the rings in this photo?
+看到照片里的这对戒指了吗？
+
+3
+00:00:04,917 --> 00:00:09,917
+Make my rings float and spin. Quote one clip and wait.
+让图里的戒指升起旋转。先报一条的价格，等我确认。
+
+4
+00:00:09,917 --> 00:00:14,417
+Check the image and the price. Approve both to start.
+核对图片和金额，确认后才上传并付费。
+
+5
+00:00:14,417 --> 00:00:16,458
+I asked it to lift them out of the box…
+我让戒指从盒子里升起来，
+
+6
+00:00:16,458 --> 00:00:18,917
+…and spin them around a light.
+再绕着一束光旋转。
+
+7
+00:00:18,917 --> 00:00:21,333
+Same photo. This time, the earbuds.
+还是这张图，这次选耳机。
+
+8
+00:00:21,333 --> 00:00:23,458
+Make them pop out of the case…
+让耳机从充电盒里弹出来，
+
+9
+00:00:23,458 --> 00:00:25,583
+…with a splash.
+带起一圈水花。
+
+10
+00:00:25,583 --> 00:00:30,583
+Are the stems that long? Check the real earbuds.
+耳柄真有这么长吗？拿实物核对。
+
+11
+00:00:30,583 --> 00:00:33,917
+For the sunglasses, I added a model photo.
+拍墨镜时，我多加了一张模特图。
+
+12
+00:00:33,917 --> 00:00:37,417
+Model first. Sunglasses second.
+这条先放模特图，再放商品图。
+
+13
+00:00:37,417 --> 00:00:41,000
+Watch the lenses as she puts them on.
+她戴上墨镜时，注意看镜片。
+
+14
+00:00:41,000 --> 00:00:43,167
+A Ferris wheel in each one.
+每片镜片里都有一座摩天轮。
+
+15
+00:00:43,167 --> 00:00:47,500
+All 3 clips cost $0.255 to generate.
+三条视频生成费共 0.255 美元。
+
+16
+00:00:47,500 --> 00:00:52,500
+Use minih3-case. Check for pair-glint. Ask for a quote first.
+先检查 minih3-case 里有无 pair-glint，再询价。

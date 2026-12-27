@@ -2,6 +2,8 @@
 
 [Examples](https://github.com/MiniH3/video-skills/blob/main/examples/make.md) · [对比价](https://github.com/MiniH3/video-skills/blob/main/guides/price-check.zh-CN.md) · [开通与升级](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md)
 
+[26 one-shot studies · 26 个单镜编号](#studies) · [同图预算](#budget) · [恢复原单](#recover)
+
 | Case or earlier link | What the user supplies | What comes back |
 | --- | --- | --- |
 | paint · shop | One product photo | A full view of the action |
@@ -30,6 +32,64 @@ python3 -ISB scripts/case.py quote outfit --image "$MODEL" --image "$JACKET" --f
 ```
 
 For the two shoes, each take sees one image as `<Picture 1>`. For one take with two images, both go to the official temporary upload API, then their URLs go directly to MiniH3 in order. URLs remain in memory. The person and clothing must be authorized. The portrait must be an adult. Each photo must be a single upright JPEG, PNG or WebP, ≤10 MB, each side 256–5760 px and aspect ratio 0.4–2.5. If an edit or metadata removal is needed, create a separate approved input and quote again.
+
+<a name="studies"></a>
+
+## Make one of the filmed examples · 复用一个镜头
+
+Each ID below is one MiniH3 Plus request. Use `list` in the folder the agent actually loaded. Program 0.3.0 can have older catalogs. If an ID is missing, stop and ask before refreshing the folder. Keep old runs with the copy used to create them. Use `cost ID` for current public pricing, then `quote ID` with the user's chosen pictures. Do not use `--first` for these single shots.
+
+以下新拍法都只拍一镜。选中哪一版只报哪一版。用 `list` 核本机目录。换装依次给成人照、夹克图。眼镜依次给成人照、墨镜图。其余每个编号一张图。目录中的色彩、材质和台词需和用户的真实素材对齐。换规格、图或拍法必须重新报价。
+
+| Subject · 场景 | One ID per shot · 每个编号一镜 | Images in one order · 每笔图片数 |
+| --- | --- | ---: |
+| Apparel · 服装换装 | [`jump-fit`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#jump-fit) | 2 |
+| Mini bags · 迷你包 | [`zip-in`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#zip-in) | 1 |
+| Luggage · 行李箱 | [`pack-cut`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#pack-cut) | 1 |
+| Jewelry · 珠宝首饰 | [`pair-glint`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#pair-glint) | 1 |
+| Sunglasses · 太阳镜 | [`frame-fit`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#frame-fit) | 2 |
+| Sneakers · 运动鞋 | [`foam-pass`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#foam-pass) | 1 |
+| Lipstick · 口红 | [`lip-bloom`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#lip-bloom) | 1 |
+| Mascara · 睫毛膏 | [`mascara-sweep`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#mascara-sweep) | 1 |
+| Fragrance · 香水 | [`tide-port`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#tide-port) · [`tide-studio`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#tide-studio) | 1 |
+| Citrus presses · 手压榨汁器 | [`lever-pour`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#lever-pour) | 1 |
+| Dish sponges · 清洁海绵 | [`sauce-wave`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#sauce-wave) | 1 |
+| Room makeovers · 家居改造 | [`loft-library`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#loft-library) | 1 |
+| Earbuds · 无线耳机 | [`case-click`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#case-click) | 1 |
+| Pastry · 烘焙甜点 | [`snap-plate`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#snap-plate) | 1 |
+| Iced coffee · 冰咖啡 | [`coffee-cloud`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#coffee-cloud) | 1 |
+| Plush toys · 毛绒玩具 | [`pea-spring`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#pea-spring) | 1 |
+| Push-pop toys · 按泡玩具 | [`bubble-run`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#bubble-run) | 1 |
+| Toy vehicles · 模型车 | [`wheel-reveal`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#wheel-reveal) | 1 |
+| Stacking toys · 木制拼搭 | [`stack-bounce`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#stack-bounce) | 1 |
+| Art markers · 绘画文具 | [`ink-loop`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#ink-loop) | 1 |
+| Kindness · 善意回转 | [`rain-share`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#rain-share) | 1 |
+| A gift returned · 礼物反转 | [`paper-flight`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#paper-flight) | 1 |
+| Visual comedy · 惊喜喜剧 | [`garden-gift`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#garden-gift) | 1 |
+| Recognition · 旧物认人 | [`film-secret`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#film-secret) | 1 |
+| Supernatural suspense · 悬疑惊吓 | [`mitten-escape`](https://github.com/MiniH3/video-skills/blob/main/examples/remixes/README.md#mitten-escape) | 1 |
+
+For `frame-fit` and `jump-fit`, image one is an authorized adult and image two is the product. The other examples here each expect one image. For sustained motion keep the action visible. If an approved script or shot list exists, preserve it. For actual source editing, ask for an authorized file and use the separate source workflow.
+
+<a name="budget"></a>
+
+## Same input, two budgets · 同图两种预算
+
+Choose one side. Read `list` from this installation. If a recipe is missing, stop and ask before refreshing the folder. 先查本机拍法。没有对应编号就停，更新目录需用户同意。
+
+| Input · 素材 | A | B |
+| --- | --- | --- |
+| Adult model + jacket, in that order · 成年模特照、夹克图，按此顺序 | `outfit --first` | `jacket-768` |
+| One pastry photo · 一张酥点外观图 | `jam-close` | `pastry-pull` |
+| One paint roller photo · 一张滚筒刷照片 | `paint` | `ocean` |
+| One side view of a shoe · 一张鞋子侧面图 | `shoe-white` | `shoe-drop` |
+| One hedgehog reference · 一张小刺猬参考图 | `glow-touch` | `glow` |
+| One toy rover photo · 一张玩具车照片 | `race` | `trailer` |
+| One projection booth still · 一张放映室场景图 | `reel-insert` | `reel-scene` |
+
+`outfit` includes both jacket takes. `trailer` is two 7 s requests with a local cut. `trailer --first` buys just the first wide shot. `reel-insert` generates one shot. A source edit needs a separate workflow.
+
+换装两版一起拍才用 `outfit`。`trailer` 为两笔 7 秒，`trailer --first` 只取第一镜。`reel-insert` 只生成补镜，已有影片需要另外接片。酥点夹心是虚构演示，真实商品先核对剖面和用料。
 
 ## Use an existing local cut
 

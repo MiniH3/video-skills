@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Storyboard projects](../catalog/storyboard.md) · [Estimate](cost.md)
 
+Try [these three frames from a toy car shot](../examples/remixes/README.md#wheel-reveal). Plan the launch, the airborne beat and the scale reveal. The last still shows why a real take can need a different cut.
+
 **Ask your agent for a quote**　[Two people from frame one $0.150](../examples/make.md#dialogue) · [A tiny animal lights up $0.120](../examples/make.md#glow) · [Dress an empty room $0.105](../examples/make.md#room)
 
 [MiniH3 · Five planned shots and the finished film](../examples/showcase/README.md#drama) · [五镜计划与成片](../examples/showcase/README.zh-CN.md#drama)
@@ -55,6 +57,8 @@ The Dec 24 quote was **US$0.0548** for two images at US$0.0274 each. Adaptation,
 Keep `board-check/stills.json`. Video 40 retries a short image download. If the image is missing, check the original record before ordering again. After generation, open `board-check/stills.html`. Look for both people in the first frame and the butterfly lifting off in the next. If a reply is missing, check the record and usage. For video, select one suitable image and [price a separate shot](../START.md#terminal).
 
 ## 中文
+
+看[模型车飞出峡谷的三个时点](../examples/remixes/README.zh-CN.md#wheel-reveal)。分镜先安排起跳、腾空和揭晓大小。成片末尾多了一辆车，剪点要根据实际画面重新定。
 
 **把这一句交给 AI 智能体，先看总价**　[开场两人同框 $0.150](../examples/make.zh-CN.md#dialogue) · [刺猬的背亮起来 $0.120](../examples/make.zh-CN.md#glow) · [空房铺地毯 $0.105](../examples/make.zh-CN.md#room)
 

@@ -4,6 +4,8 @@
 
 **把这一句交给 AI 智能体，先看总价**　[糖霜落下的瞬间 $0.060](examples/make.zh-CN.md#pour) · [只换前三秒 $0.060](examples/make.zh-CN.md#opening) · [开场两人同框 $0.150](examples/make.zh-CN.md#dialogue)
 
+**照案例拍**　[一瓶香水从棚内到港口](examples/remixes/README.zh-CN.md#tide-port) · [20 类商品、5 个剧情](examples/remixes/README.zh-CN.md#menu) · [确认报价和素材后提交](examples/remixes/README.zh-CN.md#run)
+
 **用一张有权上传的商品图，拍 5 秒方形视频。** Plus 480p [单次约 0.06 美元](https://minih3.dev/api/pricing)。新账号有 [0.50 美元试用额度](https://minih3.dev/api-docs/zh/guides/start-and-billing#get-started)，够拍第一条。再拍另计。[只查价](#terminal)
 
 <a name="account"></a>

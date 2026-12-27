@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MiniH3 · Same input, two budgets</title>
+<style>
+:root{--ink:#171918;--paper:#faf9f6;--green:#21563c;--muted:#60645e;--edge:#dadbd3;--lime:#d5f595;--wine:#9e321d}
+*{box-sizing:border-box}
+body{color:var(--ink);background:var(--paper);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;text-wrap:pretty}
+main,header,footer{width:min(1220px,94%);margin:0 auto}
+button,select{appearance:none;border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:0;border-radius:0}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.18em}
+button:hover,a:hover{opacity:.76}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a75206;outline-offset:3px}
+header{display:flex;align-items:center;gap:25px;flex-wrap:wrap;padding:19px 0 17px;border-bottom:1px solid var(--edge);font-size:14px}
+.wordmark{text-decoration:none;color:var(--ink);font-size:22px;font-weight:850;letter-spacing:-1px;line-height:1.12}
+.wordmark span{color:#db2448}
+.spacer{flex:1}
+#lang{font-weight:700;border:1px solid #ccccbf;border-radius:24px;padding:4px 12px;white-space:nowrap}
+.heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px 30px;margin:25px 0 15px}
+.heading h1{font-size:clamp(23px,3vw,40px);font-weight:760;letter-spacing:-.035em;line-height:1.2;margin:0}
+#caption{color:var(--muted);font-size:14px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}
+nav button{padding:8px 15px;border:1px solid var(--edge);border-radius:32px;display:flex;align-items:center;gap:9px;font-size:15px;font-weight:560}
+nav button[aria-current=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+nav span{font:12px ui-monospace,Menlo,monospace;color:#6a6c69}
+nav button[aria-current=true] span{color:var(--lime)}
+main section{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(330px,1fr);align-items:start;gap:clamp(24px,4vw,55px)}
+.player{background:#181b1b;color:white;border-radius:20px;padding:18px;overflow:hidden}
+#videos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#videos.wide{grid-template-columns:1fr}
+figure{margin:0;min-width:0}
+figcaption,.ctrl{display:flex;align-items:center;justify-content:space-between;gap:7px}
+figcaption{padding:0 0 9px;flex-wrap:wrap}
+figcaption b{font-size:19px;letter-spacing:-.02em;line-height:1.24;font-variant-numeric:tabular-nums}
+figcaption em{font:12px ui-monospace,Menlo,monospace;color:#c8cac7;line-height:1.3}
+figure:nth-child(2) b{color:var(--lime)}
+.window{display:grid;place-items:center;position:relative;overflow:hidden;background:#090909;aspect-ratio:9/16;max-height:52vh;border-radius:8px;margin:0 auto}
+.wide .window{aspect-ratio:7/4;max-height:27vh}
+video{object-fit:contain;width:100%;height:100%;min-width:0;min-height:0;display:block}
+.window span{position:absolute;left:7px;bottom:7px;background:#101010d4;padding:4px 7px;font:12px ui-monospace,Menlo,monospace;border-radius:4px;color:white}
+.window a{position:absolute;bottom:7px;right:7px;font-size:13px;color:white;background:#101010d4;padding:3px 7px;border-radius:4px}
+.ctrl{margin-top:16px;font-size:14px}
+.ctrl button{font-weight:630;border-radius:12px;padding:8px 13px;background:#363c3a;color:#fff}
+.ctrl .go{background:var(--lime);color:#182119}
+.ctrl input{accent-color:var(--lime);flex:1;min-width:0;width:0;height:32px}
+#clock{font:12px ui-monospace,Menlo,monospace;color:#c6cbc5}
+#watchNote{font-size:13px;margin:10px 0 0;color:#cbcecb}
+#back{color:var(--lime)}
+h2{font-size:clamp(23px,2.15vw,32px);line-height:1.28;margin:5px 0 12px;letter-spacing:-.03em}
+.small,small{font-size:14px;color:var(--muted)}
+p{margin:0 0 14px}
+#kicker{font-size:14px;font-weight:660;color:var(--green);margin-top:4px}
+.money{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:18px 0 9px;border-top:1px solid var(--edge);padding-top:14px}
+.money strong{font-size:21px;letter-spacing:-.02em;font-weight:720}
+#sum{color:var(--muted);font-size:15px}
+.option{display:flex;align-items:center;border-top:1px solid var(--edge);padding:13px 0;gap:9px}
+.option .val{flex:1;min-width:0}
+.val b{display:block;font-size:17px}
+.val small{display:block;font-size:13px}
+.copy{background:var(--green);color:white;padding:11px 14px;border-radius:11px;font-size:14px;font-weight:630;white-space:nowrap}
+.option:last-child{border-bottom:1px solid var(--edge)}
+#request{border:1px solid #c5d4c5;background:#eff3e8;padding:13px;border-radius:11px;margin:8px 0 14px}
+textarea{font:14px/1.55 inherit;display:block;color:var(--ink);background:transparent;width:100%;min-height:100px;border:none;resize:vertical;margin-top:7px;font-family:inherit;font-size:15px;line-height:1.5}
+#request b{font-size:14px;color:var(--green)}
+#guide{font-size:14px;margin-top:12px}
+details{font-size:14px;line-height:1.6;border-top:1px solid var(--edge);padding-top:14px}
+summary{cursor:pointer;font-weight:650}
+#study{margin-top:8px}
+footer{display:flex;justify-content:space-between;align-items:baseline;gap:12px 23px;flex-wrap:wrap;color:var(--muted);margin:25px auto 0;padding:20px 0 30px;border-top:1px solid var(--edge);font-size:13px}
+@media(min-width:951px) and (min-height:1050px){.window{max-height:580px}.wide .window{max-height:300px}}
+@media(max-width:950px){main section{grid-template-columns:1fr;gap:20px}header,main,footer{max-width:670px}.window{max-height:52vh}.wide .window{max-height:28vh}header{gap:16px}.heading{margin:21px 0 12px}#caption{font-size:13px}.heading h1{font-size:27px}nav{gap:6px;margin:11px 0 18px}nav button{font-size:14px;padding:6px 11px}nav span{display:none}.ctrl{gap:6px}.ctrl button{padding:9px 13px}#clock{display:none}}
+@media(max-width:620px){header,main,footer{width:92%}header{padding:14px 0 11px;gap:12px;font-size:13px}#lang{padding:3px 9px}.wordmark{font-size:19px}nav {display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}nav button{justify-content:center;padding:7px 2px;border-radius:9px;font-size:14px}.heading h1{font-size:22px}.heading{gap:6px;margin:15px 0 7px}.player{padding:12px;border-radius:15px}figcaption{display:block;padding-bottom:8px}figcaption b{font-size:17px}figcaption em{display:block;margin-top:3px;font-size:12px}.wide figcaption{display:flex;gap:4px}.wide figcaption b{font-size:16px}.wide figcaption em{margin-top:0}#videos{gap:8px}.window{max-height:43vh}.wide .window{max-height:23vh}.window span,.window a{font-size:11px;padding:3px 6px;left:4px;bottom:4px}.window a{left:auto;right:4px}.ctrl{margin-top:10px;font-size:13px}.ctrl button{padding:9px 10px}#watchNote{font-size:12px}main section{gap:12px}h2{font-size:22px}#kicker{font-size:13px}article{font-size:15px}.val b{font-size:16px}.copy{padding:11px 12px}.money strong{font-size:19px}.money{margin:12px 0 9px}footer{margin-top:18px}header #how{display:none}}
+@media(max-width:365px){.heading h1{font-size:20px}.copy{font-size:13px;padding:10px}.ctrl button{padding:8px}header{gap:9px}.val small{font-size:12px}.money{gap:4px 8px}nav button{font-size:13px}}
+</style>
+<header><a href="../../README.md" class="wordmark">Mini<span>H3</span></a><div class="spacer"></div><a id="join"></a><a id="how"></a><a id="help"></a><button id="lang"></button></header>
+<main>
+<div class="heading"><h1 id="head"></h1><span id="caption"></span></div>
+<nav id="choices"></nav>
+<section>
+<div class="player">
+<div id="videos"></div>
+<div class="ctrl"><button class="go" id="play"></button><input type="range" min="0" value="0" step="1" id="slider"><span id="clock"></span><button id="mark"></button></div>
+<div id="watchNote" role="status"></div>
+</div>
+<article>
+<div id="kicker"></div>
+<h2 id="question"></h2>
+<p id="see"></p><p id="check" class="small"></p>
+<div class="money"><strong id="delta"></strong><span id="sum"></span></div>
+<div id="options"></div>
+<div id="request" hidden><b id="copied" role="status"></b><textarea readonly id="prompt"></textarea></div>
+<p id="guide"></p>
+<details><summary id="method"></summary><p id="study"></p><p id="limits"></p><a href="receipts.csv" id="charges"></a></details>
+</article>
+</section></main>
+<footer><span id="rights"></span><span><a id="readme"></a> · <a id="resume"></a></span></footer>
+<script>
+'use strict';
+const data=[{"id":"jacket","name":["Jacket","换装"],"title":["When does the jacket close?","外套哪一帧合上？"],"input":["Adult model + jacket, in that order","成年模特照、夹克图，按此顺序"],"delta":"0.018","both":"0.162","see":["At 2.75 s the jacket is closed in A. In B the white T-shirt still shows between the model’s hands. A has a lavender background, B has a black one.","2.75 秒时，A 的外套已合上，B 的双手之间还露着白 T 恤。A 背景偏紫，B 是黑底。"],"check":["Look below the yellow sleeves in A. The extra forearms visible at 2.75 s are gone by 3.25 s. Try cutting in there. B shows the adjustment by hand.","再看 A 的黄色袖子下方，多出的两截手臂到 3.25 秒已看不到。想做跳切，可从这里切入。想保留整理衣襟的动作，就看 B。"],"study":["Same two files in the same order, same prompt, seed, duration and orientation. Only the resolution tier changed. A single pair cannot predict the next result.","两张原图及顺序、提示、随机种子、时长和方向都相同，只换分辨率。一组对照无法预测下一次的结果。"],"A":{"action":"outfit --first","poster":"jacket-a.jpg","video":"outfit.mp4","price":"0.072","date":"2026-12-26","seconds":6,"tier":"480p","requests":1,"label":["Instant change","瞬间换装"],"frame":66,"time":"2.75","duration":"6.54","ask":["I have adult model + jacket, in that order. Use MiniH3/video-skills, minih3-case outfit --first only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有成年模特照、夹克图，按此顺序。用 MiniH3/video-skills 的 minih3-case，只选 outfit --first。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":2},"B":{"action":"jacket-768","poster":"jacket-b.jpg","video":"jacket-768.mp4","price":"0.090","date":"2026-12-26","seconds":6,"tier":"768p","requests":1,"label":["Hands on the jacket","双手拉衣襟"],"frame":66,"time":"2.75","duration":"6.54","ask":["I have adult model + jacket, in that order. Use MiniH3/video-skills, minih3-case jacket-768 only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有成年模特照、夹克图，按此顺序。用 MiniH3/video-skills 的 minih3-case，只选 jacket-768。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":2}},{"id":"pastry","name":["Pastry","酥点"],"title":["Do you need to see inside?","镜头需要拍到馅吗？"],"input":["One pastry photo","一张酥点外观图"],"delta":"0.030","both":"0.150","see":["At 3.75 s a glossy red drip is moving down the crust in A. B reveals a pink center that the input photo never showed.","3.75 秒时，A 的红色果酱沿酥皮滑落。B 掰出了粉色夹心，原图没有展示内部。"],"check":["If the filling is unknown, stick to the glaze. For an opening shot, supply an approved cross-section and verify the color and texture.","只有外观图就选淋酱。要展示夹心，先备好获准的剖面参考，逐项核实颜色和质地。"],"study":["Same reference and 768p tier. The action, camera distance and requested duration changed. The filling is fictional.","同一张图、同为 768p，动作、景别和请求时长不同。画面中的夹心是虚构的。"],"A":{"action":"jam-close","poster":"pastry-a.jpg","video":"jam-close.mp4","price":"0.060","date":"2026-12-23","seconds":4,"tier":"768p","requests":1,"label":["Follow the glaze","只追果酱"],"frame":90,"time":"3.75","duration":"4.42","ask":["I have one pastry photo. Use MiniH3/video-skills, minih3-case jam-close only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张酥点外观图。用 MiniH3/video-skills 的 minih3-case，只选 jam-close。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1},"B":{"action":"pastry-pull","poster":"pastry-b.jpg","video":"pastry-pull.mp4","price":"0.090","date":"2026-12-23","seconds":6,"tier":"768p","requests":1,"label":["Pull the pastry apart","掰开看夹心"],"frame":90,"time":"3.75","duration":"6.54","ask":["I have one pastry photo. Use MiniH3/video-skills, minih3-case pastry-pull only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending. Confirm the filling for a real product first.","我有一张酥点外观图。用 MiniH3/video-skills 的 minih3-case，只选 pastry-pull。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。真实商品先核对夹心。"],"inputs":1}},{"id":"roller","name":["Roller","滚筒"],"title":["Product demo or visual trick?","演示用法，还是做广告开场？"],"input":["One paint roller photo","一张滚筒刷照片"],"delta":"0.060","both":"0.180","see":["At 4.50 s a hand holds the orange handle above the board in A. In B blue spreads across the tiles. The metal bracket is still there. You can see the tile grid under the blue.","4.50 秒时，A 里手还握着橙柄，B 里蓝色正铺上地砖。放大可见连接手柄的金属杆，蓝色下面仍能看到砖缝。"],"check":["Pick A for the grip. Check the uneven board coverage. B makes an opening effect. Look for the tiles beneath the water.","想看握法选 A，也要查板面涂层是否均匀。B 适合构思开场，留意蓝色水面下的地砖。"],"study":["Same roller photo. Setting, shot direction, tier and requested duration changed together. Neither clip demonstrates actual paint performance.","滚筒原图相同，场景、动作指令、分辨率和时长一起改变。两版都不能证明真实涂料的效果。"],"A":{"action":"paint","poster":"roller-a.jpg","video":"../first-takes/paint.mp4","price":"0.060","date":"2026-12-26","seconds":5,"tier":"480p","requests":1,"label":["Roll on a board","板上演示"],"frame":108,"time":"4.50","duration":"5.17","ask":["I have one paint roller photo. Use MiniH3/video-skills, minih3-case paint only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张滚筒刷照片。用 MiniH3/video-skills 的 minih3-case，只选 paint。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1},"B":{"action":"ocean","poster":"roller-b.jpg","video":"../first-takes/ocean.mp4","price":"0.120","date":"2026-12-26","seconds":8,"tier":"768p","requests":1,"label":["Flood a square","广场水面"],"frame":108,"time":"4.50","duration":"8.00","ask":["I have one paint roller photo. Use MiniH3/video-skills, minih3-case ocean only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张滚筒刷照片。用 MiniH3/video-skills 的 minih3-case，只选 ocean。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1}},{"id":"shoe","name":["Shoe","运动鞋"],"title":["What survives the splash?","水花会盖住哪些鞋身细节？"],"input":["One side view of a shoe","一张鞋子侧面图"],"delta":"0.015","both":"0.165","see":["At 2.67 s both heels still show three dark slots. A’s green pull loop looks thin and upright. In B the loop curls near the collar as the water rises.","2.67 秒时两只鞋后跟都能数到三个深色孔。A 的绿色提环直立且变细，B 的提环贴近鞋口弯起。"],"check":["Use A to compare the silhouette. Use B for impact if the pull tab, heel slots and sole survive a frame check. Water in the shot says nothing about waterproofing.","比鞋型先看 A。想用落水冲击力，先查后跟提环、三个孔和鞋底。水花不能作为防水证明。"],"study":["Same shoe reference and tier. The background, movement and requested duration differ. The water is generated.","同图同档。背景、动作、请求时长不同，水花由模型生成。"],"A":{"action":"shoe-white","poster":"shoe-a.jpg","video":"shoe-white.mp4","price":"0.075","date":"2026-12-23","seconds":5,"tier":"768p","requests":1,"label":["White background","白底看轮廓"],"frame":64,"time":"2.67","duration":"5.17","ask":["I have one side view of a shoe. Use MiniH3/video-skills, minih3-case shoe-white only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张鞋子侧面图。用 MiniH3/video-skills 的 minih3-case，只选 shoe-white。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1},"B":{"action":"shoe-drop","poster":"shoe-b.jpg","video":"shoe-drop.mp4","price":"0.090","date":"2026-12-23","seconds":6,"tier":"768p","requests":1,"label":["Splash landing","落水特写"],"frame":64,"time":"2.67","duration":"6.54","ask":["I have one side view of a shoe. Use MiniH3/video-skills, minih3-case shoe-drop only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张鞋子侧面图。用 MiniH3/video-skills 的 minih3-case，只选 shoe-drop。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1}},{"id":"firefly","name":["Firefly","萤火虫"],"title":["Where should the light start?","亮起来的瞬间，看鼻尖还是全身？"],"input":["One hedgehog reference","一张小刺猬参考图"],"delta":"0.015","both":"0.225","see":["At 4.75 s A keeps the full figure in frame, with blue spines behind the gold ones. B fills the frame with the nose and the firefly.","4.75 秒时，A 保留全身，金色刺后方仍有蓝色。B 贴近鼻尖，萤火虫和鼻子的接触更清楚。"],"check":["A shows how the glow travels. B makes nose contact easier to see. Use the contact as an editing cue, then check the start of the glow.","要看亮光怎么传开选 A，想拍清鼻尖相遇选 B。剪辑时先找碰触点，再核对起亮顺序。"],"study":["Same source image and 768p tier. The direction, framing and duration changed. These are silent viewing copies, so judge the picture only.","同一张图、同为 768p，导演要求、景别和时长改变。两版已去声，只比较画面。"],"A":{"action":"glow-touch","poster":"firefly-a.jpg","video":"../showcase/glow.mp4","price":"0.105","date":"2026-12-22","seconds":7,"tier":"768p","requests":1,"label":["Full silhouette","全身看亮起次序"],"frame":114,"time":"4.75","duration":"7.29","ask":["I have one hedgehog reference. Use MiniH3/video-skills, minih3-case glow-touch only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张小刺猬参考图。用 MiniH3/video-skills 的 minih3-case，只选 glow-touch。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1},"B":{"action":"glow","poster":"firefly-b.jpg","video":"../first-takes/glow.mp4","price":"0.120","date":"2026-12-26","seconds":8,"tier":"768p","requests":1,"label":["Nose close-up","近景看鼻尖"],"frame":114,"time":"4.75","duration":"8.00","ask":["I have one hedgehog reference. Use MiniH3/video-skills, minih3-case glow only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张小刺猬参考图。用 MiniH3/video-skills 的 minih3-case，只选 glow。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1}},{"id":"rover","name":["Rover","玩具车"],"title":["Is the second shot worth it?","只拍爬坡，还是再拍一镜揭晓布景？"],"input":["One toy rover photo","一张玩具车照片"],"delta":"0.138","both":"0.282","see":["At 2.50 s in A the rover climbs the slope. At 8.79 s in the edited B, a blue pencil reveals a miniature set. Look at the change in tires across B’s cut.","A 的 2.50 秒，车正在爬坡。B 的成片 8.79 秒，蓝铅笔暴露了微缩布景。还要核对 B 切镜前后车轮花纹。"],"check":["A is enough for a climb. B needs both takes for the tabletop reveal. To test just the first wide shot, quote trailer --first for $0.105 at the recorded rate.","只要爬坡看 A。B 的桌面揭晓需要两镜。想先试横版第一镜，用 trailer --first，按当时价格为 $0.105。"],"study":["Same photo, different framing, tier, actions and shot count. B uses two 7 s jobs at $0.105 each. The local 10 s cut uses frames [12,168) and [66,150) at 24 fps.","同图，画幅、分辨率、动作和镜头数都有变化。B 实付两笔 7 秒，每笔 $0.105。本地剪成 10 秒，按 24 帧取两段 [12,168) 和 [66,150)。"],"A":{"action":"race","poster":"rover-a.jpg","video":"../first-takes/race.mp4","price":"0.072","date":"2026-12-26","seconds":6,"tier":"480p","requests":1,"label":["One climb","爬坡一镜"],"frame":60,"time":"2.50","duration":"6.54","ask":["I have one toy rover photo. Use MiniH3/video-skills, minih3-case race only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张玩具车照片。用 MiniH3/video-skills 的 minih3-case，只选 race。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1},"B":{"action":"trailer","poster":"rover-b.jpg","video":"../first-takes/trailer.mp4","price":"0.210","date":"2026-12-26","seconds":14,"tier":"768p","requests":2,"label":["Two-shot reveal","两镜揭晓"],"frame":211,"time":"8.79","duration":"10.00","ask":["I have one toy rover photo. Use MiniH3/video-skills, minih3-case trailer only. Check list first and stop if missing. Quote 2 paid requests at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张玩具车照片。用 MiniH3/video-skills 的 minih3-case，只选 trailer。先查 list，缺这项就停。按现价报 2 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1}},{"id":"booth","name":["Cinema","放映室"],"title":["Just the butterfly or the reaction too?","只补蝴蝶，还是要人物反应？"],"input":["One projection booth still","一张放映室场景图"],"delta":"0.105","both":"0.255","see":["At 4.00 s in A the paper butterfly crosses the projector beam. At 10.96 s in B the red shape is reflected in both lenses.","A 的 4.00 秒，纸蝴蝶经过放映机的光束。B 的 10.96 秒，两片眼镜上都映出了红色。"],"check":["Choose A if you have the shots before and after. Check the exit direction before splicing. Choose B to include the reaction.","手里已有前后镜头，选 A 并检查蝴蝶飞出的方向再接片。需要人物反应和镜片倒影才选 B。"],"study":["Same image and tier. A is a new insert, not a 12 s edit. B is one separate full-scene request. No breakdown, stitching, retries or sound included.","同图同档。A 只生成补镜，B 独立生成整场。均未计入拉片、接片、重试或配音。"],"A":{"action":"reel-insert","poster":"booth-a.jpg","video":"reel-insert.mp4","price":"0.075","date":"2026-12-23","seconds":5,"tier":"768p","requests":1,"label":["Butterfly insert","补蝴蝶特写"],"frame":96,"time":"4.00","duration":"5.17","ask":["I have one projection booth still. Use MiniH3/video-skills, minih3-case reel-insert only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending. Only the insert. Leave my edit untouched.","我有一张放映室场景图。用 MiniH3/video-skills 的 minih3-case，只选 reel-insert。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。只生成补镜，保留原剪辑。"],"inputs":1},"B":{"action":"reel-scene","poster":"booth-b.jpg","video":"reel-scene.mp4","price":"0.180","date":"2026-12-23","seconds":12,"tier":"768p","requests":1,"label":["Full scene","人物反应整场"],"frame":263,"time":"10.96","duration":"12.25","ask":["I have one projection booth still. Use MiniH3/video-skills, minih3-case reel-scene only. Check list first and stop if missing. Quote 1 paid request at current rates. Show inputs, changes and total. Wait for my approval before uploading or spending.","我有一张放映室场景图。用 MiniH3/video-skills 的 minih3-case，只选 reel-scene。先查 list，缺这项就停。按现价报 1 笔的单价和合计，说明素材与改动，等我确认再上传和付费。"],"inputs":1}}];
+const $=id=>document.getElementById(id),labels=['A','B'],unit=24;
+let lang=location.hash.endsWith('/en')?0:1,ix=Math.max(0,data.findIndex(d=>d.id===location.hash.slice(1).split('/')[0]));
+let playing=false,spot=true,raf=0,ver=0,epoch=0,vids=[],frame=0,limit=1,ready=false;
+const tx=(en,zh)=>lang?zh:en, s=(id,v)=>{$(id).textContent=v};
+const node=(tag,txt)=>{let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n};
+function anchor(id,en,zh,url){s(id,tx(en,zh));$(id).href=url}
+function selected(){return data[ix]}
+function pause(){
+ cancelAnimationFrame(raf);playing=false;epoch++;vids.forEach(v=>v.pause());s('play',tx('Play both','同步播放'))
+}
+function clock(){
+ const t=Math.max(...vids.map(v=>v.currentTime||0));let f=Math.min(limit,Math.round(t*unit));
+ for(let i=0;i<2;i++){const video=vids[i];const hold=!spot&&(t>video.duration||video.ended);const ts=(spot?selected()[labels[i]].time:video.currentTime.toFixed(2))+'s';
+ s('time'+i,hold?tx('End','已到尾帧'):ts)}
+ $('slider').value=spot?0:f;s('clock',spot?tx('Marks','对照点'):(f/unit).toFixed(2)+'s')
+}
+function tick(){
+ if(!playing)return;
+ const active=vids.filter(v=>!v.ended&&v.readyState>=2);
+ if(!active.length&&vids.every(v=>v.ended)){pause();clock();s('watchNote',tx('Both clips ended. Replay or jump to the comparison.','已播完，可重播或回看对照点。'));return}
+ if(active.length===2&&Math.abs(active[0].currentTime-active[1].currentTime)>.19&&active.every(v=>!v.seeking)) active[1].currentTime=Math.min(active[1].duration,active[0].currentTime);
+ clock();raf=requestAnimationFrame(tick);
+}
+function toFrame(which){
+ pause();spot=which===null;frame=which||0;
+ vids.forEach((v,i)=>{const goal=spot?selected()[labels[i]].frame:frame;
+ if(v.readyState>=1)v.currentTime=Math.max(0,Math.min(v.duration-1/unit,(goal+.05)/unit));
+ });
+ clock();
+ const t=selected().A.time===selected().B.time?tx('Same instant in both clips.','两版停在同一秒。'):tx('Two different story beats.','两版停在不同的叙事节点。');
+ s('watchNote',spot?t+tx(' Play both from the start.',' 同步播放从头开始。'):tx('The shorter shot holds its last frame.','短片播完会停在尾帧。'))
+}
+function play(){
+ if(!ready)return;
+ if(playing){pause();return}
+ if(spot||vids.every(v=>v.ended))toFrame(0);
+ const t=Math.max(...vids.map(v=>v.currentTime||0));
+ const rev=++epoch;playing=true;s('play',tx('Pause','暂停'));
+ const start=vids.filter(v=>t<v.duration-0.025);
+ if(!start.length){toFrame(0);return play()}
+ Promise.all(start.map(v=>v.play())).then(()=>{if(rev===epoch)tick()}).catch(()=>{if(rev===epoch){pause();s('watchNote',tx('Open an individual MP4 if playback is blocked.','浏览器阻止播放时，请点单片查看。'))}});
+}
+function request(side){
+ const d=selected()[side],prompt=d.ask[lang];$('request').hidden=false;$('prompt').value=prompt;
+ const revision=ver;
+ const fallback=()=>{if(revision!==ver)return;$('prompt').select();let ok=false;try{ok=document.execCommand('copy')}catch{};s('copied',ok?tx('Copied. Quote only.','已复制，先只报价。'):tx('Select this text to copy.','请复制下方已选文字。'))};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(prompt).then(()=>{if(revision===ver)s('copied',tx('Copied. Quote only.','已复制，先只报价。'))},fallback);else fallback()
+}
+function pick(j){
+ pause();ix=j;const d=selected(),token=++ver;ready=false;vids=[];
+ const local=tx('','.zh-CN'),url='#'+d.id+'/'+tx('en','zh');
+ if(location.hash!==url){try{history.replaceState(null,'',url)}catch{}}
+ document.documentElement.lang=tx('en','zh-CN');
+ document.title=d.title[lang]+' · MiniH3';$('request').hidden=true;$('prompt').value='';$('play').disabled=true;
+ const root='https://github.com/MiniH3/video-skills/blob/main/';
+ anchor('join','Get started','开通',root+'START'+local+'.md#account');
+ anchor('how','First clip','首次使用',root+'START'+local+'.md#first-ask');
+ anchor('help','Guide','使用步骤','README'+local+'.md#run');
+ anchor('readme','All seven tests','七组详解','README'+local+'.md');
+ anchor('resume','Resume a job','找回订单','../../skills/minih3-case/references/recipes.md#recover');
+ s('lang',tx('中文','EN'));$('lang').setAttribute('aria-label',tx('切换为中文','Switch to English'));
+ s('head',tx('Same input, two budgets','同一份素材，两种预算'));
+ s('caption',tx('7 comparisons · 15 actual MiniH3 charges in USD','7 组实片 · 15 笔 MiniH3 实扣 · 美元'));
+ $('choices').setAttribute('aria-label',tx('Compare a subject','选择素材'));$('choices').replaceChildren();
+ data.forEach((c,n)=>{let b=node('button');b.setAttribute('aria-current',String(n===ix));b.append(node('span',String(n+1).padStart(2,'0')),document.createTextNode(c.name[lang]));b.onclick=()=>pick(n);$('choices').append(b)});
+ s('kicker',String(ix+1).padStart(2,'0')+' / 07   ·   '+d.input[lang]);
+ s('question',d.title[lang]);s('see',d.see[lang]);s('check',d.check[lang]);
+ s('delta',tx('B costs $'+d.delta+' more','B 多花 $'+d.delta));
+ s('sum',tx('Both cost $'+d.both,'两版都做 $'+d.both));
+ s('guide',tx('Copy one request to your AI agent. Only a live quote is requested. No upload or charge until you confirm.','任选一条交给 AI 智能体。先查现价，确认素材和总费用后才上传、付费。'));
+ s('method',tx('What changed? See the receipts','这两版改了什么？查看实扣'));s('study',d.study[lang]);
+ s('limits',tx('One example per option. Prices are for the requested seconds only. Image creation, extra tools, editing and retries are separate. Outputs can differ.','每个选项只有一例，按请求秒数计生成费。未含制图、另调工具、剪辑和重试。再次生成可能不同。'));
+ s('charges',tx('15 receipt rows · CSV','15 笔记录 · CSV'));
+ s('rights',tx('MiniH3 Plus · Fictional AI scenes, muted for display · 22–26 Dec 2026','MiniH3 Plus · AI 虚构示例，去声展示 · 2026 年 12 月 22 至 26 日'));
+ s('play',tx('Play both','同步播放'));s('mark',tx('Key frames','对照点'));$('slider').setAttribute('aria-label',tx('Frame','按帧定位'));
+ $('videos').className=ix>=4?'wide':'';$('videos').replaceChildren();$('options').replaceChildren();s('watchNote',tx('Loading local files…','正在读取本地文件…'));
+ const loaded=[];
+ labels.forEach((side,i)=>{
+  const o=d[side],spec=(o.requests===2?'2 × 7s':o.seconds+'s')+' · '+o.tier;
+  const fig=node('figure'),tag=node('figcaption'),wrap=node('div'),v=node('video'),opening=node('a',tx('Open','单片')),timer=node('span',o.time+'s');
+  tag.append(node('b',side+'  $'+o.price),node('em',spec));timer.id='time'+i;wrap.className='window';v.muted=true;v.playsInline=true;v.preload='auto';v.poster=o.poster;
+  v.setAttribute('aria-label',side+' '+o.label[lang]);opening.setAttribute('aria-label',tx('Open ','单看 ')+side);opening.href=o.video;opening.target='_blank';opening.rel='noopener';
+  v.onclick=()=>play();opening.title=o.label[lang];vids.push(v);
+  loaded.push(new Promise((ok,fail)=>{v.addEventListener('loadedmetadata',ok,{once:true});v.addEventListener('error',fail,{once:true})}));
+  v.src=o.video;wrap.append(v,timer,opening);fig.append(tag,wrap);$('videos').append(fig);
+  const row=node('div'),txt=node('div'),btn=node('button',tx('Copy '+side,'复制 '+side+' 的指令'));row.className='option';txt.className='val';
+  txt.append(node('b',side+' · '+o.label[lang]),node('small',spec+'   ·   $'+o.price+'   ·   '+(o.requests===1?tx('1 request','1 笔'):tx('2 requests','2 笔'))));
+  btn.className='copy';btn.onclick=()=>request(side);row.append(txt,btn);$('options').append(row)
+ });
+ Promise.all(loaded).then(()=>{if(token!==ver)return;ready=true;limit=Math.round(Math.max(...vids.map(v=>v.duration))*unit)-1;$('slider').max=limit;$('play').disabled=false;toFrame(null)}).catch(()=>{if(token===ver)s('watchNote',tx('Keep the unzipped folder together. Open a single clip or use the guide.','请完整解压仓库。也可点单片或使用步骤。'))})
+}
+$('lang').onclick=()=>{lang=1-lang;pick(ix)};$('play').onclick=play;$('mark').onclick=()=>toFrame(null);$('slider').oninput=()=>toFrame(+$('slider').value);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+pick(ix);
+</script>
+</html>

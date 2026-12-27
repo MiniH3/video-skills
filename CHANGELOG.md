@@ -2,6 +2,22 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+<a name="studies"></a>
+
+## Dec 27 · Watch the action and quote it with your own photo
+
+[17 teaching films](examples/remixes/lessons/README.md) show the input, the request, the actual take and the charge. English and Chinese appear together. The silent originals remain available for frame checks.
+
+[26 silent takes](examples/remixes/README.md) cover 20 product categories and five story situations. [Video charges](examples/remixes/receipts.csv) totaled $2.550, including misses. Each entry links the reference, labels three frames, suggests a cut and supplies one request for an agent. [Five view comparisons](research/openings.md) explain what the counts cannot establish.
+
+The [case catalog](skills/minih3-case/references/recipes.md#studies) has 50 IDs. The client version remains 0.3.0. Check `list` in the loaded copy for `tide-port`. If missing, ask before updating the full `minih3-case` folder. Keep the original job directory to recover an existing order.
+
+<a name="budget"></a>
+
+## 27 Dec · Pick one shot or compare two budgets
+
+[Seven comparisons](examples/budgets/README.md) show the actual difference between two options. [The case catalog](skills/minih3-case/references/recipes.md#budget) reached 24 entries including eight single-shot choices. Use `list` to check the installed catalog. The 0.3.0 client and original 16 entries are unchanged. Use `jacket-768` for one higher-resolution take. The original `outfit` still requests both.
+
 <a name="cases"></a>
 
 ## Dec 26 · Review the full cost of a shot before you make it

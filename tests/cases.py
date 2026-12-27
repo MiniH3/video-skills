@@ -25,6 +25,36 @@ MODEL = "minimax-h3-ref2va-plus"
 PICS = ROOT / "examples/field-test"
 
 
+STUDIES = {
+    "bubble-run": "0.090",
+    "case-click": "0.075",
+    "coffee-cloud": "0.090",
+    "film-secret": "0.135",
+    "foam-pass": "0.090",
+    "frame-fit": "0.090",
+    "garden-gift": "0.120",
+    "ink-loop": "0.090",
+    "jump-fit": "0.090",
+    "lever-pour": "0.090",
+    "lip-bloom": "0.105",
+    "loft-library": "0.105",
+    "mascara-sweep": "0.090",
+    "mitten-escape": "0.135",
+    "pack-cut": "0.090",
+    "pair-glint": "0.090",
+    "paper-flight": "0.135",
+    "pea-spring": "0.090",
+    "rain-share": "0.135",
+    "sauce-wave": "0.090",
+    "snap-plate": "0.075",
+    "stack-bounce": "0.090",
+    "tide-port": "0.090",
+    "tide-studio": "0.060",
+    "wheel-reveal": "0.105",
+    "zip-in": "0.105",
+}
+
+
 class Reply:
     def __init__(self, obj, status=200):
         self.body = json.dumps(obj).encode()
@@ -100,7 +130,7 @@ class Cases(unittest.TestCase):
         return result
 
     def test_all_recipes(self):
-        self.assertEqual(len(case.main(["list"])), 16)
+        self.assertEqual(len(case.main(["list"])), 50)
         total = Decimal(0)
         n = 0
         for key, definition in case.CASES.items():
@@ -116,7 +146,55 @@ class Cases(unittest.TestCase):
             self.assertEqual(Decimal(cost["estimated_usd"]), sum(Decimal(s["usd"]) for s in cost["shots"]))
             n += cost["paid_requests"]
             total += Decimal(cost["estimated_usd"])
-        self.assertEqual((n, total), (19, Decimal("1.749")))
+        self.assertEqual((n, total), (53, Decimal("5.064")))
+        self.assertFalse(self.net.calls)
+
+    def test_individual_shot_studies(self):
+        self.assertEqual(len(STUDIES), 26)
+        self.assertEqual(sum(map(Decimal, STUDIES.values())), Decimal("2.550"))
+        for key, sample in STUDIES.items():
+            with self.subTest(key=key):
+                spec = case.CASES[key]
+                price = case.main(["cost", key])
+                self.assertEqual(price["estimated_usd"], sample)
+                self.assertEqual(price["needed_images"], 2 if key in ("jump-fit", "frame-fit") else 1)
+                self.assertEqual(price["paid_requests"], 1)
+                self.assertEqual(spec["mode"], "single")
+                self.assertFalse(price["local_edit"])
+                self.assertFalse(price["uploaded"])
+                self.assertEqual(price["new_submissions"], 0)
+                self.assertEqual(len(spec["takes"]), 1)
+                shot = spec["takes"][0]
+                self.assertEqual(shot["images"], list(range(1, price["needed_images"] + 1)))
+                for number in shot["images"]:
+                    self.assertIn(f"<Picture {number}>", shot["brief"])
+                for lang in ("zh", "en"):
+                    self.assertTrue(spec["inputs_" + lang])
+                    self.assertTrue(spec["review_" + lang])
+                with self.assertRaises(Problem):
+                    case.main(["cost", key, "--first"])
+        self.assertFalse(self.net.calls)
+
+    def test_budget_variants_are_separate_choices(self):
+        variants = {"jacket-768": "0.090", "jam-close": "0.060", "pastry-pull": "0.090",
+                    "shoe-white": "0.075", "shoe-drop": "0.090", "glow-touch": "0.105",
+                    "reel-insert": "0.075", "reel-scene": "0.180"}
+        legacy = [case.main(["cost", k]) for k in case.CASES if k not in variants and k not in STUDIES]
+        self.assertEqual(len(legacy), 16)
+        self.assertEqual(sum(x["paid_requests"] for x in legacy), 19)
+        self.assertEqual(sum(Decimal(x["estimated_usd"]) for x in legacy), Decimal("1.749"))
+        for key, amount in variants.items():
+            item = case.main(["cost", key])
+            self.assertEqual(item["estimated_usd"], amount)
+            self.assertEqual(item["paid_requests"], 1)
+            self.assertEqual(item["needed_images"], 2 if key == "jacket-768" else 1)
+            self.assertFalse(item["local_edit"])
+            with self.assertRaises(Problem):
+                case.main(["cost", key, "--first"])
+        self.assertEqual(case.CASES["jacket-768"]["takes"], case.CASES["outfit"]["takes"][1:])
+        self.assertEqual(case.main(["cost", "outfit"])["estimated_usd"], "0.162")
+        self.assertEqual(case.main(["cost", "trailer"])["estimated_usd"], "0.210")
+        self.assertEqual(case.main(["cost", "trailer", "--first"])["estimated_usd"], "0.105")
         self.assertFalse(self.net.calls)
 
     def test_first_shot_is_not_the_whole_pair(self):

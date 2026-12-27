@@ -396,5 +396,790 @@
     ],
     "skill": "video-storyboard",
     "category": "story"
+  },
+  "jacket-768": {
+    "zh": "只拍 768p 换装",
+    "en": "Jacket change at 768p only",
+    "inputs_zh": "获准的成年模特照、夹克图，顺序固定",
+    "inputs_en": "Authorized adult portrait, then jacket",
+    "review_zh": "核对衣领、袖口、背景及衣襟合上的那一帧。",
+    "review_en": "Inspect the collar, sleeves, background and frame where the front closes.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          1,
+          2
+        ],
+        "seed": 162803,
+        "brief": "In <Picture 1> the adult stands facing the camera, full length. At a small jump the jacket from <Picture 2> appears on the same person. Land once in the same spot. Match the collar, pockets and shoes. Fixed view. No overlay text."
+      }
+    ],
+    "skill": "video-breakdown",
+    "category": "shop"
+  },
+  "jam-close": {
+    "zh": "只追果酱",
+    "en": "Follow the glaze",
+    "inputs_zh": "一张酥点外观图",
+    "inputs_en": "One pastry photo",
+    "review_zh": "只有外观图就选淋酱。要展示夹心，先备好获准的剖面参考，逐项核实颜色和质地。",
+    "review_en": "If the filling is unknown, stick to the glaze. For an opening shot, supply an approved cross-section and verify the color and texture.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 4,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71301,
+        "brief": "Follow a small drop of glaze already visible on the pastry in <Picture 1>. Hold a close macro view as the drop moves slowly down the flaky surface. Keep the fruit and crust recognizable. Stay outside the pastry. No lettering."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "pastry-pull": {
+    "zh": "掰开看夹心",
+    "en": "Pull the pastry apart",
+    "inputs_zh": "一张酥点外观图",
+    "inputs_en": "One pastry photo",
+    "review_zh": "只有外观图就选淋酱。要展示夹心，先备好获准的剖面参考，逐项核实颜色和质地。",
+    "review_en": "If the filling is unknown, stick to the glaze. For an opening shot, supply an approved cross-section and verify the color and texture.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71302,
+        "brief": "In this fictional concept, two adult hands gently pull apart the pastry in <Picture 1>. Reveal a pink berry center and a few crumbs. Hold the two halves in frame. Only use this invented filling for a fictional concept. No packaging or lettering."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "shoe-white": {
+    "zh": "白底看轮廓",
+    "en": "White background",
+    "inputs_zh": "一张鞋子侧面图",
+    "inputs_en": "One side view of a shoe",
+    "review_zh": "比鞋型先看 A。想用落水冲击力，先查后跟提环、三个孔和鞋底。水花不能作为防水证明。",
+    "review_en": "Use A to compare the silhouette. Use B for impact if the pull tab, heel slots and sole survive a frame check. Water in the shot says nothing about waterproofing.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71303,
+        "brief": "Keep the entire shoe in <Picture 1> in a clean side view on white. Make a very slow camera move. Preserve the heel openings, loop, laces and outsole. Do not add a brand mark."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "shoe-drop": {
+    "zh": "落水特写",
+    "en": "Splash landing",
+    "inputs_zh": "一张鞋子侧面图",
+    "inputs_en": "One side view of a shoe",
+    "review_zh": "比鞋型先看 A。想用落水冲击力，先查后跟提环、三个孔和鞋底。水花不能作为防水证明。",
+    "review_en": "Use A to compare the silhouette. Use B for impact if the pull tab, heel slots and sole survive a frame check. Water in the shot says nothing about waterproofing.",
+    "mode": "single",
+    "orientation": "portrait",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71303,
+        "brief": "The shoe in <Picture 1> lands once in shallow water on a dark stage. Use a brief splash with side lighting, then hold the whole shoe in profile. Preserve the upper, sole and heel tab. No text, logos or product claims."
+      }
+    ],
+    "skill": "product-shot",
+    "category": "shop"
+  },
+  "glow-touch": {
+    "zh": "全身看亮起次序",
+    "en": "Full silhouette",
+    "inputs_zh": "一张小刺猬参考图",
+    "inputs_en": "One hedgehog reference",
+    "review_zh": "要看亮光怎么传开选 A，想拍清鼻尖相遇选 B。剪辑时先找碰触点，再核对起亮顺序。",
+    "review_en": "A shows how the glow travels. B makes nose contact easier to see. Use the contact as an editing cue, then check the start of the glow.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71304,
+        "brief": "Keep the whole character from <Picture 1> in view, from nose to tail. A firefly approaches, pauses on the nose and then lifts off. Let a warm glow spread from the head toward the tail after contact. No captions or dialogue."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "story"
+  },
+  "reel-insert": {
+    "zh": "补蝴蝶特写",
+    "en": "Butterfly insert",
+    "inputs_zh": "一张放映室场景图",
+    "inputs_en": "One projection booth still",
+    "review_zh": "手里已有前后镜头，选 A 并检查蝴蝶飞出的方向再接片。需要人物反应和镜片倒影才选 B。",
+    "review_en": "Choose A if you have the shots before and after. Check the exit direction before splicing. Choose B to include the reaction.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71305,
+        "brief": "Stay close to the red paper butterfly and projector in <Picture 1>. The butterfly opens its wings and rises through the projector beam toward frame right. End with space for a cut. Do not add dialogue or captions."
+      }
+    ],
+    "skill": "shot-retake",
+    "category": "story"
+  },
+  "reel-scene": {
+    "zh": "人物反应整场",
+    "en": "Full scene",
+    "inputs_zh": "一张放映室场景图",
+    "inputs_en": "One projection booth still",
+    "review_zh": "手里已有前后镜头，选 A 并检查蝴蝶飞出的方向再接片。需要人物反应和镜片倒影才选 B。",
+    "review_en": "Choose A if you have the shots before and after. Check the exit direction before splicing. Choose B to include the reaction.",
+    "mode": "single",
+    "orientation": "landscape",
+    "takes": [
+      {
+        "seconds": 12,
+        "tier": "768p",
+        "images": [
+          1
+        ],
+        "seed": 71306,
+        "brief": "Use the adult projectionist, red paper butterfly and projector in <Picture 1>. Start with them together, follow the butterfly into the beam, then move to the projectionist noticing a red reflection in the glasses. Finish on the reaction. Keep this one uninterrupted generated take, without captions or speech."
+      }
+    ],
+    "skill": "video-storyboard",
+    "category": "story"
+  },
+  "pair-glint": {
+    "zh": "两枚戒指掀起金色日食",
+    "en": "Turn a pair of rings into an eclipse",
+    "inputs_zh": "装着两枚戒指的礼盒图",
+    "inputs_en": "A box containing two rings",
+    "review_zh": "对齐时应该出现一次光爆。数光爆后还有几枚戒指。",
+    "review_en": "Check the flash at alignment. Count how many rings survive it.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Extreme close-up. The two thin gold rings from the red velvet box in <Picture 1> launch upward together out of the open box trailing gold dust. Tilt up with the bands. They rotate like two linked planetary orbits around one intensely bright point of sunlight. When their circles line up, a solar eclipse flares through the center. Stop with two distinct rings suspended just above the same red box. No other products, no text or dialogue.",
+        "seed": 220147,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "case-click": {
+    "zh": "耳机起飞，音浪掀起水面",
+    "en": "Launch the earbuds on a sound wave",
+    "inputs_zh": "一张耳机和充电盒同框照",
+    "inputs_en": "Earbuds in an open charging case",
+    "review_zh": "把出盒、环形水波、定格三个时点分开看。画面不表示防水。",
+    "review_en": "Check liftoff, the ring wave and the held pair. The splash implies no water resistance.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "brief": "Show only the two matte teal wireless earbuds and their open matching charging case from <Picture 1>. They sit on a stage of glossy black shallow water. In the first second the two earbuds rocket straight up out of the case. A powerful circular shockwave races out through the water and sends a crown of fine droplets into the air. Freeze the earbuds side by side at the peak with the case visible below, backlit in electric turquoise. No words or speech.",
+        "seed": 29451,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "frame-fit": {
+    "zh": "戴上墨镜，一秒切换昼夜",
+    "en": "Switch from noon to neon with one gesture",
+    "inputs_zh": "获准的成年模特图和墨镜图，依次提供",
+    "inputs_en": "An adult model photo with permission, then sunglasses",
+    "review_zh": "核对镜片经过眼睛的时点和背景切换是否对齐。确认是同一张脸、同一副镜架。",
+    "review_en": "Compare the frame where the lenses cover the eyes with the day-to-night cut. Match the face and frames.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "A tight portrait of the adult model from <Picture 1> lifting only the amber sunglasses from <Picture 2> toward her eyes on a sunlit seaside boardwalk. At the instant both lenses meet her eyes, snap from noon to a spectacular electric pink and blue night carnival in exactly the same composition. A spinning Ferris wheel fills the reflection of each lens. She lowers both hands and raises one eyebrow. Keep the same face, curls, white T-shirt and translucent amber frame. No printed words or dialogue.",
+        "seed": 794561,
+        "images": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "lever-pour": {
+    "zh": "压下半颗橙，杯里掀起橙色巨浪",
+    "en": "Squeeze a wave into a glass",
+    "inputs_zh": "手压榨汁器和杯子同框图",
+    "inputs_en": "A citrus press with a glass beneath it",
+    "review_zh": "看压杆、出汁、冲进杯中是否连起来。浪是幻想镜头，不能当作出汁量。",
+    "review_en": "Check the press, stream and push through the rim. The wave is fantasy, never a yield claim.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "An oversized manual orange press from <Picture 1> fills the shot. Start as an adult hand strikes the black lever down. The cone compresses the orange and orange juice jets from the spout into the glass. Crash zoom through the rim. The camera finds itself at water level INSIDE that glass as a towering translucent wave of orange juice curls overhead, bright orange pulp sparkling in sunlight. Preserve the glass rim as the horizon. A fantastic visual metaphor, no text or voice.",
+        "seed": 408612,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "coffee-cloud": {
+    "zh": "把冰拿铁卷成一场风暴",
+    "en": "Spin a storm inside an iced latte",
+    "inputs_zh": "冰牛奶与咖啡壶同框图",
+    "inputs_en": "Milk, ice and coffee in a pitcher",
+    "review_zh": "看液体有没有在杯内旋转，最后杯口和冰块是否仍可辨。",
+    "review_en": "Look for a real turn inside the glass and an intact rim with visible ice at the end.",
+    "category": "ad",
+    "skill": "ad-hook-swap",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Start on an extreme close-up of the tall glass of ice and white milk from <Picture 1>. A dark espresso stream strikes one ice cube immediately. A powerful coffee-colored vortex spirals down through the milk. Sweep overhead in a fast arc until a swirling cream and espresso spiral fills the screen like the eye of a hurricane, three cubes orbiting it. End on the entire rim and churning surface. No type, hands or voice.",
+        "seed": 829341,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "snap-plate": {
+    "zh": "把酥皮拍成一场雪崩",
+    "en": "Send a sugar avalanche down a pastry",
+    "inputs_zh": "一张酥点外观照",
+    "inputs_en": "A photo of a pastry",
+    "review_zh": "糖粉落下前后都要看出是同一块点心，不能露出想象的内馅。",
+    "review_en": "Identify the same pastry and berry before and after the avalanche. Keep the filling unseen.",
+    "category": "ad",
+    "skill": "ad-hook-swap",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "768p",
+        "brief": "The raspberry pastry from <Picture 1> slides fast toward the camera on a small plate. A sudden macro push dives toward the crust, revealing its flaky layers like steep mountains. A white avalanche of powdered sugar tumbles from the berry down the ridges, briefly filling the frame. Pull back slightly to show the intact fruit and a sugar-dusted pastry after the fall. Only sugar, no invented filling. No writing or speech.",
+        "seed": 66147,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "wheel-reveal": {
+    "zh": "越过峡谷，落地才知是铅笔",
+    "en": "Jump a canyon and reveal a pencil",
+    "inputs_zh": "一张模型车照片",
+    "inputs_en": "One toy vehicle photo",
+    "review_zh": "起跳要和落地接上，拉远后要有参照物才能读出尺寸。",
+    "review_en": "Connect the jump to the landing and look for a real scale cue in the pullback.",
+    "category": "motion",
+    "skill": "video-storyboard",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "brief": "Low-angle fast chase. The coral miniature rover from <Picture 1> accelerates over a dusty ridge, launches into the air above a huge blue ravine and lands with a small puff of dust. The camera rapidly pulls back and rises, revealing that the blue ravine is the groove alongside a single huge blue pencil on a tabletop model. Hold the pencil and entire tiny rover side by side. Practical model textures, four rolling wheels, amber dome. No text or speech.",
+        "seed": 876543,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "zip-in": {
+    "zh": "迷你包能装进什么？",
+    "en": "Show what fits in a tiny bag",
+    "inputs_zh": "迷你包与卡套同框图",
+    "inputs_en": "A small bag next to a card holder",
+    "review_zh": "看卡套是否真的越过包口，收尾时两只提手还在不在。",
+    "review_en": "Follow the card through the opening and count the handles at the end.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "brief": "Make the blue duffel bag from <Picture 1> fill the view. A close top-down product demonstration on white linen. Two adult hands pull the small cream zipper apart, lift the peach card holder, place it all the way inside the bag, then bring the zipper shut. Keep both handles and the single gold slider. Finish on the closed bag. Only the bag and card holder, no writing or dialogue.",
+        "seed": 58162,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "pack-cut": {
+    "zh": "行李箱三步收纳",
+    "en": "Pack a suitcase in three beats",
+    "inputs_zh": "一张行李箱图",
+    "inputs_en": "A suitcase photo",
+    "review_zh": "对齐箱盖和内衬，检查衣物出现的先后、箱沿和轮子。",
+    "review_en": "Follow the lid into the open case. Check the order of the folds and the wheel positions.",
+    "category": "story",
+    "skill": "video-storyboard",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Show only the yellow suitcase in <Picture 1> on a white bed, viewed from directly above. Start close on the ridged yellow front, then cut on the movement of the lid opening. Show the empty lining from above. In two stop-motion jumps a folded navy shirt, then a white towel appear neatly packed inside. Hold the open packed case for one full second. Consistent matte yellow rim and black wheels. No text, writing or speech.",
+        "seed": 771302,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "lip-bloom": {
+    "zh": "口红旋出，花瓣飞起",
+    "en": "Let a lipstick open into petals",
+    "inputs_zh": "一张口红图",
+    "inputs_en": "A lipstick photo",
+    "review_zh": "检查旋转、升起和花瓣释放的顺序，最后能不能看清整支口红。",
+    "review_en": "Check whether the twist comes before the petals and the full lipstick is visible at the end.",
+    "category": "ad",
+    "skill": "ad-hook-swap",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "brief": "A street-level fantasy commercial. The giant red lipstick with its gold sleeve and dark red base from <Picture 1> stands upright in a tall arched recess of a cream stone facade. Only the lipstick appears. A bicycle passes along the bottom edge. The gold tube turns and the red lipstick rises. A small burst of loose red rose petals lifts from behind it and drifts over the street, leaving the lipstick in full view. Keep the camera across the road. No brand, writing or voices.",
+        "seed": 32004,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "mascara-sweep": {
+    "zh": "让刷头梳过一排绸穗",
+    "en": "Brush a row of silk fringe",
+    "inputs_zh": "一张睫毛刷图",
+    "inputs_en": "A mascara wand",
+    "review_zh": "看刷毛是否碰到流苏，经过后能否回弹。只示范创意，不证明睫毛效果。",
+    "review_en": "Look for actual contact and a rebound. This fantasy shot makes no claim about real lashes.",
+    "category": "ad",
+    "skill": "ad-hook-swap",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "A surreal studio commercial. The black mascara brush from <Picture 1> is horizontal, held by its handle from the right. In a macro side view a single row of soft, pale pink silk fringe on a miniature theatrical curtain moves from left to right under the black bristles. The fringe bends at contact then springs back into neat lines. End on bristles and fabric together in profile. Show only the black brush and the pink fringe. No faces, voices or text.",
+        "seed": 43026,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "jump-fit": {
+    "zh": "落地换上新夹克",
+    "en": "Cut to the jacket in midair",
+    "inputs_zh": "获准的成年模特全身图和夹克图，依次提供",
+    "inputs_en": "An adult model photo with permission, then a jacket photo",
+    "review_zh": "要在离地时换，不要在起跳前先穿好。核查落地、领口和裤子。",
+    "review_en": "Check that the change actually happens off the floor. Inspect the collar, landing and trousers.",
+    "category": "shop",
+    "skill": "video-remake",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Use the adult in <Picture 1> and the yellow jacket from <Picture 2>. Lock a full-length camera in a seamless muted gray studio. The adult bends both knees and jumps straight up once. Make one sharp matched cut at the apex so the adult is suddenly wearing that yellow jacket. The person lands on the same floor mark, heels clearly on the floor, touches the collar and smiles. Keep the hairstyle, trousers, shoes and camera framing unchanged. No graphics, no speech.",
+        "seed": 772431,
+        "images": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "foam-pass": {
+    "zh": "鞋面只擦一遍",
+    "en": "Make one pass over the sneaker",
+    "inputs_zh": "一张运动鞋侧面图",
+    "inputs_en": "A side view of a shoe",
+    "review_zh": "看鞋面纹理和鞋底是否还在，擦拭动作有没有穿过鞋面。不能用作清洁实证。",
+    "review_en": "Look for a cloth passing through the shoe and check the sole and fabric. This is a storyboard, not a cleaning test.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "One continuous clean macro shot of the sneaker in <Picture 1>. Begin on the shoe side panel already in frame. A small stripe of white soap foam appears on the orange upper. An adult hand slides a folded white cloth once from heel toward toe over the foam, then lifts away. End on the same shoe at exactly the same scale and angle. Keep the sole, laces and heel details unchanged. Soft window light. No words or narration.",
+        "seed": 77123,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "rain-share": {
+    "zh": "她把伞让出去，雨却倒着下",
+    "en": "When she shares the umbrella, the rain reverses",
+    "inputs_zh": "雨中递一把伞的两位成年人同框照",
+    "inputs_en": "Two adults in the rain with one folded umbrella",
+    "review_zh": "看伞有没有从递给一人变成遮住两人。雨滴真的向上走，还是仅仅变小？",
+    "review_en": "Does the offered umbrella shelter both women? Trace the droplets to see if they actually rise.",
+    "category": "story",
+    "skill": "video-storyboard",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 9,
+        "tier": "768p",
+        "brief": "A silent magical kindness story with the two women in <Picture 1>. Start in heavy blue rain as the younger woman offers the closed yellow umbrella to the older woman. The older woman snaps it OPEN above them both. At that instant the downpour around them reverses into spectacular streams of droplets racing UP into the sky. Stay close as the younger woman looks up in disbelief and then smiles at her. Keep their positions, faces and coats. No text, no speech.",
+        "seed": 58718,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "paper-flight": {
+    "zh": "礼盒里的千纸鹤找到了送礼人",
+    "en": "A paper crane picks its own recipient",
+    "inputs_zh": "一位成年人拆礼物、另一位在旁的合照",
+    "inputs_en": "Two adults opening a gift, one in a tan jacket",
+    "review_zh": "纸鹤最后落在谁身上？看她的目光是否跟过去，能否读出回赠的意思。",
+    "review_en": "Which shoulder gets the crane? Her gaze should make the surprise return legible.",
+    "category": "story",
+    "skill": "video-adaptation",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 9,
+        "tier": "768p",
+        "brief": "A magical reunion in one continuous close two-shot of <Picture 1>. The woman opens her gift. A flock of white paper cranes bursts straight up and whirls around their heads. One crane glides down and lands on the OLD MAN’S tan shoulder instead of hers. Her surprised eyes follow it back to him. End on their shared smile with the crane still on his shoulder. Keep their faces. No writing or dialogue.",
+        "seed": 58737,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "garden-gift": {
+    "zh": "小礼盒把整个车站变成花房",
+    "en": "A tiny present takes over the station",
+    "inputs_zh": "小礼盒放在两名成年人中间的照片",
+    "inputs_en": "Two adults with a small gift box between them",
+    "review_zh": "花要真正隔开两人，再有人主动探头。只长花就还缺笑点。",
+    "review_en": "The flowers need to block their view before someone peeks around them. A bloom by itself misses the joke.",
+    "category": "story",
+    "skill": "video-storyboard",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 8,
+        "tier": "768p",
+        "brief": "A visual comedy starring the two adults from <Picture 1>. The lid springs free immediately. A huge absurd bouquet of vivid orange sunflowers ERUPTS from this tiny box until it completely blocks their view of one another. Hold for one beat. The older man leans around the flowers to peek at her and they both burst out laughing. Wide enough to see the tiny box under the giant stalks. Keep both faces recognizable. No words or speech.",
+        "seed": 58751,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "film-secret": {
+    "zh": "放映员留下的纸蝴蝶认出了她",
+    "en": "The projectionist’s butterfly recognizes her",
+    "inputs_zh": "两位成年人和一台带纸蝴蝶的放映机同框",
+    "inputs_en": "Two adults at a projector with a paper butterfly",
+    "review_zh": "先找纸蝶，再找墙上放大的影子。片尾接到纸蝶的人和看过去的方向要正确。",
+    "review_en": "Compare the little butterfly with its shadow. Check who receives it and which way she looks.",
+    "category": "story",
+    "skill": "video-remake",
+    "orientation": "landscape",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 9,
+        "tier": "768p",
+        "brief": "An intimate silent fantasy. Match the older projectionist on the left and the younger visitor on the right in <Picture 1>. A red paper butterfly on the machine snaps its wings open, throwing an enormous crisp butterfly shadow across the back wall. The little red butterfly flutters over to the younger woman and settles against her heart. She touches it lightly, then looks at the older woman who nods. No other people or lettering.",
+        "seed": 58774,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "mitten-escape": {
+    "zh": "深夜洗衣店，空手套敲了两下",
+    "en": "The empty mitten knocks back",
+    "inputs_zh": "洗衣店里一名成年人和一只空手套同框",
+    "inputs_en": "An adult and one empty mitten in a laundromat",
+    "review_zh": "先确认手套里没有手，再看异动是否发生在她惊讶之前。数得出敲击次数吗？",
+    "review_en": "The mitten must move before she reacts. Is it visibly empty, and can you count the taps?",
+    "category": "story",
+    "skill": "video-storyboard",
+    "orientation": "landscape",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 9,
+        "tier": "768p",
+        "brief": "A silent supernatural mystery at the laundromat in <Picture 1>. The single empty red knit mitten vaults out of the laundry basket and lands upright on the steel counter, startling the woman. It knocks twice, all by itself. A gigantic hand-shaped shadow climbs the wall behind her. Hold on her sudden frozen expression as she slowly turns. Keep the room empty except for this adult woman. No text or speech.",
+        "seed": 58799,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "ink-loop": {
+    "zh": "马克笔画出过山车",
+    "en": "A roller coaster in one red stroke",
+    "inputs_zh": "马克笔接触白纸的照片",
+    "inputs_en": "One marker touching plain paper",
+    "review_zh": "盯住笔尖到纸面的接点。能不能看到红线离纸、投下影子，并且连着原来的线？",
+    "review_en": "Watch the contact point. Does one continuous red stroke leave the page and cast a shadow?",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Macro on the red chisel tip of the marker from <Picture 1> already touching cream paper. A single bold wet red line races across the paper and LIFTS clear of the page into one tall, three-dimensional roller coaster loop, casting a moving shadow. The camera flies along the curve then pulls back to show the paper, loop and cream marker together on the mint desk. No other objects, no text, no hands.",
+        "seed": 58468,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "bubble-run": {
+    "zh": "按下一格，彩球冲出玩具",
+    "en": "One press sets off a candy-colored chain reaction",
+    "inputs_zh": "带彩色按泡的玩具照片",
+    "inputs_en": "A photo of a colorful push-pop toy",
+    "review_zh": "确认有一格先凹下去，其他格随后弹起，最后还认得原来的玩具。",
+    "review_en": "Look for a first dent, a traveling ripple and the recognizable toy at the end.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Use only the translucent lilac fidget toy with pastel domes from <Picture 1>. Extreme close-up. A single fingertip punches the nearest dome down instantly. The other domes pop up in a visible wave racing to the far end, launching a fountain of huge glossy pastel spheres. Rack focus from the airborne spheres back to the intact rectangular toy on mint. No pen, no writing.",
+        "seed": 58531,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "sauce-wave": {
+    "zh": "把番茄酱拍成一堵浪",
+    "en": "Turn a streak of tomato sauce into a tidal wave",
+    "inputs_zh": "有酱汁的盘子和海绵同框照",
+    "inputs_en": "A sponge on a plate with sauce",
+    "review_zh": "记录擦过的轨迹和酱浪有没有接上。不能用生成画面证明清洁力。",
+    "review_en": "Do the wipe and the wave connect? A synthetic splash cannot substantiate a cleaning claim.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Start an inch above the white dish and red sauce in <Picture 1>. A yellow sponge with a dark green scrub layer slides forcefully across the plate. The red sauce curls up in front of it as a gigantic translucent surfing wave, briefly arching over the moving sponge. Pull back to reveal the tiny plate beside the sink as the wave splashes down. This is a playful surreal image. No hands or text.",
+        "seed": 58586,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "pea-spring": {
+    "zh": "豆荚弹出一颗巨型毛绒豆",
+    "en": "A giant plush pea pops out of its pod",
+    "inputs_zh": "豆荚和豆子造型的毛绒玩具照",
+    "inputs_en": "A pea-shaped plush in a pod pouch",
+    "review_zh": "看豆子是否脱离豆荚，回落后腮红和闭眼刺绣是否还在。",
+    "review_en": "Check for a visible gap between pea and pouch. Keep the blush and embroidered eyes on landing.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Frame just the green plush pea in its dark green zipper pouch from <Picture 1>. With a sudden POP the blushing pea springs high out of its pod, swells until its fluffy embroidered face fills the screen, then drops onto the lilac table squashing like a huge cushion next to its tiny empty pod. Keep its sleepy eyes and orange cheeks. No people, food, letters or dialogue.",
+        "seed": 58621,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "stack-bounce": {
+    "zh": "让木头汉堡在空中拆层",
+    "en": "An exploded view you can bounce",
+    "inputs_zh": "一件堆叠玩具的正面照",
+    "inputs_en": "A front view of a stacking toy",
+    "review_zh": "能否看见分层间隙，落回后木质、层数和上下顺序是否守住？",
+    "review_en": "Look for visible air between layers. Check the wood, layer count and order on landing.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "Macro product film of the little wooden stacking burger in <Picture 1> alone on a lilac table. On the first beat the top bun shoots straight up. All five toy layers hover far apart in a tall vertical tower with clear daylight between them. Then they snap back together with one exaggerated springy bounce. Finish on the whole wooden burger. Keep the smooth painted wood, no real food, no hands, no words.",
+        "seed": 58631,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "tide-studio": {
+    "zh": "水面棚拍，保住瓶盖",
+    "en": "Keep the cap in a studio shot",
+    "inputs_zh": "一张无品牌香水瓶图",
+    "inputs_en": "A photo of one fragrance bottle",
+    "review_zh": "看瓶盖还是不是正圆，涟漪会不会盖住瓶底。",
+    "review_en": "Check the round cap and whether the base stays visible through the ripple.",
+    "category": "shop",
+    "skill": "product-shot",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 5,
+        "tier": "480p",
+        "brief": "Use the unbranded bottle in <Picture 1>. Single close product shot. One small drop hits the shallow blue water on the left of the glass base. Circular ripples pass across the reflection as a white glint travels across the round blue cap. The camera moves slowly closer. Finish on the complete coral bottle, gold collar and cobalt ball in clear focus. No people, voice or typography.",
+        "seed": 662801,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "tide-port": {
+    "zh": "让香水瓶立在港湾里",
+    "en": "Turn a bottle into a harbor landmark",
+    "inputs_zh": "一张无品牌香水瓶图",
+    "inputs_en": "A photo of one fragrance bottle",
+    "review_zh": "对照帆船、水线和球盖，判断能不能看出放大比例。",
+    "review_en": "Use the sailboat and waterline as scale cues. Check that the round cap stays intact.",
+    "category": "ad",
+    "skill": "ad-hook-swap",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 6,
+        "tier": "768p",
+        "brief": "One continuous photoreal advertising shot from a moving ferry. A giant coral perfume bottle exactly like <Picture 1>, including its blue sphere cap, stands upright in the middle of a sunny Mediterranean harbor. A tiny white sailboat crosses the foreground in front of its glass foot from left to right, leaving a V-shaped wake. Pull back to reveal stepped ochre houses and a stone pier behind it. Water glitters. Keep the entire bottle upright, no text, no speech.",
+        "seed": 662801,
+        "images": [
+          1
+        ]
+      }
+    ]
+  },
+  "loft-library": {
+    "zh": "把空房铺成阅读角",
+    "en": "Stage a reading nook",
+    "inputs_zh": "一张空房正面图",
+    "inputs_en": "An empty room photographed straight on",
+    "review_zh": "看椅子有没有挡窗，镜头最后一秒是否够做封面。",
+    "review_en": "Check the window opening and whether the final frame can hold as a listing cover.",
+    "category": "story",
+    "skill": "video-storyboard",
+    "orientation": "portrait",
+    "mode": "single",
+    "takes": [
+      {
+        "seconds": 7,
+        "tier": "768p",
+        "brief": "In one continuous locked architectural shot, begin with the completely empty room in <Picture 1>. A woven ivory rug slides in from the bottom edge and unrolls. A low oak bookcase slides in from the left against the left wall, then a rounded burnt-orange reading chair settles on the rug. Hold the completed reading corner in the final second. Keep the arched window, horizon, wall niche and sunlight in their original positions. No people, words, voice or cuts.",
+        "seed": 884521,
+        "images": [
+          1
+        ]
+      }
+    ]
   }
 }

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Project index](../catalog/README.md)
 
+**[Five opening comparisons](openings.md) · [五组高低播放对照](openings.zh-CN.md)**　[From one move to a MiniH3 shot](../examples/remixes/README.md#research) · [参考动作、实片、剪点与费用](../examples/remixes/README.zh-CN.md#research)
+
 - [Choose a project by task · 24 个任务，先试哪个项目？](selection.md)<br>
   130 practical notes, with [322 source passages](sources.csv). 121 projects overlap with the original 287, and nine are additional. Use [the local selector](choose.py) or download [one HTML file](../catalog/explore.html) for all 24 comparisons. Enter `09` to try the product swap task.
 

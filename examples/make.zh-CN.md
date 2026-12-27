@@ -2,6 +2,10 @@
 
 [English](make.md) · [注册和建限额密钥](../START.zh-CN.md#account) · [已有密钥](../START.zh-CN.md#check-plus) · [官方对比价](../guides/price-check.zh-CN.md) · [更新](../guides/updates.md#中文)
 
+**想把动作再放大？** [让模型车飞出峡谷](remixes/README.zh-CN.md#wheel-reveal) · [冲进咖啡旋涡](remixes/README.zh-CN.md#coffee-cloud) · [26 条实片与剪点](remixes/README.zh-CN.md#menu)
+
+**[同图两种预算](../examples/budgets/README.zh-CN.md)** · [换装多花 $0.018 改变了什么](../examples/budgets/README.zh-CN.md#jacket) · [只补一镜还是做整场](../examples/budgets/README.zh-CN.md#booth)
+
 选案例，把下面的一句话交给能读 GitHub 和运行 Python 的 AI 智能体。**只问价无需账号，也不上传。** 要拍自己的版本，请在私密工作区提供有权使用的文件。确认素材、拍法和合计后，智能体才用 MiniH3 Plus 生成、取片、核对实扣。
 
 [第一次怎么用](#how) · [有原单，接着取片](../skills/minih3-case/references/recipes.md#recover) · [16 个案例逐笔记录](first-takes/README.zh-CN.md#receipts)
@@ -27,6 +31,8 @@
 <a name="pour"></a>
 
 ### 糖霜落下的瞬间 · 预计 $0.060
+
+[相关实测 · 酥点 $0.060 / $0.090](budgets/README.zh-CN.md#pastry)
 
 **甜点图** → 交原片和抽帧
 
@@ -54,6 +60,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="detail"></a>
 
 ### 从鞋扣拉到全鞋 · 预计 $0.075
+
+[相关实测 · 运动鞋 $0.075 / $0.090](budgets/README.zh-CN.md#shoe)
 
 **带搭扣的鞋图** → 交原片和抽帧
 
@@ -83,6 +91,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 两款鞋，同一拍法 · 预计 $0.180
 
+[相关实测 · 运动鞋 $0.075 / $0.090](budgets/README.zh-CN.md#shoe)
+
 **两张商品图，每款一张** → 两条原片和去声对照
 
 [早期示范](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4) · [看本次复拍](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/splash.mp4) · [制作记录](comparisons/product.md#zh) · [选下一条](#pick)
@@ -110,6 +120,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="paint"></a>
 
 ### 最后一帧留住商品 · 预计 $0.060
+
+[相关实测 · 滚筒 $0.060 / $0.120](budgets/README.zh-CN.md#roller)
 
 **商品图** → 交原片和抽帧
 
@@ -227,6 +239,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 两档换装，找剪点 · 预计 $0.162
 
+[相关实测 · 换装 $0.072 / $0.090](budgets/README.zh-CN.md#jacket)
+
 **获准的成年模特照、夹克图，顺序固定** → 两条原片和去声对照
 
 [早期示范](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/timing.mp4) · [看本次复拍](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/outfit.mp4) · [制作记录](comparisons/timing.md#zh) · [选下一条](#pick)
@@ -283,6 +297,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 把广场刷成海 · 预计 $0.120
 
+[相关实测 · 滚筒 $0.060 / $0.120](budgets/README.zh-CN.md#roller)
+
 **滚筒或画笔图** → 交原片和抽帧
 
 [早期示范](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/plaza.mp4) · [看本次复拍](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/ocean.mp4) · [制作记录](showcase/README.zh-CN.md#ad) · [选下一条](#pick)
@@ -316,6 +332,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 开场两人同框 · 预计 $0.150
 
+[相关实测 · 放映室 $0.075 / $0.180](budgets/README.zh-CN.md#booth)
+
 **双人场景图、右侧成年角色图** → 交原片和抽帧
 
 [看实片](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/dialogue.mp4) · [查看实扣和问题](first-takes/README.zh-CN.md#dialogue) · [选下一条](#pick)
@@ -343,6 +361,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="retake"></a>
 
 ### 只补中间一镜 · 预计 $0.075
+
+[相关实测 · 放映室 $0.075 / $0.180](budgets/README.zh-CN.md#booth)
 
 **参考图、原片和替换区间，原片留本机** → 新镜头、对照页、母版和预览
 
@@ -401,6 +421,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 刺猬的背亮起来 · 预计 $0.120
 
+[相关实测 · 萤火虫 $0.105 / $0.120](budgets/README.zh-CN.md#firefly)
+
 **角色图** → 交原片和抽帧
 
 [早期示范](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4) · [看本次复拍](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/glow.mp4) · [制作记录](showcase/README.zh-CN.md#creator) · [选下一条](#pick)
@@ -433,6 +455,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### 纸板车冲上沙丘 · 预计 $0.072
 
+[相关实测 · 玩具车 $0.072 / $0.210](budgets/README.zh-CN.md#rover)
+
 **模型车图** → 交原片和抽帧
 
 [看实片](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/race.mp4) · [查看实扣和问题](first-takes/README.zh-CN.md#race) · [选下一条](#pick)
@@ -460,6 +484,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="trailer"></a>
 
 ### 两镜剪一条预告 · 预计 $0.210
+
+[相关实测 · 玩具车 $0.072 / $0.210](budgets/README.zh-CN.md#rover)
 
 **模型车或主角图** → 两条原片和去声粗剪
 

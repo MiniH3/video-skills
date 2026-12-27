@@ -2,6 +2,8 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
+**Dec 27 · GitHub catalog**　[26 takes with cut points](../examples/remixes/README.md) · [Check for the 50 IDs](../CHANGELOG.md#studies). Same 0.3.0 client. Official packs have their own version numbers.
+
 [New in this repository · Case skill 0.3.0](../CHANGELOG.md#cases) · [仓库新增案例技能，官方包另计](../CHANGELOG.zh-CN.md#cases)
 
 **Dec 24 · [Video 40](versions.md#v40)**　[Keep your original](#single-file) · [Check another filename](#fetch-batch)
@@ -184,6 +186,8 @@ If you have Video 27 or earlier, or Commerce 8 or earlier, [upgrade manually onc
 The feature list follows [the documented changes in video pack 27](https://minih3.dev/api-docs/en/guides/agents#v27). An API request format alone cannot establish compatibility with every app. The [live changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) covers releases after this review.
 
 ## 中文
+
+**12 月 27 日 · GitHub 案例更新**　[26 条实片和建议剪点](../examples/remixes/README.zh-CN.md) · [核对 50 个编号](../CHANGELOG.zh-CN.md#studies)。客户端仍是 0.3.0。官方技能包按下面的版本说明核对。
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
 

@@ -2,6 +2,8 @@
 
 [Home](../README.md) · [中文首页](../README.zh-CN.md) · [Projects](../catalog/breakdown.md) · [Estimate](cost.md)
 
+Only have a public link? [Study the timing and action](../research/openings.md) and [try one new scene with your own still](../examples/remixes/README.md#research). The analysis below needs a clip you may process.
+
 **Ask your agent for a quote**　[Time a wardrobe change $0.162](../examples/make.md#outfit) Go straight to the breakdown below for existing clips. The quote only applies to making two new takes.
 
 [MiniH3 · Verify four cuts against the frames](../examples/showcase/cuts.md) · [逐帧核对四个剪点](../examples/showcase/cuts.zh-CN.md)
@@ -39,6 +41,8 @@ Already collected? [Read the local file](../examples/minih3/README.md#resume) ev
 **Price check.** A first, fully delivered shot list for up to one minute is US$0.020 at the default analysis rate. To continue into adaptation, price `shot,story,asset` together, US$0.250 for that first minute. [List prices, 20 December 2026](cost.md). The manual edits here live in your own shot table. An uploaded table is not a MiniH3 breakdown ID.
 
 ## 中文
+
+手里只有公开链接，可以先[看动作和时点的对照](../research/openings.zh-CN.md)，再[换自有图片试拍一个新场景](../examples/remixes/README.zh-CN.md#research)。下面的拉片流程要用有权处理的视频。
 
 **把这一句交给 AI 智能体，先看总价**　[两档换装，找剪点 $0.162](../examples/make.zh-CN.md#outfit) 已有成片可直接往下拉片。示例价格只在需要新拍两条时适用。
 

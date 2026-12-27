@@ -2,6 +2,10 @@
 
 [中文](make.zh-CN.md) · [Set up a limited key](../START.md#account) · [Already have a key?](../START.md#check-plus) · [Compare prices](../guides/price-check.md) · [Updates](../guides/updates.md)
 
+**Go bigger.** [Jump a toy canyon](remixes/README.md#wheel-reveal) · [Dive into a coffee vortex](remixes/README.md#coffee-cloud) · [26 takes and cut points](remixes/README.md#menu)
+
+**[Compare two budgets with the same input](../examples/budgets/README.md)** · [See what $0.018 changed](../examples/budgets/README.md#jacket) · [One insert or a full scene?](../examples/budgets/README.md#booth)
+
 Copy a request to an agent that can read GitHub and run Python. **A price check needs no account or uploads.** Put your cleared material in a private workspace. Approve the files, shot plan and total before your agent calls MiniH3 Plus, retrieves the result and checks the bill.
 
 [First time?](#how) · [Resume an existing order](../skills/minih3-case/references/recipes.md#recover) · [Receipts for all 16 cases](first-takes/README.md#receipts)
@@ -27,6 +31,8 @@ For [offline playback and comparisons](pick.html), [download the repository ZIP]
 <a name="pour"></a>
 
 ### The first drop · Est. $0.060
+
+[Related test · Pastry $0.060 / $0.090](budgets/README.md#pastry)
 
 **Dessert photo** → Original and review frames
 
@@ -56,6 +62,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="detail"></a>
 
 ### Buckle to full shoe · Est. $0.075
+
+[Related test · Shoe $0.075 / $0.090](budgets/README.md#shoe)
 
 **Shoe with a fastener** → Original and review frames
 
@@ -87,6 +95,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### Two products, one setup · Est. $0.180
 
+[Related test · Shoe $0.075 / $0.090](budgets/README.md#shoe)
+
 **One photo per shoe** → Originals and a muted comparison
 
 [Earlier demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/product.mp4) · [New take](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/splash.mp4) · [Notes](comparisons/product.md#en) · [All cases](#pick)
@@ -117,6 +127,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="paint"></a>
 
 ### Keep the tool in view · Est. $0.060
+
+[Related test · Roller $0.060 / $0.120](budgets/README.md#roller)
 
 **Product photo** → Original and review frames
 
@@ -242,6 +254,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### Time a wardrobe change · Est. $0.162
 
+[Related test · Jacket $0.072 / $0.090](budgets/README.md#jacket)
+
 **Authorized adult portrait, then jacket** → Originals and a muted comparison
 
 [Earlier demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/comparisons/timing.mp4) · [New take](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/outfit.mp4) · [Notes](comparisons/timing.md#en) · [All cases](#pick)
@@ -302,6 +316,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### Paint a sea · Est. $0.120
 
+[Related test · Roller $0.060 / $0.120](budgets/README.md#roller)
+
 **Roller or brush photo** → Original and review frames
 
 [Earlier demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/plaza.mp4) · [New take](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/ocean.mp4) · [Notes](showcase/README.md#ad) · [All cases](#pick)
@@ -336,6 +352,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### Two people from frame one · Est. $0.150
 
+[Related test · Cinema $0.075 / $0.180](budgets/README.md#booth)
+
 **Scene with two adults, then right-side character** → Original and review frames
 
 [Play](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/dialogue.mp4) · [Costs and caveats](first-takes/README.md#dialogue) · [All cases](#pick)
@@ -366,6 +384,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="retake"></a>
 
 ### Replace one shot · Est. $0.075
+
+[Related test · Cinema $0.075 / $0.180](budgets/README.md#booth)
 
 **Photo, local cut and frame range** → Insert, review, master and preview
 
@@ -428,6 +448,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### A tiny animal lights up · Est. $0.120
 
+[Related test · Firefly $0.105 / $0.120](budgets/README.md#firefly)
+
 **Character image** → Original and review frames
 
 [Earlier demo](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4) · [New take](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/glow.mp4) · [Notes](showcase/README.md#creator) · [All cases](#pick)
@@ -462,6 +484,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 
 ### A rover crests a dune · Est. $0.072
 
+[Related test · Rover $0.072 / $0.210](budgets/README.md#rover)
+
 **Model rover photo** → Original and review frames
 
 [Play](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/first-takes/race.mp4) · [Costs and caveats](first-takes/README.md#race) · [All cases](#pick)
@@ -491,6 +515,8 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <a name="trailer"></a>
 
 ### Two shots, one teaser · Est. $0.210
+
+[Related test · Rover $0.072 / $0.210](budgets/README.md#rover)
 
 **Model car or hero photo** → Originals and a muted cut
 
