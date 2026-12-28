@@ -28,6 +28,10 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 
 只有终端任务号就[直接核对单条实扣](#bill)。
 
+**Check picture numbers.** With one photo, use `<Picture 1>`. A missing picture or a `<Video 1>` reference stops the request before a charge. [See a two-image example](updates.md#picture-number).
+
+**先对图片编号。** 只有一张图时用 `<Picture 1>`。引用不存在的图片或写了 `<Video 1>`，这次请求会在扣费前被拒绝。[看双图例子](updates.md#picture-number-zh)。
+
 <a name="send"></a>
 
 ## 1. Submit once · 只提交一次

@@ -2,6 +2,30 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
+<a name="dec28"></a>
+
+### Dec 28 · Wallet, sign-up and H3 picture references
+
+You can keep your current keys and skill packs. [Sign up and create a key](../START.md#account) · [First shot](../START.md#first-ask) · [Catalog](https://minih3.dev/catalog?lang=en)
+
+**Topping up is smoother, and you see whether the money arrived**　Payment opens in the same tab. When you return to your [wallet](https://minih3.dev/wallet) after paying or cancelling, you can see whether your balance was credited and whether you were charged. Check both before trying again.
+
+**Sign-up, sign-in and password reset open much faster**　On a slow connection the form appears sooner. Enter your email, verification code and password, or use Google at the top. You go straight to the console after sign-up.
+
+**If a picture is missing, you are told at once**　If you attach two pictures but ask for `<Picture 3>`, MiniH3 tells you what’s missing. No job is created and you aren’t charged for that request. Add the third picture or fix the number.
+
+<a name="picture-number"></a>
+
+[Try on the sunglasses](../examples/remixes/README.md#frame-fit). Upload the model first, then the product. Refer to the sunglasses as `<Picture 2>`.
+
+<img src="../examples/remixes/inputs/adult.jpg" width="30%" alt="Picture 1 · Fictional adult"> <img src="../examples/remixes/inputs/accessories.jpg" width="30%" alt="Picture 2 · Glasses on the table"> <img src="../examples/remixes/frame-fit-c.jpg" width="30%" alt="Made with AI · The lenses light up">
+
+*Made with AI · The model is fictional. The image on the right is a frame from the MiniH3 video.*
+
+The [H3 video API](https://minih3.dev/api-docs/en/create_video) can’t use a reference video. A prompt with `<Video 1>` is rejected at no charge. To reuse a clip’s timing, [make a shot list](breakdown.md) first. Check the price for that separate step.
+
+If the request timed out, [look up the original job](#retry) before trying again.
+
 **Dec 27 · GitHub catalog**　[26 takes with cut points](../examples/remixes/README.md) · [Check for the 50 IDs](../CHANGELOG.md#studies). Same 0.3.0 client. Official packs have their own version numbers.
 
 [New in this repository · Case skill 0.3.0](../CHANGELOG.md#cases) · [仓库新增案例技能，官方包另计](../CHANGELOG.zh-CN.md#cases)
@@ -14,7 +38,7 @@
 
 **23 Dec 2026 · Help before you have a key.** Sign in to [MiniH3 support](https://minih3.dev/support) without a key, an agent or a positive balance. Check the same page for replies. If your agent already has an API key, the [ticket tool](https://minih3.dev/api-docs/en/tool_ticket) is still available. Never paste the key into a ticket.
 
-**Checked 24 Dec 2026 · Video pack 40 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 28 Dec 2026 · Video pack 40 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
@@ -187,6 +211,30 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 ## 中文
 
+<a name="dec28-zh"></a>
+
+### 12 月 28 日 · 钱包、注册和 H3 参考图
+
+现有密钥和技能包可继续用。 [开通与建密钥](../START.zh-CN.md#account) · [第一镜](../START.zh-CN.md#first-ask) · [价格](https://minih3.dev/catalog?lang=zh)
+
+**充值更顺，有没有到账看得见**　付款页在当前标签页打开。付完或取消后回到[钱包](https://minih3.dev/wallet)，就能看到钱有没有到账、有没有扣款。先核对结果，再决定是否重试。
+
+**注册、登录、忘记密码，页面打开快很多**　网速慢时，也能更早看到表单。用邮箱注册，填邮箱、验证码和密码，或选最上面的 Google 登录。注册完直接进控制台。
+
+**图没给全，马上告诉你**　只传了两张图，提示词却写了 `<Picture 3>`，MiniH3 会指出缺少第 3 张图。这次请求不建任务、不扣费。补齐图片或改对编号，再提交。
+
+<a name="picture-number-zh"></a>
+
+[墨镜试戴](../examples/remixes/README.zh-CN.md#frame-fit)只传两张图。图 1 是模特，图 2 有墨镜，指定墨镜就写 `<Picture 2>`。
+
+<img src="../examples/remixes/inputs/adult.jpg" width="30%" alt="图 1 · 虚构成年人物"> <img src="../examples/remixes/inputs/accessories.jpg" width="30%" alt="图 2 · 桌上有副眼镜"> <img src="../examples/remixes/frame-fit-c.jpg" width="30%" alt="AI 生成的成片 · 镜片亮起">
+
+*AI 生成 · 模特为虚构人物。右侧是 MiniH3 成片截图。*
+
+[H3 视频生成接口](https://minih3.dev/api-docs/zh/create_video)不接收视频参考。写了 `<Video 1>`，系统会拒绝这次请求，告诉你怎么改，不扣费。想借一段视频的节奏，先确认[拉片](breakdown.md#中文)的费用，再拆镜头。
+
+如果只收到了超时提示，先[查原单](#retry-zh)，避免重复付费。
+
 **12 月 27 日 · GitHub 案例更新**　[26 条实片和建议剪点](../examples/remixes/README.zh-CN.md) · [核对 50 个编号](../CHANGELOG.zh-CN.md#studies)。客户端仍是 0.3.0。官方技能包按下面的版本说明核对。
 
 [快速开通和使用](../START.zh-CN.md) · [按技能包版本查](versions.zh-CN.md) · [仓库历史](../CHANGELOG.zh-CN.md) · [官方更新记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [公开价](https://minih3.dev/api/pricing)
@@ -199,7 +247,7 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 **12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需 AI 智能体，余额为零也可以。请回到同一页看回复。已配置密钥的智能体仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
 
-**2026 年 12 月 24 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 28 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 

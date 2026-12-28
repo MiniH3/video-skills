@@ -14,11 +14,11 @@
 
 **[Sign up](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start) → [Create a capped key](https://minih3.dev/keys) → [Try one shot](#first-ask)**
 
-1. For email sign-up, enter the 6-character code on the same page within 10 minutes. It can include letters and numbers. Check spam before requesting a new code. Only the latest one works. Google sign-in skips this step.
+1. Use Google at the top, or sign up with your email, verification code and password. Enter the six-character code within ten minutes. It may include letters and numbers. Check spam before requesting a new code and use only the latest one. Review the terms and complete any human check yourself. Registration takes you to the console.
 2. Set a spending cap, allow `minimax-h3-ref2va-plus` and check your remaining allowance. Set `MINIH3_API_KEY` in your runtime’s secret manager. Keep the key out of chats, screenshots, code and issues.
 3. Pick an [agent](#agent), [terminal](#terminal) or [API](guides/api.md). Submit once. MiniH3 charges on acceptance. Rejected requests cost nothing and failed jobs are refunded automatically. If the request times out, [find the original job](#recover) first.
 
-**Check your balance before topping up.** At 24 Dec list prices, US$0.50 covers eight five-second clips at 480p or six at 768p, before tools.
+**Check your balance before topping up.** [See the catalog](https://minih3.dev/catalog?lang=en) or [estimate how many takes you can afford](guides/cost.md). Payment opens in the same tab. After paying or cancelling, return to your [wallet](https://minih3.dev/wallet) and [check the charge and your balance](guides/updates.md#dec28) before trying again.
 
 Want a different task? [MiniH3 catalog](https://minih3.dev/catalog?lang=en) · [One photo](https://minih3.dev/catalog/product-photo?lang=en) · [Swap a product](https://minih3.dev/catalog/swap-product?lang=en) · [Prices](https://minih3.dev/prices?lang=en)
 

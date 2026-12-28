@@ -14,11 +14,11 @@
 
 **[注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=start) → [创建限额密钥](https://minih3.dev/keys) → [试拍一镜](#first-ask)**
 
-1. 邮箱注册时，10 分钟内把邮件里的 6 位验证码填回原页。可含字母和数字。没收到先查垃圾邮件，重发后只用最新一封。用 Google 登录可跳过验证邮件这一步。
+1. 可用顶部的 Google 登录。用邮箱注册，填邮箱、验证码和密码。6 位验证码可含字母和数字，10 分钟内填回原页。没收到先查垃圾邮件，重发后只用最新一封。阅读并同意条款，如需真人验证请本人完成。注册后直接进入控制台。
 2. 给密钥设好试拍上限，允许 `minimax-h3-ref2va-plus` 并检查剩余额度。在运行环境的密钥管理器里设置 `MINIH3_API_KEY`，别发到聊天、截图、代码或 Issue。
 3. 选[AI 智能体](#agent)、[终端](#terminal)或 [API](guides/api.md#中文) 试拍。同一条片只提交一次。请求受理时扣费，明确被拒不扣费，运行失败自动退款。超时先[查原单](#recover)。
 
-**先查余额，够用就跳过充值。** 按 12 月 24 日公开价，0.50 美元单做 5 秒视频够试 8 次 480p 或 6 次 768p。其他工具另计。
+**先查余额，够用就跳过充值。** [看价目](https://minih3.dev/catalog?lang=zh)或[先算能拍几次](guides/cost.md#中文)。充值时付款页在当前标签页打开。付款或取消后回到[钱包](https://minih3.dev/wallet)，[确认是否扣款、余额是否到账](guides/updates.md#dec28-zh)，再决定是否重试。
 
 也可以从具体任务开始。[MiniH3 场景](https://minih3.dev/catalog?lang=zh) · [单图做片](https://minih3.dev/catalog/product-photo?lang=zh) · [参考片换品](https://minih3.dev/catalog/swap-product?lang=zh) · [价格](https://minih3.dev/prices?lang=zh)
 
