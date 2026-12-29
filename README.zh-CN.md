@@ -2,7 +2,8 @@
 
 # 用 MiniH3 复刻爆款
 
-[EN](README.md) · **[开通](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[拍一条](START.zh-CN.md)** · [12.28 更新](guides/updates.md#dec28-zh)
+[EN](README.md) · **[开通](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[拍一条](START.zh-CN.md)**<br>
+更新 · [视频包 41](guides/updates.md#dec30-zh) · [视频限价](guides/updates.md#pricefirst-zh)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 组织首页"></a> **用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
@@ -189,6 +190,7 @@ AI 场景示意，[仅作展示](RIGHTS.md#中文)。
 
 ## 遇到问题或准备升级？
 
+- **12 月 30 日**　[商品上架图](guides/updates.md#listing-zh) · [品牌目录](guides/updates.md#brand-zh) · [比较广告](guides/updates.md#ads-report-zh) · [视频问价](guides/updates.md#pricefirst-zh)
 - **12 月 28 日**　[注册与充值](guides/updates.md#dec28-zh) · [图片编号怎么改](guides/updates.md#picture-number-zh)
 - **付费前**　[Plus 480p 计价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh) · [查可用模型](START.zh-CN.md#check-plus) · [免密钥求助](https://minih3.dev/support)
 - **取回结果**　[整批取片遇到同名文件](guides/updates.md#fetch-batch-zh) · [找回镜表](guides/updates.md#tool-status-zh)

@@ -2,6 +2,78 @@
 
 [中文](#中文) · [Start here](../START.md) · [By pack version](versions.md) · [Repository history](../CHANGELOG.md) · [Official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Public prices](https://minih3.dev/api/pricing)
 
+<a name="dec30"></a>
+
+### Dec 30 · Skill pack 41: your brand and people kept, shop pictures, and which ad did better
+
+[Account and key](../START.md#account) · [Check the loaded pack](../START.md#refresh) · [Official changes](https://minih3.dev/api-docs/en/guides/agents#v41) · [Current prices](https://minih3.dev/catalog?lang=en)
+
+Ask your agent to read `VERSION` in the folder it loaded. Compare it with the [official list](https://minih3.dev/skill/latest.json). For these workflows, use Video 41. Commerce 20 is available in Chinese. If an update is needed, approve it first, reload, then check again.
+
+<a name="listing"></a>
+
+#### Make a listing from product photos
+
+> Use MiniH3 to make a set of shop pictures for this product. Tell me the price first.
+
+Start with one to three photos of the same product. You get five images. The cutout goes on white and in two scenes. The detail view is a close-up cropped from your photo. The size guide has lines and blank spaces for you to fill in the measurements. Check the edges and label against the item.
+
+For this workflow, your photos stay on your computer. Only the words describing the backgrounds go to MiniH3. You pay only for the two AI backgrounds. Check the total before approving them.
+
+The product photo needs a plain background in a different colour from the product.
+
+<a href="../assets/pack41/pack41-listing-en-v1.png"><picture><source media="(min-width: 560px)" width="450" height="511" srcset="../assets/pack41/pack41-listing-en-v1.png"><source media="(min-width: 450px)" width="360" height="409" srcset="../assets/pack41/pack41-listing-en-v1.png"><source media="(min-width: 390px)" width="306" height="348" srcset="../assets/pack41/pack41-listing-en-v1.png"><source media="(min-width: 360px)" width="276" height="314" srcset="../assets/pack41/pack41-listing-en-v1.png"><img src="../assets/pack41/pack41-listing-en-v1.png" width="232" height="264" alt="Illustration of five listing images. You pay only for the two AI backgrounds."></picture></a>
+
+<a name="brand"></a>
+
+#### Reuse brand and character details
+
+> Use MiniH3 to remember my brand: I will tell you the name, colours, tone and words never to use.
+
+Save the words and pictures for your brand, characters and series in `minih3-kit/` on your computer at no charge. For the next video, review the selected files before allowing an upload. MiniH3 deletes its copies of the uploaded files after 24 hours. See the [data policy](https://minih3.dev/legal/en/data) for how MiniH3 handles the text of your request.
+
+A person still differs a little from video to video, and the subtitle font cannot be chosen.
+
+<a href="../assets/pack41/pack41-kit-en-v1.png"><picture><source media="(min-width: 560px)" width="450" height="511" srcset="../assets/pack41/pack41-kit-en-v1.png"><source media="(min-width: 450px)" width="360" height="409" srcset="../assets/pack41/pack41-kit-en-v1.png"><source media="(min-width: 390px)" width="306" height="348" srcset="../assets/pack41/pack41-kit-en-v1.png"><source media="(min-width: 360px)" width="276" height="314" srcset="../assets/pack41/pack41-kit-en-v1.png"><img src="../assets/pack41/pack41-kit-en-v1.png" width="232" height="264" alt="Illustration of the local folder. Only the approved bag photo is uploaded."></picture></a>
+
+<a name="ads-report"></a>
+
+#### Compare ads after a campaign
+
+> Here is the table from my ad manager. Tell me which video did better.
+
+Open an export from your ad manager on your computer. Compare the same objective over the same dates. The local comparison is free. If there is too little evidence, leave the result undecided.
+
+Ad managers export many kinds of tables, and we have not tried them all.
+
+<a name="pricefirst"></a>
+
+### Ask the price of a video before you send it, and set a limit
+
+Use the API key you normally submit videos with. With permission to send the inputs, send the same video request to [`POST /v1/videos/quote`](https://minih3.dev/api-docs/en/quote_video). It costs nothing and starts no job. Each account can request up to 60 quotes a minute. The price is current. Balance and availability are checked on submission.
+
+At submission, put your approved USD amount in `X-MiniH3-Max-Price-Usd`. It caps one video or the total of one batch request. Three separate submissions have three separate limits. This header covers videos only. For video edits, the quote is a maximum and the difference is refunded based on actual duration.
+
+The price can equal the limit. If the whole request gets `412 price_above_limit`, no jobs start and you pay nothing. If just one item in a batch gets that error, check the other receipts before retrying. Read the current price in `error.details` before deciding. A timeout is different. [Check the original job](api.md#lookup) before retrying.
+
+<a name="allatonce"></a>
+
+### Several mistakes in a tool request are listed together
+
+Tools report most incorrect fields together at no charge. Seconds, days and stages can still appear one at a time.
+
+<a name="longline"></a>
+
+### A very long line no longer sends the whole segment back
+
+If a line has no full stop and runs past the end of the shot, the plan shows which words would be cut. You can shorten the line or, where possible, split it across two shots. If you accept the cut, those words will be left out. You can decide before you pay.
+
+<a name="ticketname"></a>
+
+### Product names and links in tickets, and a username you can change
+
+You can include the product name and link in a [support ticket](https://minih3.dev/support). Leave out keys and private links. Change your username in your console profile. Signing out of the console also signs you out of the site.
+
 <a name="dec28"></a>
 
 ### Dec 28 · Wallet, sign-up and H3 picture references
@@ -38,7 +110,7 @@ If the request timed out, [look up the original job](#retry) before trying again
 
 **23 Dec 2026 · Help before you have a key.** Sign in to [MiniH3 support](https://minih3.dev/support) without a key, an agent or a positive balance. Check the same page for replies. If your agent already has an API key, the [ticket tool](https://minih3.dev/api-docs/en/tool_ticket) is still available. Never paste the key into a ticket.
 
-**Checked 28 Dec 2026 · Video pack 40 · Commerce pack 19.** These are the versions reviewed for this page. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
+**Checked 28 Dec 2026 · Video pack 40 · Commerce pack 19.** Those earlier checks apply to the examples below. [Check the active version](../START.md#refresh) before a project. Ask before installing an update. The links below always point to the official downloads. The project index has a separate [survey date](../research/survey.md).
 
 [Video in English](https://minih3.dev/skill/minih3-video-en.tar.gz) · [Video in Chinese](https://minih3.dev/skill/minih3-video.tar.gz) · [Commerce in Chinese](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 
@@ -211,6 +283,78 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 ## 中文
 
+<a name="dec30-zh"></a>
+
+### 12 月 30 日 · 技能包第 41 版：记住你的品牌和人物，做上架图，投完看哪条好
+
+[开通与建密钥](../START.zh-CN.md#account) · [核对实际加载版本](../START.zh-CN.md#refresh) · [官方变化](https://minih3.dev/api-docs/zh/guides/agents#v41) · [查价](https://minih3.dev/catalog?lang=zh)
+
+先让 AI 智能体读出实际加载目录的 `VERSION`，与[官方清单](https://minih3.dev/skill/latest.json)核对。这三个用法看视频包 41，电商包 20 只有中文版。如果要更新，先确认再安装，重新加载后再核一遍。
+
+<a name="listing-zh"></a>
+
+#### 用商品照片做上架图
+
+> 用 MiniH3 给这个商品做一套上架图，先告诉我要多少钱。
+
+给同一件商品的 1 到 3 张照片，做五张上架图。白底主图和两张场景图里的商品从原图抠出，细节图从照片里裁。尺码图画好尺寸线、留出空位，数字由你自己填。拿实物核对边缘和包装文字。
+
+做这套上架图时，照片留在你的电脑上，发给 MiniH3 的只有描述背景的文字。只有两个 AI 背景收费。先看合计，确认后再做。
+
+商品照片的背景要干净，颜色跟商品不同，才抠得好。
+
+<a href="../assets/pack41/pack41-listing-zh-v1.png"><picture><source media="(min-width: 560px)" width="450" height="511" srcset="../assets/pack41/pack41-listing-zh-v1.png"><source media="(min-width: 450px)" width="360" height="409" srcset="../assets/pack41/pack41-listing-zh-v1.png"><source media="(min-width: 390px)" width="306" height="348" srcset="../assets/pack41/pack41-listing-zh-v1.png"><source media="(min-width: 360px)" width="276" height="314" srcset="../assets/pack41/pack41-listing-zh-v1.png"><img src="../assets/pack41/pack41-listing-zh-v1.png" width="232" height="264" alt="五张上架图的流程示意。只收两个 AI 场景背景的费用。"></picture></a>
+
+<a name="brand-zh"></a>
+
+#### 复用品牌和人物资料
+
+> 用 MiniH3 记住我的品牌：我告诉你名字、颜色、口吻和不能说的词。
+
+品牌、人物和系列的文字与图片免费保存在自己电脑的 `minih3-kit/` 里。下次开拍，核对这次要用的文件，同意后再上传。MiniH3 在 24 小时后删除收到的文件副本。请求里的文字按[隐私条文](https://minih3.dev/legal/zh/data)处理。
+
+同一个人在不同的片里仍会有小差别，字幕的字体不能指定。
+
+<a href="../assets/pack41/pack41-kit-zh-v1.png"><picture><source media="(min-width: 560px)" width="450" height="511" srcset="../assets/pack41/pack41-kit-zh-v1.png"><source media="(min-width: 450px)" width="360" height="409" srcset="../assets/pack41/pack41-kit-zh-v1.png"><source media="(min-width: 390px)" width="306" height="348" srcset="../assets/pack41/pack41-kit-zh-v1.png"><source media="(min-width: 360px)" width="276" height="314" srcset="../assets/pack41/pack41-kit-zh-v1.png"><img src="../assets/pack41/pack41-kit-zh-v1.png" width="232" height="264" alt="本机目录示意。本次只授权上传一张背包照片。"></picture></a>
+
+<a name="ads-report-zh"></a>
+
+#### 投放后比较广告
+
+> 这是广告后台导出的表，帮我看哪条片效果好。
+
+在自己电脑上打开广告后台导出的表。先对齐日期和投放目标，再比较视频表现。本机分析不收费。样本太少就先不选赢家。
+
+广告后台的导出格式很多，我们没有全部试过。
+
+<a name="pricefirst-zh"></a>
+
+### 提交视频以前，可以先问价钱，也能设上限
+
+用平时提交视频的 API 密钥。先确认可以发送这些素材，再把同一份视频请求发给 [`POST /v1/videos/quote`](https://minih3.dev/api-docs/zh/quote_video)。问价不收费、不排队，每账号每分钟最多 60 次。报价反映当前价格，提交时才检查余额和能否受理。
+
+提交时把同意的美元上限写入 `X-MiniH3-Max-Price-Usd`。单条管这一条，一次批量提交管整份清单的合计。分三次各交一条，上限就分别计算。限价只适用于视频。修改视频时，报价是最多扣多少，完成后按实际长度退差额。
+
+价格等于上限可以提交。整份请求被 `412 price_above_limit` 拒绝时，不建单、不扣费。若只有批次中的某一条报这个错，先核对其他条目的回执，别重交整批。看 `error.details` 里的现价再决定。连接中断时先[查原单](api.md#lookup)，不要当作限价拒绝。
+
+<a name="allatonce-zh"></a>
+
+### 工具里填错几处，一起告诉你
+
+工具会一起列出大部分填错的字段，不收费。秒数、天数、阶段仍可能逐项提示。
+
+<a name="longline-zh"></a>
+
+### 一句台词太长，不再整段退回
+
+一句台词没有句号，一镜放不下时，计划里会标出要剪掉的句尾。你可以改短，能拆镜头时也可以分成两镜说完。选用裁短的版本，标出的字就不会念出来。做决定时还没收费。
+
+<a name="ticketname-zh"></a>
+
+### 工单里可以写商品名和链接，用户名也能改了
+
+写[工单](https://minih3.dev/support)可以填商品名和商品链接。不要附密钥或私密链接。在控制台个人资料里可以改用户名。退出控制台时，网站也会一起退出。
+
 <a name="dec28-zh"></a>
 
 ### 12 月 28 日 · 钱包、注册和 H3 参考图
@@ -247,7 +391,7 @@ The feature list follows [the documented changes in video pack 27](https://minih
 
 **12 月 23 日 · 没有密钥也能求助。** 登录 [MiniH3 客服](https://minih3.dev/support) 就能提问，无需 AI 智能体，余额为零也可以。请回到同一页看回复。已配置密钥的智能体仍可使用[工单工具](https://minih3.dev/api-docs/zh/tool_ticket)。别把密钥写进工单。
 
-**2026 年 12 月 28 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这里标的是本页核对过的版本。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
+**2026 年 12 月 28 日核对 · 视频包第 40 版 · 电商包第 19 版。** 这次核对的是下文中的旧例。开新项目前请[核对实际加载的版本](../START.zh-CN.md#refresh)，安装更新前先征求同意。以下入口始终指向官网提供的包。[项目索引的调研日期](../research/survey.md)另计。
 
 [中文视频包](https://minih3.dev/skill/minih3-video.tar.gz) · [英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz) · [中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)
 

@@ -2,7 +2,8 @@
 
 # Remake viral videos with MiniH3
 
-[中文](README.zh-CN.md) · **[Join](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[Key](https://minih3.dev/keys)** → **[First shot](START.md)** · [Updates](guides/updates.md#dec28)
+[中文](README.zh-CN.md) · **[Join](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[Key](https://minih3.dev/keys)** → **[First shot](START.md)**<br>
+New · [Pack 41](guides/updates.md#dec30) · [Set a video limit](guides/updates.md#pricefirst)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 on GitHub"></a> **MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
 
@@ -192,6 +193,7 @@ AI illustrations [for display only](RIGHTS.md).
 
 ## Need help or updating a pack?
 
+- **Dec 30**　[Shop pictures](guides/updates.md#listing) · [Brand folder](guides/updates.md#brand) · [Compare ads](guides/updates.md#ads-report) · [Quote a video](guides/updates.md#pricefirst)
 - **Dec 28**　[Sign-up and top-ups](guides/updates.md#dec28) · [Fix a picture number](guides/updates.md#picture-number)
 - **Before paying**　[Plus 480p pricing](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar) · [Check Plus](START.md#check-plus) · [Get help without a key](https://minih3.dev/support)
 - **Recover work**　[Check batch files](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status)
