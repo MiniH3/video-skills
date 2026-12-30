@@ -2,7 +2,7 @@
 
 [中文](versions.zh-CN.md) · [Home](../README.md) · [First clip](../START.md) · [Recent changes](updates.md) · [Repository history](../CHANGELOG.md)
 
-**Checked 24 Dec 2026 against Video 40 and Commerce 19.** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
+**Checked Dec 30, 2026 · Video 41 · Commerce 20** Ask your agent to read `VERSION` from the directory it loaded. Compare it with the [live manifest](https://minih3.dev/skill/latest.json). English and Chinese video packs share version numbers. The Chinese commerce pack has its own numbering. MiniMax H3 model names and Git tags are separate.
 
 ## What should I do now?
 
@@ -11,9 +11,27 @@
 - **Job in progress** · Keep the ID to [check status or download](../START.md#recover). You can update a pack without ordering another clip. A new submission can incur another charge.
 - **Good shots ready to edit** · Check [accepted sources and costs for each step](finish.md). To review examples first, [download six silent takes](../examples/field-test/README.md).
 
-[40 Recover a clip](#v40) · [39 Stills and timelines](#v39) · [38 Plus-only keys](#v38) · [37 Check access and files](#v37) · [Commerce 19 Prepare photos](#commerce19) · [36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
+[41 New workflows](#v41) · [Commerce 20](#commerce20) · [40 Recover a clip](#v40) · [39 Stills and timelines](#v39) · [38 Plus-only keys](#v38) · [37 Check access and files](#v37) · [Commerce 19 Prepare photos](#commerce19) · [36 Download a batch](#v36) · [Commerce 18 Fix a product](#commerce18) · [35 Read an error](#v35) · [34 Find a clip](#v34) · [Commerce 16 Check your setup](#commerce16) · [Commerce 15 Choose a variant](#commerce15) · [33–32 Orders and charges](#v33) · [31 Country charts](#v31) · [30 Hosting and transfer](#v30) · [29–26 Editing and review](#v29) · [25–21 Delivery and queues](#v25) · [20–15 Scripts and requests](#v20) · [14–10 Docs and breakdown](#v14) · [9–3 Adaptation and references](#v9)
 
 These are practical highlights from the [official changelog](https://minih3.dev/api-docs/en/guides/agents#changelog), which starts at version 3. Each entry links to the full note. We checked Commerce separately against the [official manifest](https://minih3.dev/skill/latest.json) and the pack itself. Older behavior can change. Check [current instructions](updates.md) and [live list prices](https://minih3.dev/api/pricing) before spending. The finishing workflow follows the documentation. [Recorded generation tests](../examples/field-test/README.md) are listed separately.
+
+<a name="v41"></a>
+
+## Video 41 · Shop pictures, saved details and ad results
+
+- **Have product photos?** [Plan the five images](updates.md#listing) and confirm the cost of both scene backgrounds.
+- **Making a series?** [Choose which files to reuse](updates.md#brand) from the local folder.
+- **Already ran ads?** [Compare the export](updates.md#ads-report) using matching dates and objectives.
+
+[Official notes](https://minih3.dev/api-docs/en/guides/agents#v41) · [How to check the active copy](../START.md#refresh) · [Quote the next video](api.md#quote)
+
+<a name="commerce20"></a>
+
+## Commerce 20 · Chinese only
+
+Starting with a product link or swapping in your product? Install Commerce 20 in Chinese alongside Video 41 in either English or Chinese. The video pack makes the API calls. If you already have your product photos and only want [listing images](updates.md#listing), use the video pack directly.
+
+Check the `VERSION` file in each active folder against the [official list](https://minih3.dev/skill/latest.json). Choose which steps you need. Product lookup, scene backgrounds and video generation have [separate prices](cost.md#listing).
 
 <a name="v40"></a>
 

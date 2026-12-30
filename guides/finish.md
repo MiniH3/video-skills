@@ -233,7 +233,7 @@ Run `subbed = check(caption_id)` after waiting. Inspect `cues` and `warnings`. R
 
 Use the [muted eight-second clip](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4) and [Chinese SRT](../examples/showcase/glow.zh.srt) from [the MiniH3 example](../examples/showcase/README.md#creator). Save the two files in a new folder as `glow-voice.mp4` and `glow.zh.srt`. The public files have no audio track. Use the version without burnt-in text to keep the caption editable.
 
-[Install the English video pack](../START.md#terminal) or [check your current version](../START.md#refresh). With Video 40 and `ffprobe` from FFmpeg, run this from the folder containing both files. This step is local, with no API key, upload or new charge.
+[Install the English video pack](../START.md#terminal) or [check your current version](../START.md#refresh). With Video 41 and `ffprobe` from FFmpeg, run this from the folder containing both files. This step is local, with no API key, upload or new charge.
 
 ```sh
 share="$HOME/.local/share"
@@ -256,7 +256,7 @@ python3 "$cli/draft.py" \
 
 用[真实案例](../examples/showcase/README.zh-CN.md#creator)里的[八秒去声片段](https://raw.githubusercontent.com/MiniH3/video-skills/main/examples/showcase/glow-voice.mp4)和[中文字幕](../examples/showcase/glow.zh.srt)。新建空文件夹，分别存成 `glow-voice.mp4` 和 `glow.zh.srt`。公开版没有音轨。这里选画面里还没印上字的版本，便于调整字幕。
 
-[安装中文视频包](../START.zh-CN.md#terminal)或[核对现用版本](../START.zh-CN.md#refresh)。用 40 版，准备 FFmpeg 自带的 `ffprobe`，进入两个文件所在目录运行。交接这一步在本机完成，无需密钥，不上传，不产生新费用。
+[安装中文视频包](../START.zh-CN.md#terminal)或[核对现用版本](../START.zh-CN.md#refresh)。用 41 版，准备 FFmpeg 自带的 `ffprobe`，进入两个文件所在目录运行。交接这一步在本机完成，无需密钥，不上传，不产生新费用。
 
 ```sh
 share="$HOME/.local/share"

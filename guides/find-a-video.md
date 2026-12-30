@@ -182,4 +182,4 @@ Only need a shot list? Fetching the video and requesting `shot` alone totals $0.
 
 [20 real takes](../README.md#watch) · [Segment budget](product-swap.md#budget) · [Official remake steps](https://minih3.dev/api-docs/en/guides/remake-flow/md)
 
-<sub>Checked Dec 27, 2026 against the official docs, Video 40 and Commerce 19. Our limited key returned 403 for the list. The full path from discovery to render remains untested. The gallery uses separately generated MiniH3 takes.</sub>
+<sub>On Dec 28 we used a key with list access and retrieved five links each for product ads and short dramas. Daily results are category samples. Their order does not indicate a view ranking. We stopped at the list. The homepage examples were made separately.</sub>

@@ -11,6 +11,8 @@ Show [the case skill](https://github.com/MiniH3/video-skills/tree/main/skills/mi
 
 Give a price for a clearly defined step. Use the user's language. For Chinese instructions read [中文速查](references/zh.md). From this skill's own directory run [the calculator](scripts/h3_cost.py) with Python 3.9+. Keep [the price snapshot](scripts/h3-rates.json) beside it. The script depends only on the standard library.
 
+The calculator reads public prices. For an account-specific video request, [explain how to ask for a quote](https://github.com/MiniH3/video-skills/blob/main/guides/api.md#quote). Do not send a request, key or file from this skill. A price ceiling applies only when included in a supported video submission.
+
 ## If the user wants to make a clip
 
 Keep estimation read-only. When asked how to proceed, point to [account setup](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=estimate), [limited key creation](https://minih3.dev/keys) and the [first clip](https://github.com/MiniH3/video-skills/blob/main/START.md). Never request a key in chat. Use the official [English](https://minih3.dev/skill/minih3-video-en.tar.gz) or [Chinese](https://minih3.dev/skill/minih3-video.tar.gz) video pack for generation. For batch product work see the [Chinese commerce pack](https://minih3.dev/skill/minih3-ecommerce.tar.gz).
@@ -19,7 +21,7 @@ Before a new generation project, compare the active pack’s `VERSION` with the 
 
 Count [optional storyboard images](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills) separately. A written shot list contains no image budget. Use the current image quote and the number of approved shots. Do not run paid generation from an estimate.
 
-For Video 40 and Commerce 19, quote one total and show each step. A public estimate needs no key. For a specific account, ask the user's agent to [verify Plus](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus) privately before picking a model. Never ask to see a key. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
+Quote one total and show each step. A public estimate needs no key. For a specific account, ask the user's agent to [verify Plus](https://github.com/MiniH3/video-skills/blob/main/START.md#check-plus) privately before picking a model. Never ask to see a key. Check for an existing order before pricing a replacement. A download of the same unexpired video costs no new generation. Quote a new take separately. Ask which subtitle files the user needs before placing one order.
 
 ## Choose the right estimate
 

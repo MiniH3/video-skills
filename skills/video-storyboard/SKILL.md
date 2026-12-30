@@ -13,7 +13,7 @@ For **new generation from an example**, offer [the case skill](https://github.co
 
 [Set up a limited key](https://github.com/MiniH3/video-skills/blob/main/START.md#account) · [MiniH3 steps for this task](https://github.com/MiniH3/video-skills/blob/main/guides/workflow.md#shots) · [Example](https://github.com/MiniH3/video-skills/blob/main/research/drama.md) · [Updates](https://github.com/MiniH3/video-skills/blob/main/guides/updates.md)
 
-If the user needs rendered frames, [price storyboard images using Video 40](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills). Convert the approved beats into the documented shot format. Stop at the quote unless the user approves the inputs and the separate image charge. Label local layouts, generated images and video results separately.
+If the user needs rendered frames, [price storyboard images using Video 41](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills). Convert the approved beats into the documented shot format. Stop at the quote unless the user approves the inputs and the separate image charge. Label local layouts, generated images and video results separately.
 
 Start with a scene or a timed rewrite. A multi-panel board can help with blocking but may appear in the output. For a single shot, select one approved reference, map the actual picture order and check visible people separately from speakers. Never upload the whole board by default.
 

@@ -34,7 +34,7 @@ Try [these three frames from a toy car shot](../examples/remixes/README.md#wheel
 
 ### Price two storyboard images
 
-[Check the active pack](../START.md#refresh) or [install the English video pack](../START.md#terminal). This exercise uses Video 40. Save these two lines as `shots.txt` in a new folder. Each line gives the seconds and the action. The mitten CSV uses frame numbers and different columns, so convert those rows first.
+[Check the active pack](../START.md#refresh) or [install the English video pack](../START.md#terminal). This exercise uses Video 41. Save these two lines as `shots.txt` in a new folder. Each line gives the seconds and the action. The mitten CSV uses frame numbers and different columns, so convert those rows first.
 
 ```text
 5 | Two people share a frame.
@@ -54,7 +54,7 @@ python3 "$cli/stills.py" \
 
 The Dec 24 quote was **US$0.0548** for two images at US$0.0274 each. Adaptation, images and video have separate prices. Stop here for a quote. To make the images, [set up a limited key](../START.md#key), verify image access and confirm permission to send the content and pay the current quote. Only then add `--yes` after `board-check` on the last line. This sends the content and can incur a charge. Review any new quote first.
 
-Keep `board-check/stills.json`. Video 40 retries a short image download. If the image is missing, check the original record before ordering again. After generation, open `board-check/stills.html`. Look for both people in the first frame and the butterfly lifting off in the next. If a reply is missing, check the record and usage. For video, select one suitable image and [price a separate shot](../START.md#terminal).
+Keep `board-check/stills.json`. Video 41 retries a short image download. If the image is missing, check the original record before ordering again. After generation, open `board-check/stills.html`. Look for both people in the first frame and the butterfly lifting off in the next. If a reply is missing, check the record and usage. For video, select one suitable image and [price a separate shot](../START.md#terminal).
 
 ## 中文
 
@@ -78,7 +78,7 @@ Keep `board-check/stills.json`. Video 40 retries a short image download. If the 
 
 ### 先给两镜估个图价
 
-[核对视频包](../START.zh-CN.md#refresh)或[第一次安装](../START.zh-CN.md#terminal)。以下用官方 40 中文包。新建空目录，在里面把这两行存为 `shots.txt`。每行是秒数和画面。上面的手套 CSV 用的是帧号和动作列，先转成这种格式。
+[核对视频包](../START.zh-CN.md#refresh)或[第一次安装](../START.zh-CN.md#terminal)。以下用官方 41 中文包。新建空目录，在里面把这两行存为 `shots.txt`。每行是秒数和画面。上面的手套 CSV 用的是帧号和动作列，先转成这种格式。
 
 ```text
 5 | 放映员与观众一起入画。
@@ -98,6 +98,6 @@ python3 "$cli/stills.py" \
 
 12 月 24 日两张图共报 **0.0548 美元**，每张 0.0274。改编、图片、视频分别计费。只想估价就停在这里。真正出图前，先[配置限额密钥](../START.zh-CN.md#key)，确认有出图权限、内容可提交、数量与新报价都认可。再给最后一行的 `board-check` 后面加 `--yes`，这一步会发出内容并可能扣费。旧报价失效时停下重新确认。
 
-保留 `board-check/stills.json`。视频包 40 遇到图片没下完整会再取。缺图时先查原记录，避免重复出图。出图后打开 `board-check/stills.html`，先查两人是否同时出现，再查纸蝴蝶起飞的顺序。没收到回复先查记录和用量。图稿只能帮你选构图。要做视频，先挑一张合适的图，[另估单镜费用](../START.zh-CN.md#terminal)。
+保留 `board-check/stills.json`。视频包 41 遇到图片没下完整会再取。缺图时先查原记录，避免重复出图。出图后打开 `board-check/stills.html`，先查两人是否同时出现，再查纸蝴蝶起飞的顺序。没收到回复先查记录和用量。图稿只能帮你选构图。要做视频，先挑一张合适的图，[另估单镜费用](../START.zh-CN.md#terminal)。
 
 [Restage / 复刻](remake.md) · [Replace one shot / 短剧补一镜](retake.md) · [Revise the script / 调整剧本](adapt.md)

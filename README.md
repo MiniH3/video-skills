@@ -3,7 +3,7 @@
 # Remake viral videos with MiniH3
 
 [中文](README.zh-CN.md) · **[Join](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[Key](https://minih3.dev/keys)** → **[First shot](START.md)**<br>
-New · [Pack 41](guides/updates.md#dec30) · [Set a video limit](guides/updates.md#pricefirst)
+[41 · 5 listing images](guides/updates.md#dec30) · [Video quote](guides/updates.md#pricefirst)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 on GitHub"></a> **MiniMax H3 is cheap to run. Getting the shot right is hard. Let’s fix that together.**
 
@@ -75,7 +75,7 @@ https://minih3.dev/api-docs/en/tool_trending/md
 
 [Style](examples/remixes/README.md#wear) · [Beauty](examples/remixes/README.md#beauty) · [Home](examples/remixes/README.md#home) · [Food](examples/remixes/README.md#taste) · [Toys & art](examples/remixes/README.md#play) · [Stories](examples/remixes/README.md#story) · [Start with your material](#materials)
 
-[50 shot IDs](CHANGELOG.md#studies) · [Install the case skill](skills/README.md#case) · [Video pack 40](guides/versions.md#v40) · [5s for $0.060](examples/make.md#pour)
+[50 shot IDs](CHANGELOG.md#studies) · [Install the case skill](skills/README.md#case) · [Video pack 41](guides/versions.md#v41) · [5s for $0.060](examples/make.md#pour)
 
 ### Ask for a quote with your image
 
@@ -142,7 +142,7 @@ USD estimates at MiniH3 Plus rates on Dec 26, 2026, before retries, extra tools 
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce"><img src="assets/scenes/commerce.webp" width="166" alt="Commerce · Shopping bag and a green cup"></a><br><strong><a href="catalog/scenes.md#commerce">Commerce</a></strong></td>
-<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/product-shot.md">Make a product shot and check the label</a> · <a href="examples/remixes/README.md#tide-port">Put a bottle in a harbor</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a> · <a href="examples/make.md#paint">Quote this example</a></sub></td>
+<td><a name="from-photo"></a><strong>One product photo</strong> → <a href="guides/updates.md#listing">Make 5 listing images</a> · <a href="guides/product-shot.md">Make a product shot and check the label</a> · <a href="examples/remixes/README.md#tide-port">Put a bottle in a harbor</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=en">Try MiniH3</a> · <a href="skills/product-shot/SKILL.md">Label check skill</a> · <a href="examples/showcase/README.md#shop">Four takes</a> · <a href="guides/cost.md#listing">Lookup costs</a> · <a href="examples/make.md#paint">Quote this example</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>An authorized product video</strong> → <a href="guides/product-swap.md">Swap in my product</a> · <a href="guides/product-swap.md#budget">Price the first 10 seconds</a> · <a href="catalog/scenes.md#products">Plan several versions</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=en">Swap in MiniH3</a> · <a href="workflows/09-swap.md">Twist-lid example</a> · <a href="examples/comparisons/product.md#en">Two products, two takes</a> · <a href="examples/make.md#splash">Quote this example</a></sub></td>
@@ -197,7 +197,7 @@ AI illustrations [for display only](RIGHTS.md).
 - **Dec 28**　[Sign-up and top-ups](guides/updates.md#dec28) · [Fix a picture number](guides/updates.md#picture-number)
 - **Before paying**　[Plus 480p pricing](guides/cost.md) · [US$1 budget](guides/cost.md#one-dollar) · [Check Plus](START.md#check-plus) · [Get help without a key](https://minih3.dev/support)
 - **Recover work**　[Check batch files](guides/updates.md#fetch-batch) · [Recover a shot list](guides/updates.md#tool-status)
-- **Versions**　[Commerce 19](guides/versions.md#commerce19) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
+- **Versions**　[Commerce 20](guides/versions.md#commerce20) · [Upgrade](START.md#refresh) · [Official notes](https://minih3.dev/api-docs/en/guides/agents#changelog) · [Repo history](CHANGELOG.md)
 
 ## What changed between takes?
 

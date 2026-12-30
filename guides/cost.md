@@ -4,6 +4,14 @@
 
 **Ask your agent for a quote**　[The first drop $0.060](../examples/make.md#pour) · [Two products, one setup $0.180](../examples/make.md#splash) · [Change the first 3s $0.060](../examples/make.md#opening) · [Compare MiniH3, MiniMax and Seedance](price-check.md)
 
+[Quote a video with your actual inputs](api.md#quote) · [What one limit covers](updates.md#pricefirst) · [Budget listing images separately](updates.md#listing)
+
+[用实际素材问视频价](api.md#quote) · [一次限价管什么](updates.md#pricefirst-zh) · [上架图另算](updates.md#listing-zh)
+
+Public estimates do not send your image or set a limit on a future order. The quote API receives the request you supply. The case skill has its own submission path. Check which client is in use.
+
+公开估价不会发送图片，也不会给下一笔订单设上限。正式问价会发送你的请求内容。案例技能有自己的提交流程，请先看实际使用的是哪个入口。
+
 **Unexpected charge?** Check [your usage](https://minih3.dev/usage-logs) and ask [MiniH3 support](https://minih3.dev/support).
 
 **扣费和预计不同？** 先看[用量记录](https://minih3.dev/usage-logs)，还有疑问可登录 [MiniH3 客服](https://minih3.dev/support) 提问。

@@ -6,11 +6,11 @@ If the request timed out, [look it up first](#lookup). If you still need help, s
 
 [Check Plus access](../START.md#check-plus) before uploading. Plus needs a picture.
 
-**One vertical clip, five seconds, about US$0.075.** Here `720x1280` is made and billed at **768p**. Check the dimensions of the download before a strict 9∶16 delivery. The [20 Dec 2026 public price](https://minih3.dev/api/pricing) is US$0.015 per requested second. Check your account rate. Pick this route **or** the 480p terminal example for the same shot.
+**One vertical clip, five seconds, about US$0.075.** Here `720x1280` is made and billed at **768p**. Check the dimensions of the download before a strict 9∶16 delivery. The [30 Dec 2026 public price](https://minih3.dev/api/pricing) is US$0.015 per requested second. Check your account rate. Pick this route **or** the 480p terminal example for the same shot.
 
-Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git. Put your own authorized JPEG there as `product.jpg`. [Set the key privately](../START.md#key). Keep the terminal output private as well. This example sends one file, up to 10 MB. For PNG or WebP update both filename occurrences and the MIME type. A reference can guide the shot without matching its first frame exactly.
+Use Bash or Zsh, Python 3 and curl 7.84+ in a private, empty folder outside Git. Put your own authorized JPEG there as `product.jpg`. [Set the key privately](../START.md#key). Keep the terminal output private as well. This example sends one file, up to 10 MB. For PNG or WebP update all filename occurrences and the MIME type. A reference can guide the shot without matching its first frame exactly.
 
-[Submit once](#send) · [Check status and cost](#lookup) · [Download](#download) · [Check a terminal job](#bill)
+[Quote first](#quote) · [Submit once](#send) · [Check status and cost](#lookup) · [Download](#download) · [Verify the final charge](#bill)
 
 **Worked edit / 跟做**　[Photo / 单图出片](../workflows/08-product-photo.md) · [Use the CLI / 本仓库命令行](../tools/README.md#photo)
 
@@ -22,15 +22,51 @@ Use Bash or Zsh, Python 3 and curl 7.55+ in a private, empty folder outside Git.
 
 上传前先[免费核对 Plus 权限](../START.zh-CN.md#check-plus)。Plus 必须带图。
 
-**一条 5 秒竖片，约 0.075 美元。** 这里的 `720x1280` 按 **768p** 生成和计费。需要严格 9∶16 的交付，下载后先核文件尺寸。[2026 年 12 月 20 日公开价](https://minih3.dev/api/pricing)每请求秒 0.015 美元，账号费率可能不同。同一镜头与 480p 终端示例二选一即可。
+**一条 5 秒竖片，约 0.075 美元。** 这里的 `720x1280` 按 **768p** 生成和计费。需要严格 9∶16 的交付，下载后先核文件尺寸。[2026 年 12 月 30 日公开价](https://minih3.dev/api/pricing)每请求秒 0.015 美元，账号费率可能不同。同一镜头与 480p 终端示例二选一即可。
 
-在 Git 之外的私人空目录里用 Bash 或 Zsh、Python 3 和 curl 7.55+。放入一张有权上传的 JPEG，命名为 `product.jpg`，先[私下设置密钥](../START.zh-CN.md#key)。不要分享终端原始输出。最多一张图，最大 10 MB。PNG 或 WebP 要同时改代码里的两处文件名和类型。参考图不保证成为首帧。
+在 Git 之外的私人空目录里用 Bash 或 Zsh、Python 3 和 curl 7.84+。放入一张有权上传的 JPEG，命名为 `product.jpg`，先[私下设置密钥](../START.zh-CN.md#key)。不要分享终端原始输出。最多一张图，最大 10 MB。PNG 或 WebP 要同时改代码里的所有文件名和类型。参考图不保证成为首帧。
+
+[先问价](#quote) · [确认后提交](#send) · [查进度](#lookup) · [取片](#download) · [核对实扣](#bill)
 
 只有终端任务号就[直接核对单条实扣](#bill)。
 
 **Check picture numbers.** With one photo, use `<Picture 1>`. A missing picture or a `<Video 1>` reference stops the request before a charge. [See a two-image example](updates.md#picture-number).
 
 **先对图片编号。** 只有一张图时用 `<Picture 1>`。引用不存在的图片或写了 `<Video 1>`，这次请求会在扣费前被拒绝。[看双图例子](updates.md#picture-number-zh)。
+
+<a name="quote"></a>
+
+## 0. Quote this shot · 先问这一镜的价
+
+**This sends the photo.** Get permission to send the original JPEG and its metadata. Use the [key you normally submit videos with](../START.md#key). This step requests a quote for the same five-second vertical video as step 1. It places no order and incurs no charge. To check prices without sending a file, use the [public estimate](cost.md).
+
+**这里会发送照片。** 先确认同意发送原始 JPEG 和其中的元数据。用[平时能提交视频的密钥](../START.zh-CN.md#key)。下面只问第 1 步同一条 5 秒竖片的价格，不建单、不扣费。不想发送文件时先[按公开价估算](cost.md)。
+
+```sh
+set +x
+umask 077
+python3 -c 'import os, pathlib
+p = pathlib.Path("product.jpg")
+if pathlib.Path(".minih3-request").exists():
+    raise SystemExit("Check the existing request first / 先查原单")
+if not os.getenv("MINIH3_API_KEY") or not p.is_file() or not 0 < p.stat().st_size <= 10000000:
+    raise SystemExit("Check your key and product.jpg (10 MB max)")' &&
+  printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
+  curl -q -sS --header @- --write-out '\nHTTP %{http_code}\n' \
+    -F 'model=minimax-h3-ref2va-plus' \
+    -F 'input_reference=@product.jpg;type=image/jpeg' \
+    -F 'seconds=5' -F 'size=720x1280' \
+    --form-string 'prompt=Show the object in <Picture 1>. Keep its original silhouette and color. Gently move closer and hold. No music.' \
+    https://api.minih3.dev/v1/videos/quote
+```
+
+**Stop here.** Check for HTTP 200 and read the top-level string `price_usd`, the total in US dollars. Confirm that amount with the person paying. A quote does not reserve the price. If the request fails or the total is missing, do not submit. A 404 may mean this server cannot enforce a price limit. [Quote API](https://minih3.dev/api-docs/en/quote_video) · [One video or one batch?](updates.md#pricefirst)
+
+**先停在这里。** 核对 HTTP 200，读出顶层字段 `price_usd` 的美元总价，请付款人确认。问价不锁价。报错或没有总价时别提交。遇到 404，当前服务可能无法执行限价。[问价说明](https://minih3.dev/api-docs/zh/quote_video) · [单条和整批的区别](updates.md#pricefirst-zh)
+
+**For a lower quote,** replace `-F 'size=720x1280'` with `-F 'resolution=480p' -F 'orientation=portrait'` in both steps. Ask again before you submit. Each account can request up to 60 quotes per minute. Balance and capacity are checked at submission.
+
+**要降低预算，** 两步都把 `-F 'size=720x1280'` 换成 `-F 'resolution=480p' -F 'orientation=portrait'`，再问一次。每个账号每分钟最多问价 60 次，余额和可用性在提交时检查。
 
 <a name="send"></a>
 
@@ -44,6 +80,10 @@ The two `X-MiniH3-Source` headers identify this GitHub example and its release f
 
 两行以 `X-MiniH3-Source` 开头的请求头标记此 GitHub 示例及版本，供汇总调用与扣费。要关闭，提交前删掉这两行即可。保留 `Idempotency-Key`，便于断线后查原单。
 
+**Only after approval.** Enter the agreed USD ceiling as a plain decimal, up to ten decimal places. No currency signs or separators. The price may equal the limit. The command sends the file again. Keep the same image and settings. Confirm both a successful status and a job ID. A successful response should echo `X-MiniH3-Max-Price-Usd`. If the echo is missing, keep the job ID and check the charge before any further order.
+
+**获得同意后再做。** 输入用户同意的美元上限，普通小数最多十位小数，不带货币符号、千分位或正负号。等于上限仍可受理。提交会再次发送文件。保持图片和参数不变。要同时看到成功状态和任务号。成功时核对响应中的 `X-MiniH3-Max-Price-Usd`。没看到回显也要保留任务号，先查账，别重交。
+
 **Uploads and charges on acceptance.** This creates a unique request key in `.minih3-request` before sending. Keep that file. If the file already exists or a connection drops, [look up the job](#lookup) before doing anything else.
 
 **这一步会上传，受理即扣费。** 命令先在本地新建 `.minih3-request` 保存本次请求标识，再提交。请保留文件。同名文件已存在或中途掉线时，直接[查原任务](#lookup)。
@@ -51,7 +91,13 @@ The two `X-MiniH3-Source` headers identify this GitHub example and its release f
 ```sh
 set +x
 umask 077
-python3 -c 'import os, pathlib, uuid
+printf 'Approved ceiling in USD / 同意的美元上限 > '
+IFS= read -r MAX_USD && export MAX_USD &&
+python3 -c 'import os, pathlib, re, uuid
+from decimal import Decimal
+v = os.environ["MAX_USD"]
+if not re.fullmatch(r"[0-9]+(?:\.[0-9]{1,10})?", v) or Decimal(v) <= 0:
+    raise SystemExit("Check the approved USD amount / 请核对上限")
 p = pathlib.Path("product.jpg")
 if not os.getenv("MINIH3_API_KEY") or not p.is_file() or not 0 < p.stat().st_size <= 10000000:
     raise SystemExit("Check your key and product.jpg (10 MB max)")
@@ -61,7 +107,8 @@ try:
 except FileExistsError:
     raise SystemExit("Request exists. Use step 2. / 已有请求标识，请执行第 2 步。")' &&
   printf 'Authorization: Bearer %s\n' "$MINIH3_API_KEY" |
-  curl -q -fsS --header @- \
+  curl -q -sS --header @- --write-out '\nHTTP %{http_code}\nApplied USD limit  %header{x-minih3-max-price-usd}\n' \
+    -H "X-MiniH3-Max-Price-Usd: $MAX_USD" \
     -H "Idempotency-Key: $(cat .minih3-request)" \
     -H 'X-MiniH3-Source: github-video-skills' \
     -H 'X-MiniH3-Source-Version: 0.2.1' \
@@ -71,6 +118,10 @@ except FileExistsError:
     --form-string 'prompt=Show the object in <Picture 1>. Keep its original silhouette and color. Gently move closer and hold. No music.' \
     https://api.minih3.dev/v1/videos
 ```
+
+A `400 invalid_max_price` means check the decimal format. Only a `412` with `price_above_limit` is a confirmed price refusal. It creates no job. Check `error.details`, ask for approval again and preserve the original request key. Do not remove `.minih3-request` or repeat this block. For an uncertain response, check the original job below.
+
+`400 invalid_max_price` 时核对上限格式。`412` 且错误码为 `price_above_limit` 才表示明确因限价被拒，未建单。看 `error.details`，重新征求同意并保留原请求标识。不要删除 `.minih3-request` 或重跑本段。结果不明先按下方步骤查原单。
 
 <a name="lookup"></a>
 

@@ -4,6 +4,8 @@
 
 先说清用户在算哪一步的费用。用这个技能所在的文件夹运行，脚本只需要 Python 3.9 或以上。默认匿名读取[公开价格](https://minih3.dev/api/pricing)，不传视频、不查账户、不提交任务。
 
+本技能只按公开价估算。需要按实际视频请求问价时，指给用户[单独的问价步骤](https://github.com/MiniH3/video-skills/blob/main/guides/api.md#quote)。估价技能不发送视频请求、密钥或文件。只有支持限价的视频提交按要求带了上限，才有这项保护。
+
 ## 用户要出片时
 
 估价本身无需开通账号或安装生成包。用户想实际制作时，可[注册](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=estimate)、[创建限额密钥](https://minih3.dev/keys)并[完成首次调用](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md)。不能要求用户在对话中发密钥。生成用官网[中文视频包](https://minih3.dev/skill/minih3-video.tar.gz)、[英文视频包](https://minih3.dev/skill/minih3-video-en.tar.gz)或[中文电商包](https://minih3.dev/skill/minih3-ecommerce.tar.gz)。
@@ -12,7 +14,7 @@
 
 用[分镜图报价](https://github.com/MiniH3/video-skills/blob/main/guides/storyboard.md#stills-zh)单列可选图费，核对当次单价和张数。文字分镜不含图片费。估价时不要付费出图。
 
-视频包 40 与电商包 19 先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机的 AI 智能体[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
+先报总价和各步明细。查公开价无需密钥。为具体账号选型时，请本机的 AI 智能体[免费检查 Plus](https://github.com/MiniH3/video-skills/blob/main/START.zh-CN.md#check-plus)，不要索要密钥。为重做报价前，先查原单。有效期内下载原片不另付生成费。另拍一条单独计价。字幕先问清要哪些格式，一次选好。
 
 ## 先试一条
 

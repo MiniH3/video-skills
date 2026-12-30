@@ -2,6 +2,12 @@
 
 [中文](CHANGELOG.zh-CN.md) · [Home](README.md) · [Try a shot](guides/product-shot.md) · [MiniH3 pack versions](guides/versions.md)
 
+## Dec 30 · Make a listing, reuse a brand kit and check costs
+
+[Video 41 and Commerce 20](guides/versions.md#v41) are covered in the [first-shot guide](START.md). Start with [product photos](guides/updates.md#listing), reuse a [brand or character kit](guides/updates.md#brand) or [compare ad results](guides/updates.md#ads-report).
+
+The [API walkthrough](guides/api.md#quote) separates sending a photo for a quote from approving a price limit and submitting a video. Keep the original receipt if the connection drops. The examples retain their original charges.
+
 <a name="studies"></a>
 
 ## Dec 27 · Watch the action and quote it with your own photo

@@ -56,6 +56,8 @@ At submission, put your approved USD amount in `X-MiniH3-Max-Price-Usd`. It caps
 
 The price can equal the limit. If the whole request gets `412 price_above_limit`, no jobs start and you pay nothing. If just one item in a batch gets that error, check the other receipts before retrying. Read the current price in `error.details` before deciding. A timeout is different. [Check the original job](api.md#lookup) before retrying.
 
+**Try it** · [Quote one video before paying](api.md#quote) · [Check the actual charge](api.md#bill)
+
 <a name="allatonce"></a>
 
 ### Several mistakes in a tool request are listed together
@@ -336,6 +338,8 @@ The feature list follows [the documented changes in video pack 27](https://minih
 提交时把同意的美元上限写入 `X-MiniH3-Max-Price-Usd`。单条管这一条，一次批量提交管整份清单的合计。分三次各交一条，上限就分别计算。限价只适用于视频。修改视频时，报价是最多扣多少，完成后按实际长度退差额。
 
 价格等于上限可以提交。整份请求被 `412 price_above_limit` 拒绝时，不建单、不扣费。若只有批次中的某一条报这个错，先核对其他条目的回执，别重交整批。看 `error.details` 里的现价再决定。连接中断时先[查原单](api.md#lookup)，不要当作限价拒绝。
+
+**自己试**　[提交前问价](api.md#quote) · [核对实扣](api.md#bill)
 
 <a name="allatonce-zh"></a>
 

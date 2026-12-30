@@ -3,7 +3,7 @@
 # 用 MiniH3 复刻爆款
 
 [EN](README.md) · **[开通](https://minih3.dev/sign-up?utm_source=github&utm_medium=readme&utm_campaign=video-skills&utm_content=home)** → **[建密钥](https://minih3.dev/keys)** → **[拍一条](START.zh-CN.md)**<br>
-更新 · [视频包 41](guides/updates.md#dec30-zh) · [视频限价](guides/updates.md#pricefirst-zh)
+[41 版 · 五张上架图](guides/updates.md#dec30-zh) · [视频先问价](guides/updates.md#pricefirst-zh)
 
 <a href="https://github.com/MiniH3"><img align="left" width="40" height="40" src="https://raw.githubusercontent.com/MiniH3/.github/main/profile/minih3-mark.png" alt="MiniH3 组织首页"></a> **用 H3 生成视频很便宜。拍出想要的镜头却不容易。我们一起来解决。**
 
@@ -73,7 +73,7 @@ https://minih3.dev/api-docs/zh/tool_trending/md
 
 [穿搭](examples/remixes/README.zh-CN.md#wear) · [美妆](examples/remixes/README.zh-CN.md#beauty) · [日用](examples/remixes/README.zh-CN.md#home) · [食品](examples/remixes/README.zh-CN.md#taste) · [玩具文具](examples/remixes/README.zh-CN.md#play) · [短剧](examples/remixes/README.zh-CN.md#story) · [按素材选](#materials)
 
-[50 个拍法](CHANGELOG.zh-CN.md#studies) · [只装案例技能](skills/README.md#case-zh) · [视频包 40 取片](guides/versions.zh-CN.md#v40) · [5 秒 $0.060](examples/make.zh-CN.md#pour)
+[50 个拍法](CHANGELOG.zh-CN.md#studies) · [只装案例技能](skills/README.md#case-zh) · [视频包 41](guides/versions.zh-CN.md#v41) · [5 秒 $0.060](examples/make.zh-CN.md#pour)
 
 ### 用我的图先问价
 
@@ -139,7 +139,7 @@ https://github.com/MiniH3/video-skills/tree/main/skills/minih3-case
 <tbody>
 <tr>
 <td rowspan="2" align="center"><a href="catalog/scenes.md#commerce-zh"><img src="assets/scenes/commerce.webp" width="166" alt="电商带货 · 购物袋和一只绿色随行杯"></a><br><strong><a href="catalog/scenes.md#commerce-zh">电商</a></strong></td>
-<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/product-shot.md#中文">试拍并核对标签</a> · <a href="examples/remixes/README.zh-CN.md#tide-port">把香水拍成地标</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/showcase/README.zh-CN.md#shop">四次试拍对照</a> · <a href="guides/cost.md#listing-zh">查商品另计</a> · <a href="examples/make.zh-CN.md#paint">看案例先问价</a></sub></td>
+<td><a name="from-photo"></a><strong>一张商品图</strong> → <a href="guides/updates.md#listing-zh">做五张上架图</a> · <a href="guides/product-shot.md#中文">试拍并核对标签</a> · <a href="examples/remixes/README.zh-CN.md#tide-port">把香水拍成地标</a><br><sub><a href="https://minih3.dev/catalog/product-photo?lang=zh">MiniH3</a> · <a href="skills/product-shot/references/guide.zh.md">验片技能</a> · <a href="examples/showcase/README.zh-CN.md#shop">四次试拍对照</a> · <a href="guides/cost.md#listing-zh">查商品另计</a> · <a href="examples/make.zh-CN.md#paint">看案例先问价</a></sub></td>
 </tr>
 <tr>
 <td><a name="from-swap"></a><strong>一条授权带货片</strong> → <a href="guides/product-swap.md#中文">换成我的商品</a> · <a href="guides/product-swap.md#budget-zh">算首段 10 秒的费用</a> · <a href="catalog/scenes.md#products-zh">逐款做片</a><br><sub><a href="https://minih3.dev/catalog/swap-product?lang=zh">MiniH3 换品</a> · <a href="workflows/09-swap.md#中文">旋盖杯练习</a> · <a href="examples/comparisons/product.md#zh">两款各拍一次</a> · <a href="examples/make.zh-CN.md#splash">看案例先问价</a></sub></td>
@@ -194,7 +194,7 @@ AI 场景示意，[仅作展示](RIGHTS.md#中文)。
 - **12 月 28 日**　[注册与充值](guides/updates.md#dec28-zh) · [图片编号怎么改](guides/updates.md#picture-number-zh)
 - **付费前**　[Plus 480p 计价](guides/cost.md#中文) · [1 美元能试几次？](guides/cost.md#one-dollar-zh) · [查可用模型](START.zh-CN.md#check-plus) · [免密钥求助](https://minih3.dev/support)
 - **取回结果**　[整批取片遇到同名文件](guides/updates.md#fetch-batch-zh) · [找回镜表](guides/updates.md#tool-status-zh)
-- **版本记录**　[电商包 19](guides/versions.zh-CN.md#commerce19) · [升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
+- **版本记录**　[电商包 20](guides/versions.zh-CN.md#commerce20) · [升级](START.zh-CN.md#refresh) · [官方记录](https://minih3.dev/api-docs/zh/guides/agents#changelog) · [仓库历史](CHANGELOG.zh-CN.md)
 
 ## 两次试拍之间，你改了什么？
 

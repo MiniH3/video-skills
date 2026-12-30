@@ -168,4 +168,4 @@ https://minih3.dev/api-docs/zh/tool_trending/md
 
 [20 段实片](../README.zh-CN.md#watch) · [分段预算](product-swap.md#budget-zh) · [官方复刻步骤](https://minih3.dev/api-docs/zh/guides/remake-flow/md)
 
-<sub>2026 年 12 月 27 日依据官方文档、视频包 40、电商包 19 核对。受限密钥实测遇到 403，查榜到出片的整条流程尚未实测。首页案例是分开生成的 MiniH3 实片。</sub>
+<sub>12 月 28 日用有权限的密钥实查了商品广告和短剧日更，各拿到 5 条链接。日更是分类样本，返回顺序不代表播放量名次。只查了片单，未从这批链接取片或生成。首页示例另行制作。</sub>

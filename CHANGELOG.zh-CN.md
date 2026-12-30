@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [中文首页](README.zh-CN.md) · [直接试拍](guides/product-shot.md#中文) · [MiniH3 技能包版本说明](guides/versions.zh-CN.md)
 
+## 12 月 30 日 · 做上架图、复用品牌资料、确认视频费用
+
+[快速上手](START.zh-CN.md)已对齐[视频包 41 与电商包 20](guides/versions.zh-CN.md#v41)。从[商品照片](guides/updates.md#listing-zh)开始，复用[品牌或人物资料](guides/updates.md#brand-zh)，或者[对照广告结果](guides/updates.md#ads-report-zh)。
+
+[直接调 API](guides/api.md#quote)分两步。先同意发送照片来问价，再决定是否设置上限并提交视频。断线保留回执查原单。历史案例保留当时实扣。
+
 <a name="studies"></a>
 
 ## 12 月 27 日 · 看片，选一个动作，再用自己的图问价
